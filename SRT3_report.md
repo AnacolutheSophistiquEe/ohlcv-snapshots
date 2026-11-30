@@ -1,12 +1,12 @@
 # SRT3
 
-**Generated** : 2026-11-27T21:40:39.071881+00:00  
+**Generated** : 2026-11-30T01:06:01.108952+00:00  
 **Couverture** : bulletin complet  
 **Santé technique** : 6/10 — **Rating** : Pass  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
 **Subtitle** : indeterminate · volatilite low · €288.00  
 
-> ⛔ **STAND-DOWN** — ENTRÉE RAREMENT ATTEINTE : l'entrée du plan est touchée dans 5/125 fenêtres (p_fill pondéré 4 %) — plan quasi jamais exécutable tel que construit ; EV conditionnelle non estimable  
+> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-11-30 — MSCI — suppression de Strategy (MSTR) signalée au 30 novembre (J-0 sess · macro taux)  
 > ↳ spot €288.00 (+4.7% vs entrée) · entrée €275.08 · stop €270.95 · T1 €278.95 · R/R 0.94  
 > ↳ ¼-Kelly 0.009 · _first-passage 5 s RÉEL intra-séance (vrai ordre intrabar, n=125 séances) · non recalibrée track-record (n=0)_  
 > ↳ stop −1.5% cohérent avec le bruit 5 s (EV-optimal ≈ −1.5%)  
@@ -71,15 +71,12 @@ _Cloture 2026-11-27 : 288.0 · ATR Wilder 8.22 (2.85 %)_
    - viole : p_stop_first 0.818, borne haute 0.856 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)
 - Budget de queue : **12.0 %** du notionnel — ⚠ VALEUR FIGEE (valeur de repli (ligne absente de l'allocation)), PAS une mesure. L'allocation derivee de la contrainte du compte n'etait pas disponible.
 - Candidats (la structure propose, la statistique elimine) :
-   - ⚪ swing_based a 0.69 ATR (stop 3.314 %) — p(stop avant cible) 0.4989 [0.45 ; 0.55], R/R 1.221, perte reelle 3.42 % (gap inclus), EV 0.3101 % — **REFUSE**
-      - refuse : p_stop_first 0.499, borne haute 0.551 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)
-      - refuse : R/R 1.22 < plancher 3.00 (mesure vs SPOT, gap inclus)
-   - ⚪ atr_based a 1.5 ATR (stop 4.033 %) — p(stop avant cible) 0.4339 [0.38 ; 0.49], R/R 1.01, perte reelle 4.135 % (gap inclus), EV 0.3329 % — **REFUSE**
-      - refuse : R/R 1.01 < plancher 3.00 (mesure vs SPOT, gap inclus)
-   - ⚪ sr_based a 6.78 ATR (stop 19.672 %) — p(stop avant cible) 0.008 [0.00 ; 0.02], R/R 0.207, perte reelle 20.156 % (gap inclus), EV 0.9196 % — **REFUSE**
-      - refuse : R/R 0.21 < plancher 3.00 (mesure vs SPOT, gap inclus)
-      - refuse : CVaR 95 % 12.88 % > budget 12.00 %
-   - 🟢 support a 11.65 ATR (stop 32.77 %) — p(stop avant cible) 0.0001 [0.00 ; 0.01], R/R 0.127, perte reelle 32.77 % (gap inclus), EV 0.9584 % — **REFUSE**
+   - ⚪ swing_based a 0.69 ATR (stop 3.597 %) — p(stop avant cible) 0.481 [0.43 ; 0.53], R/R 1.133, perte reelle 3.687 % (gap inclus), EV 0.25 % — **REFUSE**
+      - refuse : R/R 1.13 < plancher 3.00 (mesure vs SPOT, gap inclus)
+   - ⚪ sr_based a 6.78 ATR (stop 19.954 %) — p(stop avant cible) 0.0073 [0.00 ; 0.02], R/R 0.205, perte reelle 20.407 % (gap inclus), EV 0.9214 % — **REFUSE**
+      - refuse : R/R 0.20 < plancher 3.00 (mesure vs SPOT, gap inclus)
+      - refuse : CVaR 95 % 12.81 % > budget 12.00 %
+   - 🟢 support a 11.65 ATR (stop 33.053 %) — p(stop avant cible) 0.0 [0.00 ; 0.01], R/R 0.126, perte reelle 33.053 % (gap inclus), EV 0.9596 % — **REFUSE**
       - refuse : R/R 0.13 < plancher 3.00 (mesure vs SPOT, gap inclus)
       - refuse : CVaR 95 % 12.19 % > budget 12.00 %
    - ⚪ atr_grid a 0.25 ATR (stop 0.672 %) — p(stop avant cible) 0.8175 [0.77 ; 0.86], R/R 6.012, perte reelle 0.695 % (gap inclus), EV 0.1943 % — **REFUSE**
@@ -87,6 +84,8 @@ _Cloture 2026-11-27 : 288.0 · ATR Wilder 8.22 (2.85 %)_
    - ⚪ grid_snapped a 0.69 ATR (stop 2.664 %) — p(stop avant cible) 0.5686 [0.52 ; 0.62], R/R 1.519, perte reelle 2.749 % (gap inclus), EV 0.2296 % — **REFUSE**
       - refuse : p_stop_first 0.569, borne haute 0.620 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)
       - refuse : R/R 1.52 < plancher 3.00 (mesure vs SPOT, gap inclus)
+   - ⚪ atr_grid a 1.5 ATR (stop 4.033 %) — p(stop avant cible) 0.4339 [0.38 ; 0.49], R/R 1.01, perte reelle 4.135 % (gap inclus), EV 0.3329 % — **REFUSE**
+      - refuse : R/R 1.01 < plancher 3.00 (mesure vs SPOT, gap inclus)
    - ⚪ atr_grid a 1.75 ATR (stop 4.705 %) — p(stop avant cible) 0.3774 [0.33 ; 0.43], R/R 0.871, perte reelle 4.795 % (gap inclus), EV 0.3844 % — **REFUSE**
       - refuse : R/R 0.87 < plancher 3.00 (mesure vs SPOT, gap inclus)
    - ⚪ atr_grid a 2.0 ATR (stop 5.377 %) — p(stop avant cible) 0.3184 [0.27 ; 0.37], R/R 0.762, perte reelle 5.481 % (gap inclus), EV 0.6456 % — **REFUSE**
@@ -121,9 +120,6 @@ _Cloture 2026-11-27 : 288.0 · ATR Wilder 8.22 (2.85 %)_
    - ⚪ grid_snapped a 6.78 ATR (stop 19.022 %) — p(stop avant cible) 0.0082 [0.00 ; 0.02], R/R 0.212, perte reelle 19.706 % (gap inclus), EV 0.9214 % — **REFUSE**
       - refuse : R/R 0.21 < plancher 3.00 (mesure vs SPOT, gap inclus)
       - refuse : CVaR 95 % 12.83 % > budget 12.00 %
-   - ⚪ atr_grid a 7.5 ATR (stop 20.164 %) — p(stop avant cible) 0.0072 [0.00 ; 0.02], R/R 0.198, perte reelle 21.038 % (gap inclus), EV 0.9173 % — **REFUSE**
-      - refuse : R/R 0.20 < plancher 3.00 (mesure vs SPOT, gap inclus)
-      - refuse : CVaR 95 % 12.90 % > budget 12.00 %
    - ⚪ atr_grid a 8.0 ATR (stop 21.508 %) — p(stop avant cible) 0.004 [0.00 ; 0.02], R/R 0.181, perte reelle 23.135 % (gap inclus), EV 0.9368 % — **REFUSE**
       - refuse : R/R 0.18 < plancher 3.00 (mesure vs SPOT, gap inclus)
       - refuse : CVaR 95 % 12.64 % > budget 12.00 %
@@ -283,9 +279,9 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 ## Event risk & invalidation
 
 **Gate event par horizon** _(gel = ne pas ouvrir un plan qui couvrirait l'event)_ :
-- **intraday** : 🟢 LIVE
-- **swing** : ❄️ GELÉ jusqu'au 2026-11-30 — MSCI — suppression de Strategy (MSTR) signalée au 30 novembre (J-2 sess · macro taux)
-- **deep** : ❄️ GELÉ jusqu'au 2026-11-30 — MSCI — suppression de Strategy (MSTR) signalée au 30 novembre (J-2 sess · macro taux)
+- **intraday** : ❄️ GELÉ jusqu'au 2026-11-30 — MSCI — suppression de Strategy (MSTR) signalée au 30 novembre (J-0 sess · macro taux)
+- **swing** : ❄️ GELÉ jusqu'au 2026-12-04 — US Employment Situation (NFP / unemployment / earnings) (J-3 sess · macro taux)
+- **deep** : ❄️ GELÉ jusqu'au 2026-12-04 — US Employment Situation (NFP / unemployment / earnings) (J-3 sess · macro taux)
 
 
 ## Indicateurs (résumé)
@@ -304,5 +300,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (686396 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (677846 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._

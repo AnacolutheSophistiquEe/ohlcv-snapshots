@@ -10,8 +10,8 @@
     "n_neutral": 0,
     "n_with_plan_role": 0,
     "plans_detected": [],
-    "generated_at": "2026-11-27T21:39:34.774904+00:00",
-    "source_precomputed_at": "2026-11-27T21:39:17.577904+00:00",
+    "generated_at": "2026-11-30T01:05:09.817238+00:00",
+    "source_precomputed_at": "2026-11-30T01:04:56.479380+00:00",
     "calibration_lookup": "v2.0_directional_2closes_0.5atr_band0.25atr",
     "calibration_method": "rolling_daily_long_directional_break",
     "calibration_label_version": "2.0",
@@ -230,13 +230,13 @@
         "bucket_match_quality": "exact",
         "dim_key": "volume_profile|support|1-2|high",
         "n_samples_in_bucket": 387,
-        "n_touched_h1": 44,
-        "p_touch_h1": 0.1137,
-        "ci95_lo_p_touch_h1": 0.0858,
-        "ci95_hi_p_touch_h1": 0.1492,
-        "p_approach_h1": 0.1137,
-        "ci95_lo_p_approach_h1": 0.0858,
-        "ci95_hi_p_approach_h1": 0.1492,
+        "n_touched_h1": 43,
+        "p_touch_h1": 0.1111,
+        "ci95_lo_p_touch_h1": 0.0835,
+        "ci95_hi_p_touch_h1": 0.1463,
+        "p_approach_h1": 0.1111,
+        "ci95_lo_p_approach_h1": 0.0835,
+        "ci95_hi_p_approach_h1": 0.1463,
         "p_reach_h1": 0.062,
         "ci95_lo_p_reach_h1": 0.042,
         "ci95_hi_p_reach_h1": 0.0906,
@@ -368,9 +368,9 @@
         "p_approach_h10": 0.5891,
         "ci95_lo_p_approach_h10": 0.5587,
         "ci95_hi_p_approach_h10": 0.6188,
-        "p_reach_h10": 0.5404,
-        "ci95_lo_p_reach_h10": 0.5098,
-        "ci95_hi_p_reach_h10": 0.5707,
+        "p_reach_h10": 0.5394,
+        "ci95_lo_p_reach_h10": 0.5089,
+        "ci95_hi_p_reach_h10": 0.5697,
         "p_break_after_touch_h10": 0.319,
         "ci95_lo_p_break_after_touch_h10": 0.2831,
         "ci95_hi_p_break_after_touch_h10": 0.3572,
@@ -380,21 +380,21 @@
       }
     },
     {
-      "price": 741.8173,
+      "price": 741.8271,
       "type": "anchored_vwap",
       "subtype": "AVWAP_swing_low",
       "side": "support",
       "source": "anchored_vwap.anchors[2026-11-20]",
       "source_weight": 0.75,
       "touches": null,
-      "age_days": 7,
+      "age_days": 10,
       "raw_meta": {
         "anchor_date": "2026-11-20",
         "anchor_event": "swing_low",
         "anchor_price": 692.3,
         "bars_since_anchor": 5
       },
-      "distance_pct_to_spot": -6.23,
+      "distance_pct_to_spot": -6.228,
       "distance_in_atr": -1.372,
       "confluence_count": 3,
       "confluence_concepts": [
@@ -402,12 +402,12 @@
         "S2",
         "S3"
       ],
-      "robustness_score": 89.9,
+      "robustness_score": 89.8,
       "robustness_components": {
         "base_from_source": 75.0,
         "touches_boost": 0,
         "confluence_boost": 15,
-        "age_decay": -0.1
+        "age_decay": -0.2
       },
       "probabilities": {
         "available": true,
@@ -1738,9 +1738,9 @@
         "p_approach_h1": 0.4509,
         "ci95_lo_p_approach_h1": 0.4225,
         "ci95_hi_p_approach_h1": 0.4796,
-        "p_reach_h1": 0.2642,
-        "ci95_lo_p_reach_h1": 0.2397,
-        "ci95_hi_p_reach_h1": 0.2903,
+        "p_reach_h1": 0.2651,
+        "ci95_lo_p_reach_h1": 0.2405,
+        "ci95_hi_p_reach_h1": 0.2912,
         "n_touched_h3": 775,
         "p_touch_h3": 0.667,
         "ci95_lo_p_touch_h3": 0.6394,
@@ -1780,9 +1780,9 @@
         "p_approach_h10": 0.8262,
         "ci95_lo_p_approach_h10": 0.8033,
         "ci95_hi_p_approach_h10": 0.8469,
-        "p_reach_h10": 0.7573,
-        "ci95_lo_p_reach_h10": 0.7318,
-        "ci95_hi_p_reach_h10": 0.7811,
+        "p_reach_h10": 0.759,
+        "ci95_lo_p_reach_h10": 0.7336,
+        "ci95_hi_p_reach_h10": 0.7827,
         "p_break_after_touch_h10": 0.4854,
         "ci95_lo_p_break_after_touch_h10": 0.4539,
         "ci95_hi_p_break_after_touch_h10": 0.517,
@@ -2064,33 +2064,33 @@
       }
     },
     {
-      "price": 858.998,
+      "price": 858.9957,
       "type": "anchored_vwap",
       "subtype": "AVWAP_swing_high",
       "side": "resistance",
       "source": "anchored_vwap.anchors[2026-10-16]",
       "source_weight": 0.75,
       "touches": null,
-      "age_days": 42,
+      "age_days": 45,
       "raw_meta": {
         "anchor_date": "2026-10-16",
         "anchor_event": "swing_high",
         "anchor_price": 1096.6,
         "bars_since_anchor": 30
       },
-      "distance_pct_to_spot": 8.583,
-      "distance_in_atr": 1.891,
+      "distance_pct_to_spot": 8.582,
+      "distance_in_atr": 1.89,
       "confluence_count": 2,
       "confluence_concepts": [
         "R3",
         "AVWAP_swing_low"
       ],
-      "robustness_score": 84.3,
+      "robustness_score": 84.2,
       "robustness_components": {
         "base_from_source": 75.0,
         "touches_boost": 0,
         "confluence_boost": 10,
-        "age_decay": -0.7
+        "age_decay": -0.8
       },
       "probabilities": {
         "available": true,
@@ -2158,14 +2158,14 @@
       }
     },
     {
-      "price": 871.4635,
+      "price": 871.4611,
       "type": "anchored_vwap",
       "subtype": "AVWAP_swing_low",
       "side": "resistance",
       "source": "anchored_vwap.anchors[2026-10-08]",
       "source_weight": 0.75,
       "touches": null,
-      "age_days": 50,
+      "age_days": 53,
       "raw_meta": {
         "anchor_date": "2026-10-08",
         "anchor_event": "swing_low",
@@ -2178,12 +2178,12 @@
       "confluence_concepts": [
         "AVWAP_swing_high"
       ],
-      "robustness_score": 79.2,
+      "robustness_score": 79.1,
       "robustness_components": {
         "base_from_source": 75.0,
         "touches_boost": 0,
         "confluence_boost": 5,
-        "age_decay": -0.8
+        "age_decay": -0.9
       },
       "probabilities": {
         "available": true,
