@@ -1,6 +1,6 @@
 # OHLCV Snapshots
 
-Last update: `2026-12-01T01:00:07.751126+00:00`
+Last update: `2026-12-01T21:30:32.499638+00:00`
 
 Daily snapshots of OHLCV data for the trading universe of [Manuel's IBKR Dip Scalper](https://github.com/AnacolutheSophistiquEe).
 Used by the `equity-technical-analyst` Claude.ai skill via `web_fetch` — the only reliable network path from the claude.ai sandbox.
