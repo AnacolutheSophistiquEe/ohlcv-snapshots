@@ -2,15 +2,15 @@
   "schema_version": "2.0",
   "meta": {
     "ticker": "IONQ",
-    "generated_at": "2026-11-30T22:05:27Z",
+    "generated_at": "2026-12-01T01:32:44Z",
     "generated_by": "vps_precompute@1.2",
     "trust_phase": 1,
-    "valid_from": "2026-12-01T08:00:00Z",
-    "valid_until": "2026-12-01T21:00:00Z",
+    "valid_from": "2026-12-02T08:00:00Z",
+    "valid_until": "2026-12-02T21:00:00Z",
     "source_precomputed": "IONQ_precomputed.json"
   },
   "context": {
-    "last_price": 26.26,
+    "last_price": 26.275,
     "ta_score": {
       "value": 1,
       "max": 10,
@@ -19,7 +19,7 @@
     "alignment_flag": "divergent_short_long",
     "hmm_regime": {
       "state": "sideways",
-      "probability": 0.6471,
+      "probability": 0.6472,
       "expected_duration_days": 5.04
     },
     "volatility_regime": "low",
@@ -42,9 +42,9 @@
   "notes": {
     "atr_daily": 2.5826,
     "atr_pct_daily": null,
-    "beta_60d": 2.9576,
+    "beta_60d": 2.9569,
     "beta_benchmark": "IWM",
-    "beta_corr_60d": 0.644,
+    "beta_corr_60d": 0.6437,
     "btc_corr_high": null,
     "candlestick": {
       "name": "bullish_engulfing",
@@ -68,7 +68,7 @@
       }
     ],
     "drawdown": {
-      "current_dd_pct": -68.01,
+      "current_dd_pct": -67.99,
       "ath_price": 82.09,
       "ath_date": "2025-10-13",
       "max_dd_1y_pct": -71.25,
@@ -83,32 +83,32 @@
       "priority": 1,
       "side": "long",
       "entry_zone": {
-        "min": 26.0217,
-        "max": 26.1783
+        "min": 26.0416,
+        "max": 26.1984
       },
       "stop": {
-        "price": 22.386,
+        "price": 22.401,
         "basis": "fallback_pivot_camarilla_s1",
-        "distance_pct": -14.23
+        "distance_pct": -14.24
       },
       "targets": [
         {
           "level": 1,
           "price": 29.805,
           "basis": "sous résistance (medium) à 30.06 (−0,1 ATR) · atteinte hist. 37% (sans stop)",
-          "rr": 1.0
+          "rr": 0.99
         },
         {
           "level": 2,
           "price": 32.6925,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 1.78
+          "rr": 1.77
         },
         {
           "level": 3,
           "price": 35.58,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 2.55
+          "rr": 2.54
         }
       ],
       "preferred_target": 1,
@@ -124,11 +124,11 @@
       "priority": 2,
       "side": "long",
       "entry_zone": {
-        "min": 26.4464,
-        "max": 26.5521
+        "min": 26.4564,
+        "max": 26.5621
       },
       "stop": {
-        "price": 25.1287,
+        "price": 25.1387,
         "basis": "fallback_pivot_camarilla_r1",
         "distance_pct": -5.17
       },
@@ -137,19 +137,19 @@
           "level": 1,
           "price": 29.805,
           "basis": "sous résistance (medium) à 30.06 (−0,1 ATR) · atteinte hist. 37% (sans stop)",
-          "rr": 2.41
+          "rr": 2.4
         },
         {
           "level": 2,
           "price": 32.6925,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 4.52
+          "rr": 4.51
         },
         {
           "level": 3,
           "price": 35.58,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 6.63
+          "rr": 6.62
         }
       ],
       "preferred_target": 1,
@@ -165,13 +165,13 @@
       "priority": 3,
       "side": "long",
       "entry_zone": {
-        "min": 23.2263,
-        "max": 23.6979
+        "min": 23.2164,
+        "max": 23.6878
       },
       "stop": {
-        "price": 19.706,
+        "price": 19.696,
         "basis": "fallback_pivot_classical_s3",
-        "distance_pct": -16.01
+        "distance_pct": -16.02
       },
       "targets": [
         {
@@ -214,7 +214,7 @@
     }
   ],
   "invalidation": {
-    "price": 19.5089,
+    "price": 19.499,
     "rule": "if daily_close <= invalidation.price -> cancel all pending orders + flag ticker invalidated (stop le plus bas, ie le plan le plus profond, casse -> these abandonnee)"
   }
 }
