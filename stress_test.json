@@ -1,6 +1,6 @@
 {
   "available": true,
-  "generated_at": "2026-12-01T01:33:47.762676+00:00",
+  "generated_at": "2026-12-01T21:46:46.470273+00:00",
   "weights_eur": {
     "267260": 317.72,
     "326030": 595.34,
@@ -8,6 +8,7 @@
     "ALCPB": 607.58,
     "BESI": 212.8,
     "COIN": 372.98,
+    "ENR": 126.1,
     "FIG": 596.2,
     "IS0E": 612.22,
     "LRCX": 314.0,
@@ -16,9 +17,10 @@
     "NVTS": 505.83,
     "PLTR": 154.62,
     "R3NK": 143.44,
-    "SOI": 202.4
+    "SOI": 202.4,
+    "SRT3": 299.7
   },
-  "total_notional_eur": 5450.91,
+  "total_notional_eur": 5876.71,
   "capital_total_eur": 2000.0,
   "periods_tested": [
     "Lehman_2008",
@@ -36,16 +38,16 @@
       "end_recovery_date": "2009-09-30",
       "context": "Lehman bankruptcy → S&P -57%, recovery ~12 mois",
       "severity": "extreme",
-      "coverage_pct": 83.2,
-      "coverage_note": "panier RECONSTITUE a 83 % du notionnel a l'ouverture de la periode : les lignes dont la serie DEBUTE plus tard rejoignent le panier en cours de route. Leur arrivee gonfle la valeur du portefeuille sans qu'aucun gain n'ait ete realise, ce qui DEFORME le drawdown (mesure contre la valeur initiale). Le chiffre ci-dessous n'est donc pas le drawdown qu'aurait subi le portefeuille ACTUEL. Remplacement prevu : `portfolio_stress()` (chantier B2), qui propage un choc par les betas au lieu de rejouer les prix ligne a ligne.",
-      "portfolio_initial_eur": 4537.85,
+      "coverage_pct": 84.5,
+      "coverage_note": "panier RECONSTITUE a 84 % du notionnel a l'ouverture de la periode : les lignes dont la serie DEBUTE plus tard rejoignent le panier en cours de route. Leur arrivee gonfle la valeur du portefeuille sans qu'aucun gain n'ait ete realise, ce qui DEFORME le drawdown (mesure contre la valeur initiale). Le chiffre ci-dessous n'est donc pas le drawdown qu'aurait subi le portefeuille ACTUEL. Remplacement prevu : `portfolio_stress()` (chantier B2), qui propage un choc par les betas au lieu de rejouer les prix ligne a ligne.",
+      "portfolio_initial_eur": 4963.65,
       "portfolio_min_eur": 879.04,
-      "portfolio_final_eur": 5461.31,
-      "max_dd_panel_pct": -80.63,
-      "final_pnl_pct": 20.35,
+      "portfolio_final_eur": 5819.22,
+      "max_dd_panel_pct": -82.29,
+      "final_pnl_pct": 17.24,
       "recovery_sessions": 1,
       "recovered_within_window": true,
-      "pct_time_in_drawdown": 67.4,
+      "pct_time_in_drawdown": 72.2,
       "best_ticker": "267260",
       "worst_ticker": "BESI",
       "proxies_used": [
@@ -73,6 +75,11 @@
           "original": "COIN",
           "proxy": "^GSPC",
           "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "ENR",
+          "proxy": "^GDAXI",
+          "reason": "IPO posterieure au debut de la periode"
         },
         {
           "original": "FIG",
@@ -155,6 +162,14 @@
           "max_dd_pct": -43.28,
           "final_pnl_pct": -11.07
         },
+        "ENR": {
+          "proxy_used": "^GDAXI",
+          "initial_value_eur": 126.1,
+          "min_value_eur": 76.24,
+          "final_value_eur": 118.81,
+          "max_dd_pct": -39.54,
+          "final_pnl_pct": -5.78
+        },
         "FIG": {
           "proxy_used": "^GSPC",
           "initial_value_eur": 596.2,
@@ -226,6 +241,14 @@
           "final_value_eur": 427.14,
           "max_dd_pct": -56.12,
           "final_pnl_pct": 111.04
+        },
+        "SRT3": {
+          "proxy_used": null,
+          "initial_value_eur": 299.7,
+          "min_value_eur": 114.26,
+          "final_value_eur": 239.1,
+          "max_dd_pct": -61.87,
+          "final_pnl_pct": -20.22
         }
       }
     },
@@ -239,15 +262,15 @@
       "severity": "severe_fast",
       "coverage_pct": 100.0,
       "coverage_note": null,
-      "portfolio_initial_eur": 5450.91,
+      "portfolio_initial_eur": 5876.71,
       "portfolio_min_eur": 722.31,
-      "portfolio_final_eur": 6654.56,
-      "max_dd_panel_pct": -86.75,
-      "final_pnl_pct": 22.08,
-      "recovery_sessions": 94,
+      "portfolio_final_eur": 7211.31,
+      "max_dd_panel_pct": -87.71,
+      "final_pnl_pct": 22.71,
+      "recovery_sessions": 88,
       "recovered_within_window": true,
-      "pct_time_in_drawdown": 73.6,
-      "best_ticker": "PLTR",
+      "pct_time_in_drawdown": 71.3,
+      "best_ticker": "SRT3",
       "worst_ticker": "AL2SI",
       "proxies_used": [
         {
@@ -259,6 +282,11 @@
           "original": "COIN",
           "proxy": "^GSPC",
           "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "ENR",
+          "proxy": "^GDAXI",
+          "reason": "IPO posterieure au debut de la periode"
         },
         {
           "original": "FIG",
@@ -336,6 +364,14 @@
           "max_dd_pct": -33.92,
           "final_pnl_pct": -0.12
         },
+        "ENR": {
+          "proxy_used": "^GDAXI",
+          "initial_value_eur": 126.1,
+          "min_value_eur": 77.2,
+          "final_value_eur": 118.16,
+          "max_dd_pct": -38.78,
+          "final_pnl_pct": -6.3
+        },
         "FIG": {
           "proxy_used": "^GSPC",
           "initial_value_eur": 596.2,
@@ -407,6 +443,14 @@
           "final_value_eur": 252.53,
           "max_dd_pct": -34.85,
           "final_pnl_pct": 24.77
+        },
+        "SRT3": {
+          "proxy_used": null,
+          "initial_value_eur": 299.7,
+          "min_value_eur": 217.53,
+          "final_value_eur": 438.59,
+          "max_dd_pct": -27.42,
+          "final_pnl_pct": 46.34
         }
       }
     },
@@ -418,16 +462,16 @@
       "end_recovery_date": "2024-01-19",
       "context": "Fed hikes + inflation → S&P -25% sur 10 mois, recovery 15 mois",
       "severity": "long",
-      "coverage_pct": 83.2,
-      "coverage_note": "panier RECONSTITUE a 83 % du notionnel a l'ouverture de la periode : les lignes dont la serie DEBUTE plus tard rejoignent le panier en cours de route. Leur arrivee gonfle la valeur du portefeuille sans qu'aucun gain n'ait ete realise, ce qui DEFORME le drawdown (mesure contre la valeur initiale). Le chiffre ci-dessous n'est donc pas le drawdown qu'aurait subi le portefeuille ACTUEL. Remplacement prevu : `portfolio_stress()` (chantier B2), qui propage un choc par les betas au lieu de rejouer les prix ligne a ligne.",
-      "portfolio_initial_eur": 4537.85,
+      "coverage_pct": 84.5,
+      "coverage_note": "panier RECONSTITUE a 84 % du notionnel a l'ouverture de la periode : les lignes dont la serie DEBUTE plus tard rejoignent le panier en cours de route. Leur arrivee gonfle la valeur du portefeuille sans qu'aucun gain n'ait ete realise, ce qui DEFORME le drawdown (mesure contre la valeur initiale). Le chiffre ci-dessous n'est donc pas le drawdown qu'aurait subi le portefeuille ACTUEL. Remplacement prevu : `portfolio_stress()` (chantier B2), qui propage un choc par les betas au lieu de rejouer les prix ligne a ligne.",
+      "portfolio_initial_eur": 4963.65,
       "portfolio_min_eur": 877.71,
-      "portfolio_final_eur": 5353.16,
-      "max_dd_panel_pct": -80.66,
-      "final_pnl_pct": 17.97,
+      "portfolio_final_eur": 5568.71,
+      "max_dd_panel_pct": -82.32,
+      "final_pnl_pct": 12.19,
       "recovery_sessions": 1,
       "recovered_within_window": true,
-      "pct_time_in_drawdown": 67.3,
+      "pct_time_in_drawdown": 77.3,
       "best_ticker": "IS0E",
       "worst_ticker": "ALCPB",
       "proxies_used": [
@@ -496,6 +540,14 @@
           "final_value_eur": 184.73,
           "max_dd_pct": -87.04,
           "final_pnl_pct": -50.47
+        },
+        "ENR": {
+          "proxy_used": null,
+          "initial_value_eur": 126.1,
+          "min_value_eur": 37.34,
+          "final_value_eur": 63.7,
+          "max_dd_pct": -70.39,
+          "final_pnl_pct": -49.48
         },
         "FIG": {
           "proxy_used": "^GSPC",
@@ -568,6 +620,14 @@
           "final_value_eur": 132.04,
           "max_dd_pct": -45.36,
           "final_pnl_pct": -34.76
+        },
+        "SRT3": {
+          "proxy_used": null,
+          "initial_value_eur": 299.7,
+          "min_value_eur": 111.24,
+          "final_value_eur": 151.84,
+          "max_dd_pct": -62.88,
+          "final_pnl_pct": -49.33
         }
       }
     },
@@ -579,13 +639,13 @@
       "end_recovery_date": "2019-04-12",
       "context": "Powell pivot tardif → S&P -20% en 12 semaines, recovery 4 mois",
       "severity": "moderate",
-      "coverage_pct": 69.4,
-      "coverage_note": "panier RECONSTITUE a 69 % du notionnel a l'ouverture de la periode : les lignes dont la serie DEBUTE plus tard rejoignent le panier en cours de route. Leur arrivee gonfle la valeur du portefeuille sans qu'aucun gain n'ait ete realise, ce qui DEFORME le drawdown (mesure contre la valeur initiale). Le chiffre ci-dessous n'est donc pas le drawdown qu'aurait subi le portefeuille ACTUEL. Remplacement prevu : `portfolio_stress()` (chantier B2), qui propage un choc par les betas au lieu de rejouer les prix ligne a ligne.",
+      "coverage_pct": 64.4,
+      "coverage_note": "panier RECONSTITUE a 64 % du notionnel a l'ouverture de la periode : les lignes dont la serie DEBUTE plus tard rejoignent le panier en cours de route. Leur arrivee gonfle la valeur du portefeuille sans qu'aucun gain n'ait ete realise, ce qui DEFORME le drawdown (mesure contre la valeur initiale). Le chiffre ci-dessous n'est donc pas le drawdown qu'aurait subi le portefeuille ACTUEL. Remplacement prevu : `portfolio_stress()` (chantier B2), qui propage un choc par les betas au lieu de rejouer les prix ligne a ligne.",
       "portfolio_initial_eur": 3782.19,
-      "portfolio_min_eur": 2275.63,
-      "portfolio_final_eur": 5382.44,
-      "max_dd_panel_pct": -39.83,
-      "final_pnl_pct": 42.31,
+      "portfolio_min_eur": 2633.77,
+      "portfolio_final_eur": 5855.35,
+      "max_dd_panel_pct": -30.36,
+      "final_pnl_pct": 54.81,
       "recovery_sessions": 1,
       "recovered_within_window": true,
       "pct_time_in_drawdown": 5.2,
@@ -601,6 +661,11 @@
           "original": "COIN",
           "proxy": "^GSPC",
           "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "ENR",
+          "proxy": "^GDAXI",
+          "reason": "IPO posterieure au debut de la periode"
         },
         {
           "original": "FIG",
@@ -678,6 +743,14 @@
           "max_dd_pct": -19.63,
           "final_pnl_pct": -1.27
         },
+        "ENR": {
+          "proxy_used": "^GDAXI",
+          "initial_value_eur": 126.1,
+          "min_value_eur": 106.92,
+          "final_value_eur": 122.92,
+          "max_dd_pct": -15.21,
+          "final_pnl_pct": -2.52
+        },
         "FIG": {
           "proxy_used": "^GSPC",
           "initial_value_eur": 596.2,
@@ -749,6 +822,14 @@
           "final_value_eur": 249.06,
           "max_dd_pct": -28.17,
           "final_pnl_pct": 23.05
+        },
+        "SRT3": {
+          "proxy_used": null,
+          "initial_value_eur": 299.7,
+          "min_value_eur": 226.85,
+          "final_value_eur": 349.98,
+          "max_dd_pct": -24.31,
+          "final_pnl_pct": 16.78
         }
       }
     },
@@ -762,11 +843,11 @@
       "severity": "mild",
       "coverage_pct": 100.0,
       "coverage_note": null,
-      "portfolio_initial_eur": 5450.91,
-      "portfolio_min_eur": 4507.92,
-      "portfolio_final_eur": 5872.23,
-      "max_dd_panel_pct": -17.3,
-      "final_pnl_pct": 7.73,
+      "portfolio_initial_eur": 5876.71,
+      "portfolio_min_eur": 4898.67,
+      "portfolio_final_eur": 6267.72,
+      "max_dd_panel_pct": -16.64,
+      "final_pnl_pct": 6.65,
       "recovery_sessions": 11,
       "recovered_within_window": true,
       "pct_time_in_drawdown": 61.1,
@@ -828,6 +909,14 @@
           "final_value_eur": 351.44,
           "max_dd_pct": -20.26,
           "final_pnl_pct": -5.78
+        },
+        "ENR": {
+          "proxy_used": null,
+          "initial_value_eur": 126.1,
+          "min_value_eur": 110.92,
+          "final_value_eur": 120.66,
+          "max_dd_pct": -12.04,
+          "final_pnl_pct": -4.31
         },
         "FIG": {
           "proxy_used": "^GSPC",
@@ -900,6 +989,14 @@
           "final_value_eur": 181.36,
           "max_dd_pct": -14.25,
           "final_pnl_pct": -10.39
+        },
+        "SRT3": {
+          "proxy_used": null,
+          "initial_value_eur": 299.7,
+          "min_value_eur": 268.55,
+          "final_value_eur": 274.83,
+          "max_dd_pct": -10.39,
+          "final_pnl_pct": -8.3
         }
       }
     }
@@ -907,25 +1004,27 @@
   "panel_summary": {
     "n_periods_ok": 5,
     "n_periods_total": 5,
-    "coverage_min_pct": 69.4,
+    "coverage_min_pct": 64.4,
     "periods_low_coverage": [
       "Lehman_2008",
       "2022_selloff",
       "Q4_2018_Powell_pivot"
     ],
     "coverage_caveat": "certaines periodes n'ouvrent qu'avec une partie du notionnel : les lignes dont la serie debute plus tard rejoignent le panier en cours de periode, ce qui DEFORME le drawdown (mesure contre la valeur initiale). Ces periodes ne decrivent pas le portefeuille actuel et la moyenne en herite. A remplacer par `portfolio_stress()` (chantier B2) : propager un choc par les betas plutot que rejouer les prix ligne a ligne rend le probleme sans objet.",
-    "max_dd_avg_pct": -61.03,
-    "max_dd_median_pct": -80.63,
-    "max_dd_worst_pct": -86.75,
-    "recovery_sessions_avg": 22,
+    "max_dd_avg_pct": -59.86,
+    "max_dd_median_pct": -82.29,
+    "max_dd_worst_pct": -87.71,
+    "recovery_sessions_avg": 20,
     "recovery_sessions_median": 1,
-    "recovery_sessions_worst": 94,
+    "recovery_sessions_worst": 88,
     "n_recovered_within_window": 5,
     "prob_severe_event_5y_base_rate": 0.35,
-    "resilience_score": 3.65
+    "resilience_score": 3.67
   },
   "proxies_legend": {
     "PLTR": "IGV (used for periods before 2020-09-30)",
+    "ENR": "^GDAXI (used for periods before 2020-09-28)",
+    "SRT3": "^GDAXI (used for periods before 2007-01-01)",
     "SOI": "^FCHI (used for periods before 1998-11-13)",
     "AL2SI": "^FCHI (used for periods before 2018-06-14)",
     "267260": "^KS11 (used for periods before 2017-05-10)",

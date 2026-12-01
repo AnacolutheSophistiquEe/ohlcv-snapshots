@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "meta": {
     "ticker": "298040",
-    "generated_at": "2026-12-01T01:32:44Z",
+    "generated_at": "2026-12-01T22:05:27Z",
     "generated_by": "vps_precompute@1.2",
     "trust_phase": 1,
     "valid_from": "2026-12-02T08:00:00Z",
@@ -10,7 +10,7 @@
     "source_precomputed": "298040_precomputed.json"
   },
   "context": {
-    "last_price": 1922000.0,
+    "last_price": 1996000.0,
     "ta_score": {
       "value": 5,
       "max": 10,
@@ -19,14 +19,14 @@
     "alignment_flag": "mixed",
     "hmm_regime": {
       "state": "sideways",
-      "probability": 0.8999,
-      "expected_duration_days": 5.61
+      "probability": 0.9,
+      "expected_duration_days": 5.31
     },
     "volatility_regime": "low",
     "signals_counter": {
       "buy": 4,
-      "sell": 5,
-      "neutral": 6,
+      "sell": 4,
+      "neutral": 7,
       "total": 15,
       "verdict": "neutral"
     },
@@ -37,14 +37,14 @@
       "median_bounce_pct": 5.26,
       "confidence": "low"
     },
-    "narrative_short": "TA score 5/10 (neutral), alignment mixed, HMM sideways (0.90), vol low, signals neutral (4b/5s/6n)."
+    "narrative_short": "TA score 5/10 (neutral), alignment mixed, HMM sideways (0.90), vol low, signals neutral (4b/4s/7n)."
   },
   "notes": {
-    "atr_daily": 126071.4286,
+    "atr_daily": 132928.5714,
     "atr_pct_daily": null,
-    "beta_60d": 1.5074,
+    "beta_60d": 1.5,
     "beta_benchmark": "KS11",
-    "beta_corr_60d": 0.8629,
+    "beta_corr_60d": 0.8604,
     "btc_corr_high": null,
     "candlestick": {
       "name": "bullish_engulfing",
@@ -75,7 +75,7 @@
       }
     ],
     "drawdown": {
-      "current_dd_pct": -58.23,
+      "current_dd_pct": -56.62,
       "ath_price": 4601000.0,
       "ath_date": "2026-05-07",
       "max_dd_1y_pct": -66.33,
@@ -90,38 +90,38 @@
       "priority": 1,
       "side": "long",
       "entry_zone": {
-        "min": 1812965.7633,
-        "max": 1845734.6939
+        "min": 1976851.6,
+        "max": 1988748.4
       },
       "stop": {
-        "price": 1735959.7412,
-        "basis": "swing_plan_below_confluence_support",
-        "distance_pct": -5.11
+        "price": 1796607.1429,
+        "basis": "fallback_pivot_camarilla_s1",
+        "distance_pct": -9.39
       },
       "targets": [
         {
           "level": 1,
-          "price": 2101975.046,
+          "price": 2101289.3318,
           "basis": "sous résistance (medium) à 2.115e+06 (−0,1 ATR) · atteinte hist. 37% (sans stop)",
-          "rr": 2.92
+          "rr": 0.64
         },
         {
           "level": 2,
-          "price": 2242927.1882,
+          "price": 2249907.9927,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 4.43
+          "rr": 1.43
         },
         {
           "level": 3,
-          "price": 2383879.3303,
-          "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 2% (sans stop)",
-          "rr": 5.94
+          "price": 2398526.6536,
+          "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
+          "rr": 2.23
         }
       ],
       "preferred_target": 1,
       "conditions": [],
       "max_budget_pct": 50,
-      "rationale": "Confluence support S/R_support + VPVR_POC (strength 7.0). Bounce mecanique."
+      "rationale": "Fallback (aucune confluence qualifiante) — niveau reel pivot_camarilla_s1. Prix d'entree/sortie indicatifs pour analyse ; setup mecanique degrade (cf. bot_actionable)."
     },
     {
       "id": "B",
@@ -133,28 +133,28 @@
         "max": 2125155.0998
       },
       "stop": {
-        "price": 2080744.0,
+        "price": 2082216.6,
         "basis": "below_broken_resistance",
-        "distance_pct": -1.89
+        "distance_pct": -1.83
       },
       "targets": [
         {
           "level": 1,
           "price": 2318168.0,
           "basis": "fib_236",
-          "rr": 4.91
+          "rr": 5.1
         },
         {
           "level": 2,
           "price": 2754416.0,
           "basis": "fib_382",
-          "rr": 15.77
+          "rr": 16.37
         },
         {
           "level": 3,
           "price": 2754416.0,
           "basis": "next_confluence_resistance",
-          "rr": 15.77
+          "rr": 16.37
         }
       ],
       "preferred_target": 1,
@@ -168,45 +168,45 @@
       "priority": 3,
       "side": "long",
       "entry_zone": {
-        "min": 1492081.6859,
-        "max": 1532000.0
+        "min": 1746550.0,
+        "max": 1835956.5217
       },
       "stop": {
-        "price": 1432398.4185,
+        "price": 1676688.0,
         "basis": "deep_below_confluence_support_4pct",
-        "distance_pct": -5.27
+        "distance_pct": -6.4
       },
       "targets": [
         {
           "level": 1,
-          "price": 2101975.046,
+          "price": 2101289.3318,
           "basis": "sous résistance (medium) à 2.115e+06 (−0,1 ATR) · atteinte hist. 37% (sans stop)",
-          "rr": 7.41
+          "rr": 2.71
         },
         {
           "level": 2,
-          "price": 2242927.1882,
+          "price": 2249907.9927,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 9.18
+          "rr": 4.0
         },
         {
           "level": 3,
-          "price": 2383879.3303,
-          "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 2% (sans stop)",
-          "rr": 10.95
+          "price": 2398526.6536,
+          "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
+          "rr": 5.3
         }
       ],
       "preferred_target": 1,
       "conditions": [],
       "max_budget_pct": 35,
-      "rationale": "Deep value mecanique : entree sur confluence support basse BB_LOWER + S/R_support (strength 4.0). Dip-buy contrarian, taille reduite, activation sur correction supplementaire uniquement."
+      "rationale": "Deep value mecanique : entree sur confluence support basse MA20 + S/R_support + VPVR_POC (strength 13.5). Dip-buy contrarian, taille reduite, activation sur correction supplementaire uniquement."
     }
   ],
   "bot_actionable": true,
   "bot_actionable_reason": "ok",
   "global_conditions": [],
   "invalidation": {
-    "price": 1418074.4343,
+    "price": 1659921.12,
     "rule": "if daily_close <= invalidation.price -> cancel all pending orders + flag ticker invalidated (stop le plus bas, ie le plan le plus profond, casse -> these abandonnee)"
   }
 }

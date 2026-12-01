@@ -1,0 +1,179 @@
+{
+ "available": true,
+ "methode": "echelle v4 — plages continues (09/10/2026)",
+ "date": "2026-12-01",
+ "close": 27.89,
+ "atr_wilder": 2.64,
+ "atr_pct": 9.48,
+ "swing": {
+  "haut": 24.38,
+  "bas": 22.33,
+  "milieu": 23.35,
+  "niveau": 24.38,
+  "haut_pct": -12.6,
+  "bas_pct": -19.92,
+  "decote_pct": -12.6,
+  "largeur_atr": 0.77,
+  "p_haut": 0.501,
+  "p_bas": 0.3,
+  "fenetre_seances": 10,
+  "supports_dans_la_plage": [
+   {
+    "bas": 22.27,
+    "haut": 23.49,
+    "note": "C"
+   }
+  ],
+  "stop_indicatif": 18.96,
+  "stop_base": "sous le support 20.28-21.5 (- 0,5 ATR)",
+  "stop_pct": -15.11
+ },
+ "deep": {
+  "haut": 22.33,
+  "bas": 17.67,
+  "milieu": 20.0,
+  "niveau": 22.33,
+  "haut_pct": -19.92,
+  "bas_pct": -36.66,
+  "decote_pct": -19.92,
+  "largeur_atr": 1.77,
+  "p_haut": 0.485,
+  "p_bas": 0.152,
+  "fenetre_seances": 20,
+  "supports_dans_la_plage": [
+   {
+    "bas": 22.27,
+    "haut": 23.49,
+    "note": "C"
+   },
+   {
+    "bas": 20.28,
+    "haut": 21.5,
+    "note": "A"
+   },
+   {
+    "bas": 17.88,
+    "haut": 18.81,
+    "note": "A"
+   }
+  ],
+  "stop_indicatif": 12.77,
+  "stop_base": "sous le support 14.09-14.15 (- 0,5 ATR)",
+  "stop_pct": -27.73
+ },
+ "supports": [
+  {
+   "bas": 24.92,
+   "haut": 25.92,
+   "note": "B",
+   "contacts": 5,
+   "gap": false,
+   "congestion": false,
+   "distance_atr": 0.74,
+   "distance_pct": -7.05
+  },
+  {
+   "bas": 22.27,
+   "haut": 23.49,
+   "note": "C",
+   "contacts": 2,
+   "gap": false,
+   "congestion": false,
+   "distance_atr": 1.67,
+   "distance_pct": -15.79
+  },
+  {
+   "bas": 20.28,
+   "haut": 21.5,
+   "note": "A",
+   "contacts": 3,
+   "gap": false,
+   "congestion": false,
+   "distance_atr": 2.42,
+   "distance_pct": -22.91
+  },
+  {
+   "bas": 17.88,
+   "haut": 18.81,
+   "note": "A",
+   "contacts": 3,
+   "gap": false,
+   "congestion": false,
+   "distance_atr": 3.43,
+   "distance_pct": -32.56
+  },
+  {
+   "bas": 14.09,
+   "haut": 14.15,
+   "note": "A",
+   "contacts": 2,
+   "gap": false,
+   "congestion": false,
+   "distance_atr": 5.2,
+   "distance_pct": -49.26
+  },
+  {
+   "bas": 11.72,
+   "haut": 12.73,
+   "note": "B",
+   "contacts": 6,
+   "gap": false,
+   "congestion": false,
+   "distance_atr": 5.73,
+   "distance_pct": -54.36
+  }
+ ],
+ "resistances": [
+  {
+   "bas": 29.94,
+   "haut": 31.1,
+   "note": "A",
+   "contacts": 7,
+   "gap": false,
+   "congestion": true,
+   "distance_atr": 0.78,
+   "distance_pct": 7.35
+  },
+  {
+   "bas": 31.33,
+   "haut": 31.85,
+   "note": "A",
+   "contacts": 3,
+   "gap": false,
+   "congestion": false,
+   "distance_atr": 1.3,
+   "distance_pct": 12.33
+  },
+  {
+   "bas": 33.29,
+   "haut": 34.18,
+   "note": "A",
+   "contacts": 3,
+   "gap": false,
+   "congestion": false,
+   "distance_atr": 2.04,
+   "distance_pct": 19.36
+  },
+  {
+   "bas": 34.77,
+   "haut": 36.03,
+   "note": "A",
+   "contacts": 7,
+   "gap": false,
+   "congestion": false,
+   "distance_atr": 2.6,
+   "distance_pct": 24.67
+  }
+ ],
+ "achat_pas_cher": {
+  "actif": false,
+  "type": null,
+  "dd20_atr": 3.2,
+  "rsi2": 96.3,
+  "limite": null,
+  "stop_catastrophe": null,
+  "mm5": 25.01,
+  "regle_sortie": "vente a l'ouverture qui suit la 1re cloture au-dessus de la MM5, au plus tard 21 seances"
+ },
+ "lecture": "Swing et Deep sont des PLAGES d'achat contigues (decote croissante) : il n'y a pas de point optimal, la profondeur fait l'avantage (rejeu 2001-2026), pas l'emplacement exact d'un niveau ; le stop est INDICATIF, le Warden decide ; le signal ACHAT PAS CHER est le seul avantage prouve contre un achat au hasard."
+}

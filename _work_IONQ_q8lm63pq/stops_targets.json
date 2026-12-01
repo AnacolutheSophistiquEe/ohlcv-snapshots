@@ -1,0 +1,259 @@
+{
+  "entry_used": null,
+  "entry_basis": "spot",
+  "spot_price": 27.89,
+  "stop_above_entry_warning": false,
+  "stop_recommendation": {
+    "atr_based": {
+      "price": 23.9811,
+      "distance_pct": -14.02
+    },
+    "swing_based": {
+      "price": 19.7588,
+      "swing_low_date": "2026-11-25",
+      "distance_pct": -29.15
+    },
+    "sr_based": {
+      "price": 25.1419,
+      "support_strength": "medium",
+      "distance_pct": -9.85
+    },
+    "recommended": "swing_plan",
+    "recommended_price": 23.9159,
+    "recommended_distance_pct": -14.25
+  },
+  "target_multi": {
+    "source": "plan_swing_weekly_band95",
+    "t1": {
+      "price": 29.8027,
+      "basis": "sous résistance (medium) à 30.06 (−0,1 ATR) · atteinte hist. 37% (sans stop)",
+      "rr": 1.26,
+      "rr_basis": "entry_mid",
+      "distance_pct": 6.86
+    },
+    "t2": {
+      "price": 32.7162,
+      "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
+      "rr": 2.38,
+      "rr_basis": "entry_mid",
+      "distance_pct": 17.3
+    },
+    "t3": {
+      "price": 35.6297,
+      "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
+      "rr": 3.5,
+      "rr_basis": "entry_mid",
+      "distance_pct": 27.75
+    }
+  },
+  "by_horizon": {
+    "intraday": {
+      "horizon_sessions": 1,
+      "entry_low": 27.0158,
+      "entry_high": 27.5205,
+      "entry_mid": 27.2681,
+      "stop_price": 26.0008,
+      "stop_basis": "R/R 2 (resserré, parité Claude)",
+      "stop_capped": false,
+      "noise_stop_5s": {
+        "status": "HORS_DOMAINE",
+        "ev_optimal_stop_pct": null,
+        "ev_optimal_ev_pct_risk": null,
+        "prev_stop_pct": 4.65,
+        "applied": false,
+        "query": {
+          "target_pct": 9.295
+        },
+        "domain": {
+          "target_pct": [
+            1.0,
+            5.0
+          ]
+        },
+        "note": "T1 hors de la grille first-passage 5 s mesurée : la borne n'est pas la cible, aucun plancher anti-bruit 5 s"
+      },
+      "rr_min_target": 2.0,
+      "rr_enforced": true,
+      "t1_ge_1r": true,
+      "stop_distance_pct": -4.65,
+      "stop_distance_pct_from_spot": -6.77,
+      "target_ceiling_band95_pct": 13.84,
+      "target_rule": {
+        "gap_atr_sqrt_h": 0.5,
+        "level_buffer_atr": 0.1,
+        "t1_min_r": 1.0,
+        "gap_price": 1.303
+      },
+      "target_ceiling_definition": "quantile UNILATERAL 95 % de la hausse, 1.645·σ_daily·√H (loi normale) — pas une bande centrale",
+      "targets": {
+        "t1": {
+          "price": 29.8027,
+          "basis": "sous résistance (medium) à 30.06 (−0,1 ATR) · atteinte hist. 29% (sans stop)",
+          "rr": 2.0,
+          "rr_basis": "entry_mid",
+          "capped": false,
+          "placement": "sous_niveau",
+          "level_price": 30.0633,
+          "beyond_band95": false,
+          "p_touch": 0.2868,
+          "p_touch_ref": "entry_mid",
+          "distance_pct": 9.3
+        },
+        "t2": {
+          "price": 31.1057,
+          "basis": "écart minimal 0.5·ATR·√1 (aucun niveau réel à portée) · atteinte hist. 8% (sans stop)",
+          "rr": 3.03,
+          "rr_basis": "entry_mid",
+          "capped": true,
+          "placement": "ecart_minimal",
+          "level_price": null,
+          "beyond_band95": true,
+          "p_touch": 0.0758,
+          "p_touch_ref": "entry_mid",
+          "distance_pct": 14.07
+        },
+        "t3": {
+          "price": 32.4086,
+          "basis": "écart minimal 0.5·ATR·√1 (aucun niveau réel à portée) · atteinte hist. 8% (sans stop)",
+          "rr": 4.06,
+          "rr_basis": "entry_mid",
+          "capped": true,
+          "placement": "ecart_minimal",
+          "level_price": null,
+          "beyond_band95": true,
+          "p_touch": 0.0758,
+          "p_touch_ref": "entry_mid",
+          "distance_pct": 18.85
+        }
+      }
+    },
+    "swing": {
+      "horizon_sessions": 5,
+      "entry_low": 25.973,
+      "entry_high": 27.0707,
+      "entry_mid": 26.5219,
+      "stop_price": 23.9159,
+      "stop_basis": "plancher anti-bruit (R/R<2)",
+      "stop_capped": false,
+      "noise_stop_5s": null,
+      "rr_min_target": 2.0,
+      "rr_enforced": false,
+      "t1_ge_1r": true,
+      "stop_distance_pct": -9.83,
+      "stop_distance_pct_from_spot": -14.25,
+      "target_ceiling_band95_pct": 30.95,
+      "target_rule": {
+        "gap_atr_sqrt_h": 0.5,
+        "level_buffer_atr": 0.1,
+        "t1_min_r": 1.0,
+        "gap_price": 2.9135
+      },
+      "target_ceiling_definition": "quantile UNILATERAL 95 % de la hausse, 1.645·σ_daily·√H (loi normale) — pas une bande centrale",
+      "targets": {
+        "t1": {
+          "price": 29.8027,
+          "basis": "sous résistance (medium) à 30.06 (−0,1 ATR) · atteinte hist. 37% (sans stop)",
+          "rr": 1.26,
+          "rr_basis": "entry_mid",
+          "capped": false,
+          "placement": "sous_niveau",
+          "level_price": 30.0633,
+          "beyond_band95": false,
+          "p_touch": 0.373,
+          "p_touch_ref": "entry_mid",
+          "distance_pct": 12.37
+        },
+        "t2": {
+          "price": 32.7162,
+          "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
+          "rr": 2.38,
+          "rr_basis": "entry_mid",
+          "capped": true,
+          "placement": "ecart_minimal",
+          "level_price": null,
+          "beyond_band95": false,
+          "p_touch": 0.1173,
+          "p_touch_ref": "entry_mid",
+          "distance_pct": 23.36
+        },
+        "t3": {
+          "price": 35.6297,
+          "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
+          "rr": 3.5,
+          "rr_basis": "entry_mid",
+          "capped": true,
+          "placement": "ecart_minimal",
+          "level_price": null,
+          "beyond_band95": true,
+          "p_touch": 0.1173,
+          "p_touch_ref": "entry_mid",
+          "distance_pct": 34.34
+        }
+      }
+    },
+    "deep": {
+      "horizon_sessions": 10,
+      "entry_low": 25.0212,
+      "entry_high": 26.53,
+      "entry_mid": 25.7756,
+      "stop_price": 21.8667,
+      "stop_basis": "plancher anti-bruit (R/R<2)",
+      "stop_capped": false,
+      "noise_stop_5s": null,
+      "rr_min_target": 2.0,
+      "rr_enforced": false,
+      "t1_ge_1r": true,
+      "stop_distance_pct": -15.17,
+      "stop_distance_pct_from_spot": -21.6,
+      "target_ceiling_band95_pct": 43.77,
+      "target_rule": {
+        "gap_atr_sqrt_h": 0.5,
+        "level_buffer_atr": 0.1,
+        "t1_min_r": 1.0,
+        "gap_price": 4.1203
+      },
+      "target_ceiling_definition": "quantile UNILATERAL 95 % de la hausse, 1.645·σ_daily·√H (loi normale) — pas une bande centrale",
+      "targets": {
+        "t1": {
+          "price": 29.8027,
+          "basis": "sous résistance (medium) à 30.06 (−0,1 ATR) · atteinte hist. 53% (sans stop)",
+          "rr": 1.03,
+          "rr_basis": "entry_mid",
+          "capped": false,
+          "placement": "sous_niveau",
+          "level_price": 30.0633,
+          "beyond_band95": false,
+          "p_touch": 0.5347,
+          "p_touch_ref": "entry_mid",
+          "distance_pct": 15.62
+        },
+        "t2": {
+          "price": 34.8644,
+          "basis": "sous résistance (strong) à 35.12 (−0,1 ATR) · atteinte hist. 25% (sans stop)",
+          "rr": 2.33,
+          "rr_basis": "entry_mid",
+          "capped": false,
+          "placement": "sous_niveau",
+          "level_price": 35.125,
+          "beyond_band95": false,
+          "p_touch": 0.2493,
+          "p_touch_ref": "entry_mid",
+          "distance_pct": 35.26
+        },
+        "t3": {
+          "price": 38.9847,
+          "basis": "écart minimal 0.5·ATR·√10 (aucun niveau réel à portée) · atteinte hist. 5% (sans stop)",
+          "rr": 3.38,
+          "rr_basis": "entry_mid",
+          "capped": true,
+          "placement": "ecart_minimal",
+          "level_price": null,
+          "beyond_band95": true,
+          "p_touch": 0.052,
+          "p_touch_ref": "entry_mid",
+          "distance_pct": 51.25
+        }
+      }
+    }
+  }
+}
