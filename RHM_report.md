@@ -1,12 +1,12 @@
 # RHM
 
-**Generated** : 2026-11-30T21:39:29.652355+00:00  
+**Generated** : 2026-12-01T01:04:24.320111+00:00  
 **Couverture** : bulletin complet  
 **Santé technique** : 4/10 — **Rating** : Pass  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
 **Subtitle** : trending · volatilite low · €774.40  
 
-> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-11-30 — MSCI — suppression de Strategy (MSTR) signalée au 30 novembre (J-0 sess · macro taux)  
+> ⛔ **STAND-DOWN** — ENTRÉE RAREMENT ATTEINTE : l'entrée du plan est touchée dans 35/125 fenêtres (p_fill pondéré 28 %) — plan quasi jamais exécutable tel que construit ; EV conditionnelle non estimable  
 > ↳ spot €774.40 (+2.7% vs entrée) · entrée €753.88 · stop €738.80 · T1 €771.88 · R/R 1.19  
 > ↳ ¼-Kelly 0.0 · _first-passage 5 s RÉEL intra-séance (vrai ordre intrabar, n=125 séances) · non recalibrée track-record (n=0)_  
 > ↳ stop −2.0% cohérent avec le bruit 5 s (EV-optimal ≈ −2.0%)  
@@ -20,7 +20,7 @@ _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entr�
 
 ## ⚠ Contradictions techniques
 
-- 🟠 **Divergence volume (OBV / CMF)** — OBV rising (accumulation) mais CMF -0.260 < 0 (distribution) — flux acheteur/vendeur en désaccord ; prudence avec une lecture purement haussière.
+- 🟠 **Divergence volume (OBV / CMF)** — OBV rising (accumulation) mais CMF -0.250 < 0 (distribution) — flux acheteur/vendeur en désaccord ; prudence avec une lecture purement haussière.
   - _Le plus parlant — DISTRIBUTION dans la hausse : clôtures en hausse jour après jour (OBV) mais dans le BAS du range intraday (CMF<0) → on achète la force mais il y a vente en séance ; signal baissier de fond._
   - _Gaps d'ouverture : le titre ouvre en gap puis dérive — l'OBV (close-to-close) monte tandis que le CMF (position dans le range) capte la pression vendeuse intra-séance._
   - _Effet de fenêtre : l'OBV est cumulatif (mémoire longue), le CMF sur 20 séances ; un OBV « rising » hérité d'une vieille accumulation peut coexister avec un CMF récemment négatif (divergence temporelle, pas forcément distribution active)._
@@ -61,8 +61,8 @@ _Cloture 2026-11-30 : 774.4 · ATR Wilder 39.25 (5.07 %)_
    - _fenêtre arrêtée : rupture de regime a 600 seances en arriere (volatilite 2.09 % contre 3.36 % aujourd'hui, rapport 0.62)_
    - _C'est CETTE fenêtre qu'il faut utiliser pour dimensionner : ni l'année civile (arbitraire) ni l'historique complet (qui mélange des régimes sans rapport)._
 - 5 jours **mesuré** : VaR -8.5 % vs -9.03 % si l'on extrapolait par √5 _(rapport 0.942 ; < 1 = le √5 surestime)_
-- **β de baisse : 0.5172** (β de hausse 0.5865, asymétrie 0.8818) vs GDAXI — 602 séances de repli, historique complet
-   - ⚠ le β de baisse récent vaut 2.272× celui de l'historique complet : la sensibilité du titre au marché a changé.
+- **β de baisse : 0.52** (β de hausse 0.5865, asymétrie 0.8867) vs GDAXI — 601 séances de repli, historique complet
+   - ⚠ le β de baisse récent vaut 2.287× celui de l'historique complet : la sensibilité du titre au marché a changé.
 
 
 ## Echelle Warden — OU poser le stop
@@ -79,10 +79,10 @@ _Cloture 2026-11-30 : 774.4 · ATR Wilder 39.25 (5.07 %)_
       - refuse : CVaR 95 % 12.46 % > budget 12.00 %
       - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-1.43 %) : P(cible) 0.1 % x 42.75 % + P(rien) 51.2 % x 4.50 % ne couvrent pas P(stop) 48.8 % x 7.71 %.
         -> ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+42.8 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure.
-   - 🟢 support a 2.28 ATR (stop 12.801 %) — p(stop avant cible) 0.2159 [0.17 ; 0.26], R/R 3.235, perte reelle 13.216 % (gap inclus), EV -1.7776 % — **REFUSE**
-      - refuse : cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 3.23 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
-      - refuse : CVaR 95 % 14.59 % > budget 12.00 %
-      - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-1.78 %) : P(cible) 0.1 % x 42.75 % + P(rien) 78.4 % x 1.34 % ne couvrent pas P(stop) 21.6 % x 13.22 %.
+   - 🟢 support a 2.28 ATR (stop 12.703 %) — p(stop avant cible) 0.2202 [0.18 ; 0.27], R/R 3.258, perte reelle 13.123 % (gap inclus), EV -1.7664 % — **REFUSE**
+      - refuse : cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 3.26 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+      - refuse : CVaR 95 % 14.55 % > budget 12.00 %
+      - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-1.77 %) : P(cible) 0.1 % x 42.75 % + P(rien) 77.9 % x 1.41 % ne couvrent pas P(stop) 22.0 % x 13.12 %.
         -> ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+42.8 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure.
    - ⚪ atr_grid a 0.25 ATR (stop 1.162 %) — p(stop avant cible) 0.9033 [0.87 ; 0.93], R/R 35.143, perte reelle 1.216 % (gap inclus), EV -0.1523 % — **REFUSE**
       - refuse : cible atteinte seulement 0.0 % du temps (< 15 %) meme a 10 seances : le R/R de 35.14 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
@@ -346,9 +346,9 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 ## Event risk & invalidation
 
 **Gate event par horizon** _(gel = ne pas ouvrir un plan qui couvrirait l'event)_ :
-- **intraday** : ❄️ GELÉ jusqu'au 2026-11-30 — MSCI — suppression de Strategy (MSTR) signalée au 30 novembre (J-0 sess · macro taux)
-- **swing** : ❄️ GELÉ jusqu'au 2026-12-04 — US Employment Situation (NFP / unemployment / earnings) (J-3 sess · macro taux)
-- **deep** : ❄️ GELÉ jusqu'au 2026-12-04 — US Employment Situation (NFP / unemployment / earnings) (J-3 sess · macro taux)
+- **intraday** : 🟢 LIVE
+- **swing** : ❄️ GELÉ jusqu'au 2026-12-04 — US Employment Situation (NFP / unemployment / earnings) (J-2 sess · macro taux)
+- **deep** : ❄️ GELÉ jusqu'au 2026-12-04 — US Employment Situation (NFP / unemployment / earnings) (J-2 sess · macro taux)
 
 
 ## Indicateurs (résumé)
@@ -358,8 +358,8 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 - **MACD** : hist 7.68  _(bullish_recent)_
 - **BB** : %B 0.44 · largeur 41.6%
 - **ATR** : 36.0 (10.0e pct 1a)  _(volatilite basse)_
-- **OBV/CMF** : OBV rising · CMF -0.26  _(distribution)_
-- **Vol ratio** : 1.07  _(volume normal)_
+- **OBV/CMF** : OBV rising · CMF -0.248  _(distribution)_
+- **Vol ratio** : 0.35  _(volume atone)_
 - **Choppiness** : 40.6  _(transition)_
 - **MA** : MA20 795.69 · MA50 915.24 · MA200 1169.53  _(prix < MA20)_
 - **Dist MA** : MA20 -2.7% · MA50 -15.4% · MA200 -33.8%
@@ -367,5 +367,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (705403 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (699093 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._
