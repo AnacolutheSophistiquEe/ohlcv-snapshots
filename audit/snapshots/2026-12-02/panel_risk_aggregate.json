@@ -1,0 +1,364 @@
+{
+  "available": true,
+  "generated_at": "2026-12-02T01:33:17.402084+00:00",
+  "window_sessions": 55,
+  "tickers_used": [
+    "000660",
+    "005930",
+    "012450",
+    "042660",
+    "196170",
+    "AL2SI",
+    "ALCPB",
+    "AMD",
+    "CBRS",
+    "CEG",
+    "FFAI",
+    "IFX",
+    "IONQ",
+    "NOK",
+    "NVTS",
+    "SMCI",
+    "STLAP"
+  ],
+  "tickers_skipped": [
+    "AMKR",
+    "ANAU",
+    "7TMWB",
+    "CLVT",
+    "FATE",
+    "INFQ",
+    "LPTH",
+    "LQQ",
+    "OKLO",
+    "PSQL"
+  ],
+  "weights_eur": {
+    "000660": 891.37,
+    "005930": 810.65,
+    "012450": 480.11,
+    "042660": 168.77,
+    "196170": 133.17,
+    "AL2SI": 252.38,
+    "ALCPB": 45.4,
+    "AMD": 426.31,
+    "CBRS": 214.63,
+    "CEG": 233.56,
+    "FFAI": 156.69,
+    "IFX": 91.36,
+    "IONQ": 128.32,
+    "NOK": 97.12,
+    "NVTS": 192.06,
+    "SMCI": 329.5,
+    "STLAP": 293.95
+  },
+  "weights_source": {
+    "source": "tws_live_state",
+    "status": "ok",
+    "age_days": 0.17,
+    "n_positions": 27,
+    "total_notional_eur": 11553.17,
+    "account": {
+      "nlv_eur": 4883.17,
+      "gross_position_value_eur": 11554.75,
+      "maint_margin_eur": 3374.32,
+      "excess_liquidity_eur": 1508.85,
+      "leverage": 2.37,
+      "excess_over_maint_pct": 44.7
+    },
+    "skipped": []
+  },
+  "total_notional_eur": 4945.34,
+  "capital_total_eur": 4883.17,
+  "var_95_historical": {
+    "method": "historical_empirical",
+    "basket": "portefeuille complet",
+    "n_lines": 17,
+    "notional_eur": 4945.34,
+    "n_sessions": 144,
+    "window_start": "2026-05-15",
+    "window_end": "2026-12-02",
+    "var_eur": 297.48,
+    "cvar_eur": 355.71,
+    "var_pct_notional": 6.02,
+    "cvar_pct_notional": 7.19,
+    "worst_session_eur": 452.64,
+    "window_binding_ticker": "CBRS",
+    "window_binding_first_date": "2026-05-14",
+    "caveat": "fenetre TRONQUEE au debut commun a toutes les lignes : c'est l'historique le plus court (CBRS) qui la fixe. Panier complet, fenetre courte.",
+    "per_line_observed_pct": {
+      "000660": 94.5,
+      "005930": 94.5,
+      "012450": 94.5,
+      "042660": 94.5,
+      "196170": 94.5,
+      "AL2SI": 99.3,
+      "ALCPB": 99.3,
+      "AMD": 95.9,
+      "CBRS": 95.9,
+      "CEG": 95.9,
+      "FFAI": 95.9,
+      "IFX": 99.3,
+      "IONQ": 95.9,
+      "NOK": 95.9,
+      "NVTS": 95.9,
+      "SMCI": 95.9,
+      "STLAP": 99.3
+    },
+    "long_window_restricted_basket": {
+      "method": "historical_empirical",
+      "basket": "lignes a historique profond",
+      "n_lines": 16,
+      "notional_eur": 4730.71,
+      "n_sessions": 1264,
+      "window_start": "2022-01-20",
+      "window_end": "2026-12-02",
+      "var_eur": 141.91,
+      "cvar_eur": 211.32,
+      "var_pct_notional": 3.0,
+      "cvar_pct_notional": 4.47,
+      "worst_session_eur": 428.95,
+      "min_sessions_required": 750,
+      "notional_share_pct": 95.7,
+      "lines_excluded": [
+        "CBRS"
+      ],
+      "caveat": "fenetre LONGUE mais panier INCOMPLET : les lignes trop recentes sont exclues, leur risque n'est pas compte ici."
+    },
+    "note": "quantile empirique de la serie du panier pondere ; aucune hypothese de distribution — a preferer a la version gaussienne sur des titres a queues epaisses. Les jours de fermeture d'une place recoivent un rendement 0 par report du dernier cours (correct) ; les periodes ANTERIEURES a l'historique d'une ligne sont exclues par troncature (un 0 y serait une sous-estimation)."
+  },
+  "var_95": {
+    "method": "gaussian_1d",
+    "method_caveat": "VaR 95 % seule : ne dit rien de la QUEUE. Le CVaR de `var_95_historical` est 28-36 % au-dessus, et la pire seance 1,7-2,4x au-dessus. Sensible a la fenetre.",
+    "z_95": 1.6448536269514722,
+    "sigma_portfolio_daily_eur": 154.61,
+    "value_eur": 254.31,
+    "pct_total_notional": 5.14,
+    "pct_capital": 5.21
+  },
+  "panel_beta_weighted": {},
+  "panel_beta_partial": {
+    "FCHI": 2.7425,
+    "IWM": 2.5043,
+    "SPY": 2.1492,
+    "KS11": 1.2528
+  },
+  "panel_beta_status": "aucun beta ne couvre >= 50 % du portefeuille — le livre s'etale sur 5 places et aucun indice unique ne le decrit ; les valeurs sont dans `panel_beta_partial` AVEC leur couverture. Un beta net SYNCHRONE par place, pondere par le poids de chaque place, est le livrable du chantier B1.",
+  "panel_beta_coverage": {
+    "FCHI": {
+      "notional_covered_eur": 252.38,
+      "notional_total_eur": 4945.34,
+      "coverage_pct": 5.1,
+      "lines_missing_beta": [
+        "000660",
+        "005930",
+        "012450",
+        "042660",
+        "196170",
+        "ALCPB",
+        "AMD",
+        "CBRS",
+        "CEG",
+        "FFAI",
+        "IFX",
+        "IONQ",
+        "NOK",
+        "NVTS",
+        "SMCI",
+        "STLAP"
+      ]
+    },
+    "IWM": {
+      "notional_covered_eur": 457.81,
+      "notional_total_eur": 4945.34,
+      "coverage_pct": 9.3,
+      "lines_missing_beta": [
+        "000660",
+        "005930",
+        "012450",
+        "042660",
+        "196170",
+        "AL2SI",
+        "ALCPB",
+        "AMD",
+        "CBRS",
+        "CEG",
+        "FFAI",
+        "IFX",
+        "NOK",
+        "NVTS",
+        "STLAP"
+      ]
+    },
+    "SPY": {
+      "notional_covered_eur": 953.45,
+      "notional_total_eur": 4945.34,
+      "coverage_pct": 19.3,
+      "lines_missing_beta": [
+        "000660",
+        "005930",
+        "012450",
+        "042660",
+        "196170",
+        "AL2SI",
+        "AMD",
+        "CBRS",
+        "FFAI",
+        "IONQ",
+        "SMCI"
+      ]
+    },
+    "KS11": {
+      "notional_covered_eur": 2182.13,
+      "notional_total_eur": 4945.34,
+      "coverage_pct": 44.1,
+      "lines_missing_beta": [
+        "042660",
+        "196170",
+        "AL2SI",
+        "ALCPB",
+        "AMD",
+        "CBRS",
+        "CEG",
+        "FFAI",
+        "IFX",
+        "IONQ",
+        "NOK",
+        "NVTS",
+        "SMCI",
+        "STLAP"
+      ]
+    }
+  },
+  "concentration_flags": [],
+  "high_corr_pairs_in_panel": [
+    {
+      "pair": "000660_005930",
+      "rho": 0.9132,
+      "share_pct": 34.4,
+      "flag": "red"
+    },
+    {
+      "pair": "AMD_NVTS",
+      "rho": 0.8167,
+      "share_pct": 12.5,
+      "flag": "red"
+    },
+    {
+      "pair": "NVTS_SMCI",
+      "rho": 0.7822,
+      "share_pct": 10.5,
+      "flag": "red"
+    },
+    {
+      "pair": "012450_042660",
+      "rho": 0.7819,
+      "share_pct": 13.1,
+      "flag": "red"
+    },
+    {
+      "pair": "IONQ_NVTS",
+      "rho": 0.7653,
+      "share_pct": 6.5,
+      "flag": "red"
+    },
+    {
+      "pair": "AMD_NOK",
+      "rho": 0.7528,
+      "share_pct": 10.6,
+      "flag": "red"
+    },
+    {
+      "pair": "CBRS_NVTS",
+      "rho": 0.7187,
+      "share_pct": 8.2,
+      "flag": "red"
+    },
+    {
+      "pair": "IFX_NOK",
+      "rho": 0.7146,
+      "share_pct": 3.8,
+      "flag": "red"
+    },
+    {
+      "pair": "NOK_NVTS",
+      "rho": 0.7105,
+      "share_pct": 5.8,
+      "flag": "red"
+    },
+    {
+      "pair": "IONQ_SMCI",
+      "rho": 0.6912,
+      "share_pct": 9.3,
+      "flag": "red"
+    },
+    {
+      "pair": "AMD_IFX",
+      "rho": 0.6875,
+      "share_pct": 10.5,
+      "flag": "red"
+    },
+    {
+      "pair": "CEG_NOK",
+      "rho": 0.6838,
+      "share_pct": 6.7,
+      "flag": "red"
+    },
+    {
+      "pair": "NOK_SMCI",
+      "rho": 0.6714,
+      "share_pct": 8.6,
+      "flag": "red"
+    },
+    {
+      "pair": "CBRS_SMCI",
+      "rho": 0.666,
+      "share_pct": 11.0,
+      "flag": "red"
+    },
+    {
+      "pair": "AMD_SMCI",
+      "rho": 0.66,
+      "share_pct": 15.3,
+      "flag": "red"
+    },
+    {
+      "pair": "CBRS_IONQ",
+      "rho": 0.6366,
+      "share_pct": 6.9,
+      "flag": "red"
+    },
+    {
+      "pair": "IFX_NVTS",
+      "rho": 0.6292,
+      "share_pct": 5.7,
+      "flag": "red"
+    },
+    {
+      "pair": "AMD_IONQ",
+      "rho": 0.6279,
+      "share_pct": 11.2,
+      "flag": "red"
+    },
+    {
+      "pair": "AMD_CBRS",
+      "rho": 0.6026,
+      "share_pct": 13.0,
+      "flag": "red"
+    },
+    {
+      "pair": "AMD_CEG",
+      "rho": 0.6014,
+      "share_pct": 13.3,
+      "flag": "red"
+    }
+  ],
+  "scaling": {
+    "var_threshold_pct": 8.0,
+    "var_ref_metric": "var_95_pct_capital",
+    "scale_factor": 1.0,
+    "scaling_applied": false,
+    "note": "VaR sous le seuil, pas de scaling nécessaire."
+  },
+  "note": "Modèle Gaussien — ne capte pas les queues épaisses. Pour stress, utiliser compute_stress_test.py. Net beta = combinaison linéaire pondérée des betas par ticker × benchmark."
+}
