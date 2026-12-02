@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "meta": {
     "ticker": "RHM",
-    "generated_at": "2026-12-02T01:33:13Z",
+    "generated_at": "2026-12-02T22:05:24Z",
     "generated_by": "vps_precompute@1.2",
     "trust_phase": 1,
     "valid_from": "2026-12-03T08:00:00Z",
@@ -10,22 +10,22 @@
     "source_precomputed": "RHM_precomputed.json"
   },
   "context": {
-    "last_price": 770.6,
+    "last_price": 769.1,
     "ta_score": {
-      "value": 2,
+      "value": 3,
       "max": 10,
       "label": "bearish"
     },
-    "alignment_flag": "mixed",
+    "alignment_flag": "divergent_short_long",
     "hmm_regime": {
       "state": "bull",
-      "probability": 0.8293,
-      "expected_duration_days": 3.67
+      "probability": 0.7021,
+      "expected_duration_days": 3.51
     },
     "volatility_regime": "low",
     "signals_counter": {
-      "buy": 2,
-      "sell": 6,
+      "buy": 3,
+      "sell": 5,
       "neutral": 7,
       "total": 15,
       "verdict": "neutral"
@@ -37,27 +37,27 @@
       "median_bounce_pct": 0.65,
       "confidence": "medium"
     },
-    "narrative_short": "TA score 2/10 (bearish), alignment mixed, HMM bull (0.83), vol low, signals neutral (2b/6s/7n)."
+    "narrative_short": "TA score 3/10 (bearish), alignment divergent_short_long, HMM bull (0.70), vol low, signals neutral (3b/5s/7n)."
   },
   "notes": {
-    "atr_daily": 32.5286,
+    "atr_daily": 30.5929,
     "atr_pct_daily": null,
-    "beta_60d": 0.9743,
+    "beta_60d": 0.9149,
     "beta_benchmark": "GDAXI",
-    "beta_corr_60d": 0.3195,
+    "beta_corr_60d": 0.3024,
     "btc_corr_high": null,
     "candlestick": {
-      "name": "bearish_engulfing",
-      "date": "2026-11-30",
-      "confidence": 0.761
+      "name": "doji",
+      "date": "2026-12-02",
+      "confidence": 0.543
     },
     "divergences": [],
     "drawdown": {
-      "current_dd_pct": -60.86,
+      "current_dd_pct": -60.94,
       "ath_price": 1968.8203,
       "ath_date": "2025-09-29",
       "max_dd_1y_pct": -63.52,
-      "days_in_dd": 428,
+      "days_in_dd": 429,
       "median_recovery_days": null
     }
   },
@@ -68,32 +68,32 @@
       "priority": 1,
       "side": "long",
       "entry_zone": {
-        "min": 692.3,
-        "max": 704.429
+        "min": 687.9317,
+        "max": 703.7424
       },
       "stop": {
-        "price": 689.0471,
-        "basis": "sr_below_confluence_support",
-        "distance_pct": -1.33
+        "price": 681.0524,
+        "basis": "below_zone_1pct_below_confluence_support",
+        "distance_pct": -2.12
       },
       "targets": [
         {
           "level": 1,
-          "price": 763.903,
+          "price": 761.0638,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 37% (sans stop)",
-          "rr": 7.03
+          "rr": 4.41
         },
         {
           "level": 2,
-          "price": 800.2711,
+          "price": 795.2677,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 10.94
+          "rr": 6.73
         },
         {
           "level": 3,
-          "price": 836.6391,
+          "price": 829.4715,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 14.84
+          "rr": 9.04
         }
       ],
       "preferred_target": 1,
@@ -101,7 +101,7 @@
         "session_eu_xetra_open"
       ],
       "max_budget_pct": 50,
-      "rationale": "Confluence support S/R_support + VPVR_VAL (strength 5.0). Bounce mecanique."
+      "rationale": "Confluence support BB_LOWER + S/R_support + VPVR_VAL (strength 10.5). Bounce mecanique."
     },
     {
       "id": "B",
@@ -109,26 +109,26 @@
       "priority": 2,
       "side": "long",
       "entry_zone": {
-        "min": 773.4226,
-        "max": 776.5132
+        "min": 771.6809,
+        "max": 774.7645
       },
       "stop": {
-        "price": 756.3857,
+        "price": 755.6136,
         "basis": "fallback_pivot_camarilla_r1",
-        "distance_pct": -2.4
+        "distance_pct": -2.28
       },
       "targets": [
         {
           "level": 2,
-          "price": 800.2711,
+          "price": 795.2677,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 1.36
+          "rr": 1.25
         },
         {
           "level": 3,
-          "price": 836.6391,
+          "price": 829.4715,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 3.32
+          "rr": 3.19
         }
       ],
       "preferred_target": 1,
@@ -144,32 +144,32 @@
       "priority": 3,
       "side": "long",
       "entry_zone": {
-        "min": 683.1369,
-        "max": 697.0077
+        "min": 681.8072,
+        "max": 695.6509
       },
       "stop": {
-        "price": 644.7471,
+        "price": 646.3007,
         "basis": "fallback_psych_-10pct",
-        "distance_pct": -6.57
+        "distance_pct": -6.16
       },
       "targets": [
         {
           "level": 1,
-          "price": 763.903,
+          "price": 761.0638,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 37% (sans stop)",
-          "rr": 1.63
+          "rr": 1.7
         },
         {
           "level": 2,
-          "price": 800.2711,
+          "price": 795.2677,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 2.43
+          "rr": 2.51
         },
         {
           "level": 3,
-          "price": 836.6391,
+          "price": 829.4715,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 3.23
+          "rr": 3.32
         }
       ],
       "preferred_target": 1,
@@ -181,7 +181,7 @@
     }
   ],
   "bot_actionable": false,
-  "bot_actionable_reason": "ta_score=2<4",
+  "bot_actionable_reason": "ta_score=3<4",
   "global_conditions": [
     {
       "id": "session_eu_xetra_open",
@@ -193,7 +193,7 @@
     }
   ],
   "invalidation": {
-    "price": 638.2996,
+    "price": 639.8377,
     "rule": "if daily_close <= invalidation.price -> cancel all pending orders + flag ticker invalidated (stop le plus bas, ie le plan le plus profond, casse -> these abandonnee)"
   }
 }
