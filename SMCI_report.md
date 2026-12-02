@@ -1,6 +1,6 @@
 # SMCI
 
-**Generated** : 2026-12-01T22:02:40.386341+00:00  
+**Generated** : 2026-12-02T01:23:34.855387+00:00  
 **Couverture** : bulletin complet  
 > ⚠️ **Données suspectes** : volatilité réalisée 6.6 %/j très élevée — vérifier la qualité des barres avant de se fier au bulletin.  
 
@@ -8,10 +8,14 @@
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
 **Subtitle** : trending · volatilite normal · $25.62  
 
-> ⛔ **STAND-DOWN** — NON ESTIMABLE — la source du rating est inéligible (source périmée (26 séance(s) de retard, drapeau lu sur first_passage_by_horizon)) ; aucun repli sur un autre moteur (R09)  
+> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-04 — US Employment Situation (NFP / unemployment / earnings) (J-1 sess · macro taux)  
 > ↳ spot $25.62 (+0.5% vs entrée) · entrée $25.49 · stop $24.79 · T1 $26.67 · R/R 1.69  
 > ↳ ¼-Kelly 0.0 · _first-passage 5 s RÉEL intra-séance (vrai ordre intrabar, n=125 séances) · non recalibrée track-record (n=0)_  
 > ↳ stop −2.76% cohérent avec le bruit 5 s (EV-optimal ≈ −2.0%)  
+
+> ⚠ **QA flags (1, dont 0 high)** — champs SUSPECTS (la section data fraîche prime) :
+>   - **[MEDIUM]** §12 Options — Max-pain gap affiché -7.5 % ≠ (strike 22.0 − spot 25.62)/spot = -14.1 %. Probable spot d'options périmé vs spot courant.
+
 
 ## Régime & alignement multi-TF
 
@@ -63,7 +67,7 @@ _Cloture 2026-12-01 : 25.62 · ATR Wilder 2.33 (9.08 %)_
    - _fenêtre arrêtée : rupture de regime a 540 seances en arriere (volatilite 9.87 % contre 5.77 % aujourd'hui, rapport 1.71)_
    - _C'est CETTE fenêtre qu'il faut utiliser pour dimensionner : ni l'année civile (arbitraire) ni l'historique complet (qui mélange des régimes sans rapport)._
 - 5 jours **mesuré** : VaR -17.95 % vs -17.18 % si l'on extrapolait par √5 _(rapport 1.044 ; < 1 = le √5 surestime)_
-- **β de baisse : 1.5715** (β de hausse 1.2135, asymétrie 1.295) vs IWM — 601 séances de repli, historique complet
+- **β de baisse : 1.5715** (β de hausse 1.2135, asymétrie 1.2949) vs IWM — 601 séances de repli, historique complet
    - ⚠ le β de baisse récent vaut 1.659× celui de l'historique complet : la sensibilité du titre au marché a changé.
 
 
@@ -318,7 +322,7 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ## Positioning & factor
 
-**Factor** : R² 0.56 · part idiosyncratique 0.44
+**Factor** : R² 0.55 · part idiosyncratique 0.45
 **Short/Insider** : SI —% | insider — | verdict sell_bias_strong
 **Options** : favorable
 
@@ -326,9 +330,9 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 ## Event risk & invalidation
 
 **Gate event par horizon** _(gel = ne pas ouvrir un plan qui couvrirait l'event)_ :
-- **intraday** : 🟢 LIVE
-- **swing** : ❄️ GELÉ jusqu'au 2026-12-04 — US Employment Situation (NFP / unemployment / earnings) (J-2 sess · macro taux)
-- **deep** : ❄️ GELÉ jusqu'au 2026-12-04 — US Employment Situation (NFP / unemployment / earnings) (J-2 sess · macro taux)
+- **intraday** : ❄️ GELÉ jusqu'au 2026-12-04 — US Employment Situation (NFP / unemployment / earnings) (J-1 sess · macro taux)
+- **swing** : ❄️ GELÉ jusqu'au 2026-12-04 — US Employment Situation (NFP / unemployment / earnings) (J-1 sess · macro taux)
+- **deep** : ❄️ GELÉ jusqu'au 2026-12-04 — US Employment Situation (NFP / unemployment / earnings) (J-1 sess · macro taux)
 
 
 ## Indicateurs (résumé)
@@ -338,8 +342,8 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 - **MACD** : hist 0.312  _(bullish_recent)_
 - **BB** : %B 0.47 · largeur 42.3%
 - **ATR** : 2.35 (61.0e pct 1a)  _(volatilite au-dessus de la moyenne (tiers haut))_
-- **OBV/CMF** : OBV rising · CMF -0.215  _(distribution)_
-- **Vol ratio** : 0.63  _(volume normal)_
+- **OBV/CMF** : OBV rising · CMF -0.218  _(distribution)_
+- **Vol ratio** : 0.57  _(volume atone)_
 - **Choppiness** : 44.5  _(transition)_
 - **MA** : MA20 26.01 · MA50 33.27 · MA200 32.12  _(prix < MA20)_
 - **Dist MA** : MA20 -1.5% · MA50 -23.0% · MA200 -20.2%
@@ -347,5 +351,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (516393 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (516913 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._
