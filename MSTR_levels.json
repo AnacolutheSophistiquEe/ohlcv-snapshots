@@ -2,15 +2,15 @@
   "schema_version": "2.0",
   "meta": {
     "ticker": "MSTR",
-    "generated_at": "2026-12-01T22:05:27Z",
+    "generated_at": "2026-12-02T01:33:13Z",
     "generated_by": "vps_precompute@1.2",
     "trust_phase": 1,
-    "valid_from": "2026-12-02T08:00:00Z",
-    "valid_until": "2026-12-02T21:00:00Z",
+    "valid_from": "2026-12-03T08:00:00Z",
+    "valid_until": "2026-12-03T21:00:00Z",
     "source_precomputed": "MSTR_precomputed.json"
   },
   "context": {
-    "last_price": 85.39,
+    "last_price": 85.43,
     "ta_score": {
       "value": 0,
       "max": 10,
@@ -42,9 +42,9 @@
   "notes": {
     "atr_daily": 7.9814,
     "atr_pct_daily": null,
-    "beta_60d": 2.2765,
+    "beta_60d": 2.2772,
     "beta_benchmark": "IWM",
-    "beta_corr_60d": 0.5854,
+    "beta_corr_60d": 0.5855,
     "btc_corr_high": null,
     "candlestick": {
       "name": "",
@@ -53,7 +53,7 @@
     },
     "divergences": [],
     "drawdown": {
-      "current_dd_pct": -81.98,
+      "current_dd_pct": -81.97,
       "ath_price": 473.83,
       "ath_date": "2024-11-20",
       "max_dd_1y_pct": -60.42,
@@ -72,28 +72,28 @@
         "max": 81.81
       },
       "stop": {
-        "price": 75.4396,
+        "price": 75.4576,
         "basis": "swing_plan_below_confluence_support",
-        "distance_pct": -6.33
+        "distance_pct": -6.31
       },
       "targets": [
         {
           "level": 1,
-          "price": 92.3445,
+          "price": 92.3625,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 37% (sans stop)",
-          "rr": 2.32
+          "rr": 2.33
         },
         {
           "level": 2,
-          "price": 101.268,
+          "price": 101.286,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 4.07
+          "rr": 4.08
         },
         {
           "level": 3,
-          "price": 110.1915,
+          "price": 110.2095,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 5.82
+          "rr": 5.84
         }
       ],
       "preferred_target": 1,
@@ -109,32 +109,32 @@
       "priority": 2,
       "side": "long",
       "entry_zone": {
-        "min": 85.7657,
-        "max": 86.1084
+        "min": 85.8057,
+        "max": 86.1486
       },
       "stop": {
-        "price": 81.6893,
+        "price": 81.7293,
         "basis": "fallback_pivot_camarilla_r1",
         "distance_pct": -4.94
       },
       "targets": [
         {
           "level": 1,
-          "price": 92.3445,
+          "price": 92.3625,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 37% (sans stop)",
-          "rr": 1.51
+          "rr": 1.5
         },
         {
           "level": 2,
-          "price": 101.268,
+          "price": 101.286,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 3.61
+          "rr": 3.6
         },
         {
           "level": 3,
-          "price": 110.1915,
+          "price": 110.2095,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 5.71
+          "rr": 5.7
         }
       ],
       "preferred_target": 1,
@@ -150,30 +150,30 @@
       "priority": 3,
       "side": "long",
       "entry_zone": {
-        "min": 75.6982,
-        "max": 77.2353
+        "min": 75.7337,
+        "max": 77.2714
       },
       "stop": {
-        "price": 64.8789,
+        "price": 64.9149,
         "basis": "fallback_psych_-10pct",
         "distance_pct": -15.15
       },
       "targets": [
         {
           "level": 1,
-          "price": 92.3445,
+          "price": 92.3625,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 37% (sans stop)",
           "rr": 1.37
         },
         {
           "level": 2,
-          "price": 101.268,
+          "price": 101.286,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
           "rr": 2.14
         },
         {
           "level": 3,
-          "price": 110.1915,
+          "price": 110.2095,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
           "rr": 2.91
         }
@@ -199,7 +199,7 @@
     }
   ],
   "invalidation": {
-    "price": 64.2301,
+    "price": 64.2658,
     "rule": "if daily_close <= invalidation.price -> cancel all pending orders + flag ticker invalidated (stop le plus bas, ie le plan le plus profond, casse -> these abandonnee)"
   }
 }
