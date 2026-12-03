@@ -2,15 +2,15 @@
   "schema_version": "2.0",
   "meta": {
     "ticker": "SRT3",
-    "generated_at": "2026-12-02T22:05:24Z",
+    "generated_at": "2026-12-03T01:33:45Z",
     "generated_by": "vps_precompute@1.2",
     "trust_phase": 1,
-    "valid_from": "2026-12-03T08:00:00Z",
-    "valid_until": "2026-12-03T21:00:00Z",
+    "valid_from": "2026-12-04T08:00:00Z",
+    "valid_until": "2026-12-04T21:00:00Z",
     "source_precomputed": "SRT3_precomputed.json"
   },
   "context": {
-    "last_price": 300.7,
+    "last_price": 300.5,
     "ta_score": {
       "value": 8,
       "max": 10,
@@ -20,7 +20,7 @@
     "hmm_regime": {
       "state": "sideways",
       "probability": 0.9,
-      "expected_duration_days": 8.44
+      "expected_duration_days": 8.25
     },
     "volatility_regime": "low",
     "signals_counter": {
@@ -42,14 +42,14 @@
   "notes": {
     "atr_daily": 7.3357,
     "atr_pct_daily": null,
-    "beta_60d": 0.5137,
+    "beta_60d": 0.5239,
     "beta_benchmark": "GDAXI",
-    "beta_corr_60d": 0.2678,
+    "beta_corr_60d": 0.2763,
     "btc_corr_high": null,
     "candlestick": {
-      "name": "",
-      "date": "",
-      "confidence": null
+      "name": "doji",
+      "date": "2026-12-02",
+      "confidence": 0.796
     },
     "divergences": [
       {
@@ -62,13 +62,13 @@
       {
         "indicator": "obv",
         "type": "bullish",
-        "confidence": 0.36,
+        "confidence": 0.37,
         "bars_ago": 5,
         "at_price": null
       }
     ],
     "drawdown": {
-      "current_dd_pct": -48.68,
+      "current_dd_pct": -48.72,
       "ath_price": 585.9883,
       "ath_date": "2021-12-30",
       "max_dd_1y_pct": -22.5,
@@ -83,24 +83,24 @@
       "priority": 1,
       "side": "long",
       "entry_zone": {
-        "min": 277.624,
-        "max": 282.6633
+        "min": 277.62,
+        "max": 282.6952
       },
       "stop": {
-        "price": 258.4455,
+        "price": 258.3555,
         "basis": "swing_plan_below_confluence_support",
-        "distance_pct": -7.75
+        "distance_pct": -7.78
       },
       "targets": [
         {
           "level": 2,
-          "price": 282.1844,
+          "price": 282.0944,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
           "rr": 0.09
         },
         {
           "level": 3,
-          "price": 290.3859,
+          "price": 290.2959,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
           "rr": 0.47
         }
@@ -119,31 +119,31 @@
       "side": "long",
       "entry_zone": {
         "min": 252.3,
-        "max": 252.8
+        "max": 252.7
       },
       "stop": {
         "price": 242.208,
         "basis": "deep_below_confluence_support_4pct",
-        "distance_pct": -4.1
+        "distance_pct": -4.08
       },
       "targets": [
         {
           "level": 1,
-          "price": 273.9828,
+          "price": 273.8928,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 37% (sans stop)",
-          "rr": 2.07
+          "rr": 2.08
         },
         {
           "level": 2,
-          "price": 282.1844,
+          "price": 282.0944,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 2.87
+          "rr": 2.88
         },
         {
           "level": 3,
-          "price": 290.3859,
+          "price": 290.2959,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 3.66
+          "rr": 3.67
         }
       ],
       "preferred_target": 1,
