@@ -1,6 +1,6 @@
 {
   "available": true,
-  "generated_at": "2026-12-03T01:25:23.831714+00:00",
+  "generated_at": "2026-12-03T22:04:39.161572+00:00",
   "prediction_id": "PLTR_B_20261203",
   "account": "${IBKR_ACCOUNT_ID}",
   "symbol": "PLTR",
@@ -16,30 +16,30 @@
     "targets_source": "stops_targets_by_horizon.swing.targets.t1..t3",
     "stop_basis": "R/R 2 (resserré, parité Claude)",
     "entry_zone_raw": [
-      159.4822,
-      163.2691
+      158.5566,
+      162.3047
     ],
-    "entry_mid_raw": 161.3757,
-    "spot": 183.8699951171875,
-    "entry_vs_spot_pct": -12.24
+    "entry_mid_raw": 160.4307,
+    "spot": 181.7700042724609,
+    "entry_vs_spot_pct": -11.74
   },
   "parent": {
     "action": "BUY",
     "order_type": "LMT",
-    "limit_price": 161.37,
+    "limit_price": 160.43,
     "limit_price_range": [
-      159.48,
-      163.26
+      158.55,
+      162.3
     ],
     "quantity": 3,
     "tif": "GTD",
-    "gtd": "2026-12-09T21:00:00+00:00"
+    "gtd": "2026-12-10T21:00:00+00:00"
   },
   "children": [
     {
       "action": "SELL",
       "order_type": "LMT",
-      "limit_price": 187.72,
+      "limit_price": 187.44,
       "quantity": 1,
       "tif": "GTC",
       "tag": "T1",
@@ -50,7 +50,7 @@
     {
       "action": "SELL",
       "order_type": "STP",
-      "stop_price": 148.2,
+      "stop_price": 146.93,
       "quantity": 1,
       "tif": "GTC",
       "tag": "SL",
@@ -61,7 +61,7 @@
     {
       "action": "SELL",
       "order_type": "LMT",
-      "limit_price": 198.17,
+      "limit_price": 197.82,
       "quantity": 1,
       "tif": "GTC",
       "tag": "T2",
@@ -72,7 +72,7 @@
     {
       "action": "SELL",
       "order_type": "STP",
-      "stop_price": 148.2,
+      "stop_price": 146.93,
       "quantity": 1,
       "tif": "GTC",
       "tag": "SL",
@@ -83,7 +83,7 @@
     {
       "action": "SELL",
       "order_type": "LMT",
-      "limit_price": 208.62,
+      "limit_price": 208.2,
       "quantity": 1,
       "tif": "GTC",
       "tag": "T3",
@@ -94,7 +94,7 @@
     {
       "action": "SELL",
       "order_type": "STP",
-      "stop_price": 148.2,
+      "stop_price": 146.93,
       "quantity": 1,
       "tif": "GTC",
       "tag": "SL",
@@ -114,22 +114,22 @@
         "oca_group": "PLTR_B_swing_20261203_T1",
         "tranche": "T1",
         "quantity": 1,
-        "target_price": 187.72,
-        "stop_price": 148.2
+        "target_price": 187.44,
+        "stop_price": 146.93
       },
       {
         "oca_group": "PLTR_B_swing_20261203_T2",
         "tranche": "T2",
         "quantity": 1,
-        "target_price": 198.17,
-        "stop_price": 148.2
+        "target_price": 197.82,
+        "stop_price": 146.93
       },
       {
         "oca_group": "PLTR_B_swing_20261203_T3",
         "tranche": "T3",
         "quantity": 1,
-        "target_price": 208.62,
-        "stop_price": 148.2
+        "target_price": 208.2,
+        "stop_price": 146.93
       }
     ],
     "legacy_oca_group_role": "préfixe des groupes de tranche : NE PAS l'appliquer à tous les enfants (un groupe unique SL(q) + LMT partiels annulerait le stop au premier fill — audit B04)",
@@ -156,21 +156,21 @@
       "offset_sessions": 5,
       "sessions_counted": 5,
       "convention": "N séances DE LA PLACE, séance de référence incluse ; séance de référence = première séance dont la clôture réelle est postérieure à l'ancre (la séance en cours si elle n'est pas close, sinon la suivante) ; expiration à la clôture RÉELLE de la N-ième séance (demi-séances et heure d'été incluses) ; DAY = 1 séance",
-      "anchor_utc": "2026-12-03T01:25:23.152956+00:00",
+      "anchor_utc": "2026-12-03T22:04:38.197704+00:00",
       "anchor_source": "meta.generated_at",
       "calendar": "NYSE",
-      "good_till_date": "2026-12-09T21:00:00+00:00",
-      "good_till_date_ibkr_utc": "20261209-21:00:00",
-      "reference_session": "2026-12-03",
-      "expiry_session": "2026-12-09",
+      "good_till_date": "2026-12-10T21:00:00+00:00",
+      "good_till_date_ibkr_utc": "20261210-21:00:00",
+      "reference_session": "2026-12-04",
+      "expiry_session": "2026-12-10",
       "expiry_is_early_close": false,
       "status": "ok",
       "sessions": [
-        "2026-12-03",
         "2026-12-04",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ]
     },
     "venue_calendar": {
@@ -229,16 +229,16 @@
     "horizon_label_long": "swing_court_~1_semaine",
     "composite_score": 8.0,
     "composite_score_source": "horizon_ta_score.plan_b.score",
-    "ev_pct_risk": 0.0149,
+    "ev_pct_risk": 0.0229,
     "ev_pct_risk_source": "edge_metrics.by_horizon.swing.blended_scale_out.ev_pct_risk",
-    "ev_pct_risk_basis_price": 161.3757,
+    "ev_pct_risk_basis_price": 160.4307,
     "ev_pct_risk_threshold": 0.3,
     "ev_status": "below_threshold",
     "ev_status_basis": "ev_pct_risk d'edge_metrics (ci-dessus) — PAS l'EV du rating (rating_ev_pct_risk)",
     "p_hit_upper": {
-      "T1": 0.0612,
-      "T2": 0.0314,
-      "T3": 0.0236
+      "T1": 0.0609,
+      "T2": 0.0312,
+      "T3": 0.0234
     },
     "p_hit_source": "edge_metrics.by_horizon.swing.targets.{t1,t2,t3}.p_hit_upper",
     "p_fill": 0.0,
@@ -249,8 +249,8 @@
     "rating_note": "ENTRÉE RAREMENT ATTEINTE : l'entrée du plan est touchée dans 0/121 fenêtres (p_fill pondéré 0 %) — plan quasi jamais exécutable tel que construit ; EV conditionnelle non estimable",
     "rating_ev_pct_risk": null,
     "rating_ev_source": "empirical_5s",
-    "notional_eur": 508.06,
-    "hold_tolerance_breach_price": 137.9025,
+    "notional_eur": 504.21,
+    "hold_tolerance_breach_price": 136.3275,
     "hold_fallback_active": true,
     "prediction_id": "PLTR_B_20261203"
   },
@@ -266,10 +266,10 @@
     "rr_basis": "parent.limit_price (entrée posée, après arrondi)",
     "rr_on_posted_entry": {
       "T1": 2.0,
-      "T2": 2.79,
-      "T3": 3.59
+      "T2": 2.77,
+      "T3": 3.54
     },
-    "rr_blended_on_posted_entry": 2.79,
+    "rr_blended_on_posted_entry": 2.77,
     "oca_per_tranche": true,
     "stop_qty_equals_total": true,
     "max_joint_sales_le_held": true,
