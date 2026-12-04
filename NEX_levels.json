@@ -2,17 +2,17 @@
   "schema_version": "2.0",
   "meta": {
     "ticker": "NEX",
-    "generated_at": "2026-12-03T22:05:07Z",
+    "generated_at": "2026-12-04T01:32:47Z",
     "generated_by": "vps_precompute@1.2",
     "trust_phase": 1,
-    "valid_from": "2026-12-04T08:00:00Z",
-    "valid_until": "2026-12-04T21:00:00Z",
+    "valid_from": "2026-12-07T08:00:00Z",
+    "valid_until": "2026-12-07T21:00:00Z",
     "source_precomputed": "NEX_precomputed.json"
   },
   "context": {
-    "last_price": 127.3,
+    "last_price": 127.5,
     "ta_score": {
-      "value": 5,
+      "value": 4,
       "max": 10,
       "label": "neutral"
     },
@@ -20,7 +20,7 @@
     "hmm_regime": {
       "state": "bull",
       "probability": 0.9,
-      "expected_duration_days": 4.73
+      "expected_duration_days": 4.72
     },
     "volatility_regime": "normal",
     "signals_counter": {
@@ -37,14 +37,14 @@
       "median_bounce_pct": 0.62,
       "confidence": "very_low"
     },
-    "narrative_short": "TA score 5/10 (neutral), alignment mixed, HMM bull (0.90), vol normal, signals neutral (5b/2s/8n)."
+    "narrative_short": "TA score 4/10 (neutral), alignment mixed, HMM bull (0.90), vol normal, signals neutral (5b/2s/8n)."
   },
   "notes": {
     "atr_daily": 4.725,
     "atr_pct_daily": null,
-    "beta_60d": 1.6877,
+    "beta_60d": 1.6672,
     "beta_benchmark": "FCHI",
-    "beta_corr_60d": 0.5115,
+    "beta_corr_60d": 0.5146,
     "btc_corr_high": null,
     "candlestick": {
       "name": "doji",
@@ -53,7 +53,7 @@
     },
     "divergences": [],
     "drawdown": {
-      "current_dd_pct": -22.79,
+      "current_dd_pct": -22.67,
       "ath_price": 164.8832,
       "ath_date": "2026-05-14",
       "max_dd_1y_pct": -31.1,
@@ -69,31 +69,31 @@
       "side": "long",
       "entry_zone": {
         "min": 123.9047,
-        "max": 125.358
+        "max": 125.362
       },
       "stop": {
-        "price": 112.4888,
+        "price": 112.7888,
         "basis": "swing_plan_below_confluence_support",
-        "distance_pct": -9.74
+        "distance_pct": -9.5
       },
       "targets": [
         {
           "level": 1,
           "price": 128.5724,
           "basis": "sous résistance (strong) à 129 (−0,1 ATR) · atteinte hist. 12% (sans stop)",
-          "rr": 0.32
+          "rr": 0.33
         },
         {
           "level": 2,
           "price": 133.8551,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 0.76
+          "rr": 0.78
         },
         {
           "level": 3,
           "price": 139.1378,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 2% (sans stop)",
-          "rr": 1.19
+          "rr": 1.22
         }
       ],
       "preferred_target": 1,
@@ -120,9 +120,9 @@
       "targets": [
         {
           "level": 1,
-          "price": 134.1008,
+          "price": 134.1241,
           "basis": "next_confluence_resistance",
-          "rr": 0.73
+          "rr": 0.74
         },
         {
           "level": 2,
@@ -150,11 +150,11 @@
       "priority": 3,
       "side": "long",
       "entry_zone": {
-        "min": 114.5192,
+        "min": 114.5159,
         "max": 115.7914
       },
       "stop": {
-        "price": 109.9384,
+        "price": 109.9353,
         "basis": "deep_below_confluence_support_4pct",
         "distance_pct": -4.53
       },
@@ -199,7 +199,7 @@
     }
   ],
   "invalidation": {
-    "price": 108.839,
+    "price": 108.8359,
     "rule": "if daily_close <= invalidation.price -> cancel all pending orders + flag ticker invalidated (stop le plus bas, ie le plan le plus profond, casse -> these abandonnee)"
   }
 }

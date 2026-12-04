@@ -2,15 +2,15 @@
   "schema_version": "2.0",
   "meta": {
     "ticker": "005930",
-    "generated_at": "2026-12-03T22:05:07Z",
+    "generated_at": "2026-12-04T01:32:47Z",
     "generated_by": "vps_precompute@1.2",
     "trust_phase": 1,
-    "valid_from": "2026-12-04T08:00:00Z",
-    "valid_until": "2026-12-04T21:00:00Z",
+    "valid_from": "2026-12-07T08:00:00Z",
+    "valid_until": "2026-12-07T21:00:00Z",
     "source_precomputed": "005930_precomputed.json"
   },
   "context": {
-    "last_price": 199200.0,
+    "last_price": 207750.0,
     "ta_score": {
       "value": 4,
       "max": 10,
@@ -20,59 +20,59 @@
     "hmm_regime": {
       "state": "sideways",
       "probability": 0.9,
-      "expected_duration_days": 13.66
+      "expected_duration_days": 12.85
     },
     "volatility_regime": "normal",
     "signals_counter": {
-      "buy": 5,
-      "sell": 2,
+      "buy": 3,
+      "sell": 4,
       "neutral": 8,
       "total": 15,
       "verdict": "neutral"
     },
     "mean_reversion_score": {
-      "setup": "rsi_40-50_dist_ma20_+2_+5",
-      "win_rate": 0.75,
-      "sample_size": 8,
-      "median_bounce_pct": 6.04,
-      "confidence": "low"
+      "setup": "rsi_50-60_dist_ma20_+5_+10",
+      "win_rate": 0.76,
+      "sample_size": 17,
+      "median_bounce_pct": 4.2,
+      "confidence": "medium"
     },
-    "narrative_short": "TA score 4/10 (neutral), alignment mixed, HMM sideways (0.90), vol normal, signals neutral (5b/2s/8n)."
+    "narrative_short": "TA score 4/10 (neutral), alignment mixed, HMM sideways (0.90), vol normal, signals neutral (3b/4s/8n)."
   },
   "notes": {
-    "atr_daily": 11182.1429,
+    "atr_daily": 10860.7143,
     "atr_pct_daily": null,
-    "beta_60d": 1.2378,
+    "beta_60d": 1.2341,
     "beta_benchmark": "KS11",
-    "beta_corr_60d": 0.9616,
+    "beta_corr_60d": 0.9629,
     "btc_corr_high": null,
     "candlestick": {
-      "name": "bullish_engulfing",
-      "date": "2026-12-03",
-      "confidence": 0.812
+      "name": "doji",
+      "date": "2026-12-04",
+      "confidence": 0.615
     },
     "divergences": [
       {
         "indicator": "macd_hist",
         "type": "bullish",
-        "confidence": 0.33,
-        "bars_ago": 6,
+        "confidence": 0.32,
+        "bars_ago": 7,
         "at_price": null
       },
       {
         "indicator": "obv",
         "type": "bullish",
         "confidence": 0.3,
-        "bars_ago": 6,
+        "bars_ago": 7,
         "at_price": null
       }
     ],
     "drawdown": {
-      "current_dd_pct": -44.03,
-      "ath_price": 355930.2188,
+      "current_dd_pct": -41.63,
+      "ath_price": 355930.1875,
       "ath_date": "2026-06-18",
       "max_dd_1y_pct": -52.04,
-      "days_in_dd": 168,
+      "days_in_dd": 169,
       "median_recovery_days": null
     }
   },
@@ -83,32 +83,32 @@
       "priority": 1,
       "side": "long",
       "entry_zone": {
-        "min": 197916.9625,
-        "max": 199108.0375
+        "min": 206532.7075,
+        "max": 207775.6325
       },
       "stop": {
-        "price": 182426.7857,
+        "price": 191458.9286,
         "basis": "fallback_pivot_camarilla_s1",
-        "distance_pct": -8.1
+        "distance_pct": -7.58
       },
       "targets": [
         {
           "level": 1,
-          "price": 203144.5521,
-          "basis": "sous résistance (medium) à 2.043e+05 (−0,1 ATR) · atteinte hist. 37% (sans stop)",
-          "rr": 0.29
+          "price": 218290.4035,
+          "basis": "sous résistance (medium) à 2.194e+05 (−0,1 ATR) · atteinte hist. 37% (sans stop)",
+          "rr": 0.71
         },
         {
           "level": 2,
-          "price": 218258.2553,
-          "basis": "sous résistance (medium) à 2.194e+05 (−0,1 ATR) · atteinte hist. 12% (sans stop)",
-          "rr": 1.23
+          "price": 230433.0512,
+          "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
+          "rr": 1.48
         },
         {
           "level": 3,
-          "price": 230760.2711,
+          "price": 242575.6989,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 2.0
+          "rr": 2.26
         }
       ],
       "preferred_target": 1,
@@ -122,38 +122,38 @@
       "priority": 2,
       "side": "long",
       "entry_zone": {
-        "min": 212931.5321,
-        "max": 213782.4074
+        "min": 219714.9379,
+        "max": 220592.9197
       },
       "stop": {
-        "price": 203241.4526,
+        "price": 212876.1124,
         "basis": "below_broken_resistance",
-        "distance_pct": -4.74
+        "distance_pct": -3.31
       },
       "targets": [
         {
           "level": 1,
-          "price": 219376.4696,
+          "price": 239485.1429,
           "basis": "next_confluence_resistance",
-          "rr": 0.6
+          "rr": 2.66
         },
         {
           "level": 2,
-          "price": 237422.2275,
+          "price": 240328.4386,
           "basis": "fib_382",
-          "rr": 2.38
+          "rr": 2.77
         },
         {
           "level": 3,
-          "price": 237422.2275,
-          "basis": "next_confluence_resistance",
-          "rr": 2.38
+          "price": 261651.3594,
+          "basis": "fib_50",
+          "rr": 5.7
         }
       ],
       "preferred_target": 1,
       "conditions": [],
       "max_budget_pct": 25,
-      "rationale": "Breakout au-dessus confluence resistance S/R_resistance + FIB_236 + BB_UPPER (strength 13.5)."
+      "rationale": "Breakout au-dessus confluence resistance FIB_236 + BB_UPPER + S/R_resistance + MA50 (strength 22.0)."
     },
     {
       "id": "C",
@@ -161,45 +161,45 @@
       "priority": 3,
       "side": "long",
       "entry_zone": {
-        "min": 164842.7243,
-        "max": 173186.3078
+        "min": 169714.0777,
+        "max": 172986.9598
       },
       "stop": {
-        "price": 158249.0153,
+        "price": 162925.5146,
         "basis": "deep_below_confluence_support_4pct",
-        "distance_pct": -6.37
+        "distance_pct": -4.92
       },
       "targets": [
         {
           "level": 1,
-          "price": 203144.5521,
-          "basis": "sous résistance (medium) à 2.043e+05 (−0,1 ATR) · atteinte hist. 37% (sans stop)",
-          "rr": 3.17
+          "price": 218290.4035,
+          "basis": "sous résistance (medium) à 2.194e+05 (−0,1 ATR) · atteinte hist. 37% (sans stop)",
+          "rr": 5.57
         },
         {
           "level": 2,
-          "price": 218258.2553,
-          "basis": "sous résistance (medium) à 2.194e+05 (−0,1 ATR) · atteinte hist. 12% (sans stop)",
-          "rr": 4.57
+          "price": 230433.0512,
+          "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
+          "rr": 7.01
         },
         {
           "level": 3,
-          "price": 230760.2711,
+          "price": 242575.6989,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 5.74
+          "rr": 8.45
         }
       ],
       "preferred_target": 1,
       "conditions": [],
       "max_budget_pct": 35,
-      "rationale": "Deep value mecanique : entree sur confluence support basse S/R_support + BB_LOWER + VPVR_VAL (strength 13.5). Dip-buy contrarian, taille reduite, activation sur correction supplementaire uniquement."
+      "rationale": "Deep value mecanique : entree sur confluence support basse BB_LOWER + S/R_support + VPVR_VAL (strength 16.5). Dip-buy contrarian, taille reduite, activation sur correction supplementaire uniquement."
     }
   ],
   "bot_actionable": true,
   "bot_actionable_reason": "ok",
   "global_conditions": [],
   "invalidation": {
-    "price": 156666.5251,
+    "price": 161296.2595,
     "rule": "if daily_close <= invalidation.price -> cancel all pending orders + flag ticker invalidated (stop le plus bas, ie le plan le plus profond, casse -> these abandonnee)"
   }
 }
