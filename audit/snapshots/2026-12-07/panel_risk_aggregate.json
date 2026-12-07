@@ -1,0 +1,535 @@
+{
+  "available": true,
+  "generated_at": "2026-12-07T01:33:24.224034+00:00",
+  "window_sessions": 55,
+  "tickers_used": [
+    "267260",
+    "326030",
+    "AL2SI",
+    "ALCPB",
+    "BESI",
+    "COIN",
+    "ENR",
+    "EVT",
+    "FIG",
+    "IONQ",
+    "IS0E",
+    "LRCX",
+    "NEX",
+    "NNE",
+    "NOK",
+    "NVTS",
+    "PLTR",
+    "PRY",
+    "R3NK",
+    "RGTI",
+    "SOI",
+    "SRT3"
+  ],
+  "tickers_skipped": [],
+  "weights_eur": {
+    "267260": 375.8,
+    "326030": 453.12,
+    "AL2SI": 287.4,
+    "ALCPB": 607.58,
+    "BESI": 212.8,
+    "COIN": 372.98,
+    "ENR": 260.08,
+    "EVT": 157.41,
+    "FIG": 596.2,
+    "IONQ": 371.89,
+    "IS0E": 612.22,
+    "LRCX": 314.0,
+    "NEX": 123.0,
+    "NNE": 150.8,
+    "NOK": 510.5,
+    "NVTS": 505.83,
+    "PLTR": 492.71,
+    "PRY": 213.7,
+    "R3NK": 143.44,
+    "RGTI": 285.77,
+    "SOI": 315.3,
+    "SRT3": 602.2
+  },
+  "weights_source": {
+    "source": "tws_live_state",
+    "status": "stale",
+    "age_days": 3.3,
+    "max_age_days": 3.0,
+    "note": "instantane de positions perime — refuse (un faux reel est pire qu'un theorique assume)",
+    "fallback": "manual"
+  },
+  "total_notional_eur": 7964.73,
+  "capital_total_eur": 2000.0,
+  "var_95_historical": {
+    "method": "historical_empirical",
+    "basket": "portefeuille complet",
+    "n_lines": 22,
+    "notional_eur": 7964.73,
+    "n_sessions": 350,
+    "window_start": "2025-08-01",
+    "window_end": "2026-12-07",
+    "var_eur": 281.66,
+    "cvar_eur": 359.58,
+    "var_pct_notional": 3.54,
+    "cvar_pct_notional": 4.51,
+    "worst_session_eur": 561.95,
+    "window_binding_ticker": "FIG",
+    "window_binding_first_date": "2025-07-31",
+    "caveat": "fenetre TRONQUEE au debut commun a toutes les lignes : c'est l'historique le plus court (FIG) qui la fixe. Panier complet, fenetre courte.",
+    "per_line_observed_pct": {
+      "267260": 93.7,
+      "326030": 93.7,
+      "AL2SI": 98.6,
+      "ALCPB": 98.6,
+      "BESI": 98.6,
+      "COIN": 96.9,
+      "ENR": 98.0,
+      "EVT": 98.0,
+      "FIG": 96.9,
+      "IONQ": 96.9,
+      "IS0E": 97.7,
+      "LRCX": 96.9,
+      "NEX": 98.6,
+      "NNE": 96.9,
+      "NOK": 96.9,
+      "NVTS": 96.9,
+      "PLTR": 96.9,
+      "PRY": 97.7,
+      "R3NK": 98.0,
+      "RGTI": 96.9,
+      "SOI": 98.6,
+      "SRT3": 98.0
+    },
+    "long_window_restricted_basket": {
+      "method": "historical_empirical",
+      "basket": "lignes a historique profond",
+      "n_lines": 19,
+      "notional_eur": 7074.29,
+      "n_sessions": 1298,
+      "window_start": "2021-12-08",
+      "window_end": "2026-12-07",
+      "var_eur": 229.43,
+      "cvar_eur": 299.69,
+      "var_pct_notional": 3.24,
+      "cvar_pct_notional": 4.24,
+      "worst_session_eur": 560.73,
+      "min_sessions_required": 750,
+      "notional_share_pct": 88.8,
+      "lines_excluded": [
+        "FIG",
+        "NNE",
+        "R3NK"
+      ],
+      "caveat": "fenetre LONGUE mais panier INCOMPLET : les lignes trop recentes sont exclues, leur risque n'est pas compte ici."
+    },
+    "note": "quantile empirique de la serie du panier pondere ; aucune hypothese de distribution — a preferer a la version gaussienne sur des titres a queues epaisses. Les jours de fermeture d'une place recoivent un rendement 0 par report du dernier cours (correct) ; les periodes ANTERIEURES a l'historique d'une ligne sont exclues par troncature (un 0 y serait une sous-estimation)."
+  },
+  "var_95": {
+    "method": "gaussian_1d",
+    "method_caveat": "VaR 95 % seule : ne dit rien de la QUEUE. Le CVaR de `var_95_historical` est 28-36 % au-dessus, et la pire seance 1,7-2,4x au-dessus. Sensible a la fenetre.",
+    "z_95": 1.6448536269514722,
+    "sigma_portfolio_daily_eur": 226.93,
+    "value_eur": 373.27,
+    "pct_total_notional": 4.69,
+    "pct_capital": 18.66
+  },
+  "panel_beta_weighted": {
+    "SPY": 2.1004
+  },
+  "panel_beta_partial": {
+    "FCHI": 2.4259,
+    "IWM": 2.5628,
+    "GDAXI": 0.8675,
+    "FTSEMIB": 1.7573,
+    "KS11": 0.6396
+  },
+  "panel_beta_status": "ok",
+  "panel_beta_coverage": {
+    "FCHI": {
+      "notional_covered_eur": 725.7,
+      "notional_total_eur": 7964.73,
+      "coverage_pct": 9.1,
+      "lines_missing_beta": [
+        "267260",
+        "326030",
+        "ALCPB",
+        "BESI",
+        "COIN",
+        "ENR",
+        "EVT",
+        "FIG",
+        "IONQ",
+        "IS0E",
+        "LRCX",
+        "NNE",
+        "NOK",
+        "NVTS",
+        "PLTR",
+        "PRY",
+        "R3NK",
+        "RGTI",
+        "SRT3"
+      ]
+    },
+    "IWM": {
+      "notional_covered_eur": 1150.37,
+      "notional_total_eur": 7964.73,
+      "coverage_pct": 14.4,
+      "lines_missing_beta": [
+        "267260",
+        "326030",
+        "AL2SI",
+        "ALCPB",
+        "BESI",
+        "COIN",
+        "ENR",
+        "EVT",
+        "FIG",
+        "IS0E",
+        "LRCX",
+        "NEX",
+        "NNE",
+        "NOK",
+        "NVTS",
+        "PRY",
+        "R3NK",
+        "SOI",
+        "SRT3"
+      ]
+    },
+    "GDAXI": {
+      "notional_covered_eur": 1019.69,
+      "notional_total_eur": 7964.73,
+      "coverage_pct": 12.8,
+      "lines_missing_beta": [
+        "267260",
+        "326030",
+        "AL2SI",
+        "ALCPB",
+        "BESI",
+        "COIN",
+        "FIG",
+        "IONQ",
+        "IS0E",
+        "LRCX",
+        "NEX",
+        "NNE",
+        "NOK",
+        "NVTS",
+        "PLTR",
+        "PRY",
+        "R3NK",
+        "RGTI",
+        "SOI"
+      ]
+    },
+    "FTSEMIB": {
+      "notional_covered_eur": 213.7,
+      "notional_total_eur": 7964.73,
+      "coverage_pct": 2.7,
+      "lines_missing_beta": [
+        "267260",
+        "326030",
+        "AL2SI",
+        "ALCPB",
+        "BESI",
+        "COIN",
+        "ENR",
+        "EVT",
+        "FIG",
+        "IONQ",
+        "IS0E",
+        "LRCX",
+        "NEX",
+        "NNE",
+        "NOK",
+        "NVTS",
+        "PLTR",
+        "R3NK",
+        "RGTI",
+        "SOI",
+        "SRT3"
+      ]
+    },
+    "KS11": {
+      "notional_covered_eur": 828.92,
+      "notional_total_eur": 7964.73,
+      "coverage_pct": 10.4,
+      "lines_missing_beta": [
+        "AL2SI",
+        "ALCPB",
+        "BESI",
+        "COIN",
+        "ENR",
+        "EVT",
+        "FIG",
+        "IONQ",
+        "IS0E",
+        "LRCX",
+        "NEX",
+        "NNE",
+        "NOK",
+        "NVTS",
+        "PLTR",
+        "PRY",
+        "R3NK",
+        "RGTI",
+        "SOI",
+        "SRT3"
+      ]
+    },
+    "SPY": {
+      "notional_covered_eur": 4026.35,
+      "notional_total_eur": 7964.73,
+      "coverage_pct": 50.6,
+      "lines_missing_beta": [
+        "267260",
+        "326030",
+        "AL2SI",
+        "ENR",
+        "EVT",
+        "IONQ",
+        "NEX",
+        "PLTR",
+        "PRY",
+        "RGTI",
+        "SOI",
+        "SRT3"
+      ]
+    }
+  },
+  "concentration_flags": [],
+  "high_corr_pairs_in_panel": [
+    {
+      "pair": "IONQ_RGTI",
+      "rho": 0.9379,
+      "share_pct": 8.3,
+      "flag": "red"
+    },
+    {
+      "pair": "ENR_PRY",
+      "rho": 0.8892,
+      "share_pct": 5.9,
+      "flag": "red"
+    },
+    {
+      "pair": "NEX_PRY",
+      "rho": 0.862,
+      "share_pct": 4.2,
+      "flag": "red"
+    },
+    {
+      "pair": "ENR_NEX",
+      "rho": 0.8466,
+      "share_pct": 4.8,
+      "flag": "red"
+    },
+    {
+      "pair": "PRY_SOI",
+      "rho": 0.8418,
+      "share_pct": 6.6,
+      "flag": "red"
+    },
+    {
+      "pair": "ENR_SOI",
+      "rho": 0.8393,
+      "share_pct": 7.2,
+      "flag": "red"
+    },
+    {
+      "pair": "LRCX_NOK",
+      "rho": 0.8007,
+      "share_pct": 10.4,
+      "flag": "red"
+    },
+    {
+      "pair": "NNE_RGTI",
+      "rho": 0.7997,
+      "share_pct": 5.5,
+      "flag": "red"
+    },
+    {
+      "pair": "LRCX_NVTS",
+      "rho": 0.7962,
+      "share_pct": 10.3,
+      "flag": "red"
+    },
+    {
+      "pair": "NVTS_RGTI",
+      "rho": 0.7952,
+      "share_pct": 9.9,
+      "flag": "red"
+    },
+    {
+      "pair": "IONQ_NNE",
+      "rho": 0.7698,
+      "share_pct": 6.6,
+      "flag": "red"
+    },
+    {
+      "pair": "NOK_PRY",
+      "rho": 0.7575,
+      "share_pct": 9.1,
+      "flag": "red"
+    },
+    {
+      "pair": "IONQ_NVTS",
+      "rho": 0.7506,
+      "share_pct": 11.0,
+      "flag": "red"
+    },
+    {
+      "pair": "LRCX_PRY",
+      "rho": 0.7446,
+      "share_pct": 6.6,
+      "flag": "red"
+    },
+    {
+      "pair": "ENR_NOK",
+      "rho": 0.7415,
+      "share_pct": 9.7,
+      "flag": "red"
+    },
+    {
+      "pair": "NNE_NVTS",
+      "rho": 0.7256,
+      "share_pct": 8.2,
+      "flag": "red"
+    },
+    {
+      "pair": "ENR_LRCX",
+      "rho": 0.7252,
+      "share_pct": 7.2,
+      "flag": "red"
+    },
+    {
+      "pair": "LRCX_SOI",
+      "rho": 0.7197,
+      "share_pct": 7.9,
+      "flag": "red"
+    },
+    {
+      "pair": "NOK_NVTS",
+      "rho": 0.7182,
+      "share_pct": 12.8,
+      "flag": "red"
+    },
+    {
+      "pair": "BESI_PRY",
+      "rho": 0.7179,
+      "share_pct": 5.4,
+      "flag": "red"
+    },
+    {
+      "pair": "NEX_SOI",
+      "rho": 0.714,
+      "share_pct": 5.5,
+      "flag": "red"
+    },
+    {
+      "pair": "BESI_SOI",
+      "rho": 0.7135,
+      "share_pct": 6.6,
+      "flag": "red"
+    },
+    {
+      "pair": "NEX_NOK",
+      "rho": 0.7085,
+      "share_pct": 8.0,
+      "flag": "red"
+    },
+    {
+      "pair": "NVTS_PLTR",
+      "rho": 0.7072,
+      "share_pct": 12.5,
+      "flag": "red"
+    },
+    {
+      "pair": "NOK_SOI",
+      "rho": 0.7066,
+      "share_pct": 10.4,
+      "flag": "red"
+    },
+    {
+      "pair": "BESI_NEX",
+      "rho": 0.6933,
+      "share_pct": 4.2,
+      "flag": "red"
+    },
+    {
+      "pair": "BESI_ENR",
+      "rho": 0.6867,
+      "share_pct": 5.9,
+      "flag": "red"
+    },
+    {
+      "pair": "LRCX_PLTR",
+      "rho": 0.6782,
+      "share_pct": 10.1,
+      "flag": "red"
+    },
+    {
+      "pair": "BESI_LRCX",
+      "rho": 0.6722,
+      "share_pct": 6.6,
+      "flag": "red"
+    },
+    {
+      "pair": "ALCPB_COIN",
+      "rho": 0.6692,
+      "share_pct": 12.3,
+      "flag": "red"
+    },
+    {
+      "pair": "NNE_NOK",
+      "rho": 0.6501,
+      "share_pct": 8.3,
+      "flag": "red"
+    },
+    {
+      "pair": "BESI_NVTS",
+      "rho": 0.6479,
+      "share_pct": 9.0,
+      "flag": "red"
+    },
+    {
+      "pair": "LRCX_NNE",
+      "rho": 0.64,
+      "share_pct": 5.8,
+      "flag": "red"
+    },
+    {
+      "pair": "LRCX_RGTI",
+      "rho": 0.6341,
+      "share_pct": 7.5,
+      "flag": "red"
+    },
+    {
+      "pair": "LRCX_NEX",
+      "rho": 0.6298,
+      "share_pct": 5.5,
+      "flag": "red"
+    },
+    {
+      "pair": "PLTR_RGTI",
+      "rho": 0.6282,
+      "share_pct": 9.8,
+      "flag": "red"
+    },
+    {
+      "pair": "COIN_NVTS",
+      "rho": 0.6039,
+      "share_pct": 11.0,
+      "flag": "red"
+    }
+  ],
+  "scaling": {
+    "var_threshold_pct": 8.0,
+    "var_ref_metric": "var_95_pct_capital",
+    "scale_factor": 0.4286,
+    "scaling_applied": true,
+    "note": "Scale factor < 1 → réduire tous les sizings × scale_factor pour ramener la VaR sous le seuil."
+  },
+  "note": "Modèle Gaussien — ne capte pas les queues épaisses. Pour stress, utiliser compute_stress_test.py. Net beta = combinaison linéaire pondérée des betas par ticker × benchmark."
+}
