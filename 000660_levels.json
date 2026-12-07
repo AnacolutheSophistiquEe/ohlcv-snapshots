@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "meta": {
     "ticker": "000660",
-    "generated_at": "2026-12-07T01:33:19Z",
+    "generated_at": "2026-12-07T22:05:05Z",
     "generated_by": "vps_precompute@1.2",
     "trust_phase": 1,
     "valid_from": "2026-12-08T08:00:00Z",
@@ -10,7 +10,7 @@
     "source_precomputed": "000660_precomputed.json"
   },
   "context": {
-    "last_price": 1228000.0,
+    "last_price": 1222000.0,
     "ta_score": {
       "value": 5,
       "max": 10,
@@ -19,32 +19,32 @@
     "alignment_flag": "mixed",
     "hmm_regime": {
       "state": "bull",
-      "probability": 0.9,
-      "expected_duration_days": 8.11
+      "probability": 0.5408,
+      "expected_duration_days": 30.0
     },
     "volatility_regime": "normal",
     "signals_counter": {
-      "buy": 3,
+      "buy": 2,
       "sell": 3,
-      "neutral": 9,
+      "neutral": 10,
       "total": 15,
       "verdict": "neutral"
     },
     "mean_reversion_score": {
-      "setup": "rsi_50-60_dist_ma20_+5_+10",
-      "win_rate": 0.9,
-      "sample_size": 10,
-      "median_bounce_pct": 12.07,
+      "setup": "rsi_50-60_dist_ma20_+2_+5",
+      "win_rate": 0.91,
+      "sample_size": 11,
+      "median_bounce_pct": 8.42,
       "confidence": "medium"
     },
-    "narrative_short": "TA score 5/10 (neutral), alignment mixed, HMM bull (0.90), vol normal, signals neutral (3b/3s/9n)."
+    "narrative_short": "TA score 5/10 (neutral), alignment mixed, HMM bull (0.54), vol normal, signals neutral (2b/3s/10n)."
   },
   "notes": {
-    "atr_daily": 94790.882,
+    "atr_daily": 96076.5962,
     "atr_pct_daily": null,
-    "beta_60d": 1.5529,
+    "beta_60d": 1.5524,
     "beta_benchmark": "KS11",
-    "beta_corr_60d": 0.9512,
+    "beta_corr_60d": 0.9513,
     "btc_corr_high": null,
     "candlestick": {
       "name": "bearish_engulfing",
@@ -53,7 +53,7 @@
     },
     "divergences": [],
     "drawdown": {
-      "current_dd_pct": -57.11,
+      "current_dd_pct": -57.32,
       "ath_price": 2862937.5,
       "ath_date": "2026-06-22",
       "max_dd_1y_pct": -64.71,
@@ -69,31 +69,31 @@
       "side": "long",
       "entry_zone": {
         "min": 1148758.7944,
-        "max": 1168759.0906
+        "max": 1168459.0906
       },
       "stop": {
-        "price": 1122615.4342,
+        "price": 1085640.7407,
         "basis": "swing_plan_below_confluence_support",
-        "distance_pct": -3.12
+        "distance_pct": -6.3
       },
       "targets": [
         {
           "level": 1,
-          "price": 1323385.744,
-          "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 37% (sans stop)",
-          "rr": 4.55
+          "price": 1309700.2175,
+          "basis": "sous résistance (medium) à 1.319e+06 (−0,1 ATR) · atteinte hist. 37% (sans stop)",
+          "rr": 2.07
         },
         {
           "level": 2,
-          "price": 1429365.1718,
+          "price": 1417117.1176,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 7.49
+          "rr": 3.54
         },
         {
           "level": 3,
-          "price": 1535344.5997,
+          "price": 1524534.0177,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 10.42
+          "rr": 5.01
         }
       ],
       "preferred_target": 1,
@@ -107,38 +107,38 @@
       "priority": 2,
       "side": "long",
       "entry_zone": {
-        "min": 1234733.5,
-        "max": 1239667.5
+        "min": 1231412.4645,
+        "max": 1236333.1936
       },
       "stop": {
-        "price": 1186104.559,
-        "basis": "fallback_pivot_camarilla_r1",
-        "distance_pct": -4.13
+        "price": 1215958.8499,
+        "basis": "below_broken_resistance",
+        "distance_pct": -1.45
       },
       "targets": [
         {
           "level": 1,
-          "price": 1323385.744,
-          "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 37% (sans stop)",
-          "rr": 1.69
+          "price": 1297490.3265,
+          "basis": "fib_236",
+          "rr": 3.55
         },
         {
           "level": 2,
-          "price": 1429365.1718,
-          "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 3.76
+          "price": 1297490.3265,
+          "basis": "next_confluence_resistance",
+          "rr": 3.55
         },
         {
           "level": 3,
-          "price": 1535344.5997,
-          "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 5.83
+          "price": 1517806.1822,
+          "basis": "next_confluence_resistance",
+          "rr": 15.85
         }
       ],
       "preferred_target": 1,
       "conditions": [],
       "max_budget_pct": 25,
-      "rationale": "Fallback (aucune confluence qualifiante) — niveau reel pivot_camarilla_r1. Prix d'entree/sortie indicatifs pour analyse ; setup mecanique degrade (cf. bot_actionable)."
+      "rationale": "Breakout au-dessus confluence resistance S/R_resistance + VPVR_POC (strength 5.0)."
     },
     {
       "id": "C",
@@ -147,7 +147,7 @@
       "side": "long",
       "entry_zone": {
         "min": 1042655.1331,
-        "max": 1043990.5082
+        "max": 1043990.5272
       },
       "stop": {
         "price": 1000948.9278,
@@ -157,21 +157,21 @@
       "targets": [
         {
           "level": 1,
-          "price": 1323385.744,
-          "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 37% (sans stop)",
-          "rr": 6.61
+          "price": 1309700.2175,
+          "basis": "sous résistance (medium) à 1.319e+06 (−0,1 ATR) · atteinte hist. 37% (sans stop)",
+          "rr": 6.29
         },
         {
           "level": 2,
-          "price": 1429365.1718,
+          "price": 1417117.1176,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 9.11
+          "rr": 8.82
         },
         {
           "level": 3,
-          "price": 1535344.5997,
+          "price": 1524534.0177,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 11.61
+          "rr": 11.36
         }
       ],
       "preferred_target": 1,

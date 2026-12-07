@@ -1,6 +1,6 @@
 {
   "available": true,
-  "generated_at": "2026-12-07T01:17:06.625564+00:00",
+  "generated_at": "2026-12-07T21:54:37.157165+00:00",
   "prediction_id": "267260_B_20261207",
   "account": "${IBKR_ACCOUNT_ID}",
   "symbol": "267260",
@@ -14,32 +14,32 @@
     "entry_source": "stops_targets_by_horizon.swing.entry_mid (zone entry_low..entry_high)",
     "stop_source": "stops_targets_by_horizon.swing.stop_price",
     "targets_source": "stops_targets_by_horizon.swing.targets.t1..t3",
-    "stop_basis": "plafond −12% (ATR×2.0 trop large)",
+    "stop_basis": "plancher anti-bruit (R/R<2)",
     "entry_zone_raw": [
-      525305.6136,
-      536000.0
+      530389.5379,
+      545000.0
     ],
-    "entry_mid_raw": 530652.8068,
-    "spot": 536000.0,
-    "entry_vs_spot_pct": -1.12
+    "entry_mid_raw": 537694.7689,
+    "spot": 545000.0,
+    "entry_vs_spot_pct": -1.47
   },
   "parent": {
     "action": "BUY",
     "order_type": "LMT",
-    "limit_price": 530000.0,
+    "limit_price": 537000.0,
     "limit_price_range": [
-      525000.0,
-      536000.0
+      530000.0,
+      545000.0
     ],
     "quantity": 1,
     "tif": "GTD",
-    "gtd": "2026-12-11T06:30:00+00:00"
+    "gtd": "2026-12-14T06:30:00+00:00"
   },
   "children": [
     {
       "action": "SELL",
       "order_type": "LMT",
-      "limit_price": 661000.0,
+      "limit_price": 585000.0,
       "quantity": 1,
       "tif": "GTC",
       "tag": "T1",
@@ -50,7 +50,7 @@
     {
       "action": "SELL",
       "order_type": "STP",
-      "stop_price": 466000.0,
+      "stop_price": 495000.0,
       "quantity": 1,
       "tif": "GTC",
       "tag": "SL",
@@ -70,8 +70,8 @@
         "oca_group": "267260_B_swing_20261207_T1",
         "tranche": "T1",
         "quantity": 1,
-        "target_price": 661000.0,
-        "stop_price": 466000.0
+        "target_price": 585000.0,
+        "stop_price": 495000.0
       }
     ],
     "legacy_oca_group_role": "préfixe des groupes de tranche : NE PAS l'appliquer à tous les enfants (un groupe unique SL(q) + LMT partiels annulerait le stop au premier fill — audit B04)",
@@ -98,21 +98,21 @@
       "offset_sessions": 5,
       "sessions_counted": 5,
       "convention": "N séances DE LA PLACE, séance de référence incluse ; séance de référence = première séance dont la clôture réelle est postérieure à l'ancre (la séance en cours si elle n'est pas close, sinon la suivante) ; expiration à la clôture RÉELLE de la N-ième séance (demi-séances et heure d'été incluses) ; DAY = 1 séance",
-      "anchor_utc": "2026-12-07T01:17:05.905782+00:00",
+      "anchor_utc": "2026-12-07T21:54:36.200895+00:00",
       "anchor_source": "meta.generated_at",
       "calendar": "KRX",
-      "good_till_date": "2026-12-11T06:30:00+00:00",
-      "good_till_date_ibkr_utc": "20261211-06:30:00",
-      "reference_session": "2026-12-07",
-      "expiry_session": "2026-12-11",
+      "good_till_date": "2026-12-14T06:30:00+00:00",
+      "good_till_date_ibkr_utc": "20261214-06:30:00",
+      "reference_session": "2026-12-08",
+      "expiry_session": "2026-12-14",
       "expiry_is_early_close": false,
       "status": "ok",
       "sessions": [
-        "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14"
       ]
     },
     "venue_calendar": {
@@ -171,16 +171,16 @@
     "horizon_label_long": "swing_court_~1_semaine",
     "composite_score": 6.0,
     "composite_score_source": "horizon_ta_score.plan_b.score",
-    "ev_pct_risk": -0.0838,
+    "ev_pct_risk": -0.1332,
     "ev_pct_risk_source": "edge_metrics.by_horizon.swing.blended_scale_out.ev_pct_risk",
-    "ev_pct_risk_basis_price": 530652.8068,
+    "ev_pct_risk_basis_price": 537694.7689,
     "ev_pct_risk_threshold": 0.3,
     "ev_status": "negative_ev",
     "ev_status_basis": "ev_pct_risk d'edge_metrics (ci-dessus) — PAS l'EV du rating (rating_ev_pct_risk)",
     "p_hit_upper": {
-      "T1": 0.0504,
-      "T2": 0.0311,
-      "T3": 0.0149
+      "T1": 0.3077,
+      "T2": 0.1255,
+      "T3": 0.0504
     },
     "p_hit_source": "edge_metrics.by_horizon.swing.targets.{t1,t2,t3}.p_hit_upper",
     "p_fill": null,
@@ -191,8 +191,8 @@
     "rating_note": "NON_ESTIMABLE : source empirical_5s inéligible — source périmée (31 séance(s) de retard, drapeau lu sur first_passage_by_horizon) (aucun repli sur un autre moteur, R09)",
     "rating_ev_pct_risk": null,
     "rating_ev_source": "empirical_5s",
-    "notional_eur": 375.8,
-    "hold_tolerance_breach_price": 402000.0,
+    "notional_eur": 382.13,
+    "hold_tolerance_breach_price": 408750.0,
     "hold_fallback_active": true,
     "prediction_id": "267260_B_20261207"
   },
@@ -207,11 +207,11 @@
     "geometry_ok": true,
     "rr_basis": "parent.limit_price (entrée posée, après arrondi)",
     "rr_on_posted_entry": {
-      "T1": 2.05,
-      "T2": 2.77,
-      "T3": 3.5
+      "T1": 1.14,
+      "T2": 2.26,
+      "T3": 3.38
     },
-    "rr_blended_on_posted_entry": 2.05,
+    "rr_blended_on_posted_entry": 1.14,
     "oca_per_tranche": true,
     "stop_qty_equals_total": true,
     "max_joint_sales_le_held": true,
@@ -220,6 +220,6 @@
     "validity_resolved": true
   },
   "warnings": [
-    "calendrier KRX incomplet (fériés lunaires / élections non calculés) : l'échéance 2026-12-11 peut tomber un jour de fermeture"
+    "calendrier KRX incomplet (fériés lunaires / élections non calculés) : l'échéance 2026-12-14 peut tomber un jour de fermeture"
   ]
 }

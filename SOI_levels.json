@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "meta": {
     "ticker": "SOI",
-    "generated_at": "2026-12-07T01:33:19Z",
+    "generated_at": "2026-12-07T22:05:05Z",
     "generated_by": "vps_precompute@1.2",
     "trust_phase": 1,
     "valid_from": "2026-12-08T08:00:00Z",
@@ -10,9 +10,9 @@
     "source_precomputed": "SOI_precomputed.json"
   },
   "context": {
-    "last_price": 105.1,
+    "last_price": 101.3,
     "ta_score": {
-      "value": 6,
+      "value": 5,
       "max": 10,
       "label": "neutral"
     },
@@ -20,31 +20,31 @@
     "hmm_regime": {
       "state": "bear",
       "probability": 0.9,
-      "expected_duration_days": 4.26
+      "expected_duration_days": 4.61
     },
     "volatility_regime": "normal",
     "signals_counter": {
-      "buy": 3,
-      "sell": 2,
+      "buy": 1,
+      "sell": 4,
       "neutral": 10,
       "total": 15,
       "verdict": "neutral"
     },
     "mean_reversion_score": {
-      "setup": "rsi_50-60_dist_ma20_+2_+5",
-      "win_rate": 0.86,
+      "setup": "rsi_50-60_dist_ma20_-2_+2",
+      "win_rate": 0.71,
       "sample_size": 7,
-      "median_bounce_pct": 15.72,
+      "median_bounce_pct": 26.42,
       "confidence": "low"
     },
-    "narrative_short": "TA score 6/10 (neutral), alignment mixed, HMM bear (0.90), vol normal, signals neutral (3b/2s/10n)."
+    "narrative_short": "TA score 5/10 (neutral), alignment mixed, HMM bear (0.90), vol normal, signals neutral (1b/4s/10n)."
   },
   "notes": {
-    "atr_daily": 8.7321,
+    "atr_daily": 8.685,
     "atr_pct_daily": null,
-    "beta_60d": 2.2589,
+    "beta_60d": 2.0734,
     "beta_benchmark": "FCHI",
-    "beta_corr_60d": 0.309,
+    "beta_corr_60d": 0.2902,
     "btc_corr_high": null,
     "candlestick": {
       "name": "hammer",
@@ -55,31 +55,31 @@
       {
         "indicator": "rsi",
         "type": "bearish",
-        "confidence": 0.26,
-        "bars_ago": 11,
+        "confidence": 0.29,
+        "bars_ago": 12,
         "at_price": null
       },
       {
         "indicator": "obv",
         "type": "bearish",
         "confidence": 0.26,
-        "bars_ago": 11,
+        "bars_ago": 12,
         "at_price": null
       },
       {
         "indicator": "obv",
         "type": "bullish",
         "confidence": 0.43,
-        "bars_ago": 7,
+        "bars_ago": 8,
         "at_price": null
       }
     ],
     "drawdown": {
-      "current_dd_pct": -54.46,
+      "current_dd_pct": -56.11,
       "ath_price": 230.8,
       "ath_date": "2021-12-07",
       "max_dd_1y_pct": -55.74,
-      "days_in_dd": 1823,
+      "days_in_dd": 1826,
       "median_recovery_days": null
     }
   },
@@ -91,31 +91,31 @@
       "side": "long",
       "entry_zone": {
         "min": 94.3573,
-        "max": 100.2315
+        "max": 100.3025
       },
       "stop": {
-        "price": 85.3422,
+        "price": 83.6793,
         "basis": "swing_plan_below_confluence_support",
-        "distance_pct": -12.28
+        "distance_pct": -14.03
       },
       "targets": [
         {
           "level": 1,
-          "price": 106.5813,
+          "price": 106.586,
           "basis": "sous résistance (medium) à 107.5 (−0,1 ATR) · atteinte hist. 37% (sans stop)",
-          "rr": 0.78
+          "rr": 0.68
         },
         {
           "level": 2,
-          "price": 116.3441,
+          "price": 116.2961,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 1.59
+          "rr": 1.39
         },
         {
           "level": 3,
-          "price": 126.107,
+          "price": 126.0062,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 2.41
+          "rr": 2.1
         }
       ],
       "preferred_target": 1,
@@ -131,32 +131,32 @@
       "priority": 2,
       "side": "long",
       "entry_zone": {
-        "min": 113.8888,
-        "max": 114.3439
+        "min": 113.7783,
+        "max": 114.2329
       },
       "stop": {
-        "price": 112.0605,
+        "price": 112.3586,
         "basis": "below_broken_resistance",
-        "distance_pct": -1.8
+        "distance_pct": -1.44
       },
       "targets": [
         {
           "level": 1,
           "price": 118.2875,
           "basis": "next_confluence_resistance",
-          "rr": 2.03
+          "rr": 2.6
         },
         {
           "level": 2,
           "price": 128.0,
           "basis": "next_confluence_resistance",
-          "rr": 6.75
+          "rr": 8.5
         },
         {
           "level": 3,
-          "price": 128.8259,
+          "price": 128.3203,
           "basis": "fib_618",
-          "rr": 7.16
+          "rr": 8.69
         }
       ],
       "preferred_target": 1,
@@ -164,7 +164,7 @@
         "session_eu_paris_open"
       ],
       "max_budget_pct": 25,
-      "rationale": "Breakout au-dessus confluence resistance MA200 + BB_UPPER + FIB_50 (strength 10.5)."
+      "rationale": "Breakout au-dessus confluence resistance MA200 + FIB_50 + BB_UPPER (strength 10.5)."
     },
     {
       "id": "C",
@@ -173,31 +173,31 @@
       "side": "long",
       "entry_zone": {
         "min": 85.0533,
-        "max": 86.8766
+        "max": 86.9404
       },
       "stop": {
         "price": 81.6512,
         "basis": "deep_below_confluence_support_4pct",
-        "distance_pct": -5.02
+        "distance_pct": -5.05
       },
       "targets": [
         {
           "level": 1,
-          "price": 106.5813,
+          "price": 106.586,
           "basis": "sous résistance (medium) à 107.5 (−0,1 ATR) · atteinte hist. 37% (sans stop)",
-          "rr": 4.78
+          "rr": 4.74
         },
         {
           "level": 2,
-          "price": 116.3441,
+          "price": 116.2961,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 7.04
+          "rr": 6.97
         },
         {
           "level": 3,
-          "price": 126.107,
+          "price": 126.0062,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 9.31
+          "rr": 9.21
         }
       ],
       "preferred_target": 1,
