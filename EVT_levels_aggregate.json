@@ -12,8 +12,8 @@
     "plans_detected": [
       "A"
     ],
-    "generated_at": "2026-12-04T21:43:03.756791+00:00",
-    "source_precomputed_at": "2026-12-04T21:42:45.974358+00:00",
+    "generated_at": "2026-12-07T01:07:21.610900+00:00",
+    "source_precomputed_at": "2026-12-07T01:07:06.961044+00:00",
     "calibration_lookup": "v2.0_directional_2closes_0.5atr_band0.25atr",
     "calibration_method": "rolling_daily_long_directional_break",
     "calibration_label_version": "2.0",
@@ -484,7 +484,7 @@
       "source": "anchored_vwap.anchors[2026-11-26]",
       "source_weight": 0.75,
       "touches": null,
-      "age_days": 8,
+      "age_days": 11,
       "raw_meta": {
         "anchor_date": "2026-11-26",
         "anchor_event": "swing_low",
@@ -498,12 +498,12 @@
         "S/R_DBSCAN_MEDIUM",
         "AVWAP_swing_high"
       ],
-      "robustness_score": 84.9,
+      "robustness_score": 84.8,
       "robustness_components": {
         "base_from_source": 75.0,
         "touches_boost": 0,
         "confluence_boost": 10,
-        "age_decay": -0.1
+        "age_decay": -0.2
       },
       "probabilities": {
         "available": true,
@@ -675,7 +675,7 @@
       "source": "anchored_vwap.anchors[2026-11-09]",
       "source_weight": 0.75,
       "touches": null,
-      "age_days": 25,
+      "age_days": 28,
       "raw_meta": {
         "anchor_date": "2026-11-09",
         "anchor_event": "swing_high",
@@ -694,12 +694,12 @@
         "EMA20",
         "BB_MIDDLE"
       ],
-      "robustness_score": 99.6,
+      "robustness_score": 99.5,
       "robustness_components": {
         "base_from_source": 75.0,
         "touches_boost": 0,
         "confluence_boost": 25,
-        "age_decay": -0.4
+        "age_decay": -0.5
       },
       "probabilities": {
         "available": true,
@@ -1433,14 +1433,14 @@
       "type": "bracket_plan",
       "subtype": "PLAN_A_ENTRY",
       "side": "support",
-      "source": "bracket_orders.EVT_A_20261204_ibkr_bracket.json",
+      "source": "bracket_orders.EVT_A_20261207_ibkr_bracket.json",
       "source_weight": 0.95,
       "touches": null,
       "age_days": 0,
       "raw_meta": {
         "plan_letter": "A",
         "role": "entry",
-        "prediction_id": "EVT_A_20261204",
+        "prediction_id": "EVT_A_20261207",
         "horizon_sessions": 1
       },
       "plan_roles": [
@@ -2144,7 +2144,7 @@
       "source": "anchored_vwap.anchors[2026-12-02]",
       "source_weight": 0.75,
       "touches": null,
-      "age_days": 2,
+      "age_days": 5,
       "raw_meta": {
         "anchor_date": "2026-12-02",
         "anchor_event": "swing_high",
@@ -2164,12 +2164,12 @@
         "CAM_R3",
         "CAM_R4"
       ],
-      "robustness_score": 100.0,
+      "robustness_score": 99.9,
       "robustness_components": {
         "base_from_source": 75.0,
         "touches_boost": 0,
         "confluence_boost": 25,
-        "age_decay": -0.0
+        "age_decay": -0.1
       },
       "probabilities": {
         "available": true,
@@ -2905,14 +2905,14 @@
       "type": "bracket_plan",
       "subtype": "PLAN_A_T3",
       "side": "resistance",
-      "source": "bracket_orders.EVT_A_20261204_ibkr_bracket.json",
+      "source": "bracket_orders.EVT_A_20261207_ibkr_bracket.json",
       "source_weight": 0.95,
       "touches": null,
       "age_days": 0,
       "raw_meta": {
         "plan_letter": "A",
         "role": "t3",
-        "prediction_id": "EVT_A_20261204",
+        "prediction_id": "EVT_A_20261207",
         "horizon_sessions": 1
       },
       "plan_roles": [

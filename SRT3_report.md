@@ -1,12 +1,12 @@
 # SRT3
 
-**Generated** : 2026-12-04T21:41:14.744923+00:00  
+**Generated** : 2026-12-07T01:06:02.883341+00:00  
 **Couverture** : bulletin complet  
 **Santé technique** : 9/10 — **Rating** : Pass  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
 **Subtitle** : indeterminate · volatilite low · €301.10  
 
-> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-3 sess · macro taux)  
+> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-1 sess · macro taux)  
 > ↳ spot €301.10 (+13.2% vs entrée) · entrée €265.96 · stop €258.33 · T1 €274.49 · R/R 1.12  
 > ↳ ¼-Kelly 0.014 · _first-passage empirique daily (historique réel, n≈216) · non recalibrée track-record (n=0)_  
 
@@ -63,12 +63,12 @@ _Cloture 2026-12-04 : 301.1 · ATR Wilder 7.76 (2.58 %)_
 - Candidats (la structure propose, la statistique elimine) :
    - ⚪ atr_based a 1.5 ATR (stop 3.8 %) — p(stop avant cible) 0.4571 [0.41 ; 0.51], R/R 1.03, perte reelle 3.884 % (gap inclus), EV 0.2172 % — **REFUSE**
       - refuse : R/R 1.03 < plancher 3.00 (mesure vs SPOT, gap inclus)
-   - ⚪ swing_based a 2.43 ATR (stop 7.789 %) — p(stop avant cible) 0.1831 [0.15 ; 0.23], R/R 0.506, perte reelle 7.91 % (gap inclus), EV 0.7624 % — **REFUSE**
+   - ⚪ swing_based a 2.43 ATR (stop 7.731 %) — p(stop avant cible) 0.1915 [0.15 ; 0.24], R/R 0.509, perte reelle 7.851 % (gap inclus), EV 0.7235 % — **REFUSE**
       - refuse : R/R 0.51 < plancher 3.00 (mesure vs SPOT, gap inclus)
-   - ⚪ sr_based a 8.47 ATR (stop 23.109 %) — p(stop avant cible) 0.0026 [0.00 ; 0.01], R/R 0.163, perte reelle 24.597 % (gap inclus), EV 0.9157 % — **REFUSE**
+   - ⚪ sr_based a 8.47 ATR (stop 23.05 %) — p(stop avant cible) 0.0031 [0.00 ; 0.01], R/R 0.165, perte reelle 24.31 % (gap inclus), EV 0.9108 % — **REFUSE**
       - refuse : R/R 0.16 < plancher 3.00 (mesure vs SPOT, gap inclus)
-      - refuse : CVaR 95 % 12.30 % > budget 12.00 %
-   - 🟢 support a 13.54 ATR (stop 35.938 %) — p(stop avant cible) 0.0 [0.00 ; 0.01], R/R 0.111, perte reelle 35.938 % (gap inclus), EV 0.927 % — **REFUSE**
+      - refuse : CVaR 95 % 12.41 % > budget 12.00 %
+   - 🟢 support a 13.54 ATR (stop 35.88 %) — p(stop avant cible) 0.0 [0.00 ; 0.01], R/R 0.111, perte reelle 35.88 % (gap inclus), EV 0.927 % — **REFUSE**
       - refuse : R/R 0.11 < plancher 3.00 (mesure vs SPOT, gap inclus)
       - refuse : CVaR 95 % 12.07 % > budget 12.00 %
    - ⚪ atr_grid a 0.25 ATR (stop 0.633 %) — p(stop avant cible) 0.8078 [0.76 ; 0.85], R/R 6.106, perte reelle 0.655 % (gap inclus), EV 0.2396 % — **REFUSE**
@@ -273,9 +273,9 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 ## Event risk & invalidation
 
 **Gate event par horizon** _(gel = ne pas ouvrir un plan qui couvrirait l'event)_ :
-- **intraday** : ❄️ GELÉ jusqu'au 2026-12-04 — US Employment Situation (NFP / unemployment / earnings) (J-0 sess · macro taux)
-- **swing** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-3 sess · macro taux)
-- **deep** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-3 sess · macro taux)
+- **intraday** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-1 sess · macro taux)
+- **swing** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-1 sess · macro taux)
+- **deep** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-1 sess · macro taux)
 
 
 ## Indicateurs (résumé)
@@ -294,5 +294,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (741093 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (737141 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._

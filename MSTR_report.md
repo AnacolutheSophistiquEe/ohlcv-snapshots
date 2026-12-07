@@ -1,6 +1,6 @@
 # MSTR
 
-**Generated** : 2026-12-04T22:02:30.822869+00:00  
+**Generated** : 2026-12-07T01:22:24.820005+00:00  
 **Couverture** : bulletin complet  
 > ⚠️ **Données suspectes** : volatilité réalisée 6.0 %/j très élevée — vérifier la qualité des barres avant de se fier au bulletin.  
 
@@ -8,7 +8,7 @@
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
 **Subtitle** : trending · volatilite normal · $64.40  
 
-> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-04 — US Employment Situation (NFP / unemployment / earnings) (J-0 sess · macro taux)  
+> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-1 sess · macro taux)  
 > ↳ spot $64.40 (+15.0% vs entrée) · entrée $56.02 · stop $53.51 · T1 $60.21 · R/R 1.67  
 > ↳ _probas brutes, non calibrées · n=0_  
 
@@ -174,7 +174,7 @@ _Cloture 2026-12-04 : 64.4 · ATR Wilder 8.51 (13.21 %)_
       - refuse : CVaR 95 % 32.81 % > budget 12.00 %
       - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-2.06 %) : P(cible) 0.4 % x 58.77 % + P(rien) 99.6 % x -2.32 % ne couvrent pas P(stop) 0.0 % x 78.07 %.
         -> ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon.
-   - ⚪ atr_grid a 6.5 ATR (stop 84.573 %) — p(stop avant cible) 0.0 [0.00 ; 0.01], R/R 0.695, perte reelle 84.573 % (gap inclus), EV -2.0565 % — **REFUSE**
+   - ⚪ atr_grid a 6.5 ATR (stop 84.574 %) — p(stop avant cible) 0.0 [0.00 ; 0.01], R/R 0.695, perte reelle 84.574 % (gap inclus), EV -2.0565 % — **REFUSE**
       - refuse : cible atteinte seulement 0.4 % du temps (< 15 %) meme a 10 seances : le R/R de 0.69 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
       - refuse : R/R 0.69 < plancher 3.00 (mesure vs SPOT, gap inclus)
       - refuse : CVaR 95 % 32.81 % > budget 12.00 %
@@ -217,7 +217,7 @@ _Cloture 2026-12-04 : 64.4 · ATR Wilder 8.51 (13.21 %)_
 | 1.5 ATR | 19.517 % | 51.8311 | 2.01 % | 8.76 % | 17.64 % | 30.0 % | 44.26 % | 56.92 % |
 | 2.0 ATR | 26.023 % | 47.6414 | 0.1 % | 2.92 % | 7.06 % | 16.26 % | 31.78 % | 47.08 % |
 | 2.5 ATR | 32.528 % | 43.4518 | 0.1 % | 0.7 % | 2.12 % | 8.59 % | 21.32 % | 37.54 % |
-| 3.0 ATR | 39.034 % | 39.2622 | 0.1 % | 0.3 % | 0.71 % | 4.04 % | 14.31 % | 27.79 % |
+| 3.0 ATR | 39.034 % | 39.2621 | 0.1 % | 0.3 % | 0.71 % | 4.04 % | 14.31 % | 27.79 % |
 | 4.0 ATR | 52.045 % | 30.8829 | 0.0 % | 0.0 % | 0.2 % | 0.61 % | 5.89 % | 16.92 % |
 | 6.0 ATR | 78.068 % | 14.1243 | 0.0 % | 0.0 % | 0.0 % | 0.0 % | 0.41 % | 4.82 % |
 
@@ -357,9 +357,9 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 ## Event risk & invalidation
 
 **Gate event par horizon** _(gel = ne pas ouvrir un plan qui couvrirait l'event)_ :
-- **intraday** : ❄️ GELÉ jusqu'au 2026-12-04 — US Employment Situation (NFP / unemployment / earnings) (J-0 sess · macro taux)
-- **swing** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-3 sess · macro taux)
-- **deep** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-3 sess · macro taux)
+- **intraday** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-1 sess · macro taux)
+- **swing** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-1 sess · macro taux)
+- **deep** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-1 sess · macro taux)
 
 
 ## Indicateurs (résumé)
@@ -369,8 +369,8 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 - **MACD** : hist -0.963  _(pas de croisement recent)_
 - **BB** : %B 0.12 · largeur 83.8%
 - **ATR** : 8.38 (27.0e pct 1a)  _(volatilite normale)_
-- **OBV/CMF** : OBV falling · CMF -0.425  _(distribution)_
-- **Vol ratio** : 2.17  _(volume au-dessus de la moyenne)_
+- **OBV/CMF** : OBV falling · CMF -0.426  _(distribution)_
+- **Vol ratio** : 2.22  _(volume au-dessus de la moyenne)_
 - **Choppiness** : 38.7  _(transition)_
 - **MA** : MA20 94.28 · MA50 126.29 · MA200 129.43  _(prix < MA20)_
 - **Dist MA** : MA20 -31.7% · MA50 -49.0% · MA200 -50.2%
@@ -378,5 +378,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (750636 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (750518 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._

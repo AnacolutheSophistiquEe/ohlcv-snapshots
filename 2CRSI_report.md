@@ -1,6 +1,6 @@
 # AL2SI
 
-**Generated** : 2026-12-04T21:49:53.680565+00:00  
+**Generated** : 2026-12-07T01:12:42.385374+00:00  
 **Couverture** : bulletin complet  
 > ⚠️ **Données suspectes** : volatilité réalisée 7.9 %/j très élevée — vérifier la qualité des barres avant de se fier au bulletin.  
 
@@ -8,7 +8,7 @@
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
 **Subtitle** : indeterminate · volatilite normal · €19.16  
 
-> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-3 sess · macro taux)  
+> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-1 sess · macro taux)  
 > ↳ spot €19.16 (+3.8% vs entrée) · entrée €18.46 · stop €16.28 · T1 €22.82 · R/R 2.0  
 > ↳ ¼-Kelly 0.038 · _first-passage empirique daily (historique réel, n≈217) · non recalibrée track-record (n=0)_  
 
@@ -161,7 +161,7 @@ _Cloture 2026-12-04 : 19.16 · ATR Wilder 2.07 (10.81 %)_
 | 0.15 ATR | 1.44 % | 18.8841 | 78.53 % | 83.51 % | 87.23 % | 88.98 % | 92.28 % | 95.1 % |
 | 0.2 ATR | 1.92 % | 18.7921 | 72.55 % | 79.2 % | 83.2 % | 85.73 % | 89.91 % | 92.91 % |
 | 0.25 ATR | 2.4 % | 18.7002 | 66.27 % | 74.48 % | 79.08 % | 82.58 % | 87.73 % | 91.31 % |
-| 0.35 ATR | 3.36 % | 18.5162 | 54.31 % | 65.26 % | 70.92 % | 75.79 % | 82.89 % | 87.81 % |
+| 0.35 ATR | 3.36 % | 18.5162 | 54.31 % | 65.16 % | 70.92 % | 75.79 % | 82.89 % | 87.81 % |
 | 0.5 ATR | 4.8 % | 18.2404 | 40.2 % | 53.39 % | 61.79 % | 69.19 % | 78.44 % | 85.31 % |
 | 0.75 ATR | 7.2 % | 17.7805 | 22.16 % | 37.39 % | 46.86 % | 55.81 % | 67.85 % | 76.92 % |
 | 1.0 ATR | 9.6 % | 17.3207 | 12.45 % | 24.73 % | 33.4 % | 44.09 % | 57.76 % | 69.03 % |
@@ -300,9 +300,9 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 ## Event risk & invalidation
 
 **Gate event par horizon** _(gel = ne pas ouvrir un plan qui couvrirait l'event)_ :
-- **intraday** : ❄️ GELÉ jusqu'au 2026-12-04 — US Employment Situation (NFP / unemployment / earnings) (J-0 sess · macro taux)
-- **swing** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-3 sess · macro taux)
-- **deep** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-3 sess · macro taux)
+- **intraday** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-1 sess · macro taux)
+- **swing** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-1 sess · macro taux)
+- **deep** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-1 sess · macro taux)
 
 
 ## Indicateurs (résumé)
@@ -321,5 +321,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (746467 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (746416 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._

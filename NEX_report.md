@@ -1,12 +1,12 @@
 # NEX
 
-**Generated** : 2026-12-04T21:47:06.914727+00:00  
+**Generated** : 2026-12-07T01:10:27.564337+00:00  
 **Couverture** : bulletin complet  
 **Santé technique** : 4/10 — **Rating** : Pass  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
 **Subtitle** : indeterminate · volatilite normal · €123.00  
 
-> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-3 sess · macro taux)  
+> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-1 sess · macro taux)  
 > ↳ spot €123.00 (+8.5% vs entrée) · entrée €113.32 · stop €108.48 · T1 €118.73 · R/R 1.12  
 > ↳ ¼-Kelly 0.0 · _first-passage empirique daily (historique réel, n≈217) · non recalibrée track-record (n=0)_  
 
@@ -196,16 +196,16 @@ _Cloture 2026-12-04 : 123.0 · ATR Wilder 4.66 (3.79 %)_
 | 0.2 ATR | 0.787 % | 122.0321 | 68.14 % | 77.82 % | 82.81 % | 88.09 % | 92.68 % | 94.91 % |
 | 0.25 ATR | 0.984 % | 121.7902 | 61.76 % | 73.41 % | 78.78 % | 85.14 % | 90.7 % | 93.71 % |
 | 0.35 ATR | 1.377 % | 121.3062 | 49.51 % | 64.08 % | 71.51 % | 79.04 % | 86.94 % | 91.61 % |
-| 0.5 ATR | 1.967 % | 120.5804 | 34.61 % | 52.4 % | 61.0 % | 71.06 % | 80.32 % | 87.51 % |
+| 0.5 ATR | 1.967 % | 120.5804 | 34.51 % | 52.4 % | 61.0 % | 71.06 % | 80.32 % | 87.51 % |
 | 0.75 ATR | 2.951 % | 119.3705 | 20.78 % | 36.21 % | 47.35 % | 58.96 % | 70.43 % | 81.22 % |
 | 1.0 ATR | 3.934 % | 118.1607 | 10.88 % | 24.34 % | 34.68 % | 48.23 % | 61.62 % | 74.33 % |
 | 1.25 ATR | 4.918 % | 116.9509 | 4.71 % | 16.39 % | 25.34 % | 39.67 % | 54.9 % | 67.73 % |
 | 1.5 ATR | 5.902 % | 115.7411 | 2.35 % | 11.38 % | 19.06 % | 31.0 % | 47.68 % | 60.44 % |
-| 2.0 ATR | 7.869 % | 113.3214 | 0.78 % | 5.5 % | 10.22 % | 19.49 % | 35.81 % | 50.45 % |
+| 2.0 ATR | 7.869 % | 113.3214 | 0.78 % | 5.5 % | 10.12 % | 19.49 % | 35.71 % | 50.45 % |
 | 2.5 ATR | 9.836 % | 110.9018 | 0.49 % | 2.36 % | 5.21 % | 11.12 % | 24.83 % | 38.76 % |
 | 3.0 ATR | 11.803 % | 108.4821 | 0.2 % | 1.57 % | 3.05 % | 7.19 % | 17.71 % | 30.57 % |
 | 4.0 ATR | 15.738 % | 103.6429 | 0.1 % | 0.49 % | 0.88 % | 1.97 % | 7.52 % | 18.78 % |
-| 6.0 ATR | 23.606 % | 93.9643 | 0.0 % | 0.0 % | 0.0 % | 0.2 % | 1.38 % | 4.6 % |
+| 6.0 ATR | 23.606 % | 93.9643 | 0.0 % | 0.0 % | 0.0 % | 0.2 % | 1.29 % | 4.5 % |
 
 **A quelle distance poser pour n'etre sorti que p % du temps** (lecture INVERSE — c'est elle qui sert a arbitrer) :
 
@@ -213,18 +213,18 @@ _Cloture 2026-12-04 : 123.0 · ATR Wilder 4.66 (3.79 %)_
 |---|---|---|---|---|---|---|---|---|
 | **1 s.** | 0.15 ATR | 0.35 ATR | 0.40 ATR | 0.53 ATR | 0.67 ATR | 0.77 ATR | 1.04 ATR | 1.24 ATR |
 | **2 s.** | 0.23 ATR | 0.54 ATR | 0.61 ATR | 0.82 ATR | 0.99 ATR | 1.14 ATR | 1.62 ATR | 2.08 ATR |
-| **3 s.** | 0.30 ATR | 0.70 ATR | 0.80 ATR | 1.04 ATR | 1.26 ATR | 1.46 ATR | 2.02 ATR | 2.55 ATR |
+| **3 s.** | 0.30 ATR | 0.70 ATR | 0.80 ATR | 1.04 ATR | 1.26 ATR | 1.46 ATR | 2.01 ATR | 2.55 ATR |
 | **5 s.** | 0.43 ATR | 0.96 ATR | 1.09 ATR | 1.44 ATR | 1.76 ATR | 1.98 ATR | 2.64 ATR | 3.42 ATR |
-| **10 s.** | 0.63 ATR | 1.42 ATR | 1.61 ATR | 2.13 ATR | 2.49 ATR | 2.84 ATR | 3.76 ATR | 4.82 ATR |
-| **20 s.** | 0.98 ATR | 2.02 ATR | 2.23 ATR | 2.85 ATR | 3.47 ATR | 3.90 ATR | 5.24 ATR | 5.94 ATR |
+| **10 s.** | 0.63 ATR | 1.42 ATR | 1.61 ATR | 2.12 ATR | 2.49 ATR | 2.84 ATR | 3.76 ATR | 4.81 ATR |
+| **20 s.** | 0.98 ATR | 2.02 ATR | 2.23 ATR | 2.85 ATR | 3.47 ATR | 3.90 ATR | 5.23 ATR | 5.93 ATR |
 
 **Distance optimale par horizon** (plage utile mesuree, puis meilleur point unique de cette plage) :
-- **1 seance(s)** : plage utile VIDE (borne basse 0.395 ATR au-dessus du haut de la grille, 0.35 ATR) _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum — ATR (— %, prix —), p(touche) — % (en stress — %)  ✅ optimum identifie (80.2 % des re-echantillons)
+- **1 seance(s)** : plage utile VIDE (borne basse 0.395 ATR au-dessus du haut de la grille, 0.35 ATR) _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum — ATR (— %, prix —), p(touche) — % (en stress — %)  ✅ optimum identifie (80.0 % des re-echantillons)
 - **2 seance(s)** : plage utile 0.614–1.0 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 0.75 ATR (2.951 %, prix 119.3703), p(touche) 36.21 % (en stress 89.22 %)  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 49.1 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
 - **3 seance(s)** : plage utile 0.796–1.25 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 1.0 ATR (3.934 %, prix 118.1612), p(touche) 34.68 % (en stress 85.29 %)  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 44.0 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
 - **5 seance(s)** : plage utile 1.094–1.5 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 1.25 ATR (4.918 %, prix 116.9509), p(touche) 39.67 % (en stress 94.12 %)  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 58.8 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
-- **10 seance(s)** : plage utile 1.613–2.5 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 2.0 ATR (7.869 %, prix 113.3211), p(touche) 35.81 % (en stress 99.02 %)  ✅ optimum identifie (70.8 % des re-echantillons)
-- **20 seance(s)** : plage utile 2.233–3.0 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 2.5 ATR (9.836 %, prix 110.9017), p(touche) 38.76 % (en stress 98.02 %)  ✅ optimum identifie (65.0 % des re-echantillons)
+- **10 seance(s)** : plage utile 1.612–2.5 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 2.0 ATR (7.869 %, prix 113.3211), p(touche) 35.71 % (en stress 98.04 %)  ✅ optimum identifie (71.2 % des re-echantillons)
+- **20 seance(s)** : plage utile 2.233–3.0 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 2.5 ATR (9.836 %, prix 110.9017), p(touche) 38.76 % (en stress 98.02 %)  ✅ optimum identifie (65.4 % des re-echantillons)
 
 - p(touche) = part des fenetres de N seances ou le prix est venu chercher un stop pose a cette distance SOUS le prix d'entree de la fenetre. Mesure sur les barres reelles du titre, pas modelisee.
 
@@ -334,9 +334,9 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 ## Event risk & invalidation
 
 **Gate event par horizon** _(gel = ne pas ouvrir un plan qui couvrirait l'event)_ :
-- **intraday** : ❄️ GELÉ jusqu'au 2026-12-04 — US Employment Situation (NFP / unemployment / earnings) (J-0 sess · macro taux)
-- **swing** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-3 sess · macro taux)
-- **deep** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-3 sess · macro taux)
+- **intraday** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-1 sess · macro taux)
+- **swing** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-1 sess · macro taux)
+- **deep** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-1 sess · macro taux)
 
 
 ## Indicateurs (résumé)
@@ -355,5 +355,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (749698 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (749640 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._

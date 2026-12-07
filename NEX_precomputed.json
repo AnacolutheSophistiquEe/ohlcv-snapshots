@@ -6,7 +6,7 @@
     "exchange": "Euronext Paris",
     "currency": "EUR",
     "isin": "FR0000044448",
-    "generated_at": "2026-12-04T21:47:06.914727+00:00",
+    "generated_at": "2026-12-07T01:10:27.564337+00:00",
     "schema_version": "2.1",
     "pipeline_version": "2.1",
     "source": "yfinance via fetch_local",
@@ -1760,7 +1760,7 @@
           "placement": "ecart_minimal",
           "level_price": null,
           "beyond_band95": false,
-          "p_touch": 0.2866,
+          "p_touch": 0.2867,
           "p_touch_ref": "entry_mid",
           "distance_pct": 2.05
         },
@@ -1901,7 +1901,7 @@
           "placement": "ecart_minimal",
           "level_price": null,
           "beyond_band95": false,
-          "p_touch": 0.2491,
+          "p_touch": 0.2492,
           "p_touch_ref": "entry_mid",
           "distance_pct": 14.11
         },
@@ -1914,7 +1914,7 @@
           "placement": "ecart_minimal",
           "level_price": null,
           "beyond_band95": true,
-          "p_touch": 0.052,
+          "p_touch": 0.0519,
           "p_touch_ref": "entry_mid",
           "distance_pct": 21.16
         }
@@ -1938,7 +1938,7 @@
       "decote_pct": -5.22,
       "largeur_atr": 0.82,
       "p_haut": 0.501,
-      "p_bas": 0.3,
+      "p_bas": 0.301,
       "fenetre_seances": 10,
       "supports_dans_la_plage": [
         {
@@ -2493,7 +2493,7 @@
   },
   "intraday_5s": {
     "available": true,
-    "generated_at": "2026-12-04T21:46:35.153479+00:00",
+    "generated_at": "2026-12-07T01:10:02.046152+00:00",
     "n_sessions": 125,
     "sessions_distinct": 125,
     "regime_window": "recent",
@@ -8237,7 +8237,7 @@
   },
   "empirical_fp_daily": {
     "available": true,
-    "generated_at": "2026-12-04T21:46:16.386784+00:00",
+    "generated_at": "2026-12-07T01:09:48.753043+00:00",
     "method": "premier passage empirique sur barres journalieres, echelle de sortie 1/3-1/3-1/3, ambiguite intra-barre resolue au STOP (conservateur)",
     "min_neff": 30.0,
     "halflife_sessions": 500.0,
@@ -8519,7 +8519,7 @@
   },
   "upcoming_events": {
     "available": true,
-    "generated_at": "2026-12-04T21:46:45.550472+00:00",
+    "generated_at": "2026-12-07T01:10:10.928794+00:00",
     "ticker": "NEX",
     "horizons_days": {
       "intraday": 2,
@@ -8529,45 +8529,14 @@
     "n_events": 16,
     "events": [
       {
-        "date": "2026-12-04",
-        "type": "macro",
-        "label": "US Employment Situation (NFP / unemployment / earnings)",
-        "importance": "high",
-        "sessions_to_event": 0,
-        "calendar_days": 0,
-        "in_plan_horizon": [
-          "intraday",
-          "swing",
-          "deep"
-        ],
-        "impact": "rates_sensitive",
-        "ticker_specific": false,
-        "recommendation": null
-      },
-      {
-        "date": "2026-12-04",
-        "type": "macro",
-        "label": "US University of Michigan Consumer Sentiment (prelim + final)",
-        "importance": "medium",
-        "sessions_to_event": 0,
-        "calendar_days": 0,
-        "in_plan_horizon": [
-          "intraday",
-          "swing",
-          "deep"
-        ],
-        "impact": "macro_broad",
-        "ticker_specific": false,
-        "recommendation": null
-      },
-      {
         "date": "2026-12-08",
         "type": "macro",
         "label": "US International Trade Balance (goods & services)",
         "importance": "low",
-        "sessions_to_event": 3,
-        "calendar_days": 4,
+        "sessions_to_event": 1,
+        "calendar_days": 1,
         "in_plan_horizon": [
+          "intraday",
           "swing",
           "deep"
         ],
@@ -8580,9 +8549,10 @@
         "type": "macro",
         "label": "US FOMC Rate Decision — December 2026",
         "importance": "high",
-        "sessions_to_event": 3,
-        "calendar_days": 4,
+        "sessions_to_event": 1,
+        "calendar_days": 1,
         "in_plan_horizon": [
+          "intraday",
           "swing",
           "deep"
         ],
@@ -8595,9 +8565,10 @@
         "type": "macro",
         "label": "US Existing Home Sales",
         "importance": "low",
-        "sessions_to_event": 4,
-        "calendar_days": 5,
+        "sessions_to_event": 1,
+        "calendar_days": 2,
         "in_plan_horizon": [
+          "intraday",
           "swing",
           "deep"
         ],
@@ -8610,9 +8581,10 @@
         "type": "macro",
         "label": "US FOMC Rate Decision",
         "importance": "high",
-        "sessions_to_event": 4,
-        "calendar_days": 5,
+        "sessions_to_event": 1,
+        "calendar_days": 2,
         "in_plan_horizon": [
+          "intraday",
           "swing",
           "deep"
         ],
@@ -8625,8 +8597,8 @@
         "type": "macro",
         "label": "US CPI (headline)",
         "importance": "high",
-        "sessions_to_event": 4,
-        "calendar_days": 6,
+        "sessions_to_event": 2,
+        "calendar_days": 3,
         "in_plan_horizon": [
           "swing",
           "deep"
@@ -8640,8 +8612,8 @@
         "type": "macro",
         "label": "US Core CPI (ex food & energy)",
         "importance": "high",
-        "sessions_to_event": 4,
-        "calendar_days": 6,
+        "sessions_to_event": 2,
+        "calendar_days": 3,
         "in_plan_horizon": [
           "swing",
           "deep"
@@ -8655,8 +8627,8 @@
         "type": "macro",
         "label": "US Initial Jobless Claims (weekly)",
         "importance": "medium",
-        "sessions_to_event": 4,
-        "calendar_days": 6,
+        "sessions_to_event": 2,
+        "calendar_days": 3,
         "in_plan_horizon": [
           "swing",
           "deep"
@@ -8670,8 +8642,8 @@
         "type": "macro",
         "label": "US Continuing Jobless Claims (weekly, insured unemployment)",
         "importance": "low",
-        "sessions_to_event": 4,
-        "calendar_days": 6,
+        "sessions_to_event": 2,
+        "calendar_days": 3,
         "in_plan_horizon": [
           "swing",
           "deep"
@@ -8685,8 +8657,8 @@
         "type": "macro",
         "label": "US PPI Final Demand (headline)",
         "importance": "medium",
-        "sessions_to_event": 8,
-        "calendar_days": 11,
+        "sessions_to_event": 6,
+        "calendar_days": 8,
         "in_plan_horizon": [
           "deep"
         ],
@@ -8699,8 +8671,8 @@
         "type": "macro",
         "label": "US Core PPI (ex food, energy & trade)",
         "importance": "medium",
-        "sessions_to_event": 8,
-        "calendar_days": 11,
+        "sessions_to_event": 6,
+        "calendar_days": 8,
         "in_plan_horizon": [
           "deep"
         ],
@@ -8713,8 +8685,8 @@
         "type": "macro",
         "label": "Super Micro Computer (SMCI) — Nasdaq compliance deadline — 15/12/2026",
         "importance": "medium",
-        "sessions_to_event": 8,
-        "calendar_days": 11,
+        "sessions_to_event": 6,
+        "calendar_days": 8,
         "in_plan_horizon": [
           "deep"
         ],
@@ -8727,8 +8699,8 @@
         "type": "macro",
         "label": "US Retail Sales (headline + control group)",
         "importance": "medium",
-        "sessions_to_event": 9,
-        "calendar_days": 12,
+        "sessions_to_event": 6,
+        "calendar_days": 9,
         "in_plan_horizon": [
           "deep"
         ],
@@ -8741,8 +8713,8 @@
         "type": "macro",
         "label": "US Industrial Production & Capacity Utilization",
         "importance": "low",
-        "sessions_to_event": 9,
-        "calendar_days": 12,
+        "sessions_to_event": 6,
+        "calendar_days": 9,
         "in_plan_horizon": [
           "deep"
         ],
@@ -8753,10 +8725,38 @@
       {
         "date": "2026-12-17",
         "type": "macro",
+        "label": "US Initial Jobless Claims (weekly)",
+        "importance": "medium",
+        "sessions_to_event": 7,
+        "calendar_days": 10,
+        "in_plan_horizon": [
+          "deep"
+        ],
+        "impact": "rates_sensitive",
+        "ticker_specific": false,
+        "recommendation": null
+      },
+      {
+        "date": "2026-12-17",
+        "type": "macro",
+        "label": "US Continuing Jobless Claims (weekly, insured unemployment)",
+        "importance": "low",
+        "sessions_to_event": 7,
+        "calendar_days": 10,
+        "in_plan_horizon": [
+          "deep"
+        ],
+        "impact": "rates_sensitive",
+        "ticker_specific": false,
+        "recommendation": null
+      },
+      {
+        "date": "2026-12-17",
+        "type": "macro",
         "label": "ECB Monetary Policy Decision",
         "importance": "high",
-        "sessions_to_event": 9,
-        "calendar_days": 13,
+        "sessions_to_event": 7,
+        "calendar_days": 10,
         "in_plan_horizon": [
           "deep"
         ],
@@ -9146,7 +9146,7 @@
   },
   "factor_attribution": {
     "available": true,
-    "generated_at": "2026-12-04T21:46:44.047779+00:00",
+    "generated_at": "2026-12-07T01:10:09.772767+00:00",
     "ticker": "NEX",
     "window_sessions": 60,
     "n_observations_aligned": 59,
@@ -9339,7 +9339,7 @@
   },
   "fundamentals": {
     "available": true,
-    "generated_at": "2026-12-04T21:46:41.156029+00:00",
+    "generated_at": "2026-12-07T01:10:07.469724+00:00",
     "ticker": "NEX",
     "yahoo": "NEX.PA",
     "source": "yfinance.Ticker.info",
@@ -9363,13 +9363,13 @@
       "market_cap": 5358977024.0,
       "market_cap_musd": 5358.98,
       "market_cap_str": "5.36 Md EUR",
-      "enterprise_value": 6627087872.0,
+      "enterprise_value": 6439073792.0,
       "shares_outstanding": 43568918.0,
       "float_shares": 37904927.0,
       "free_float_pct": 87.0,
-      "avg_volume_3m": 159690.0,
-      "adv_str": "159.7 k titres",
-      "avg_volume_10d": 178100.0,
+      "avg_volume_3m": 159373.0,
+      "adv_str": "159.4 k titres",
+      "avg_volume_10d": 176914.0,
       "archetype_suggested": null,
       "archetype_basis": "aucune regle ne tranche — a l'appreciation du /full_brief",
       "business_summary_raw": "Nexans S.A. manufactures and sells cables in France, Canada, Norway, Italy, and internationally. It operates through PWR-Grid & Connect, PWR-Transmission, and Other segments. The company provides cables for the energy distribution networks, as well as equipment cables for buildings. It also offers design, engineering, financing, asset management, and systems management solutions for offshore wind farms, subsea interconnections, onshore high voltage, and subsea data transmissions; and smart solutions for the oil and gas sector. In addition, the company offers wire rods and electrical wires; and engages in winding wire production operations. The company was formerly known as Atalec and changed its name to Nexans S.A. in October 2000. The company was incorporated in 1994 and is headquartered in Courbevoie, France."
@@ -9393,13 +9393,13 @@
       "net_debt": 1038000128.0,
       "net_debt_str": "1.04 Md EUR",
       "net_debt_ebitda": 1.39,
-      "ebitda_implied": 745035173.9179314,
+      "ebitda_implied": 745004488.2563924,
       "debt_to_equity": 115.8,
       "current_ratio": 1.04,
       "quick_ratio": 0.6,
       "eps_trailing": -0.9,
       "eps_str": "-0.9 EUR",
-      "eps_forward": 9.37,
+      "eps_forward": 9.35,
       "eps_growth_pct": -72.3,
       "dividend_yield_pct": 2.36,
       "dividend_yield_note": null,
@@ -9419,14 +9419,14 @@
       "statements_note": "3 champs repris des etats financiers (exercice clos 2025-12-31), `.info` ne les publiant pas pour cette place"
     },
     "valuation": {
-      "ev_ebitda_ttm": 8.89,
+      "ev_ebitda_ttm": 8.64,
       "ev_definition": "enterpriseValue du fournisseur : capitalisation + dette totale Y COMPRIS obligations locatives - tresorerie et placements court terme",
       "earnings_metric": "EBITDA TTM du fournisseur (apres loyers)",
       "leases_treatment": "loyers dans l'EV mais PAS reintegres a l'EBITDA : le multiple est sureleve pour un gros locataire ; apparier EV ajuste <-> EBITDAR, ou EV hors loyers <-> EBITDA",
-      "ev_revenue_ttm": 0.77,
+      "ev_revenue_ttm": 0.75,
       "ps_ttm": 0.63,
       "pe_trailing": null,
-      "pe_fwd": 13.13,
+      "pe_fwd": 13.16,
       "peg": null,
       "price_to_book": 2.52,
       "fcf_yield_pct": -0.06,
@@ -9435,8 +9435,8 @@
       "fwd_note": "la source ne publie que du trailing pour EV/EBITDA et P/S"
     },
     "consensus": {
-      "target_median": 170.0,
-      "target_mean": 168.07,
+      "target_median": 168.0,
+      "target_mean": 166.4,
       "target_low": 130.0,
       "target_high": 190.0,
       "n_analysts": 15.0,
@@ -9446,14 +9446,14 @@
     },
     "ownership": {
       "insiders_pct": 8.09,
-      "institutions_pct": 67.55,
+      "institutions_pct": 67.64,
       "short_pct_float": null,
       "short_ratio_days": null
     },
     "market": {
       "beta": 0.926,
       "beta_note": "beta statique de la source — `beta_dynamic` du precompute est mesure et prime",
-      "change_52w_pct": -1.77,
+      "change_52w_pct": -6.61,
       "low_52w": 109.7,
       "high_52w": 169.0
     },
@@ -9709,7 +9709,7 @@
       },
       {
         "field": "identity.adv_str",
-        "value": "159.7 k titres",
+        "value": "159.4 k titres",
         "from": "fundamentals.identity.adv_str"
       },
       {
@@ -9794,12 +9794,12 @@
       },
       {
         "field": "valuation.pe_fwd",
-        "value": 13.13,
+        "value": 13.16,
         "from": "fundamentals.valuation.pe_fwd"
       },
       {
         "field": "valuation.ev_ebitda_ttm",
-        "value": 8.89,
+        "value": 8.64,
         "from": "fundamentals.valuation.ev_ebitda_ttm"
       },
       {
@@ -9824,7 +9824,7 @@
       },
       {
         "field": "consensus.target_median",
-        "value": 170.0,
+        "value": 168.0,
         "from": "fundamentals.consensus.target_median"
       },
       {
@@ -9864,7 +9864,7 @@
       },
       {
         "field": "ownership.institutions_pct",
-        "value": 67.55,
+        "value": 67.64,
         "from": "fundamentals.ownership.institutions_pct"
       },
       {
@@ -9928,7 +9928,7 @@
       "scope": "univers suivi par le pipeline",
       "not_market_median": "mediane des titres SUIVIS par ce pipeline dans le meme secteur Yahoo — PAS une mediane de marche, de secteur GICS complet ni d'indice",
       "sector": "Industrials",
-      "aggregate_generated_at": "2026-12-04T21:38:35.015897+00:00",
+      "aggregate_generated_at": "2026-12-07T01:04:04.792051+00:00",
       "aggregate_file": "sector_multiples.json",
       "aggregate_age_days": 0.0,
       "n_titles": 58,
@@ -9936,90 +9936,90 @@
       "metrics": {
         "pe_trailing": {
           "n": 35,
-          "q1": 22.52,
-          "median": 28.27,
-          "q3": 39.2,
-          "min": 8.92,
-          "max": 603.22,
+          "q1": 22.61,
+          "median": 27.8,
+          "q3": 36.91,
+          "min": 8.75,
+          "max": 573.96,
           "self": null,
           "self_vs_median_pct": null,
           "thin": false
         },
         "pe_fwd": {
           "n": 46,
-          "q1": 13.91,
-          "median": 18.71,
-          "q3": 25.34,
+          "q1": 13.73,
+          "median": 18.33,
+          "q3": 25.35,
           "min": 7.11,
-          "max": 840.04,
-          "self": 13.13,
-          "self_vs_median_pct": -29.8,
+          "max": 781.36,
+          "self": 13.16,
+          "self_vs_median_pct": -28.2,
           "thin": false
         },
         "ev_ebitda_ttm": {
           "n": 45,
-          "q1": 13.24,
-          "median": 17.71,
-          "q3": 22.45,
-          "min": 2.52,
-          "max": 156.24,
-          "self": 8.89,
-          "self_vs_median_pct": -49.8,
+          "q1": 13.15,
+          "median": 17.89,
+          "q3": 21.18,
+          "min": 1.94,
+          "max": 148.45,
+          "self": 8.64,
+          "self_vs_median_pct": -51.7,
           "thin": false
         },
         "ev_revenue_ttm": {
           "n": 56,
-          "q1": 1.98,
-          "median": 3.46,
-          "q3": 4.84,
-          "min": 0.43,
-          "max": 230.44,
-          "self": 0.77,
-          "self_vs_median_pct": -77.7,
+          "q1": 1.99,
+          "median": 3.38,
+          "q3": 4.72,
+          "min": 0.4,
+          "max": 177.79,
+          "self": 0.75,
+          "self_vs_median_pct": -77.8,
           "thin": false
         },
         "ps_ttm": {
           "n": 58,
-          "q1": 1.87,
-          "median": 3.04,
-          "q3": 4.97,
-          "min": 0.46,
-          "max": 588.25,
+          "q1": 1.88,
+          "median": 3.07,
+          "q3": 4.64,
+          "min": 0.43,
+          "max": 535.59,
           "self": 0.63,
-          "self_vs_median_pct": -79.3,
+          "self_vs_median_pct": -79.5,
           "thin": false
         },
         "price_to_book": {
           "n": 47,
-          "q1": 3.01,
-          "median": 6.04,
-          "q3": 8.77,
-          "min": 0.79,
-          "max": 34.74,
+          "q1": 2.92,
+          "median": 5.9,
+          "q3": 8.63,
+          "min": 0.72,
+          "max": 32.95,
           "self": 2.52,
-          "self_vs_median_pct": -58.3,
+          "self_vs_median_pct": -57.3,
           "thin": false
         },
         "fcf_yield_pct": {
           "n": 58,
-          "q1": -2.7,
-          "median": 1.17,
-          "q3": 2.88,
-          "min": -55.28,
-          "max": 11.89,
+          "q1": -2.77,
+          "median": 1.24,
+          "q3": 2.91,
+          "min": -59.86,
+          "max": 11.88,
           "self": -0.06,
-          "self_vs_median_pts": -1.23,
+          "self_vs_median_pts": -1.3,
           "thin": false
         },
         "dividend_yield_pct": {
           "n": 58,
           "q1": 0.0,
-          "median": 0.38,
-          "q3": 1.27,
+          "median": 0.37,
+          "q3": 1.33,
           "min": 0.0,
-          "max": 5.57,
+          "max": 5.51,
           "self": 2.36,
-          "self_vs_median_pts": 1.98,
+          "self_vs_median_pts": 1.99,
           "thin": false
         }
       },
@@ -10204,7 +10204,7 @@
   },
   "gap_risk": {
     "available": true,
-    "generated_at": "2026-12-04T21:46:14.094343+00:00",
+    "generated_at": "2026-12-07T01:09:47.087948+00:00",
     "source_csv": "/home/ibkr/ohlcv-snapshots/NEX_daily_long.csv",
     "input_window": "daily_long (5 ans)",
     "n_sessions": 1280,
@@ -10591,10 +10591,10 @@
       "gap_best": 15.284
     },
     "asymmetry": {
-      "n_down": 589,
-      "n_up": 682,
-      "mean_down_pct": -0.755,
-      "mean_up_pct": 0.742,
+      "n_down": 591,
+      "n_up": 680,
+      "mean_down_pct": -0.752,
+      "mean_up_pct": 0.744,
       "worst_down_pct": -9.596,
       "best_up_pct": 15.284,
       "downside_heavier": false
@@ -10612,7 +10612,7 @@
   },
   "first_passage_daily": {
     "available": true,
-    "generated_at": "2026-12-04T21:46:15.961670+00:00",
+    "generated_at": "2026-12-07T01:09:48.499372+00:00",
     "ticker": "NEX",
     "source_csv": "NEX_daily_long.csv",
     "n_sessions": 1281,
@@ -11378,13 +11378,13 @@
         "n_eff": 345.8,
         "n_ambiguous": 55,
         "ambiguous_pct": 4.017,
-        "p_stop_first_lo": 0.5303,
-        "p_stop_first_hi": 0.5705,
-        "p_target_first_lo": 0.4295,
-        "p_target_first_hi": 0.4697,
+        "p_stop_first_lo": 0.5306,
+        "p_stop_first_hi": 0.5708,
+        "p_target_first_lo": 0.4292,
+        "p_target_first_hi": 0.4694,
         "p_no_touch": 0.0,
-        "p_stop_first": 0.5504,
-        "p_target_first": 0.4496,
+        "p_stop_first": 0.5507,
+        "p_target_first": 0.4493,
         "pnl_no_touch_pct": null,
         "pnl_no_touch_median_pct": null,
         "horizon": "extended",
@@ -11392,8 +11392,8 @@
         "stop_pct": 1.5,
         "target_pct": 2.0,
         "p_stop_first_ci95": [
-          0.4977,
-          0.6022
+          0.498,
+          0.6025
         ],
         "ci_width_pt": 10.4,
         "bound_spread_pt": 4.02
@@ -11403,13 +11403,13 @@
         "n_eff": 345.8,
         "n_ambiguous": 38,
         "ambiguous_pct": 2.577,
-        "p_stop_first_lo": 0.4686,
-        "p_stop_first_hi": 0.4943,
-        "p_target_first_lo": 0.5057,
-        "p_target_first_hi": 0.5314,
+        "p_stop_first_lo": 0.4689,
+        "p_stop_first_hi": 0.4946,
+        "p_target_first_lo": 0.5054,
+        "p_target_first_hi": 0.5311,
         "p_no_touch": 0.0,
-        "p_stop_first": 0.4814,
-        "p_target_first": 0.5186,
+        "p_stop_first": 0.4817,
+        "p_target_first": 0.5183,
         "pnl_no_touch_pct": null,
         "pnl_no_touch_median_pct": null,
         "horizon": "extended",
@@ -11417,8 +11417,8 @@
         "stop_pct": 2.0,
         "target_pct": 2.0,
         "p_stop_first_ci95": [
-          0.4291,
-          0.534
+          0.4294,
+          0.5343
         ],
         "ci_width_pt": 10.5,
         "bound_spread_pt": 2.57
@@ -11428,13 +11428,13 @@
         "n_eff": 345.8,
         "n_ambiguous": 26,
         "ambiguous_pct": 0.743,
-        "p_stop_first_lo": 0.4243,
-        "p_stop_first_hi": 0.4317,
-        "p_target_first_lo": 0.5683,
-        "p_target_first_hi": 0.5757,
+        "p_stop_first_lo": 0.4246,
+        "p_stop_first_hi": 0.432,
+        "p_target_first_lo": 0.568,
+        "p_target_first_hi": 0.5754,
         "p_no_touch": 0.0,
-        "p_stop_first": 0.428,
-        "p_target_first": 0.572,
+        "p_stop_first": 0.4283,
+        "p_target_first": 0.5717,
         "pnl_no_touch_pct": null,
         "pnl_no_touch_median_pct": null,
         "horizon": "extended",
@@ -11442,8 +11442,8 @@
         "stop_pct": 2.5,
         "target_pct": 2.0,
         "p_stop_first_ci95": [
-          0.3766,
-          0.4806
+          0.3769,
+          0.4809
         ],
         "ci_width_pt": 10.4,
         "bound_spread_pt": 0.74
@@ -11453,13 +11453,13 @@
         "n_eff": 345.8,
         "n_ambiguous": 20,
         "ambiguous_pct": 0.247,
-        "p_stop_first_lo": 0.3941,
-        "p_stop_first_hi": 0.3965,
-        "p_target_first_lo": 0.6035,
-        "p_target_first_hi": 0.6059,
+        "p_stop_first_lo": 0.3944,
+        "p_stop_first_hi": 0.3968,
+        "p_target_first_lo": 0.6032,
+        "p_target_first_hi": 0.6056,
         "p_no_touch": 0.0,
-        "p_stop_first": 0.3953,
-        "p_target_first": 0.6047,
+        "p_stop_first": 0.3956,
+        "p_target_first": 0.6044,
         "pnl_no_touch_pct": null,
         "pnl_no_touch_median_pct": null,
         "horizon": "extended",
@@ -11467,8 +11467,8 @@
         "stop_pct": 3.0,
         "target_pct": 2.0,
         "p_stop_first_ci95": [
-          0.3448,
-          0.4475
+          0.3451,
+          0.4478
         ],
         "ci_width_pt": 10.3,
         "bound_spread_pt": 0.24
@@ -11478,13 +11478,13 @@
         "n_eff": 345.8,
         "n_ambiguous": 8,
         "ambiguous_pct": 0.061,
-        "p_stop_first_lo": 0.3385,
-        "p_stop_first_hi": 0.3391,
-        "p_target_first_lo": 0.6609,
-        "p_target_first_hi": 0.6615,
+        "p_stop_first_lo": 0.3388,
+        "p_stop_first_hi": 0.3394,
+        "p_target_first_lo": 0.6606,
+        "p_target_first_hi": 0.6612,
         "p_no_touch": 0.0,
-        "p_stop_first": 0.3388,
-        "p_target_first": 0.6612,
+        "p_stop_first": 0.3391,
+        "p_target_first": 0.6609,
         "pnl_no_touch_pct": null,
         "pnl_no_touch_median_pct": null,
         "horizon": "extended",
@@ -11492,8 +11492,8 @@
         "stop_pct": 4.0,
         "target_pct": 2.0,
         "p_stop_first_ci95": [
-          0.2904,
-          0.3899
+          0.2907,
+          0.3902
         ],
         "ci_width_pt": 9.9,
         "bound_spread_pt": 0.06
@@ -11503,13 +11503,13 @@
         "n_eff": 345.8,
         "n_ambiguous": 2,
         "ambiguous_pct": 0.05,
-        "p_stop_first_lo": 0.2959,
-        "p_stop_first_hi": 0.2964,
-        "p_target_first_lo": 0.7033,
-        "p_target_first_hi": 0.7038,
+        "p_stop_first_lo": 0.2962,
+        "p_stop_first_hi": 0.2967,
+        "p_target_first_lo": 0.703,
+        "p_target_first_hi": 0.7035,
         "p_no_touch": 0.0002,
-        "p_stop_first": 0.2962,
-        "p_target_first": 0.7036,
+        "p_stop_first": 0.2965,
+        "p_target_first": 0.7033,
         "pnl_no_touch_pct": -1.6116,
         "pnl_no_touch_median_pct": -1.6141,
         "horizon": "extended",
@@ -11517,8 +11517,8 @@
         "stop_pct": 5.0,
         "target_pct": 2.0,
         "p_stop_first_ci95": [
-          0.2499,
-          0.3459
+          0.2502,
+          0.3462
         ],
         "ci_width_pt": 9.6,
         "bound_spread_pt": 0.05
@@ -11528,13 +11528,13 @@
         "n_eff": 345.8,
         "n_ambiguous": 1,
         "ambiguous_pct": 0.046,
-        "p_stop_first_lo": 0.2756,
-        "p_stop_first_hi": 0.2761,
-        "p_target_first_lo": 0.7236,
-        "p_target_first_hi": 0.7241,
+        "p_stop_first_lo": 0.2759,
+        "p_stop_first_hi": 0.2764,
+        "p_target_first_lo": 0.7233,
+        "p_target_first_hi": 0.7238,
         "p_no_touch": 0.0003,
-        "p_stop_first": 0.2759,
-        "p_target_first": 0.7239,
+        "p_stop_first": 0.2762,
+        "p_target_first": 0.7236,
         "pnl_no_touch_pct": -1.6654,
         "pnl_no_touch_median_pct": -2.4124,
         "horizon": "extended",
@@ -11542,8 +11542,8 @@
         "stop_pct": 6.0,
         "target_pct": 2.0,
         "p_stop_first_ci95": [
-          0.2308,
-          0.3247
+          0.2311,
+          0.325
         ],
         "ci_width_pt": 9.4,
         "bound_spread_pt": 0.05
@@ -11553,13 +11553,13 @@
         "n_eff": 345.8,
         "n_ambiguous": 1,
         "ambiguous_pct": 0.046,
-        "p_stop_first_lo": 0.2114,
-        "p_stop_first_hi": 0.2118,
-        "p_target_first_lo": 0.7832,
-        "p_target_first_hi": 0.7836,
+        "p_stop_first_lo": 0.2117,
+        "p_stop_first_hi": 0.2121,
+        "p_target_first_lo": 0.7829,
+        "p_target_first_hi": 0.7833,
         "p_no_touch": 0.005,
-        "p_stop_first": 0.2116,
-        "p_target_first": 0.7834,
+        "p_stop_first": 0.2119,
+        "p_target_first": 0.7831,
         "pnl_no_touch_pct": -4.5621,
         "pnl_no_touch_median_pct": -4.6143,
         "horizon": "extended",
@@ -11567,8 +11567,8 @@
         "stop_pct": 8.0,
         "target_pct": 2.0,
         "p_stop_first_ci95": [
-          0.1711,
-          0.2569
+          0.1713,
+          0.2573
         ],
         "ci_width_pt": 8.6,
         "bound_spread_pt": 0.04
@@ -11578,13 +11578,13 @@
         "n_eff": 345.8,
         "n_ambiguous": 0,
         "ambiguous_pct": 0.0,
-        "p_stop_first_lo": 0.1669,
-        "p_stop_first_hi": 0.1669,
-        "p_target_first_lo": 0.814,
-        "p_target_first_hi": 0.814,
+        "p_stop_first_lo": 0.1672,
+        "p_stop_first_hi": 0.1672,
+        "p_target_first_lo": 0.8137,
+        "p_target_first_hi": 0.8137,
         "p_no_touch": 0.0191,
-        "p_stop_first": 0.1669,
-        "p_target_first": 0.814,
+        "p_stop_first": 0.1672,
+        "p_target_first": 0.8137,
         "pnl_no_touch_pct": -4.415,
         "pnl_no_touch_median_pct": -3.6284,
         "horizon": "extended",
@@ -11592,10 +11592,10 @@
         "stop_pct": 10.0,
         "target_pct": 2.0,
         "p_stop_first_ci95": [
-          0.1305,
-          0.2089
+          0.1307,
+          0.2092
         ],
-        "ci_width_pt": 7.8,
+        "ci_width_pt": 7.9,
         "bound_spread_pt": 0.0
       },
       {
@@ -11603,13 +11603,13 @@
         "n_eff": 345.8,
         "n_ambiguous": 0,
         "ambiguous_pct": 0.0,
-        "p_stop_first_lo": 0.1131,
-        "p_stop_first_hi": 0.1131,
-        "p_target_first_lo": 0.8325,
-        "p_target_first_hi": 0.8325,
+        "p_stop_first_lo": 0.1134,
+        "p_stop_first_hi": 0.1134,
+        "p_target_first_lo": 0.8322,
+        "p_target_first_hi": 0.8322,
         "p_no_touch": 0.0545,
-        "p_stop_first": 0.1131,
-        "p_target_first": 0.8325,
+        "p_stop_first": 0.1134,
+        "p_target_first": 0.8322,
         "pnl_no_touch_pct": -5.7767,
         "pnl_no_touch_median_pct": -4.6655,
         "horizon": "extended",
@@ -11617,8 +11617,8 @@
         "stop_pct": 12.0,
         "target_pct": 2.0,
         "p_stop_first_ci95": [
-          0.083,
-          0.1497
+          0.0832,
+          0.15
         ],
         "ci_width_pt": 6.7,
         "bound_spread_pt": 0.0
@@ -11628,13 +11628,13 @@
         "n_eff": 345.8,
         "n_ambiguous": 0,
         "ambiguous_pct": 0.0,
-        "p_stop_first_lo": 0.0726,
-        "p_stop_first_hi": 0.0726,
-        "p_target_first_lo": 0.8378,
-        "p_target_first_hi": 0.8378,
+        "p_stop_first_lo": 0.0729,
+        "p_stop_first_hi": 0.0729,
+        "p_target_first_lo": 0.8375,
+        "p_target_first_hi": 0.8375,
         "p_no_touch": 0.0896,
-        "p_stop_first": 0.0726,
-        "p_target_first": 0.8378,
+        "p_stop_first": 0.0729,
+        "p_target_first": 0.8375,
         "pnl_no_touch_pct": -7.1329,
         "pnl_no_touch_median_pct": -5.6145,
         "horizon": "extended",
@@ -11642,8 +11642,8 @@
         "stop_pct": 15.0,
         "target_pct": 2.0,
         "p_stop_first_ci95": [
-          0.0488,
-          0.1035
+          0.049,
+          0.1039
         ],
         "ci_width_pt": 5.5,
         "bound_spread_pt": 0.0
@@ -12486,7 +12486,7 @@
         "p_stop_first": 0.2704,
         "p_target_first": 0.5748,
         "pnl_no_touch_pct": -2.7296,
-        "pnl_no_touch_median_pct": -2.7704,
+        "pnl_no_touch_median_pct": -2.7705,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 10.0,
@@ -12886,7 +12886,7 @@
         "p_stop_first": 0.8699,
         "p_target_first": 0.1294,
         "pnl_no_touch_pct": 2.8706,
-        "pnl_no_touch_median_pct": 2.4631,
+        "pnl_no_touch_median_pct": 2.463,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 1.5,
@@ -13536,7 +13536,7 @@
         "p_stop_first": 0.8323,
         "p_target_first": 0.1315,
         "pnl_no_touch_pct": 3.1011,
-        "pnl_no_touch_median_pct": 3.8794,
+        "pnl_no_touch_median_pct": 3.8793,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 2.5,
@@ -13561,7 +13561,7 @@
         "p_stop_first": 0.7957,
         "p_target_first": 0.1462,
         "pnl_no_touch_pct": 2.3594,
-        "pnl_no_touch_median_pct": 3.0619,
+        "pnl_no_touch_median_pct": 3.0618,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 3.0,
@@ -13611,7 +13611,7 @@
         "p_stop_first": 0.6442,
         "p_target_first": 0.1799,
         "pnl_no_touch_pct": 1.8586,
-        "pnl_no_touch_median_pct": 2.5207,
+        "pnl_no_touch_median_pct": 2.5206,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 5.0,
@@ -14085,7 +14085,7 @@
         "p_no_touch": 0.0446,
         "p_stop_first": 0.9217,
         "p_target_first": 0.0337,
-        "pnl_no_touch_pct": 7.267,
+        "pnl_no_touch_pct": 7.2669,
         "pnl_no_touch_median_pct": 6.913,
         "horizon": "extended",
         "horizon_sessions": 20,
@@ -14386,7 +14386,7 @@
         "p_stop_first": 0.9217,
         "p_target_first": 0.0227,
         "pnl_no_touch_pct": 9.641,
-        "pnl_no_touch_median_pct": 8.3724,
+        "pnl_no_touch_median_pct": 8.3725,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 1.5,
@@ -22983,7 +22983,7 @@
   },
   "harmonic_patterns": {
     "available": true,
-    "n_swings_detected": 140,
+    "n_swings_detected": 138,
     "n_patterns_found": 0,
     "tolerance": 0.05,
     "lookback_bars": 1260,
@@ -23176,13 +23176,13 @@
       },
       "freshness": {
         "last_bar_date": "2026-12-04T00:00:00",
-        "days_since_last_bar": 0,
+        "days_since_last_bar": 3,
         "freshness_status": "fresh",
         "sessions_since_last_bar": 0,
         "last_bar_synthetic": false,
         "last_bar_in_progress": false,
         "freshness_reserve": null,
-        "asof_utc": "2026-12-04T21:47:04.026716+00:00",
+        "asof_utc": "2026-12-07T01:10:24.952415+00:00",
         "venue": "EURONEXT",
         "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
       },
@@ -23240,13 +23240,13 @@
       },
       "freshness": {
         "last_bar_date": "2026-12-04T16:00:00+00:00",
-        "days_since_last_bar": 0,
+        "days_since_last_bar": 3,
         "freshness_status": "fresh",
         "sessions_since_last_bar": 0,
         "last_bar_synthetic": false,
         "last_bar_in_progress": false,
         "freshness_reserve": null,
-        "asof_utc": "2026-12-04T21:47:04.026716+00:00",
+        "asof_utc": "2026-12-07T01:10:24.952415+00:00",
         "venue": "EURONEXT",
         "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
       },
@@ -23302,13 +23302,13 @@
       },
       "freshness": {
         "last_bar_date": "2026-12-04T16:00:00+00:00",
-        "days_since_last_bar": 0,
+        "days_since_last_bar": 3,
         "freshness_status": "fresh",
         "sessions_since_last_bar": 0,
         "last_bar_synthetic": false,
         "last_bar_in_progress": false,
         "freshness_reserve": null,
-        "asof_utc": "2026-12-04T21:47:04.026716+00:00",
+        "asof_utc": "2026-12-07T01:10:24.952415+00:00",
         "venue": "EURONEXT",
         "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
       },
@@ -23535,7 +23535,7 @@
         }
       }
     ],
-    "generated_at": "2026-12-04T21:47:08.161904+00:00",
+    "generated_at": "2026-12-07T01:10:28.539257+00:00",
     "history_file": "data/v3/episodes/NEX_episodes.json"
   },
   "setup": {
@@ -23589,38 +23589,38 @@
       }
     ],
     "counts_by_class": {
-      "252": {
-        "NOISE": 6,
-        "PULLBACK": 6,
-        "CORRECTION": 0,
-        "CAPITULATION": 0
-      },
       "63": {
         "NOISE": 27,
         "PULLBACK": 16,
         "CORRECTION": 3,
         "CAPITULATION": 7
       },
-      "20": {
-        "NOISE": 80,
-        "PULLBACK": 56,
-        "CORRECTION": 8,
-        "CAPITULATION": 16
+      "252": {
+        "NOISE": 6,
+        "PULLBACK": 6,
+        "CORRECTION": 0,
+        "CAPITULATION": 0
       },
       "126": {
         "NOISE": 9,
         "PULLBACK": 13,
         "CORRECTION": 2,
         "CAPITULATION": 2
+      },
+      "20": {
+        "NOISE": 80,
+        "PULLBACK": 56,
+        "CORRECTION": 8,
+        "CAPITULATION": 16
       }
     },
-    "generated_at": "2026-12-04T21:47:08.268462+00:00"
+    "generated_at": "2026-12-07T01:10:28.632328+00:00"
   },
   "profiles": {
     "version": "profiles/1.0",
     "provenance": "v3",
     "status": "UNVALIDATED",
-    "generated_at": "2026-12-04T21:37:59.039352+00:00",
+    "generated_at": "2026-12-07T01:03:37.900945+00:00",
     "n_occasions": 2145,
     "zones_open_episodes": [],
     "cells_retained": {

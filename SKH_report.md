@@ -1,16 +1,16 @@
 # 000660
 
-**Generated** : 2026-12-04T21:52:43.886156+00:00  
+**Generated** : 2026-12-07T01:14:58.614151+00:00  
 **Couverture** : bulletin complet  
 > ⚠️ **Données suspectes** : barres source hors échelle (prix/vol) — bulletin NON FIABLE, re-télécharger les données KR.  
 
 **Santé technique** : 5/10 — **Rating** : Unknown  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
-**Subtitle** : indeterminate · volatilite normal · ₩1249000.00  
+**Subtitle** : indeterminate · volatilite normal · ₩1228000.00  
 
-> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-3 sess · macro taux)  
-> ↳ spot ₩1249000.00 (+1.3% vs entrée) · entrée ₩1232784.73 · stop ₩1138286.82 · T1 ₩1338436.60 · R/R 1.12  
-> ↳ ¼-Kelly 0.025 · _first-passage empirique daily (historique réel, n≈210) · non recalibrée track-record (n=0)_  
+> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-1 sess · macro taux)  
+> ↳ spot ₩1228000.00 (+0.9% vs entrée) · entrée ₩1217406.32 · stop ₩1122615.43 · T1 ₩1323385.74 · R/R 1.12  
+> ↳ ¼-Kelly 0.026 · _first-passage empirique daily (historique réel, n≈209) · non recalibrée track-record (n=0)_  
 
 ## Régime & alignement multi-TF
 
@@ -21,7 +21,7 @@ _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entr�
 
 ## ⚠ Contradictions techniques
 
-- 🟠 **Divergence volume (OBV / CMF)** — OBV rising (accumulation) mais CMF -0.170 < 0 (distribution) — flux acheteur/vendeur en désaccord ; prudence avec une lecture purement haussière.
+- 🟠 **Divergence volume (OBV / CMF)** — OBV rising (accumulation) mais CMF -0.160 < 0 (distribution) — flux acheteur/vendeur en désaccord ; prudence avec une lecture purement haussière.
   - _Le plus parlant — DISTRIBUTION dans la hausse : clôtures en hausse jour après jour (OBV) mais dans le BAS du range intraday (CMF<0) → on achète la force mais il y a vente en séance ; signal baissier de fond._
   - _Gaps d'ouverture : le titre ouvre en gap puis dérive — l'OBV (close-to-close) monte tandis que le CMF (position dans le range) capte la pression vendeuse intra-séance._
   - _Effet de fenêtre : l'OBV est cumulatif (mémoire longue), le CMF sur 20 séances ; un OBV « rising » hérité d'une vieille accumulation peut coexister avec un CMF récemment négatif (divergence temporelle, pas forcément distribution active)._
@@ -35,52 +35,52 @@ Plan privilegie B (swing), composite 5/10, conviction 'Unknown'.
 
 ## Plans d'achat — Swing / Deep (methode v4)
 
-_Cloture 2026-12-04 : 1249000.0 · ATR Wilder 101895.74 (8.16 %)_
-- **Swing** : plage **1130718.17 → 1045041.88** (-9.47 % a -16.33 % sous la cloture, 0.84 ATR) — touchee 50 % → 30 % du temps en 10 seances ; supports reels dans la plage : 1110000.0-1188979.98 (B) ; 1021816.49-1071259.21 (A). stop INDICATIF 914972.72 (-12.45 % sous le bas ; sous le support 965920.59-1007493.79 (- 0,5 ATR)).
-- **Deep** : plage **1045041.88 → 848298.47** (-16.33 % a -32.08 % sous la cloture, 1.93 ATR) — touchee 41 % → 15 % du temps en 20 seances ; supports reels dans la plage : 1021816.49-1071259.21 (A) ; 965920.59-1007493.79 (A) ; 866876.93-970823.65 (B). stop INDICATIF 720365.3 (-15.08 % sous le bas ; sous le support 771313.17-792348.99 (- 0,5 ATR)).
-- ACHAT PAS CHER : inactif (1.79 ATR sous le plus haut 20 s., RSI(2) 33.4 ; seuils 4,7 ATR, ou RSI(2) < 10 et 3 ATR).
-- Supports reels sous le cours (pour le Warden) : 1110000.0-1188979.98 (B, -4.81 %) ; 1021816.49-1071259.21 (A, -14.23 %) ; 965920.59-1007493.79 (A, -19.34 %) ; 866876.93-970823.65 (B, -22.27 %) ; 771313.17-792348.99 (A, -36.56 %) ; 708668.4-757609.61 (A, -39.34 %)
-- Resistances reelles au-dessus : 1291985.66-1303757.86 (B, 3.44 %) ; 1527096.18-1556857.53 (A, 22.27 %) ; 1639262.12-1685004.12 (A, 31.25 %) ; 1698735.18-1703027.56 (B, 36.01 %)
+_Cloture 2026-12-07 : 1228000.0 · ATR Wilder 98969.52 (8.06 %)_
+- **Swing** : plage **1113114.99 → 1029898.91** (-9.36 % a -16.13 % sous la cloture, 0.84 ATR) — touchee 50 % → 30 % du temps en 10 seances ; supports reels dans la plage : 1110000.0-1188979.98 (B) ; 1021816.42-1071259.21 (A). stop INDICATIF 916435.77 (-11.02 % sous le bas ; sous le support 965920.52-1007493.79 (- 0,5 ATR)).
+- **Deep** : plage **1029898.91 → 838805.99** (-16.13 % a -31.69 % sous la cloture, 1.93 ATR) — touchee 41 % → 15 % du temps en 20 seances ; supports reels dans la plage : 1021816.42-1071259.21 (A) ; 965920.52-1007493.79 (A) ; 866876.87-970823.71 (B). stop INDICATIF 721828.42 (-13.95 % sous le bas ; sous le support 771313.17-792349.05 (- 0,5 ATR)).
+- ACHAT PAS CHER : inactif (2.05 ATR sous le plus haut 20 s., RSI(2) 24.8 ; seuils 4,7 ATR, ou RSI(2) < 10 et 3 ATR).
+- Supports reels sous le cours (pour le Warden) : 1110000.0-1188979.98 (B, -3.18 %) ; 1021816.42-1071259.21 (A, -12.76 %) ; 965920.52-1007493.79 (A, -17.96 %) ; 866876.87-970823.71 (B, -20.94 %) ; 771313.17-792349.05 (A, -35.48 %) ; 708668.47-757609.61 (A, -38.31 %)
+- Resistances reelles au-dessus : 1291985.66-1303757.86 (B, 5.21 %) ; 1527096.18-1556857.53 (A, 24.36 %) ; 1639262.12-1685004.12 (A, 33.49 %) ; 1698735.18-1703027.56 (B, 38.33 %)
 - _Swing et Deep sont des PLAGES d'achat contigues (decote croissante) : il n'y a pas de point optimal, la profondeur fait l'avantage (rejeu 2001-2026), pas l'emplacement exact d'un niveau ; le stop est INDICATIF, le Warden decide ; le signal ACHAT PAS CHER est le seul avantage prouve contre un achat au hasard._
 
 
 ## Risque mesuré — ce qui borne (et ce qui ne borne pas) la perte
 
 - 🔴 **Régime de gap : gap_prone** — p_breach(-3 %)=7.30 % >= 3 % — franchissements FREQUENTS ; la reponse est une TAILLE plus faible, pas un stop plus large
-- **Au stop du plan (8.86 %)** : le gap seul le franchit 0.492 % des séances (6 fois sur 1219).
-   - exécution **1.282 pt plus bas** dans le cas TYPIQUE (médiane), 3.492 au p90, **4.985 au pire**
-   - perte réelle **10.57 %** en moyenne _(tirée par la queue)_, jusqu'à **13.845 %** — au lieu des 8.86 % annoncés par la distance
-   - coût AMORTI sur toutes les séances : 0.0084 % _(ce que le gap coûte en moyenne, pas ce qu'il coûte le jour où il frappe)_
-   - ⚠ seulement 6 franchissement(s) observé(s) : montants indicatifs, pas des espérances fiables. La médiane résiste mieux que la moyenne à un si petit nombre.
+- **Au stop du plan (8.58 %)** : le gap seul le franchit 0.574 % des séances (7 fois sur 1219).
+   - exécution **1.365 pt plus bas** dans le cas TYPIQUE (médiane), 3.474 au p90, **5.265 au pire**
+   - perte réelle **10.295 %** en moyenne _(tirée par la queue)_, jusqu'à **13.845 %** — au lieu des 8.58 % annoncés par la distance
+   - coût AMORTI sur toutes les séances : 0.0098 % _(ce que le gap coûte en moyenne, pas ce qu'il coûte le jour où il frappe)_
+   - ⚠ seulement 7 franchissement(s) observé(s) : montants indicatifs, pas des espérances fiables. La médiane résiste mieux que la moyenne à un si petit nombre.
   - ⚠ **Sur un titre gap-prone, la réponse est une TAILLE plus faible, PAS un stop plus large** : élargir échange de la fréquence contre de la sévérité (T1). Ne jamais proposer d'élargir un stop en invoquant le gap.
 - Chocs d'ouverture : p05 -3.723 % | p01 -7.63 % | pire -13.845 % _(sur 1219 séances)_
 - **P(stop avant cible)** _(source : daily, 1220 séances — à préférer au 5 s sur swing et deep, où celui-ci ne dispose que d'une trentaine d'observations effectives)_ :
-   - intraday : **0.4092** [0.338 ; 0.4835] _(largeur 14.5 pt, n_eff 173.1)_
-   - swing : **0.3544** [0.3054 ; 0.4059] _(largeur 10.1 pt, n_eff 345.6)_
-   - deep : **0.3434** [0.2948 ; 0.3946] _(largeur 10.0 pt, n_eff 345.6)_
-- **VaR/CVaR à 1 j (fenêtre adaptative, 300 séances)** : VaR **-9.53 %** | CVaR **-11.46 %** | vol 5.73 %/j
-   - _fenêtre arrêtée : rupture de regime a 360 seances en arriere (volatilite 2.84 % contre 6.59 % aujourd'hui, rapport 0.43)_
+   - intraday : **0.3065** [0.2415 ; 0.378] _(largeur 13.6 pt, n_eff 173.1)_
+   - swing : **0.3518** [0.3029 ; 0.4032] _(largeur 10.0 pt, n_eff 345.6)_
+   - deep : **0.3352** [0.287 ; 0.3862] _(largeur 9.9 pt, n_eff 345.6)_
+- **VaR/CVaR à 1 j (fenêtre adaptative, 300 séances)** : VaR **-9.53 %** | CVaR **-11.46 %** | vol 5.72 %/j
+   - _fenêtre arrêtée : rupture de regime a 360 seances en arriere (volatilite 2.92 % contre 6.59 % aujourd'hui, rapport 0.44)_
    - _C'est CETTE fenêtre qu'il faut utiliser pour dimensionner : ni l'année civile (arbitraire) ni l'historique complet (qui mélange des régimes sans rapport)._
 - 5 jours **mesuré** : VaR -10.02 % vs -11.59 % si l'on extrapolait par √5 _(rapport 0.865 ; < 1 = le √5 surestime)_
-- **β de baisse : 1.4368** (β de hausse 1.6129, asymétrie 0.8909) vs KS11 — 552 séances de repli, historique complet
+- **β de baisse : 1.4338** (β de hausse 1.6135, asymétrie 0.8887) vs KS11 — 554 séances de repli, historique complet
 
 
 ## Edge, scénarios & sizing
 
-- EV/risk : 0.118 | EV/share : ₩11121.985 | p_fill : —
-- P(cible avant stop) _(first-passage MC, la proba OCO)_ : T1 43 % | T2 19 % | T3 8 %
-- Kelly (position) : f* 0.102 | ¼-Kelly 0.025 _(fraction du capital ; ¼-Kelly recommandé ; Kelly ≤ 0 ⇒ mise optimale nulle ⇒ Pass, même si l'EV blended scale-out reste marginalement positive)_
-- Calibration des probas : _first-passage empirique daily (historique réel, n≈210) · non recalibrée track-record (n=0)_
-- Régime probabiliste (posterior HMM, swing) : bull 59.9 | bear 8.2 | side 31.9  _(probas d'ÉTAT de régime, bornées [5,85]% ; ≠ Monte-Carlo de l'EV ci-dessus)_
+- EV/risk : 0.12 | EV/share : ₩11394.085 | p_fill : —
+- P(cible avant stop) _(first-passage MC, la proba OCO)_ : T1 42 % | T2 19 % | T3 8 %
+- Kelly (position) : f* 0.106 | ¼-Kelly 0.026 _(fraction du capital ; ¼-Kelly recommandé ; Kelly ≤ 0 ⇒ mise optimale nulle ⇒ Pass, même si l'EV blended scale-out reste marginalement positive)_
+- Calibration des probas : _first-passage empirique daily (historique réel, n≈209) · non recalibrée track-record (n=0)_
+- Régime probabiliste (posterior HMM, swing) : bull 63.7 | bear 8.4 | side 27.8  _(probas d'ÉTAT de régime, bornées [5,85]% ; ≠ Monte-Carlo de l'EV ci-dessus)_
 - Sizing : notional réel 0.0 (= 0 part(s) × prix) · cible 288.0
 
 
 ## Microstructure intraday (5 s réel · 125 séances)
 
 - **First-passage & EV RÉELS par horizon** _(vérité terrain 5 s, **pondérés par récence** demi-vie ≈120.0 séances → régime des ~2-3 dernières semaines dominant ; entrée au DIP ; n_eff = échantillon effectif ; à comparer à l'EV GBM — le GBM tend à sur-estimer)_ :
-  - **intraday** (entrée dip −0.59% → cible +5.492% / stop −2.746%, p_fill 79%, n_eff≈85.0) : P(cible|rempli) **12%** · **EV/risk -0.333** (×p_fill ; si rempli -1.16% du capital)
-  - **swing** (entrée dip −1.294% → cible +8.57% / stop −7.665%, p_fill 76%, n_eff≈88.6) : P(cible|rempli) **33%** · **EV/risk -0.212** (×p_fill ; si rempli -2.12% du capital)
-  - **deep** (entrée dip −1.91% → cible +25.14% / stop −12.57%, p_fill 80%, n_eff≈88.1) : P(cible|rempli) **16%** · **EV/risk -0.144** (×p_fill ; si rempli -2.27% du capital)
+  - **intraday** (entrée dip −0.464% → cible +7.166% / stop −3.583%, p_fill 81%, n_eff≈86.6) : P(cible|rempli) **5%** · **EV/risk -0.336** (×p_fill ; si rempli -1.49% du capital)
+  - **swing** (entrée dip −0.861% → cible +8.705% / stop −7.786%, p_fill 82%, n_eff≈94.5) : P(cible|rempli) **33%** · **EV/risk -0.199** (×p_fill ; si rempli -1.88% du capital)
+  - **deep** (entrée dip −1.209% → cible +26.381% / stop −13.191%, p_fill 83%, n_eff≈91.9) : P(cible|rempli) **14%** · **EV/risk -0.170** (×p_fill ; si rempli -2.70% du capital)
 - Courbe de touche réelle (high atteint, en séance) : +0.5%→90% · +1.0%→78% · +2.0%→55% · +3.0%→38% · +5.0%→23% · +8.0%→8%
 - Range intraday médian 6.05% (p90 10.45%) · excursion haute méd. +2.31% / basse méd. −2.61%
 - Profil de vol intra : ouverture 3.003% vs midi 1.225% vs clôture 1.446% _(ouverture ~2.5× plus volatile → privilégier/éviter selon le setup)_
@@ -147,7 +147,7 @@ _Trop peu de séances trend-up (6) pour des stats fiables : 3.7% des séances se
 ## Timing d'entrée (observe-only)
 
 - **Verdict timing** : neutre
-- Proximité zone : 0.75/2 | R/R T1 : 2.0 | extension : normal
+- Proximité zone : 0.25/2 | R/R T1 : 0.5 | extension : normal
 _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un timing d'entrée défavorable (et inversement)._
 
 
@@ -161,26 +161,26 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 ## Event risk & invalidation
 
 **Gate event par horizon** _(gel = ne pas ouvrir un plan qui couvrirait l'event)_ :
-- **intraday** : ❄️ GELÉ jusqu'au 2026-12-04 — US Employment Situation (NFP / unemployment / earnings) (J-0 sess · macro taux)
-- **swing** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-3 sess · macro taux)
-- **deep** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-3 sess · macro taux)
+- **intraday** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-1 sess · macro taux)
+- **swing** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-1 sess · macro taux)
+- **deep** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-1 sess · macro taux)
 
 
 ## Indicateurs (résumé)
 
-- **RSI** : 59.2  _(momentum haussier)_
-- **ADX** : 20.4  _(pas de tendance nette)_
-- **MACD** : hist 35417.709  _(pas de croisement recent)_
-- **BB** : %B 0.74 · largeur 31.3%
-- **ATR** : 94497.91 (55.0e pct 1a)  _(volatilite normale)_
-- **OBV/CMF** : OBV rising · CMF -0.169  _(distribution)_
-- **Vol ratio** : 1.28  _(volume normal)_
-- **Choppiness** : 43.2  _(transition)_
-- **MA** : MA20 1162880.27 · MA50 1345428.97 · MA200 1515963.43  _(prix > MA20)_
-- **Dist MA** : MA20 +7.4% · MA50 -7.2% · MA200 -17.6%
+- **RSI** : 59.3  _(momentum haussier)_
+- **ADX** : 20.2  _(pas de tendance nette)_
+- **MACD** : hist 30985.149  _(pas de croisement recent)_
+- **BB** : %B 0.66 · largeur 31.3%
+- **ATR** : 94790.88 (55.0e pct 1a)  _(volatilite normale)_
+- **OBV/CMF** : OBV rising · CMF -0.161  _(distribution)_
+- **Vol ratio** : 0.19  _(volume atone)_
+- **Choppiness** : 43.3  _(transition)_
+- **MA** : MA20 1168759.09 · MA50 1333967.93 · MA200 1517836.18  _(prix > MA20)_
+- **Dist MA** : MA20 +5.1% · MA50 -7.9% · MA200 -19.1%
 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (448412 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (448376 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._

@@ -1,12 +1,12 @@
 # SAF
 
-**Generated** : 2026-12-04T21:45:38.386828+00:00  
+**Generated** : 2026-12-07T01:09:20.356148+00:00  
 **Couverture** : bulletin complet  
 **Santé technique** : 4/10 — **Rating** : Unknown  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
 **Subtitle** : indeterminate · volatilite normal · €310.00  
 
-> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-04 — US Employment Situation (NFP / unemployment / earnings) (J-0 sess · macro taux)  
+> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-1 sess · macro taux)  
 > ↳ spot €310.00 (+0.3% vs entrée) · entrée €308.94 · stop €284.23 · T1 €313.27 · R/R 0.18  
 > ↳ ¼-Kelly 0.0 · _first-passage 5 s RÉEL intra-séance (vrai ordre intrabar, n=125 séances) · non recalibrée track-record (n=0)_  
 > ↳ stop −8.0% cohérent avec le bruit 5 s (EV-optimal ≈ −8.0%)  
@@ -58,22 +58,23 @@ _Cloture 2026-12-04 : 310.0 · ATR Wilder 9.14 (2.95 %)_
 ## Echelle Warden — OU poser le stop
 
 - **Verdict : AUCUN couple (stop, cible) ne tient les contraintes. Ce n'est pas un defaut du calcul : la structure est trop loin sous le spot pour qu'un stop structurel soit rentable a ces cibles. Le levier de fond n'est PAS la distance du stop mais la TAILLE de la ligne — voir `min_target_for_rr` pour savoir a partir de quelle cible chaque stop redeviendrait defendable. **MAIS ON POSE QUAND MEME** : `best_effort` porte le moins mauvais couple, non conforme et marque comme tel. Laisser la ligne NUE est pire — rien n'y coupe la baisse avant la perte du notionnel investi ; un stop ne borne pas la perte (un gap l'execute sous son seuil), il la limite en esperance.**
-- **Couple retenu** : stop 299.3184 sur sr_based (0.59 ATR, 3.446 %) — p(stop avant cible) 0.4878 [0.44 ; 0.54], R/R 4.64, perte reelle 3.549 % (gap inclus), CVaR 4.423 %, EV 0.639 % — **NON CONFORME (best_effort — proposition de derniere main)**
+- **Couple retenu** : stop 297.0304 sur atr_based (1.5 ATR, 4.184 %) — p(stop avant cible) 0.4094 [0.36 ; 0.46], R/R 3.746, perte reelle 4.397 % (gap inclus), CVaR 5.769 %, EV 0.5981 % — **NON CONFORME (best_effort — proposition de derniere main)**
    - severite des violations : 0.896 (somme des depassements RELATIFS a chaque seuil ; c'est elle qui a departage, l'esperance ne tranchant qu'a severites egales)
-   - viole : cible atteinte seulement 1.6 % du temps (< 15 %) meme a 10 seances : le R/R de 4.64 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+   - viole : cible atteinte seulement 1.6 % du temps (< 15 %) meme a 10 seances : le R/R de 3.75 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
 - Budget de queue : **12.0 %** du notionnel — ⚠ VALEUR FIGEE (valeur de repli (ligne absente de l'allocation)), PAS une mesure. L'allocation derivee de la contrainte du compte n'etait pas disponible.
 - Candidats (la structure propose, la statistique elimine) :
-   - ⚪ sr_based a 0.59 ATR (stop 3.446 %) — p(stop avant cible) 0.4878 [0.44 ; 0.54], R/R 4.64, perte reelle 3.549 % (gap inclus), EV 0.639 % — **REFUSE**
-      - refuse : cible atteinte seulement 1.6 % du temps (< 15 %) meme a 10 seances : le R/R de 4.64 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+   - ⚪ sr_based a 0.59 ATR (stop 3.382 %) — p(stop avant cible) 0.501 [0.45 ; 0.55], R/R 4.774, perte reelle 3.45 % (gap inclus), EV 0.6518 % — **REFUSE**
+      - refuse : cible atteinte seulement 1.6 % du temps (< 15 %) meme a 10 seances : le R/R de 4.77 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+      - refuse : p_stop_first 0.501, borne haute 0.553 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)
    - ⚪ atr_based a 1.5 ATR (stop 4.184 %) — p(stop avant cible) 0.4094 [0.36 ; 0.46], R/R 3.746, perte reelle 4.397 % (gap inclus), EV 0.5981 % — **REFUSE**
       - refuse : cible atteinte seulement 1.6 % du temps (< 15 %) meme a 10 seances : le R/R de 3.75 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
-   - ⚪ swing_based a 2.41 ATR (stop 8.521 %) — p(stop avant cible) 0.1364 [0.10 ; 0.18], R/R 1.9, perte reelle 8.668 % (gap inclus), EV 0.4683 % — **REFUSE**
-      - refuse : cible atteinte seulement 1.6 % du temps (< 15 %) meme a 10 seances : le R/R de 1.90 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
-      - refuse : R/R 1.90 < plancher 3.00 (mesure vs SPOT, gap inclus)
-   - 🟢 support a 2.73 ATR (stop 9.42 %) — p(stop avant cible) 0.1079 [0.08 ; 0.14], R/R 1.721, perte reelle 9.57 % (gap inclus), EV 0.4135 % — **REFUSE**
-      - refuse : cible atteinte seulement 1.6 % du temps (< 15 %) meme a 10 seances : le R/R de 1.72 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
-      - refuse : R/R 1.72 < plancher 3.00 (mesure vs SPOT, gap inclus)
-   - 🟢 support a 5.82 ATR (stop 18.033 %) — p(stop avant cible) 0.0041 [0.00 ; 0.02], R/R 0.819, perte reelle 20.11 % (gap inclus), EV 0.3064 % — **REFUSE**
+   - ⚪ swing_based a 2.41 ATR (stop 8.457 %) — p(stop avant cible) 0.1373 [0.10 ; 0.18], R/R 1.923, perte reelle 8.567 % (gap inclus), EV 0.4769 % — **REFUSE**
+      - refuse : cible atteinte seulement 1.6 % du temps (< 15 %) meme a 10 seances : le R/R de 1.92 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+      - refuse : R/R 1.92 < plancher 3.00 (mesure vs SPOT, gap inclus)
+   - 🟢 support a 2.73 ATR (stop 9.356 %) — p(stop avant cible) 0.1099 [0.08 ; 0.15], R/R 1.732, perte reelle 9.512 % (gap inclus), EV 0.4174 % — **REFUSE**
+      - refuse : cible atteinte seulement 1.6 % du temps (< 15 %) meme a 10 seances : le R/R de 1.73 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+      - refuse : R/R 1.73 < plancher 3.00 (mesure vs SPOT, gap inclus)
+   - 🟢 support a 5.82 ATR (stop 17.969 %) — p(stop avant cible) 0.0041 [0.00 ; 0.02], R/R 0.819, perte reelle 20.101 % (gap inclus), EV 0.3065 % — **REFUSE**
       - refuse : cible atteinte seulement 1.6 % du temps (< 15 %) meme a 10 seances : le R/R de 0.82 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
       - refuse : R/R 0.82 < plancher 3.00 (mesure vs SPOT, gap inclus)
       - refuse : CVaR 95 % 13.54 % > budget 12.00 %
@@ -91,6 +92,9 @@ _Cloture 2026-12-04 : 310.0 · ATR Wilder 9.14 (2.95 %)_
    - ⚪ grid_snapped a 2.41 ATR (stop 7.556 %) — p(stop avant cible) 0.1823 [0.14 ; 0.23], R/R 2.146, perte reelle 7.674 % (gap inclus), EV 0.4844 % — **REFUSE**
       - refuse : cible atteinte seulement 1.6 % du temps (< 15 %) meme a 10 seances : le R/R de 2.15 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
       - refuse : R/R 2.15 < plancher 3.00 (mesure vs SPOT, gap inclus)
+   - ⚪ atr_grid a 3.5 ATR (stop 9.762 %) — p(stop avant cible) 0.1037 [0.07 ; 0.14], R/R 1.661, perte reelle 9.916 % (gap inclus), EV 0.3885 % — **REFUSE**
+      - refuse : cible atteinte seulement 1.6 % du temps (< 15 %) meme a 10 seances : le R/R de 1.66 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+      - refuse : R/R 1.66 < plancher 3.00 (mesure vs SPOT, gap inclus)
    - ⚪ atr_grid a 4.0 ATR (stop 11.157 %) — p(stop avant cible) 0.0872 [0.06 ; 0.12], R/R 1.453, perte reelle 11.334 % (gap inclus), EV 0.3076 % — **REFUSE**
       - refuse : cible atteinte seulement 1.6 % du temps (< 15 %) meme a 10 seances : le R/R de 1.45 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
       - refuse : R/R 1.45 < plancher 3.00 (mesure vs SPOT, gap inclus)
@@ -278,9 +282,9 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 ## Event risk & invalidation
 
 **Gate event par horizon** _(gel = ne pas ouvrir un plan qui couvrirait l'event)_ :
-- **intraday** : ❄️ GELÉ jusqu'au 2026-12-04 — US Employment Situation (NFP / unemployment / earnings) (J-0 sess · macro taux)
-- **swing** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-3 sess · macro taux)
-- **deep** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-3 sess · macro taux)
+- **intraday** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-1 sess · macro taux)
+- **swing** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-1 sess · macro taux)
+- **deep** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-1 sess · macro taux)
 
 
 ## Indicateurs (résumé)
@@ -299,5 +303,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (739816 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (736728 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._

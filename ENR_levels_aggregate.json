@@ -13,8 +13,8 @@
       "A",
       "B"
     ],
-    "generated_at": "2026-12-04T21:44:30.096806+00:00",
-    "source_precomputed_at": "2026-12-04T21:44:12.586183+00:00",
+    "generated_at": "2026-12-07T01:08:27.729844+00:00",
+    "source_precomputed_at": "2026-12-07T01:08:13.995358+00:00",
     "calibration_lookup": "v2.0_directional_2closes_0.5atr_band0.25atr",
     "calibration_method": "rolling_daily_long_directional_break",
     "calibration_label_version": "2.0",
@@ -311,14 +311,14 @@
       "type": "bracket_plan",
       "subtype": "PLAN_B_SL",
       "side": "support",
-      "source": "bracket_orders.ENR_B_20261204_ibkr_bracket.json",
+      "source": "bracket_orders.ENR_B_20261207_ibkr_bracket.json",
       "source_weight": 0.95,
       "touches": null,
       "age_days": 0,
       "raw_meta": {
         "plan_letter": "B",
         "role": "sl",
-        "prediction_id": "ENR_B_20261204",
+        "prediction_id": "ENR_B_20261207",
         "horizon_sessions": 5
       },
       "plan_roles": [
@@ -534,21 +534,21 @@
       }
     },
     {
-      "price": 123.2984,
+      "price": 123.2999,
       "type": "anchored_vwap",
       "subtype": "AVWAP_swing_low",
       "side": "support",
       "source": "anchored_vwap.anchors[2026-11-25]",
       "source_weight": 0.75,
       "touches": null,
-      "age_days": 9,
+      "age_days": 12,
       "raw_meta": {
         "anchor_date": "2026-11-25",
         "anchor_event": "swing_low",
         "anchor_price": 111.38,
         "bars_since_anchor": 7
       },
-      "distance_pct_to_spot": -5.184,
+      "distance_pct_to_spot": -5.183,
       "distance_in_atr": -1.07,
       "confluence_count": 9,
       "confluence_concepts": [
@@ -566,7 +566,7 @@
         "base_from_source": 75.0,
         "touches_boost": 0,
         "confluence_boost": 25,
-        "age_decay": -0.1
+        "age_decay": -0.2
       },
       "probabilities": {
         "available": true,
@@ -634,21 +634,21 @@
       }
     },
     {
-      "price": 123.7659,
+      "price": 123.7663,
       "type": "anchored_vwap",
       "subtype": "AVWAP_swing_low",
       "side": "support",
       "source": "anchored_vwap.anchors[2026-11-05]",
       "source_weight": 0.75,
       "touches": null,
-      "age_days": 29,
+      "age_days": 32,
       "raw_meta": {
         "anchor_date": "2026-11-05",
         "anchor_event": "swing_low",
         "anchor_price": 110.92,
         "bars_since_anchor": 21
       },
-      "distance_pct_to_spot": -4.825,
+      "distance_pct_to_spot": -4.824,
       "distance_in_atr": -0.996,
       "confluence_count": 8,
       "confluence_concepts": [
@@ -2265,21 +2265,21 @@
       }
     },
     {
-      "price": 131.0674,
+      "price": 131.066,
       "type": "anchored_vwap",
       "subtype": "AVWAP_swing_high",
       "side": "resistance",
       "source": "anchored_vwap.anchors[2026-12-03]",
       "source_weight": 0.75,
       "touches": null,
-      "age_days": 1,
+      "age_days": 4,
       "raw_meta": {
         "anchor_date": "2026-12-03",
         "anchor_event": "swing_high",
         "anchor_price": 134.38,
         "bars_since_anchor": 1
       },
-      "distance_pct_to_spot": 0.79,
+      "distance_pct_to_spot": 0.789,
       "distance_in_atr": 0.163,
       "confluence_count": 12,
       "confluence_concepts": [
@@ -2292,12 +2292,12 @@
         "CAM_R3",
         "CAM_R4"
       ],
-      "robustness_score": 100.0,
+      "robustness_score": 99.9,
       "robustness_components": {
         "base_from_source": 75.0,
         "touches_boost": 0,
         "confluence_boost": 25,
-        "age_decay": -0.0
+        "age_decay": -0.1
       },
       "probabilities": {
         "available": true,

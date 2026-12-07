@@ -6,7 +6,7 @@
     "exchange": "Euronext Growth Paris",
     "currency": "EUR",
     "isin": "FR0013341781",
-    "generated_at": "2026-12-04T21:49:53.680565+00:00",
+    "generated_at": "2026-12-07T01:12:42.385374+00:00",
     "schema_version": "2.1",
     "pipeline_version": "2.1",
     "source": "yfinance via fetch_local",
@@ -1991,7 +1991,7 @@
           "placement": "sous_niveau",
           "level_price": 22.9991,
           "beyond_band95": false,
-          "p_touch": 0.2491,
+          "p_touch": 0.2492,
           "p_touch_ref": "entry_mid",
           "distance_pct": 26.25
         },
@@ -2004,7 +2004,7 @@
           "placement": "ecart_minimal",
           "level_price": null,
           "beyond_band95": true,
-          "p_touch": 0.052,
+          "p_touch": 0.0519,
           "p_touch_ref": "entry_mid",
           "distance_pct": 42.34
         },
@@ -2017,7 +2017,7 @@
           "placement": "ecart_minimal",
           "level_price": null,
           "beyond_band95": true,
-          "p_touch": 0.052,
+          "p_touch": 0.0519,
           "p_touch_ref": "entry_mid",
           "distance_pct": 58.43
         }
@@ -2604,7 +2604,7 @@
   },
   "intraday_5s": {
     "available": true,
-    "generated_at": "2026-12-04T21:49:24.442388+00:00",
+    "generated_at": "2026-12-07T01:12:18.566083+00:00",
     "n_sessions": 125,
     "sessions_distinct": 125,
     "regime_window": "recent",
@@ -8568,7 +8568,7 @@
   },
   "empirical_fp_daily": {
     "available": true,
-    "generated_at": "2026-12-04T21:49:06.124614+00:00",
+    "generated_at": "2026-12-07T01:12:04.421878+00:00",
     "method": "premier passage empirique sur barres journalieres, echelle de sortie 1/3-1/3-1/3, ambiguite intra-barre resolue au STOP (conservateur)",
     "min_neff": 30.0,
     "halflife_sessions": 500.0,
@@ -8850,7 +8850,7 @@
   },
   "upcoming_events": {
     "available": true,
-    "generated_at": "2026-12-04T21:49:33.564135+00:00",
+    "generated_at": "2026-12-07T01:12:25.998317+00:00",
     "ticker": "AL2SI",
     "horizons_days": {
       "intraday": 2,
@@ -8860,45 +8860,14 @@
     "n_events": 16,
     "events": [
       {
-        "date": "2026-12-04",
-        "type": "macro",
-        "label": "US Employment Situation (NFP / unemployment / earnings)",
-        "importance": "high",
-        "sessions_to_event": 0,
-        "calendar_days": 0,
-        "in_plan_horizon": [
-          "intraday",
-          "swing",
-          "deep"
-        ],
-        "impact": "rates_sensitive",
-        "ticker_specific": false,
-        "recommendation": null
-      },
-      {
-        "date": "2026-12-04",
-        "type": "macro",
-        "label": "US University of Michigan Consumer Sentiment (prelim + final)",
-        "importance": "medium",
-        "sessions_to_event": 0,
-        "calendar_days": 0,
-        "in_plan_horizon": [
-          "intraday",
-          "swing",
-          "deep"
-        ],
-        "impact": "macro_broad",
-        "ticker_specific": false,
-        "recommendation": null
-      },
-      {
         "date": "2026-12-08",
         "type": "macro",
         "label": "US International Trade Balance (goods & services)",
         "importance": "low",
-        "sessions_to_event": 3,
-        "calendar_days": 4,
+        "sessions_to_event": 1,
+        "calendar_days": 1,
         "in_plan_horizon": [
+          "intraday",
           "swing",
           "deep"
         ],
@@ -8911,9 +8880,10 @@
         "type": "macro",
         "label": "US FOMC Rate Decision — December 2026",
         "importance": "high",
-        "sessions_to_event": 3,
-        "calendar_days": 4,
+        "sessions_to_event": 1,
+        "calendar_days": 1,
         "in_plan_horizon": [
+          "intraday",
           "swing",
           "deep"
         ],
@@ -8926,9 +8896,10 @@
         "type": "macro",
         "label": "US Existing Home Sales",
         "importance": "low",
-        "sessions_to_event": 4,
-        "calendar_days": 5,
+        "sessions_to_event": 1,
+        "calendar_days": 2,
         "in_plan_horizon": [
+          "intraday",
           "swing",
           "deep"
         ],
@@ -8941,9 +8912,10 @@
         "type": "macro",
         "label": "US FOMC Rate Decision",
         "importance": "high",
-        "sessions_to_event": 4,
-        "calendar_days": 5,
+        "sessions_to_event": 1,
+        "calendar_days": 2,
         "in_plan_horizon": [
+          "intraday",
           "swing",
           "deep"
         ],
@@ -8956,8 +8928,8 @@
         "type": "macro",
         "label": "US CPI (headline)",
         "importance": "high",
-        "sessions_to_event": 4,
-        "calendar_days": 6,
+        "sessions_to_event": 2,
+        "calendar_days": 3,
         "in_plan_horizon": [
           "swing",
           "deep"
@@ -8971,8 +8943,8 @@
         "type": "macro",
         "label": "US Core CPI (ex food & energy)",
         "importance": "high",
-        "sessions_to_event": 4,
-        "calendar_days": 6,
+        "sessions_to_event": 2,
+        "calendar_days": 3,
         "in_plan_horizon": [
           "swing",
           "deep"
@@ -8986,8 +8958,8 @@
         "type": "macro",
         "label": "US Initial Jobless Claims (weekly)",
         "importance": "medium",
-        "sessions_to_event": 4,
-        "calendar_days": 6,
+        "sessions_to_event": 2,
+        "calendar_days": 3,
         "in_plan_horizon": [
           "swing",
           "deep"
@@ -9001,8 +8973,8 @@
         "type": "macro",
         "label": "US Continuing Jobless Claims (weekly, insured unemployment)",
         "importance": "low",
-        "sessions_to_event": 4,
-        "calendar_days": 6,
+        "sessions_to_event": 2,
+        "calendar_days": 3,
         "in_plan_horizon": [
           "swing",
           "deep"
@@ -9016,8 +8988,8 @@
         "type": "macro",
         "label": "US PPI Final Demand (headline)",
         "importance": "medium",
-        "sessions_to_event": 8,
-        "calendar_days": 11,
+        "sessions_to_event": 6,
+        "calendar_days": 8,
         "in_plan_horizon": [
           "deep"
         ],
@@ -9030,8 +9002,8 @@
         "type": "macro",
         "label": "US Core PPI (ex food, energy & trade)",
         "importance": "medium",
-        "sessions_to_event": 8,
-        "calendar_days": 11,
+        "sessions_to_event": 6,
+        "calendar_days": 8,
         "in_plan_horizon": [
           "deep"
         ],
@@ -9044,8 +9016,8 @@
         "type": "macro",
         "label": "Super Micro Computer (SMCI) — Nasdaq compliance deadline — 15/12/2026",
         "importance": "medium",
-        "sessions_to_event": 8,
-        "calendar_days": 11,
+        "sessions_to_event": 6,
+        "calendar_days": 8,
         "in_plan_horizon": [
           "deep"
         ],
@@ -9058,8 +9030,8 @@
         "type": "macro",
         "label": "US Retail Sales (headline + control group)",
         "importance": "medium",
-        "sessions_to_event": 9,
-        "calendar_days": 12,
+        "sessions_to_event": 6,
+        "calendar_days": 9,
         "in_plan_horizon": [
           "deep"
         ],
@@ -9072,8 +9044,8 @@
         "type": "macro",
         "label": "US Industrial Production & Capacity Utilization",
         "importance": "low",
-        "sessions_to_event": 9,
-        "calendar_days": 12,
+        "sessions_to_event": 6,
+        "calendar_days": 9,
         "in_plan_horizon": [
           "deep"
         ],
@@ -9084,10 +9056,38 @@
       {
         "date": "2026-12-17",
         "type": "macro",
+        "label": "US Initial Jobless Claims (weekly)",
+        "importance": "medium",
+        "sessions_to_event": 7,
+        "calendar_days": 10,
+        "in_plan_horizon": [
+          "deep"
+        ],
+        "impact": "rates_sensitive",
+        "ticker_specific": false,
+        "recommendation": null
+      },
+      {
+        "date": "2026-12-17",
+        "type": "macro",
+        "label": "US Continuing Jobless Claims (weekly, insured unemployment)",
+        "importance": "low",
+        "sessions_to_event": 7,
+        "calendar_days": 10,
+        "in_plan_horizon": [
+          "deep"
+        ],
+        "impact": "rates_sensitive",
+        "ticker_specific": false,
+        "recommendation": null
+      },
+      {
+        "date": "2026-12-17",
+        "type": "macro",
         "label": "ECB Monetary Policy Decision",
         "importance": "high",
-        "sessions_to_event": 9,
-        "calendar_days": 13,
+        "sessions_to_event": 7,
+        "calendar_days": 10,
         "in_plan_horizon": [
           "deep"
         ],
@@ -9506,7 +9506,7 @@
   },
   "factor_attribution": {
     "available": true,
-    "generated_at": "2026-12-04T21:49:31.945659+00:00",
+    "generated_at": "2026-12-07T01:12:24.812801+00:00",
     "ticker": "AL2SI",
     "window_sessions": 60,
     "n_observations_aligned": 59,
@@ -9701,7 +9701,7 @@
   },
   "fundamentals": {
     "available": true,
-    "generated_at": "2026-12-04T21:49:28.930583+00:00",
+    "generated_at": "2026-12-07T01:12:22.337118+00:00",
     "ticker": "AL2SI",
     "yahoo": "AL2SI.PA",
     "source": "yfinance.Ticker.info",
@@ -9725,13 +9725,13 @@
       "market_cap": 432583968.0,
       "market_cap_musd": 432.58,
       "market_cap_str": "432.58 M EUR",
-      "enterprise_value": 449256320.0,
+      "enterprise_value": 427114496.0,
       "shares_outstanding": 22577453.0,
       "float_shares": 10131923.0,
       "free_float_pct": 44.9,
-      "avg_volume_3m": 379661.0,
-      "adv_str": "379.7 k titres",
-      "avg_volume_10d": 564813.0,
+      "avg_volume_3m": 377173.0,
+      "adv_str": "377.2 k titres",
+      "avg_volume_10d": 533911.0,
       "archetype_suggested": null,
       "archetype_basis": "aucune regle ne tranche — a l'appreciation du /full_brief",
       "business_summary_raw": "2CRSI S.A., together with its subsidiaries, develops, manufactures, and distributes end-to-end computing solutions in France and internationally. The company offers servers, such as GPU and AI servers, mainstream compute servers, high density servers, rugged servers, and accessories and risers; rack solutions; and workstations comprising high performance workstations, rugged fanless computers, and microclusters. It also provides air, direct liquid, and immersion cooling solutions; data science, as well as AI, ML, and DL HPC solutions; cloud solutions, computing, and gaming; and edge computing solutions. The company was founded in 2004 and is headquartered in Strasbourg, France."
@@ -9755,7 +9755,7 @@
       "net_debt": -5781000.0,
       "net_debt_str": "-5.78 M EUR",
       "net_debt_ebitda": -0.27,
-      "ebitda_implied": 21313991.839833003,
+      "ebitda_implied": 21314162.183741704,
       "debt_to_equity": 18.2,
       "current_ratio": 1.38,
       "quick_ratio": 0.97,
@@ -9781,11 +9781,11 @@
       "statements_note": "3 champs repris des etats financiers (exercice clos 2026-06-30), `.info` ne les publiant pas pour cette place"
     },
     "valuation": {
-      "ev_ebitda_ttm": 21.08,
+      "ev_ebitda_ttm": 20.04,
       "ev_definition": "enterpriseValue du fournisseur : capitalisation + dette totale Y COMPRIS obligations locatives - tresorerie et placements court terme",
       "earnings_metric": "EBITDA TTM du fournisseur (apres loyers)",
       "leases_treatment": "loyers dans l'EV mais PAS reintegres a l'EBITDA : le multiple est sureleve pour un gros locataire ; apparier EV ajuste <-> EBITDAR, ou EV hors loyers <-> EBITDA",
-      "ev_revenue_ttm": 1.16,
+      "ev_revenue_ttm": 1.1,
       "ps_ttm": 1.12,
       "pe_trailing": 23.37,
       "pe_fwd": 4.73,
@@ -9815,7 +9815,7 @@
     "market": {
       "beta": 2.942,
       "beta_note": "beta statique de la source — `beta_dynamic` du precompute est mesure et prime",
-      "change_52w_pct": 82.76,
+      "change_52w_pct": 68.66,
       "low_52w": 10.0,
       "high_52w": 59.95
     },
@@ -10088,7 +10088,7 @@
       },
       {
         "field": "identity.adv_str",
-        "value": "379.7 k titres",
+        "value": "377.2 k titres",
         "from": "fundamentals.identity.adv_str"
       },
       {
@@ -10168,7 +10168,7 @@
       },
       {
         "field": "valuation.ev_ebitda_ttm",
-        "value": 21.08,
+        "value": 20.04,
         "from": "fundamentals.valuation.ev_ebitda_ttm"
       },
       {
@@ -10347,7 +10347,7 @@
       "scope": "univers suivi par le pipeline",
       "not_market_median": "mediane des titres SUIVIS par ce pipeline dans le meme secteur Yahoo — PAS une mediane de marche, de secteur GICS complet ni d'indice",
       "sector": "Technology",
-      "aggregate_generated_at": "2026-12-04T21:38:35.015897+00:00",
+      "aggregate_generated_at": "2026-12-07T01:04:04.792051+00:00",
       "aggregate_file": "sector_multiples.json",
       "aggregate_age_days": 0.0,
       "n_titles": 142,
@@ -10355,88 +10355,88 @@
       "metrics": {
         "pe_trailing": {
           "n": 100,
-          "q1": 21.64,
-          "median": 38.13,
-          "q3": 64.17,
-          "min": 3.0,
-          "max": 1940.14,
+          "q1": 21.3,
+          "median": 36.99,
+          "q3": 62.57,
+          "min": 2.79,
+          "max": 2227.58,
           "self": 23.37,
-          "self_vs_median_pct": -38.7,
+          "self_vs_median_pct": -36.8,
           "thin": false
         },
         "pe_fwd": {
           "n": 126,
-          "q1": 11.97,
-          "median": 17.86,
-          "q3": 26.28,
-          "min": 2.64,
-          "max": 342.54,
+          "q1": 11.19,
+          "median": 16.75,
+          "q3": 24.94,
+          "min": 2.33,
+          "max": 318.23,
           "self": 4.73,
-          "self_vs_median_pct": -73.5,
+          "self_vs_median_pct": -71.8,
           "thin": false
         },
         "ev_ebitda_ttm": {
           "n": 121,
-          "q1": 13.53,
-          "median": 22.39,
-          "q3": 34.45,
-          "min": 1.25,
-          "max": 1435.61,
-          "self": 21.08,
-          "self_vs_median_pct": -5.9,
+          "q1": 13.04,
+          "median": 20.97,
+          "q3": 34.32,
+          "min": 1.23,
+          "max": 1412.45,
+          "self": 20.04,
+          "self_vs_median_pct": -4.4,
           "thin": false
         },
         "ev_revenue_ttm": {
           "n": 140,
-          "q1": 3.28,
-          "median": 6.21,
-          "q3": 13.0,
-          "min": 0.41,
-          "max": 373.15,
-          "self": 1.16,
-          "self_vs_median_pct": -81.3,
+          "q1": 3.03,
+          "median": 5.82,
+          "q3": 12.52,
+          "min": 0.39,
+          "max": 340.63,
+          "self": 1.1,
+          "self_vs_median_pct": -81.1,
           "thin": false
         },
         "ps_ttm": {
           "n": 142,
-          "q1": 3.32,
-          "median": 6.49,
-          "q3": 13.08,
+          "q1": 3.28,
+          "median": 6.17,
+          "q3": 12.65,
           "min": 0.29,
-          "max": 417.43,
+          "max": 383.3,
           "self": 1.12,
-          "self_vs_median_pct": -82.7,
+          "self_vs_median_pct": -81.8,
           "thin": false
         },
         "price_to_book": {
           "n": 128,
-          "q1": 2.79,
-          "median": 5.28,
-          "q3": 11.31,
-          "min": 0.29,
-          "max": 1174.82,
+          "q1": 2.63,
+          "median": 5.09,
+          "q3": 10.82,
+          "min": 0.33,
+          "max": 1136.29,
           "self": 9.31,
-          "self_vs_median_pct": 76.3,
+          "self_vs_median_pct": 82.9,
           "thin": false
         },
         "fcf_yield_pct": {
           "n": 142,
           "q1": 0.02,
-          "median": 1.61,
-          "q3": 2.99,
-          "min": -101.63,
-          "max": 65.35,
+          "median": 1.63,
+          "q3": 3.09,
+          "min": -107.29,
+          "max": 66.25,
           "self": 5.61,
-          "self_vs_median_pts": 4.0,
+          "self_vs_median_pts": 3.98,
           "thin": false
         },
         "dividend_yield_pct": {
           "n": 142,
           "q1": 0.0,
           "median": 0.0,
-          "q3": 0.84,
+          "q3": 0.86,
           "min": 0.0,
-          "max": 13.03,
+          "max": 13.23,
           "self": 0.0,
           "self_vs_median_pts": 0.0,
           "thin": false
@@ -10623,7 +10623,7 @@
   },
   "gap_risk": {
     "available": true,
-    "generated_at": "2026-12-04T21:49:03.949297+00:00",
+    "generated_at": "2026-12-07T01:12:02.709476+00:00",
     "source_csv": "/home/ibkr/ohlcv-snapshots/AL2SI_daily_long.csv",
     "input_window": "daily_long (5 ans)",
     "n_sessions": 1280,
@@ -11010,10 +11010,10 @@
       "gap_best": 57.096
     },
     "asymmetry": {
-      "n_down": 532,
-      "n_up": 643,
-      "mean_down_pct": -1.518,
-      "mean_up_pct": 1.767,
+      "n_down": 524,
+      "n_up": 651,
+      "mean_down_pct": -1.541,
+      "mean_up_pct": 1.746,
       "worst_down_pct": -53.467,
       "best_up_pct": 57.096,
       "downside_heavier": false
@@ -11031,7 +11031,7 @@
   },
   "first_passage_daily": {
     "available": true,
-    "generated_at": "2026-12-04T21:49:05.820872+00:00",
+    "generated_at": "2026-12-07T01:12:04.206978+00:00",
     "ticker": "AL2SI",
     "source_csv": "AL2SI_daily_long.csv",
     "n_sessions": 1281,
@@ -11397,9 +11397,9 @@
         "n_eff": 345.8,
         "n_ambiguous": 16,
         "ambiguous_pct": 2.692,
-        "p_stop_first_lo": 0.1095,
+        "p_stop_first_lo": 0.1094,
         "p_stop_first_hi": 0.1364,
-        "p_target_first_lo": 0.8635,
+        "p_target_first_lo": 0.8636,
         "p_target_first_hi": 0.8905,
         "p_no_touch": 0.0001,
         "p_stop_first": 0.1229,
@@ -11415,7 +11415,7 @@
           0.1606
         ],
         "ci_width_pt": 6.9,
-        "bound_spread_pt": 2.69
+        "bound_spread_pt": 2.7
       },
       {
         "n_windows": 1261,
@@ -11997,10 +11997,10 @@
         "n_eff": 345.8,
         "n_ambiguous": 11,
         "ambiguous_pct": 1.946,
-        "p_stop_first_lo": 0.1658,
+        "p_stop_first_lo": 0.1657,
         "p_stop_first_hi": 0.1852,
         "p_target_first_lo": 0.8147,
-        "p_target_first_hi": 0.8341,
+        "p_target_first_hi": 0.8342,
         "p_no_touch": 0.0001,
         "p_stop_first": 0.1755,
         "p_target_first": 0.8244,
@@ -12015,7 +12015,7 @@
           0.2182
         ],
         "ci_width_pt": 8.0,
-        "bound_spread_pt": 1.94
+        "bound_spread_pt": 1.95
       },
       {
         "n_windows": 1261,
@@ -12297,15 +12297,15 @@
         "n_eff": 345.8,
         "n_ambiguous": 6,
         "ambiguous_pct": 1.365,
-        "p_stop_first_lo": 0.2128,
+        "p_stop_first_lo": 0.2127,
         "p_stop_first_hi": 0.2264,
         "p_target_first_lo": 0.7731,
-        "p_target_first_hi": 0.7867,
+        "p_target_first_hi": 0.7868,
         "p_no_touch": 0.0005,
         "p_stop_first": 0.2196,
-        "p_target_first": 0.7799,
+        "p_target_first": 0.78,
         "pnl_no_touch_pct": -5.4895,
-        "pnl_no_touch_median_pct": -3.5737,
+        "pnl_no_touch_median_pct": -3.5738,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 10.0,
@@ -12315,7 +12315,7 @@
           0.2655
         ],
         "ci_width_pt": 8.7,
-        "bound_spread_pt": 1.36
+        "bound_spread_pt": 1.37
       },
       {
         "n_windows": 1261,
@@ -12497,25 +12497,25 @@
         "n_eff": 345.8,
         "n_ambiguous": 59,
         "ambiguous_pct": 8.617,
-        "p_stop_first_lo": 0.4477,
+        "p_stop_first_lo": 0.4478,
         "p_stop_first_hi": 0.5339,
         "p_target_first_lo": 0.4661,
         "p_target_first_hi": 0.5522,
         "p_no_touch": 0.0,
-        "p_stop_first": 0.4908,
+        "p_stop_first": 0.4909,
         "p_target_first": 0.5091,
-        "pnl_no_touch_pct": -0.3333,
-        "pnl_no_touch_median_pct": -0.3333,
+        "pnl_no_touch_pct": null,
+        "pnl_no_touch_median_pct": null,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 4.0,
         "target_pct": 4.0,
         "p_stop_first_ci95": [
-          0.4384,
-          0.5434
+          0.4385,
+          0.5435
         ],
         "ci_width_pt": 10.5,
-        "bound_spread_pt": 8.62
+        "bound_spread_pt": 8.61
       },
       {
         "n_windows": 1261,
@@ -12555,7 +12555,7 @@
         "p_stop_first": 0.3599,
         "p_target_first": 0.64,
         "pnl_no_touch_pct": -2.0842,
-        "pnl_no_touch_median_pct": -2.3492,
+        "pnl_no_touch_median_pct": -2.3491,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 6.0,
@@ -12598,12 +12598,12 @@
         "n_ambiguous": 5,
         "ambiguous_pct": 1.034,
         "p_stop_first_lo": 0.245,
-        "p_stop_first_hi": 0.2554,
+        "p_stop_first_hi": 0.2553,
         "p_target_first_lo": 0.744,
-        "p_target_first_hi": 0.7543,
+        "p_target_first_hi": 0.7544,
         "p_no_touch": 0.0007,
         "p_stop_first": 0.2502,
-        "p_target_first": 0.7491,
+        "p_target_first": 0.7492,
         "pnl_no_touch_pct": -4.8699,
         "pnl_no_touch_median_pct": -3.6624,
         "horizon": "extended",
@@ -12615,7 +12615,7 @@
           0.2978
         ],
         "ci_width_pt": 9.1,
-        "bound_spread_pt": 1.04
+        "bound_spread_pt": 1.03
       },
       {
         "n_windows": 1261,
@@ -12655,7 +12655,7 @@
         "p_stop_first": 0.1738,
         "p_target_first": 0.8129,
         "pnl_no_touch_pct": -1.939,
-        "pnl_no_touch_median_pct": -6.8049,
+        "pnl_no_touch_median_pct": -6.8048,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 15.0,
@@ -12797,15 +12797,15 @@
         "n_eff": 345.8,
         "n_ambiguous": 49,
         "ambiguous_pct": 7.031,
-        "p_stop_first_lo": 0.514,
+        "p_stop_first_lo": 0.5141,
         "p_stop_first_hi": 0.5844,
         "p_target_first_lo": 0.4156,
         "p_target_first_hi": 0.4859,
         "p_no_touch": 0.0,
         "p_stop_first": 0.5492,
         "p_target_first": 0.4508,
-        "pnl_no_touch_pct": -0.3333,
-        "pnl_no_touch_median_pct": -0.3333,
+        "pnl_no_touch_pct": null,
+        "pnl_no_touch_median_pct": null,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 4.0,
@@ -12815,7 +12815,7 @@
           0.6011
         ],
         "ci_width_pt": 10.5,
-        "bound_spread_pt": 7.04
+        "bound_spread_pt": 7.03
       },
       {
         "n_windows": 1261,
@@ -12897,9 +12897,9 @@
         "n_eff": 345.8,
         "n_ambiguous": 5,
         "ambiguous_pct": 1.034,
-        "p_stop_first_lo": 0.2943,
+        "p_stop_first_lo": 0.2942,
         "p_stop_first_hi": 0.3046,
-        "p_target_first_lo": 0.6944,
+        "p_target_first_lo": 0.6945,
         "p_target_first_hi": 0.7048,
         "p_no_touch": 0.0009,
         "p_stop_first": 0.2994,
@@ -12915,7 +12915,7 @@
           0.3492
         ],
         "ci_width_pt": 9.6,
-        "bound_spread_pt": 1.03
+        "bound_spread_pt": 1.04
       },
       {
         "n_windows": 1261,
@@ -12955,7 +12955,7 @@
         "p_stop_first": 0.2155,
         "p_target_first": 0.7693,
         "pnl_no_touch_pct": -2.2466,
-        "pnl_no_touch_median_pct": -6.0869,
+        "pnl_no_touch_median_pct": -6.087,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 15.0,
@@ -13097,15 +13097,15 @@
         "n_eff": 345.8,
         "n_ambiguous": 36,
         "ambiguous_pct": 6.186,
-        "p_stop_first_lo": 0.5629,
+        "p_stop_first_lo": 0.563,
         "p_stop_first_hi": 0.6248,
         "p_target_first_lo": 0.3752,
         "p_target_first_hi": 0.437,
         "p_no_touch": 0.0,
         "p_stop_first": 0.5939,
         "p_target_first": 0.4061,
-        "pnl_no_touch_pct": -0.7503,
-        "pnl_no_touch_median_pct": -1.5865,
+        "pnl_no_touch_pct": -2.8397,
+        "pnl_no_touch_median_pct": -2.8397,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 4.0,
@@ -13115,7 +13115,7 @@
           0.6447
         ],
         "ci_width_pt": 10.3,
-        "bound_spread_pt": 6.19
+        "bound_spread_pt": 6.18
       },
       {
         "n_windows": 1261,
@@ -13198,12 +13198,12 @@
         "n_ambiguous": 5,
         "ambiguous_pct": 1.034,
         "p_stop_first_lo": 0.3338,
-        "p_stop_first_hi": 0.3442,
-        "p_target_first_lo": 0.6538,
+        "p_stop_first_hi": 0.3441,
+        "p_target_first_lo": 0.6539,
         "p_target_first_hi": 0.6642,
         "p_no_touch": 0.002,
         "p_stop_first": 0.339,
-        "p_target_first": 0.659,
+        "p_target_first": 0.6591,
         "pnl_no_touch_pct": -2.203,
         "pnl_no_touch_median_pct": -2.7311,
         "horizon": "extended",
@@ -13215,7 +13215,7 @@
           0.3901
         ],
         "ci_width_pt": 9.9,
-        "bound_spread_pt": 1.04
+        "bound_spread_pt": 1.03
       },
       {
         "n_windows": 1261,
@@ -13401,18 +13401,18 @@
         "p_stop_first_hi": 0.6851,
         "p_target_first_lo": 0.3148,
         "p_target_first_hi": 0.3622,
-        "p_no_touch": 0.0001,
-        "p_stop_first": 0.6614,
+        "p_no_touch": 0.0,
+        "p_stop_first": 0.6615,
         "p_target_first": 0.3385,
-        "pnl_no_touch_pct": -0.258,
-        "pnl_no_touch_median_pct": -0.3333,
+        "pnl_no_touch_pct": -0.2145,
+        "pnl_no_touch_median_pct": -0.1189,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 4.0,
         "target_pct": 8.0,
         "p_stop_first_ci95": [
-          0.6103,
-          0.7098
+          0.6104,
+          0.7099
         ],
         "ci_width_pt": 9.9,
         "bound_spread_pt": 4.73
@@ -13499,7 +13499,7 @@
         "ambiguous_pct": 1.034,
         "p_stop_first_lo": 0.3952,
         "p_stop_first_hi": 0.4056,
-        "p_target_first_lo": 0.5858,
+        "p_target_first_lo": 0.5859,
         "p_target_first_hi": 0.5962,
         "p_no_touch": 0.0086,
         "p_stop_first": 0.4004,
@@ -13698,14 +13698,14 @@
         "n_ambiguous": 14,
         "ambiguous_pct": 3.186,
         "p_stop_first_lo": 0.6927,
-        "p_stop_first_hi": 0.7245,
+        "p_stop_first_hi": 0.7246,
         "p_target_first_lo": 0.2754,
         "p_target_first_hi": 0.3072,
         "p_no_touch": 0.0001,
         "p_stop_first": 0.7086,
         "p_target_first": 0.2913,
-        "pnl_no_touch_pct": 1.1891,
-        "pnl_no_touch_median_pct": 1.1667,
+        "pnl_no_touch_pct": 1.6793,
+        "pnl_no_touch_median_pct": 3.4066,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 4.0,
@@ -13715,7 +13715,7 @@
           0.7546
         ],
         "ci_width_pt": 9.5,
-        "bound_spread_pt": 3.18
+        "bound_spread_pt": 3.19
       },
       {
         "n_windows": 1261,
@@ -13730,7 +13730,7 @@
         "p_stop_first": 0.6549,
         "p_target_first": 0.3449,
         "pnl_no_touch_pct": 0.4523,
-        "pnl_no_touch_median_pct": 1.0822,
+        "pnl_no_touch_median_pct": 1.0823,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 5.0,
@@ -13755,7 +13755,7 @@
         "p_stop_first": 0.6075,
         "p_target_first": 0.3918,
         "pnl_no_touch_pct": 1.436,
-        "pnl_no_touch_median_pct": 0.0,
+        "pnl_no_touch_median_pct": -0.0,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 6.0,
@@ -13797,9 +13797,9 @@
         "n_eff": 345.8,
         "n_ambiguous": 2,
         "ambiguous_pct": 0.654,
-        "p_stop_first_lo": 0.4606,
+        "p_stop_first_lo": 0.4605,
         "p_stop_first_hi": 0.4671,
-        "p_target_first_lo": 0.521,
+        "p_target_first_lo": 0.5211,
         "p_target_first_hi": 0.5276,
         "p_no_touch": 0.0118,
         "p_stop_first": 0.4638,
@@ -13815,7 +13815,7 @@
           0.5165
         ],
         "ci_width_pt": 10.5,
-        "bound_spread_pt": 0.65
+        "bound_spread_pt": 0.66
       },
       {
         "n_windows": 1261,
@@ -13879,7 +13879,7 @@
         "p_no_touch": 0.0,
         "p_stop_first": 0.8887,
         "p_target_first": 0.1113,
-        "pnl_no_touch_pct": 3.9796,
+        "pnl_no_touch_pct": 3.9795,
         "pnl_no_touch_median_pct": 4.039,
         "horizon": "extended",
         "horizon_sessions": 20,
@@ -13930,7 +13930,7 @@
         "p_stop_first": 0.8313,
         "p_target_first": 0.1684,
         "pnl_no_touch_pct": 10.6669,
-        "pnl_no_touch_median_pct": 4.0819,
+        "pnl_no_touch_median_pct": 4.082,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 2.0,
@@ -13955,7 +13955,7 @@
         "p_stop_first": 0.7982,
         "p_target_first": 0.2015,
         "pnl_no_touch_pct": 10.6669,
-        "pnl_no_touch_median_pct": 4.0819,
+        "pnl_no_touch_median_pct": 4.082,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 2.5,
@@ -13998,14 +13998,14 @@
         "n_ambiguous": 11,
         "ambiguous_pct": 2.594,
         "p_stop_first_lo": 0.7189,
-        "p_stop_first_hi": 0.7448,
+        "p_stop_first_hi": 0.7449,
         "p_target_first_lo": 0.2538,
         "p_target_first_hi": 0.2798,
-        "p_no_touch": 0.0014,
+        "p_no_touch": 0.0013,
         "p_stop_first": 0.7319,
         "p_target_first": 0.2668,
-        "pnl_no_touch_pct": 5.7695,
-        "pnl_no_touch_median_pct": 3.4066,
+        "pnl_no_touch_pct": 5.9386,
+        "pnl_no_touch_median_pct": 3.7862,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 4.0,
@@ -14015,7 +14015,7 @@
           0.7765
         ],
         "ci_width_pt": 9.3,
-        "bound_spread_pt": 2.59
+        "bound_spread_pt": 2.6
       },
       {
         "n_windows": 1261,
@@ -14098,12 +14098,12 @@
         "n_ambiguous": 2,
         "ambiguous_pct": 0.654,
         "p_stop_first_lo": 0.4809,
-        "p_stop_first_hi": 0.4875,
+        "p_stop_first_hi": 0.4874,
         "p_target_first_lo": 0.491,
         "p_target_first_hi": 0.4975,
         "p_no_touch": 0.0216,
-        "p_stop_first": 0.4842,
-        "p_target_first": 0.4942,
+        "p_stop_first": 0.4841,
+        "p_target_first": 0.4943,
         "pnl_no_touch_pct": 1.4606,
         "pnl_no_touch_median_pct": -0.2972,
         "horizon": "extended",
@@ -14111,11 +14111,11 @@
         "stop_pct": 10.0,
         "target_pct": 12.0,
         "p_stop_first_ci95": [
-          0.4318,
-          0.5368
+          0.4317,
+          0.5367
         ],
         "ci_width_pt": 10.5,
-        "bound_spread_pt": 0.66
+        "bound_spread_pt": 0.65
       },
       {
         "n_windows": 1261,
@@ -14205,7 +14205,7 @@
         "p_stop_first": 0.8825,
         "p_target_first": 0.1171,
         "pnl_no_touch_pct": 8.8697,
-        "pnl_no_touch_median_pct": 4.2918,
+        "pnl_no_touch_median_pct": 4.2919,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 1.5,
@@ -14298,14 +14298,14 @@
         "n_ambiguous": 5,
         "ambiguous_pct": 2.256,
         "p_stop_first_lo": 0.7544,
-        "p_stop_first_hi": 0.7769,
+        "p_stop_first_hi": 0.777,
         "p_target_first_lo": 0.2204,
         "p_target_first_hi": 0.243,
-        "p_no_touch": 0.0027,
+        "p_no_touch": 0.0026,
         "p_stop_first": 0.7657,
         "p_target_first": 0.2317,
-        "pnl_no_touch_pct": 6.6448,
-        "pnl_no_touch_median_pct": 4.7575,
+        "pnl_no_touch_pct": 6.7443,
+        "pnl_no_touch_median_pct": 5.3442,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 4.0,
@@ -14315,7 +14315,7 @@
           0.808
         ],
         "ci_width_pt": 8.9,
-        "bound_spread_pt": 2.25
+        "bound_spread_pt": 2.26
       },
       {
         "n_windows": 1261,
@@ -14573,8 +14573,8 @@
         "n_ambiguous": 3,
         "ambiguous_pct": 1.213,
         "p_stop_first_lo": 0.8203,
-        "p_stop_first_hi": 0.8325,
-        "p_target_first_lo": 0.1583,
+        "p_stop_first_hi": 0.8324,
+        "p_target_first_lo": 0.1584,
         "p_target_first_hi": 0.1705,
         "p_no_touch": 0.0092,
         "p_stop_first": 0.8264,
@@ -14590,7 +14590,7 @@
           0.8635
         ],
         "ci_width_pt": 8.0,
-        "bound_spread_pt": 1.22
+        "bound_spread_pt": 1.21
       },
       {
         "n_windows": 1261,
@@ -14599,13 +14599,13 @@
         "ambiguous_pct": 0.885,
         "p_stop_first_lo": 0.7939,
         "p_stop_first_hi": 0.8027,
-        "p_target_first_lo": 0.1839,
+        "p_target_first_lo": 0.184,
         "p_target_first_hi": 0.1928,
-        "p_no_touch": 0.0134,
+        "p_no_touch": 0.0133,
         "p_stop_first": 0.7983,
         "p_target_first": 0.1884,
-        "pnl_no_touch_pct": 6.4502,
-        "pnl_no_touch_median_pct": 6.204,
+        "pnl_no_touch_pct": 6.4691,
+        "pnl_no_touch_median_pct": 6.3062,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 4.0,
@@ -14622,9 +14622,9 @@
         "n_eff": 345.8,
         "n_ambiguous": 2,
         "ambiguous_pct": 0.885,
-        "p_stop_first_lo": 0.7452,
+        "p_stop_first_lo": 0.7451,
         "p_stop_first_hi": 0.754,
-        "p_target_first_lo": 0.2184,
+        "p_target_first_lo": 0.2185,
         "p_target_first_hi": 0.2273,
         "p_no_touch": 0.0276,
         "p_stop_first": 0.7496,
@@ -14640,7 +14640,7 @@
           0.7931
         ],
         "ci_width_pt": 9.1,
-        "bound_spread_pt": 0.88
+        "bound_spread_pt": 0.89
       },
       {
         "n_windows": 1261,
@@ -14648,12 +14648,12 @@
         "n_ambiguous": 1,
         "ambiguous_pct": 0.325,
         "p_stop_first_lo": 0.7035,
-        "p_stop_first_hi": 0.7068,
-        "p_target_first_lo": 0.2559,
+        "p_stop_first_hi": 0.7067,
+        "p_target_first_lo": 0.256,
         "p_target_first_hi": 0.2592,
         "p_no_touch": 0.0373,
         "p_stop_first": 0.7051,
-        "p_target_first": 0.2575,
+        "p_target_first": 0.2576,
         "pnl_no_touch_pct": 3.0342,
         "pnl_no_touch_median_pct": 4.1667,
         "horizon": "extended",
@@ -14665,7 +14665,7 @@
           0.7513
         ],
         "ci_width_pt": 9.6,
-        "bound_spread_pt": 0.33
+        "bound_spread_pt": 0.32
       },
       {
         "n_windows": 1261,
@@ -14673,12 +14673,12 @@
         "n_ambiguous": 1,
         "ambiguous_pct": 0.325,
         "p_stop_first_lo": 0.6257,
-        "p_stop_first_hi": 0.629,
-        "p_target_first_lo": 0.3034,
+        "p_stop_first_hi": 0.6289,
+        "p_target_first_lo": 0.3035,
         "p_target_first_hi": 0.3067,
         "p_no_touch": 0.0676,
         "p_stop_first": 0.6273,
-        "p_target_first": 0.305,
+        "p_target_first": 0.3051,
         "pnl_no_touch_pct": 3.2658,
         "pnl_no_touch_median_pct": 2.9043,
         "horizon": "extended",
@@ -14690,17 +14690,17 @@
           0.677
         ],
         "ci_width_pt": 10.2,
-        "bound_spread_pt": 0.33
+        "bound_spread_pt": 0.32
       },
       {
         "n_windows": 1261,
         "n_eff": 345.8,
         "n_ambiguous": 1,
         "ambiguous_pct": 0.325,
-        "p_stop_first_lo": 0.5503,
+        "p_stop_first_lo": 0.5502,
         "p_stop_first_hi": 0.5535,
         "p_target_first_lo": 0.3445,
-        "p_target_first_hi": 0.3477,
+        "p_target_first_hi": 0.3478,
         "p_no_touch": 0.102,
         "p_stop_first": 0.5519,
         "p_target_first": 0.3461,
@@ -14715,7 +14715,7 @@
           0.6037
         ],
         "ci_width_pt": 10.4,
-        "bound_spread_pt": 0.32
+        "bound_spread_pt": 0.33
       },
       {
         "n_windows": 1261,
@@ -14724,11 +14724,11 @@
         "ambiguous_pct": 0.0,
         "p_stop_first_lo": 0.4771,
         "p_stop_first_hi": 0.4771,
-        "p_target_first_lo": 0.3671,
-        "p_target_first_hi": 0.3671,
+        "p_target_first_lo": 0.3672,
+        "p_target_first_hi": 0.3672,
         "p_no_touch": 0.1557,
         "p_stop_first": 0.4771,
-        "p_target_first": 0.3671,
+        "p_target_first": 0.3672,
         "pnl_no_touch_pct": 2.8223,
         "pnl_no_touch_median_pct": 0.2632,
         "horizon": "extended",
@@ -14904,8 +14904,8 @@
         "p_no_touch": 0.0371,
         "p_stop_first": 0.8162,
         "p_target_first": 0.1467,
-        "pnl_no_touch_pct": 8.2838,
-        "pnl_no_touch_median_pct": 7.208,
+        "pnl_no_touch_pct": 8.2926,
+        "pnl_no_touch_median_pct": 7.2787,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 4.0,
@@ -15055,7 +15055,7 @@
         "p_stop_first": 0.4299,
         "p_target_first": 0.3066,
         "pnl_no_touch_pct": 2.9371,
-        "pnl_no_touch_median_pct": 0.0,
+        "pnl_no_touch_median_pct": -0.0,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 15.0,
@@ -23649,13 +23649,13 @@
       },
       "freshness": {
         "last_bar_date": "2026-12-04T00:00:00",
-        "days_since_last_bar": 0,
+        "days_since_last_bar": 3,
         "freshness_status": "fresh",
         "sessions_since_last_bar": 0,
         "last_bar_synthetic": false,
         "last_bar_in_progress": false,
         "freshness_reserve": null,
-        "asof_utc": "2026-12-04T21:49:50.728163+00:00",
+        "asof_utc": "2026-12-07T01:12:39.914410+00:00",
         "venue": "EURONEXT",
         "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
       },
@@ -23723,13 +23723,13 @@
       },
       "freshness": {
         "last_bar_date": "2026-12-04T16:00:00+00:00",
-        "days_since_last_bar": 0,
+        "days_since_last_bar": 3,
         "freshness_status": "fresh",
         "sessions_since_last_bar": 0,
         "last_bar_synthetic": false,
         "last_bar_in_progress": false,
         "freshness_reserve": null,
-        "asof_utc": "2026-12-04T21:49:50.728163+00:00",
+        "asof_utc": "2026-12-07T01:12:39.914410+00:00",
         "venue": "EURONEXT",
         "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
       },
@@ -23780,13 +23780,13 @@
       },
       "freshness": {
         "last_bar_date": "2026-12-04T16:00:00+00:00",
-        "days_since_last_bar": 0,
+        "days_since_last_bar": 3,
         "freshness_status": "fresh",
         "sessions_since_last_bar": 0,
         "last_bar_synthetic": false,
         "last_bar_in_progress": false,
         "freshness_reserve": null,
-        "asof_utc": "2026-12-04T21:49:50.728163+00:00",
+        "asof_utc": "2026-12-07T01:12:39.914410+00:00",
         "venue": "EURONEXT",
         "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
       },
@@ -24123,7 +24123,7 @@
         }
       }
     ],
-    "generated_at": "2026-12-04T21:49:54.387992+00:00",
+    "generated_at": "2026-12-07T01:12:42.979195+00:00",
     "history_file": "data/v3/episodes/AL2SI_episodes.json"
   },
   "setup": {
@@ -24213,6 +24213,12 @@
       }
     ],
     "counts_by_class": {
+      "252": {
+        "NOISE": 0,
+        "PULLBACK": 2,
+        "CORRECTION": 1,
+        "CAPITULATION": 1
+      },
       "63": {
         "NOISE": 9,
         "PULLBACK": 3,
@@ -24225,12 +24231,6 @@
         "CORRECTION": 1,
         "CAPITULATION": 2
       },
-      "252": {
-        "NOISE": 0,
-        "PULLBACK": 2,
-        "CORRECTION": 1,
-        "CAPITULATION": 1
-      },
       "20": {
         "NOISE": 21,
         "PULLBACK": 19,
@@ -24238,13 +24238,13 @@
         "CAPITULATION": 7
       }
     },
-    "generated_at": "2026-12-04T21:49:54.469861+00:00"
+    "generated_at": "2026-12-07T01:12:43.045544+00:00"
   },
   "profiles": {
     "version": "profiles/1.0",
     "provenance": "v3",
     "status": "UNVALIDATED",
-    "generated_at": "2026-12-04T21:37:59.039352+00:00",
+    "generated_at": "2026-12-07T01:03:37.900945+00:00",
     "n_occasions": 724,
     "zones_open_episodes": [
       {
