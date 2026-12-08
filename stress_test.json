@@ -1,31 +1,30 @@
 {
   "available": true,
-  "generated_at": "2026-12-07T21:46:42.927796+00:00",
+  "generated_at": "2026-12-08T01:34:32.625604+00:00",
   "weights_eur": {
-    "267260": 375.8,
-    "326030": 453.12,
-    "AL2SI": 287.4,
+    "267260": 370.58,
+    "326030": 376.94,
+    "AL2SI": 270.76,
     "ALCPB": 607.58,
     "BESI": 212.8,
     "COIN": 372.98,
-    "ENR": 253.2,
-    "EVT": 157.9,
+    "ENR": 251.52,
+    "EVT": 159.19,
     "FIG": 596.2,
-    "IONQ": 371.89,
+    "IONQ": 373.09,
     "IS0E": 612.22,
     "LRCX": 314.0,
-    "NEX": 123.0,
+    "NEX": 122.1,
     "NNE": 150.8,
     "NOK": 510.5,
     "NVTS": 505.83,
-    "PLTR": 492.71,
-    "PRY": 213.7,
+    "PLTR": 489.93,
     "R3NK": 143.44,
-    "RGTI": 285.77,
-    "SOI": 315.3,
-    "SRT3": 606.8
+    "RGTI": 390.2,
+    "SOI": 305.85,
+    "SRT3": 605.0
   },
-  "total_notional_eur": 7962.94,
+  "total_notional_eur": 7741.51,
   "capital_total_eur": 2000.0,
   "periods_tested": [
     "Lehman_2008",
@@ -43,16 +42,16 @@
       "end_recovery_date": "2009-09-30",
       "context": "Lehman bankruptcy → S&P -57%, recovery ~12 mois",
       "severity": "extreme",
-      "coverage_pct": 89.6,
+      "coverage_pct": 90.3,
       "coverage_note": "panier RECONSTITUE a 90 % du notionnel a l'ouverture de la periode : les lignes dont la serie DEBUTE plus tard rejoignent le panier en cours de route. Leur arrivee gonfle la valeur du portefeuille sans qu'aucun gain n'ait ete realise, ce qui DEFORME le drawdown (mesure contre la valeur initiale). Le chiffre ci-dessous n'est donc pas le drawdown qu'aurait subi le portefeuille ACTUEL. Remplacement prevu : `portfolio_stress()` (chantier B2), qui propage un choc par les betas au lieu de rejouer les prix ligne a ligne.",
-      "portfolio_initial_eur": 7134.02,
-      "portfolio_min_eur": 798.03,
-      "portfolio_final_eur": 7833.4,
-      "max_dd_panel_pct": -88.81,
-      "final_pnl_pct": 9.8,
+      "portfolio_initial_eur": 6993.99,
+      "portfolio_min_eur": 719.67,
+      "portfolio_final_eur": 7599.05,
+      "max_dd_panel_pct": -89.71,
+      "final_pnl_pct": 8.65,
       "recovery_sessions": 228,
       "recovered_within_window": true,
-      "pct_time_in_drawdown": 84.8,
+      "pct_time_in_drawdown": 85.9,
       "best_ticker": "267260",
       "worst_ticker": "NEX",
       "proxies_used": [
@@ -141,25 +140,25 @@
       "tickers_perf": {
         "267260": {
           "proxy_used": "^KS11",
-          "initial_value_eur": 375.8,
-          "min_value_eur": 254.21,
-          "final_value_eur": 457.66,
+          "initial_value_eur": 370.58,
+          "min_value_eur": 250.68,
+          "final_value_eur": 451.31,
           "max_dd_pct": -32.35,
           "final_pnl_pct": 21.78
         },
         "326030": {
           "proxy_used": "^KS11",
-          "initial_value_eur": 453.12,
-          "min_value_eur": 306.52,
-          "final_value_eur": 551.83,
+          "initial_value_eur": 376.94,
+          "min_value_eur": 254.98,
+          "final_value_eur": 459.05,
           "max_dd_pct": -32.35,
           "final_pnl_pct": 21.78
         },
         "AL2SI": {
           "proxy_used": "^FCHI",
-          "initial_value_eur": 287.4,
-          "min_value_eur": 173.67,
-          "final_value_eur": 262.94,
+          "initial_value_eur": 270.76,
+          "min_value_eur": 163.62,
+          "final_value_eur": 247.71,
           "max_dd_pct": -39.57,
           "final_pnl_pct": -8.51
         },
@@ -189,17 +188,17 @@
         },
         "ENR": {
           "proxy_used": "^GDAXI",
-          "initial_value_eur": 253.2,
-          "min_value_eur": 153.09,
-          "final_value_eur": 238.56,
+          "initial_value_eur": 251.52,
+          "min_value_eur": 152.07,
+          "final_value_eur": 236.98,
           "max_dd_pct": -39.54,
           "final_pnl_pct": -5.78
         },
         "EVT": {
           "proxy_used": null,
-          "initial_value_eur": 157.9,
-          "min_value_eur": 67.85,
-          "final_value_eur": 194.91,
+          "initial_value_eur": 159.19,
+          "min_value_eur": 68.4,
+          "final_value_eur": 196.5,
           "max_dd_pct": -57.03,
           "final_pnl_pct": 23.44
         },
@@ -213,9 +212,9 @@
         },
         "IONQ": {
           "proxy_used": "^GSPC",
-          "initial_value_eur": 371.89,
-          "min_value_eur": 210.95,
-          "final_value_eur": 330.7,
+          "initial_value_eur": 373.09,
+          "min_value_eur": 211.63,
+          "final_value_eur": 331.77,
           "max_dd_pct": -43.28,
           "final_pnl_pct": -11.07
         },
@@ -237,9 +236,9 @@
         },
         "NEX": {
           "proxy_used": null,
-          "initial_value_eur": 123.0,
-          "min_value_eur": 45.29,
-          "final_value_eur": 99.13,
+          "initial_value_eur": 122.1,
+          "min_value_eur": 44.96,
+          "final_value_eur": 98.4,
           "max_dd_pct": -63.17,
           "final_pnl_pct": -19.41
         },
@@ -269,19 +268,11 @@
         },
         "PLTR": {
           "proxy_used": "IGV",
-          "initial_value_eur": 492.71,
-          "min_value_eur": 293.65,
-          "final_value_eur": 472.18,
+          "initial_value_eur": 489.93,
+          "min_value_eur": 291.99,
+          "final_value_eur": 469.52,
           "max_dd_pct": -40.4,
           "final_pnl_pct": -4.17
-        },
-        "PRY": {
-          "proxy_used": null,
-          "initial_value_eur": 213.7,
-          "min_value_eur": 84.41,
-          "final_value_eur": 189.17,
-          "max_dd_pct": -60.5,
-          "final_pnl_pct": -11.48
         },
         "R3NK": {
           "proxy_used": "^GDAXI",
@@ -293,25 +284,25 @@
         },
         "RGTI": {
           "proxy_used": "^GSPC",
-          "initial_value_eur": 285.77,
-          "min_value_eur": 162.1,
-          "final_value_eur": 254.12,
+          "initial_value_eur": 390.2,
+          "min_value_eur": 221.33,
+          "final_value_eur": 346.99,
           "max_dd_pct": -43.28,
           "final_pnl_pct": -11.07
         },
         "SOI": {
           "proxy_used": null,
-          "initial_value_eur": 315.3,
-          "min_value_eur": 138.34,
-          "final_value_eur": 665.39,
+          "initial_value_eur": 305.85,
+          "min_value_eur": 134.2,
+          "final_value_eur": 645.45,
           "max_dd_pct": -56.12,
           "final_pnl_pct": 111.04
         },
         "SRT3": {
           "proxy_used": null,
-          "initial_value_eur": 606.8,
-          "min_value_eur": 231.34,
-          "final_value_eur": 484.1,
+          "initial_value_eur": 605.0,
+          "min_value_eur": 230.66,
+          "final_value_eur": 482.66,
           "max_dd_pct": -61.87,
           "final_pnl_pct": -20.22
         }
@@ -327,14 +318,14 @@
       "severity": "severe_fast",
       "coverage_pct": 100.0,
       "coverage_note": null,
-      "portfolio_initial_eur": 7962.94,
-      "portfolio_min_eur": 643.02,
-      "portfolio_final_eur": 9688.39,
-      "max_dd_panel_pct": -91.92,
-      "final_pnl_pct": 21.67,
-      "recovery_sessions": 76,
+      "portfolio_initial_eur": 7741.51,
+      "portfolio_min_eur": 575.25,
+      "portfolio_final_eur": 9590.65,
+      "max_dd_panel_pct": -92.57,
+      "final_pnl_pct": 23.89,
+      "recovery_sessions": 74,
       "recovered_within_window": true,
-      "pct_time_in_drawdown": 70.5,
+      "pct_time_in_drawdown": 67.4,
       "best_ticker": "SRT3",
       "worst_ticker": "AL2SI",
       "proxies_used": [
@@ -393,25 +384,25 @@
       "tickers_perf": {
         "267260": {
           "proxy_used": null,
-          "initial_value_eur": 375.8,
-          "min_value_eur": 182.32,
-          "final_value_eur": 442.77,
+          "initial_value_eur": 370.58,
+          "min_value_eur": 179.79,
+          "final_value_eur": 436.62,
           "max_dd_pct": -51.49,
           "final_pnl_pct": 17.82
         },
         "326030": {
           "proxy_used": "^KS11",
-          "initial_value_eur": 453.12,
-          "min_value_eur": 298.82,
-          "final_value_eur": 493.54,
+          "initial_value_eur": 376.94,
+          "min_value_eur": 248.58,
+          "final_value_eur": 410.56,
           "max_dd_pct": -34.05,
           "final_pnl_pct": 8.92
         },
         "AL2SI": {
           "proxy_used": null,
-          "initial_value_eur": 287.4,
-          "min_value_eur": 123.38,
-          "final_value_eur": 245.67,
+          "initial_value_eur": 270.76,
+          "min_value_eur": 116.24,
+          "final_value_eur": 231.45,
           "max_dd_pct": -57.07,
           "final_pnl_pct": -14.52
         },
@@ -441,17 +432,17 @@
         },
         "ENR": {
           "proxy_used": "^GDAXI",
-          "initial_value_eur": 253.2,
-          "min_value_eur": 155.01,
-          "final_value_eur": 237.26,
+          "initial_value_eur": 251.52,
+          "min_value_eur": 153.98,
+          "final_value_eur": 235.68,
           "max_dd_pct": -38.78,
           "final_pnl_pct": -6.3
         },
         "EVT": {
           "proxy_used": null,
-          "initial_value_eur": 157.9,
-          "min_value_eur": 112.42,
-          "final_value_eur": 131.13,
+          "initial_value_eur": 159.19,
+          "min_value_eur": 113.34,
+          "final_value_eur": 132.2,
           "max_dd_pct": -28.8,
           "final_pnl_pct": -16.95
         },
@@ -465,9 +456,9 @@
         },
         "IONQ": {
           "proxy_used": "ARKQ",
-          "initial_value_eur": 371.89,
-          "min_value_eur": 235.24,
-          "final_value_eur": 469.54,
+          "initial_value_eur": 373.09,
+          "min_value_eur": 236.0,
+          "final_value_eur": 471.06,
           "max_dd_pct": -36.74,
           "final_pnl_pct": 26.26
         },
@@ -489,9 +480,9 @@
         },
         "NEX": {
           "proxy_used": null,
-          "initial_value_eur": 123.0,
-          "min_value_eur": 61.19,
-          "final_value_eur": 117.84,
+          "initial_value_eur": 122.1,
+          "min_value_eur": 60.74,
+          "final_value_eur": 116.97,
           "max_dd_pct": -50.25,
           "final_pnl_pct": -4.2
         },
@@ -521,19 +512,11 @@
         },
         "PLTR": {
           "proxy_used": "IGV",
-          "initial_value_eur": 492.71,
-          "min_value_eur": 343.44,
-          "final_value_eur": 549.07,
+          "initial_value_eur": 489.93,
+          "min_value_eur": 341.5,
+          "final_value_eur": 545.97,
           "max_dd_pct": -30.3,
           "final_pnl_pct": 11.44
-        },
-        "PRY": {
-          "proxy_used": null,
-          "initial_value_eur": 213.7,
-          "min_value_eur": 120.69,
-          "final_value_eur": 197.99,
-          "max_dd_pct": -43.52,
-          "final_pnl_pct": -7.35
         },
         "R3NK": {
           "proxy_used": "^GDAXI",
@@ -545,25 +528,25 @@
         },
         "RGTI": {
           "proxy_used": "ARKQ",
-          "initial_value_eur": 285.77,
-          "min_value_eur": 180.77,
-          "final_value_eur": 360.81,
+          "initial_value_eur": 390.2,
+          "min_value_eur": 246.82,
+          "final_value_eur": 492.66,
           "max_dd_pct": -36.74,
           "final_pnl_pct": 26.26
         },
         "SOI": {
           "proxy_used": null,
-          "initial_value_eur": 315.3,
-          "min_value_eur": 205.42,
-          "final_value_eur": 393.4,
+          "initial_value_eur": 305.85,
+          "min_value_eur": 199.26,
+          "final_value_eur": 381.61,
           "max_dd_pct": -34.85,
           "final_pnl_pct": 24.77
         },
         "SRT3": {
           "proxy_used": null,
-          "initial_value_eur": 606.8,
-          "min_value_eur": 440.44,
-          "final_value_eur": 888.01,
+          "initial_value_eur": 605.0,
+          "min_value_eur": 439.13,
+          "final_value_eur": 885.38,
           "max_dd_pct": -27.42,
           "final_pnl_pct": 46.34
         }
@@ -577,16 +560,16 @@
       "end_recovery_date": "2024-01-19",
       "context": "Fed hikes + inflation → S&P -25% sur 10 mois, recovery 15 mois",
       "severity": "long",
-      "coverage_pct": 89.6,
+      "coverage_pct": 90.3,
       "coverage_note": "panier RECONSTITUE a 90 % du notionnel a l'ouverture de la periode : les lignes dont la serie DEBUTE plus tard rejoignent le panier en cours de route. Leur arrivee gonfle la valeur du portefeuille sans qu'aucun gain n'ait ete realise, ce qui DEFORME le drawdown (mesure contre la valeur initiale). Le chiffre ci-dessous n'est donc pas le drawdown qu'aurait subi le portefeuille ACTUEL. Remplacement prevu : `portfolio_stress()` (chantier B2), qui propage un choc par les betas au lieu de rejouer les prix ligne a ligne.",
-      "portfolio_initial_eur": 7134.02,
-      "portfolio_min_eur": 810.05,
-      "portfolio_final_eur": 7228.38,
-      "max_dd_panel_pct": -88.65,
-      "final_pnl_pct": 1.32,
+      "portfolio_initial_eur": 6993.99,
+      "portfolio_min_eur": 735.29,
+      "portfolio_final_eur": 6919.63,
+      "max_dd_panel_pct": -89.49,
+      "final_pnl_pct": -1.06,
       "recovery_sessions": 400,
       "recovered_within_window": true,
-      "pct_time_in_drawdown": 93.6,
+      "pct_time_in_drawdown": 96.1,
       "best_ticker": "IS0E",
       "worst_ticker": "ALCPB",
       "proxies_used": [
@@ -615,25 +598,25 @@
       "tickers_perf": {
         "267260": {
           "proxy_used": null,
-          "initial_value_eur": 375.8,
-          "min_value_eur": 286.58,
-          "final_value_eur": 1798.77,
+          "initial_value_eur": 370.58,
+          "min_value_eur": 282.6,
+          "final_value_eur": 1773.79,
           "max_dd_pct": -23.74,
           "final_pnl_pct": 378.65
         },
         "326030": {
           "proxy_used": null,
-          "initial_value_eur": 453.12,
-          "min_value_eur": 240.98,
-          "final_value_eur": 412.65,
+          "initial_value_eur": 376.94,
+          "min_value_eur": 200.47,
+          "final_value_eur": 343.27,
           "max_dd_pct": -46.82,
           "final_pnl_pct": -8.93
         },
         "AL2SI": {
           "proxy_used": null,
-          "initial_value_eur": 287.4,
-          "min_value_eur": 50.83,
-          "final_value_eur": 108.06,
+          "initial_value_eur": 270.76,
+          "min_value_eur": 47.89,
+          "final_value_eur": 101.8,
           "max_dd_pct": -82.31,
           "final_pnl_pct": -62.4
         },
@@ -663,17 +646,17 @@
         },
         "ENR": {
           "proxy_used": null,
-          "initial_value_eur": 253.2,
-          "min_value_eur": 74.98,
-          "final_value_eur": 127.91,
+          "initial_value_eur": 251.52,
+          "min_value_eur": 74.48,
+          "final_value_eur": 127.06,
           "max_dd_pct": -70.39,
           "final_pnl_pct": -49.48
         },
         "EVT": {
           "proxy_used": null,
-          "initial_value_eur": 157.9,
-          "min_value_eur": 55.24,
-          "final_value_eur": 55.24,
+          "initial_value_eur": 159.19,
+          "min_value_eur": 55.69,
+          "final_value_eur": 55.69,
           "max_dd_pct": -65.01,
           "final_pnl_pct": -65.01
         },
@@ -687,9 +670,9 @@
         },
         "IONQ": {
           "proxy_used": null,
-          "initial_value_eur": 371.89,
-          "min_value_eur": 65.99,
-          "final_value_eur": 228.2,
+          "initial_value_eur": 373.09,
+          "min_value_eur": 66.2,
+          "final_value_eur": 228.94,
           "max_dd_pct": -82.26,
           "final_pnl_pct": -38.64
         },
@@ -711,9 +694,9 @@
         },
         "NEX": {
           "proxy_used": null,
-          "initial_value_eur": 123.0,
-          "min_value_eur": 93.26,
-          "final_value_eur": 121.82,
+          "initial_value_eur": 122.1,
+          "min_value_eur": 92.57,
+          "final_value_eur": 120.93,
           "max_dd_pct": -24.18,
           "final_pnl_pct": -0.96
         },
@@ -743,19 +726,11 @@
         },
         "PLTR": {
           "proxy_used": null,
-          "initial_value_eur": 492.71,
-          "min_value_eur": 159.54,
-          "final_value_eur": 436.07,
+          "initial_value_eur": 489.93,
+          "min_value_eur": 158.64,
+          "final_value_eur": 433.61,
           "max_dd_pct": -67.62,
           "final_pnl_pct": -11.49
-        },
-        "PRY": {
-          "proxy_used": null,
-          "initial_value_eur": 213.7,
-          "min_value_eur": 166.48,
-          "final_value_eur": 269.03,
-          "max_dd_pct": -22.1,
-          "final_pnl_pct": 25.89
         },
         "R3NK": {
           "proxy_used": "^GDAXI",
@@ -767,25 +742,25 @@
         },
         "RGTI": {
           "proxy_used": "ARKQ",
-          "initial_value_eur": 285.77,
-          "min_value_eur": 143.28,
-          "final_value_eur": 194.24,
+          "initial_value_eur": 390.2,
+          "min_value_eur": 195.65,
+          "final_value_eur": 265.22,
           "max_dd_pct": -49.86,
           "final_pnl_pct": -32.03
         },
         "SOI": {
           "proxy_used": null,
-          "initial_value_eur": 315.3,
-          "min_value_eur": 172.27,
-          "final_value_eur": 205.69,
+          "initial_value_eur": 305.85,
+          "min_value_eur": 167.11,
+          "final_value_eur": 199.53,
           "max_dd_pct": -45.36,
           "final_pnl_pct": -34.76
         },
         "SRT3": {
           "proxy_used": null,
-          "initial_value_eur": 606.8,
-          "min_value_eur": 225.23,
-          "final_value_eur": 307.44,
+          "initial_value_eur": 605.0,
+          "min_value_eur": 224.56,
+          "final_value_eur": 306.52,
           "max_dd_pct": -62.88,
           "final_pnl_pct": -49.33
         }
@@ -799,13 +774,13 @@
       "end_recovery_date": "2019-04-12",
       "context": "Powell pivot tardif → S&P -20% en 12 semaines, recovery 4 mois",
       "severity": "moderate",
-      "coverage_pct": 67.3,
+      "coverage_pct": 67.5,
       "coverage_note": "panier RECONSTITUE a 67 % du notionnel a l'ouverture de la periode : les lignes dont la serie DEBUTE plus tard rejoignent le panier en cours de route. Leur arrivee gonfle la valeur du portefeuille sans qu'aucun gain n'ait ete realise, ce qui DEFORME le drawdown (mesure contre la valeur initiale). Le chiffre ci-dessous n'est donc pas le drawdown qu'aurait subi le portefeuille ACTUEL. Remplacement prevu : `portfolio_stress()` (chantier B2), qui propage un choc par les betas au lieu de rejouer les prix ligne a ligne.",
-      "portfolio_initial_eur": 5360.46,
-      "portfolio_min_eur": 3551.39,
-      "portfolio_final_eur": 8035.47,
-      "max_dd_panel_pct": -33.75,
-      "final_pnl_pct": 49.9,
+      "portfolio_initial_eur": 5222.62,
+      "portfolio_min_eur": 3289.61,
+      "portfolio_final_eur": 7871.33,
+      "max_dd_panel_pct": -37.01,
+      "final_pnl_pct": 50.72,
       "recovery_sessions": 1,
       "recovered_within_window": true,
       "pct_time_in_drawdown": 5.2,
@@ -867,25 +842,25 @@
       "tickers_perf": {
         "267260": {
           "proxy_used": null,
-          "initial_value_eur": 375.8,
-          "min_value_eur": 211.16,
-          "final_value_eur": 261.34,
+          "initial_value_eur": 370.58,
+          "min_value_eur": 208.23,
+          "final_value_eur": 257.71,
           "max_dd_pct": -43.81,
           "final_pnl_pct": -30.46
         },
         "326030": {
           "proxy_used": "^KS11",
-          "initial_value_eur": 453.12,
-          "min_value_eur": 397.18,
-          "final_value_eur": 443.15,
+          "initial_value_eur": 376.94,
+          "min_value_eur": 330.41,
+          "final_value_eur": 368.65,
           "max_dd_pct": -12.35,
           "final_pnl_pct": -2.2
         },
         "AL2SI": {
           "proxy_used": null,
-          "initial_value_eur": 287.4,
-          "min_value_eur": 245.54,
-          "final_value_eur": 287.4,
+          "initial_value_eur": 270.76,
+          "min_value_eur": 231.32,
+          "final_value_eur": 270.76,
           "max_dd_pct": -14.57,
           "final_pnl_pct": 0.0
         },
@@ -915,17 +890,17 @@
         },
         "ENR": {
           "proxy_used": "^GDAXI",
-          "initial_value_eur": 253.2,
-          "min_value_eur": 214.68,
-          "final_value_eur": 246.81,
+          "initial_value_eur": 251.52,
+          "min_value_eur": 213.26,
+          "final_value_eur": 245.17,
           "max_dd_pct": -15.21,
           "final_pnl_pct": -2.52
         },
         "EVT": {
           "proxy_used": null,
-          "initial_value_eur": 157.9,
-          "min_value_eur": 136.3,
-          "final_value_eur": 206.46,
+          "initial_value_eur": 159.19,
+          "min_value_eur": 137.42,
+          "final_value_eur": 208.15,
           "max_dd_pct": -13.68,
           "final_pnl_pct": 30.75
         },
@@ -939,9 +914,9 @@
         },
         "IONQ": {
           "proxy_used": "ARKQ",
-          "initial_value_eur": 371.89,
-          "min_value_eur": 297.28,
-          "final_value_eur": 374.55,
+          "initial_value_eur": 373.09,
+          "min_value_eur": 298.24,
+          "final_value_eur": 375.76,
           "max_dd_pct": -20.06,
           "final_pnl_pct": 0.71
         },
@@ -963,9 +938,9 @@
         },
         "NEX": {
           "proxy_used": null,
-          "initial_value_eur": 123.0,
-          "min_value_eur": 101.21,
-          "final_value_eur": 138.19,
+          "initial_value_eur": 122.1,
+          "min_value_eur": 100.47,
+          "final_value_eur": 137.17,
           "max_dd_pct": -17.72,
           "final_pnl_pct": 12.35
         },
@@ -995,19 +970,11 @@
         },
         "PLTR": {
           "proxy_used": "IGV",
-          "initial_value_eur": 492.71,
-          "min_value_eur": 388.26,
-          "final_value_eur": 523.69,
+          "initial_value_eur": 489.93,
+          "min_value_eur": 386.06,
+          "final_value_eur": 520.73,
           "max_dd_pct": -21.2,
           "final_pnl_pct": 6.29
-        },
-        "PRY": {
-          "proxy_used": null,
-          "initial_value_eur": 213.7,
-          "min_value_eur": 158.11,
-          "final_value_eur": 158.11,
-          "max_dd_pct": -26.01,
-          "final_pnl_pct": -26.01
         },
         "R3NK": {
           "proxy_used": "^GDAXI",
@@ -1019,25 +986,25 @@
         },
         "RGTI": {
           "proxy_used": "ARKQ",
-          "initial_value_eur": 285.77,
-          "min_value_eur": 228.44,
-          "final_value_eur": 287.81,
+          "initial_value_eur": 390.2,
+          "min_value_eur": 311.92,
+          "final_value_eur": 392.99,
           "max_dd_pct": -20.06,
           "final_pnl_pct": 0.71
         },
         "SOI": {
           "proxy_used": null,
-          "initial_value_eur": 315.3,
-          "min_value_eur": 226.47,
-          "final_value_eur": 387.99,
+          "initial_value_eur": 305.85,
+          "min_value_eur": 219.68,
+          "final_value_eur": 376.36,
           "max_dd_pct": -28.17,
           "final_pnl_pct": 23.05
         },
         "SRT3": {
           "proxy_used": null,
-          "initial_value_eur": 606.8,
-          "min_value_eur": 459.3,
-          "final_value_eur": 708.61,
+          "initial_value_eur": 605.0,
+          "min_value_eur": 457.93,
+          "final_value_eur": 706.51,
           "max_dd_pct": -24.31,
           "final_pnl_pct": 16.78
         }
@@ -1053,11 +1020,11 @@
       "severity": "mild",
       "coverage_pct": 100.0,
       "coverage_note": null,
-      "portfolio_initial_eur": 7962.94,
-      "portfolio_min_eur": 6726.04,
-      "portfolio_final_eur": 8219.18,
-      "max_dd_panel_pct": -15.53,
-      "final_pnl_pct": 3.22,
+      "portfolio_initial_eur": 7741.51,
+      "portfolio_min_eur": 6786.81,
+      "portfolio_final_eur": 7977.61,
+      "max_dd_panel_pct": -12.33,
+      "final_pnl_pct": 3.05,
       "recovery_sessions": 12,
       "recovered_within_window": true,
       "pct_time_in_drawdown": 72.2,
@@ -1074,25 +1041,25 @@
       "tickers_perf": {
         "267260": {
           "proxy_used": null,
-          "initial_value_eur": 375.8,
-          "min_value_eur": 320.64,
-          "final_value_eur": 380.65,
+          "initial_value_eur": 370.58,
+          "min_value_eur": 316.19,
+          "final_value_eur": 375.36,
           "max_dd_pct": -14.68,
           "final_pnl_pct": 1.29
         },
         "326030": {
           "proxy_used": null,
-          "initial_value_eur": 453.12,
-          "min_value_eur": 409.24,
-          "final_value_eur": 575.26,
+          "initial_value_eur": 376.94,
+          "min_value_eur": 340.43,
+          "final_value_eur": 478.54,
           "max_dd_pct": -9.68,
           "final_pnl_pct": 26.95
         },
         "AL2SI": {
           "proxy_used": null,
-          "initial_value_eur": 287.4,
-          "min_value_eur": 242.12,
-          "final_value_eur": 271.0,
+          "initial_value_eur": 270.76,
+          "min_value_eur": 228.11,
+          "final_value_eur": 255.31,
           "max_dd_pct": -15.75,
           "final_pnl_pct": -5.71
         },
@@ -1122,17 +1089,17 @@
         },
         "ENR": {
           "proxy_used": null,
-          "initial_value_eur": 253.2,
-          "min_value_eur": 222.71,
-          "final_value_eur": 242.29,
+          "initial_value_eur": 251.52,
+          "min_value_eur": 221.24,
+          "final_value_eur": 240.68,
           "max_dd_pct": -12.04,
           "final_pnl_pct": -4.31
         },
         "EVT": {
           "proxy_used": null,
-          "initial_value_eur": 157.9,
-          "min_value_eur": 95.43,
-          "final_value_eur": 106.2,
+          "initial_value_eur": 159.19,
+          "min_value_eur": 96.21,
+          "final_value_eur": 107.07,
           "max_dd_pct": -39.56,
           "final_pnl_pct": -32.74
         },
@@ -1146,9 +1113,9 @@
         },
         "IONQ": {
           "proxy_used": null,
-          "initial_value_eur": 371.89,
-          "min_value_eur": 299.79,
-          "final_value_eur": 336.75,
+          "initial_value_eur": 373.09,
+          "min_value_eur": 300.76,
+          "final_value_eur": 337.84,
           "max_dd_pct": -19.39,
           "final_pnl_pct": -9.45
         },
@@ -1170,9 +1137,9 @@
         },
         "NEX": {
           "proxy_used": null,
-          "initial_value_eur": 123.0,
-          "min_value_eur": 114.16,
-          "final_value_eur": 125.06,
+          "initial_value_eur": 122.1,
+          "min_value_eur": 113.32,
+          "final_value_eur": 124.14,
           "max_dd_pct": -7.19,
           "final_pnl_pct": 1.67
         },
@@ -1202,19 +1169,11 @@
         },
         "PLTR": {
           "proxy_used": null,
-          "initial_value_eur": 492.71,
-          "min_value_eur": 441.41,
-          "final_value_eur": 582.31,
+          "initial_value_eur": 489.93,
+          "min_value_eur": 438.91,
+          "final_value_eur": 579.02,
           "max_dd_pct": -10.41,
           "final_pnl_pct": 18.19
-        },
-        "PRY": {
-          "proxy_used": null,
-          "initial_value_eur": 213.7,
-          "min_value_eur": 187.8,
-          "final_value_eur": 207.85,
-          "max_dd_pct": -12.12,
-          "final_pnl_pct": -2.74
         },
         "R3NK": {
           "proxy_used": null,
@@ -1226,25 +1185,25 @@
         },
         "RGTI": {
           "proxy_used": null,
-          "initial_value_eur": 285.77,
-          "min_value_eur": 215.85,
-          "final_value_eur": 268.01,
+          "initial_value_eur": 390.2,
+          "min_value_eur": 294.73,
+          "final_value_eur": 365.95,
           "max_dd_pct": -24.47,
           "final_pnl_pct": -6.21
         },
         "SOI": {
           "proxy_used": null,
-          "initial_value_eur": 315.3,
-          "min_value_eur": 270.37,
-          "final_value_eur": 282.53,
+          "initial_value_eur": 305.85,
+          "min_value_eur": 262.27,
+          "final_value_eur": 274.06,
           "max_dd_pct": -14.25,
           "final_pnl_pct": -10.39
         },
         "SRT3": {
           "proxy_used": null,
-          "initial_value_eur": 606.8,
-          "min_value_eur": 543.74,
-          "final_value_eur": 556.45,
+          "initial_value_eur": 605.0,
+          "min_value_eur": 542.13,
+          "final_value_eur": 554.79,
           "max_dd_pct": -10.39,
           "final_pnl_pct": -8.3
         }
@@ -1254,18 +1213,18 @@
   "panel_summary": {
     "n_periods_ok": 5,
     "n_periods_total": 5,
-    "coverage_min_pct": 67.3,
+    "coverage_min_pct": 67.5,
     "periods_low_coverage": [
       "Lehman_2008",
       "2022_selloff",
       "Q4_2018_Powell_pivot"
     ],
     "coverage_caveat": "certaines periodes n'ouvrent qu'avec une partie du notionnel : les lignes dont la serie debute plus tard rejoignent le panier en cours de periode, ce qui DEFORME le drawdown (mesure contre la valeur initiale). Ces periodes ne decrivent pas le portefeuille actuel et la moyenne en herite. A remplacer par `portfolio_stress()` (chantier B2) : propager un choc par les betas plutot que rejouer les prix ligne a ligne rend le probleme sans objet.",
-    "max_dd_avg_pct": -63.73,
-    "max_dd_median_pct": -88.65,
-    "max_dd_worst_pct": -91.92,
+    "max_dd_avg_pct": -64.22,
+    "max_dd_median_pct": -89.49,
+    "max_dd_worst_pct": -92.57,
     "recovery_sessions_avg": 143,
-    "recovery_sessions_median": 76,
+    "recovery_sessions_median": 74,
     "recovery_sessions_worst": 400,
     "n_recovered_within_window": 5,
     "prob_severe_event_5y_base_rate": 0.35,
@@ -1280,7 +1239,6 @@
     "EVT": "^GDAXI (used for periods before 2007-01-01)",
     "NEX": "^FCHI (used for periods before 2001-06-13)",
     "SOI": "^FCHI (used for periods before 1998-11-13)",
-    "PRY": "FTSEMIB.MI (used for periods before 2007-05-03)",
     "AL2SI": "^FCHI (used for periods before 2018-06-14)",
     "267260": "^KS11 (used for periods before 2017-05-10)",
     "326030": "^KS11 (used for periods before 2020-07-02)"
