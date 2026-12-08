@@ -1,17 +1,17 @@
 {
   "meta": {
     "ticker": "RHM",
-    "spot": 778.1,
+    "spot": 778.0,
     "atr_14": 30.9143,
-    "atr_pct": 3.973,
+    "atr_pct": 3.974,
     "n_levels": 39,
     "n_supports": 13,
     "n_resistances": 26,
     "n_neutral": 0,
     "n_with_plan_role": 0,
     "plans_detected": [],
-    "generated_at": "2026-12-07T21:39:25.899172+00:00",
-    "source_precomputed_at": "2026-12-07T21:39:07.836938+00:00",
+    "generated_at": "2026-12-08T01:05:12.391464+00:00",
+    "source_precomputed_at": "2026-12-08T01:04:58.216311+00:00",
     "calibration_lookup": "v2.0_directional_2closes_0.5atr_band0.25atr",
     "calibration_method": "rolling_daily_long_directional_break",
     "calibration_label_version": "2.0",
@@ -26,7 +26,7 @@
   },
   "summary": {
     "nearest_support": {
-      "price": 775.71,
+      "price": 775.61,
       "subtype": "CAM_S1",
       "distance_pct": -0.307,
       "robustness": 75.0
@@ -34,7 +34,7 @@
     "nearest_resistance": {
       "price": 780.0255,
       "subtype": "HVN",
-      "distance_pct": 0.247,
+      "distance_pct": 0.26,
       "robustness": 90.0
     }
   },
@@ -49,7 +49,7 @@
       "touches": 1.0,
       "age_days": null,
       "raw_meta": {
-        "distance_pct": -11.03,
+        "distance_pct": -11.02,
         "strength": "weak",
         "cluster_sigma": null,
         "classification": "single",
@@ -57,8 +57,8 @@
         "cluster_range_low": 692.3,
         "cluster_range_high": 692.3
       },
-      "distance_pct_to_spot": -11.027,
-      "distance_in_atr": -2.775,
+      "distance_pct_to_spot": -11.015,
+      "distance_in_atr": -2.772,
       "confluence_count": 2,
       "confluence_concepts": [
         "VAL",
@@ -128,7 +128,7 @@
       }
     },
     {
-      "price": 697.1178,
+      "price": 697.1172,
       "type": "bollinger",
       "subtype": "BB_LOWER",
       "side": "support",
@@ -137,8 +137,8 @@
       "touches": null,
       "age_days": null,
       "raw_meta": {},
-      "distance_pct_to_spot": -10.408,
-      "distance_in_atr": -2.62,
+      "distance_pct_to_spot": -10.396,
+      "distance_in_atr": -2.616,
       "confluence_count": 2,
       "confluence_concepts": [
         "S/R_DBSCAN_WEAK",
@@ -221,8 +221,8 @@
       "touches": null,
       "age_days": null,
       "raw_meta": {},
-      "distance_pct_to_spot": -9.556,
-      "distance_in_atr": -2.405,
+      "distance_pct_to_spot": -9.545,
+      "distance_in_atr": -2.402,
       "confluence_count": 2,
       "confluence_concepts": [
         "S/R_DBSCAN_WEAK",
@@ -298,7 +298,7 @@
       }
     },
     {
-      "price": 740.83,
+      "price": 740.77,
       "type": "pivot_classical",
       "subtype": "S3",
       "side": "support",
@@ -307,8 +307,8 @@
       "touches": null,
       "age_days": null,
       "raw_meta": {},
-      "distance_pct_to_spot": -4.79,
-      "distance_in_atr": -1.206,
+      "distance_pct_to_spot": -4.785,
+      "distance_in_atr": -1.204,
       "confluence_count": 1,
       "confluence_concepts": [
         "S2"
@@ -386,7 +386,7 @@
       }
     },
     {
-      "price": 755.77,
+      "price": 755.73,
       "type": "pivot_classical",
       "subtype": "S2",
       "side": "support",
@@ -395,8 +395,8 @@
       "touches": null,
       "age_days": null,
       "raw_meta": {},
-      "distance_pct_to_spot": -2.87,
-      "distance_in_atr": -0.722,
+      "distance_pct_to_spot": -2.862,
+      "distance_in_atr": -0.72,
       "confluence_count": 7,
       "confluence_concepts": [
         "S1",
@@ -480,22 +480,22 @@
       }
     },
     {
-      "price": 759.2731,
+      "price": 758.6829,
       "type": "anchored_vwap",
       "subtype": "AVWAP_swing_low",
       "side": "support",
       "source": "anchored_vwap.anchors[2026-11-20]",
       "source_weight": 0.75,
       "touches": null,
-      "age_days": 17,
+      "age_days": 18,
       "raw_meta": {
         "anchor_date": "2026-11-20",
         "anchor_event": "swing_low",
         "anchor_price": 692.3,
         "bars_since_anchor": 11
       },
-      "distance_pct_to_spot": -2.42,
-      "distance_in_atr": -0.609,
+      "distance_pct_to_spot": -2.483,
+      "distance_in_atr": -0.625,
       "confluence_count": 7,
       "confluence_concepts": [
         "S1",
@@ -517,69 +517,69 @@
         "available": true,
         "bucket_match_quality": "exact",
         "dim_key": "anchored_vwap|support|0.5-1|high",
-        "n_samples_in_bucket": 170,
+        "n_samples_in_bucket": 171,
         "n_touched_h1": 62,
-        "p_touch_h1": 0.3647,
-        "ci95_lo_p_touch_h1": 0.2961,
-        "ci95_hi_p_touch_h1": 0.4393,
-        "p_approach_h1": 0.3647,
-        "ci95_lo_p_approach_h1": 0.2961,
-        "ci95_hi_p_approach_h1": 0.4393,
-        "p_reach_h1": 0.2235,
-        "ci95_lo_p_reach_h1": 0.1674,
-        "ci95_hi_p_reach_h1": 0.2919,
+        "p_touch_h1": 0.3626,
+        "ci95_lo_p_touch_h1": 0.2943,
+        "ci95_hi_p_touch_h1": 0.4369,
+        "p_approach_h1": 0.3626,
+        "ci95_lo_p_approach_h1": 0.2943,
+        "ci95_hi_p_approach_h1": 0.4369,
+        "p_reach_h1": 0.2222,
+        "ci95_lo_p_reach_h1": 0.1664,
+        "ci95_hi_p_reach_h1": 0.2903,
         "n_touched_h3": 88,
-        "p_touch_h3": 0.5176,
-        "ci95_lo_p_touch_h3": 0.443,
-        "ci95_hi_p_touch_h3": 0.5915,
-        "p_approach_h3": 0.5176,
-        "ci95_lo_p_approach_h3": 0.443,
-        "ci95_hi_p_approach_h3": 0.5915,
-        "p_reach_h3": 0.4,
-        "ci95_lo_p_reach_h3": 0.3294,
-        "ci95_hi_p_reach_h3": 0.4751,
+        "p_touch_h3": 0.5146,
+        "ci95_lo_p_touch_h3": 0.4402,
+        "ci95_hi_p_touch_h3": 0.5884,
+        "p_approach_h3": 0.5146,
+        "ci95_lo_p_approach_h3": 0.4402,
+        "ci95_hi_p_approach_h3": 0.5884,
+        "p_reach_h3": 0.3977,
+        "ci95_lo_p_reach_h3": 0.3273,
+        "ci95_hi_p_reach_h3": 0.4725,
         "p_break_after_touch_h3": 0.1591,
         "ci95_lo_p_break_after_touch_h3": 0.0972,
         "ci95_hi_p_break_after_touch_h3": 0.2495,
-        "p_break_unconditional_h3": 0.0824,
-        "ci95_lo_p_break_unconditional_h3": 0.0497,
-        "ci95_hi_p_break_unconditional_h3": 0.1335,
+        "p_break_unconditional_h3": 0.0819,
+        "ci95_lo_p_break_unconditional_h3": 0.0494,
+        "ci95_hi_p_break_unconditional_h3": 0.1327,
         "n_touched_h5": 106,
-        "p_touch_h5": 0.6235,
-        "ci95_lo_p_touch_h5": 0.5487,
-        "ci95_hi_p_touch_h5": 0.6929,
-        "p_approach_h5": 0.6235,
-        "ci95_lo_p_approach_h5": 0.5487,
-        "ci95_hi_p_approach_h5": 0.6929,
-        "p_reach_h5": 0.5412,
-        "ci95_lo_p_reach_h5": 0.4662,
-        "ci95_hi_p_reach_h5": 0.6143,
+        "p_touch_h5": 0.6199,
+        "ci95_lo_p_touch_h5": 0.5452,
+        "ci95_hi_p_touch_h5": 0.6892,
+        "p_approach_h5": 0.6199,
+        "ci95_lo_p_approach_h5": 0.5452,
+        "ci95_hi_p_approach_h5": 0.6892,
+        "p_reach_h5": 0.538,
+        "ci95_lo_p_reach_h5": 0.4633,
+        "ci95_hi_p_reach_h5": 0.6111,
         "p_break_after_touch_h5": 0.2642,
         "ci95_lo_p_break_after_touch_h5": 0.1895,
         "ci95_hi_p_break_after_touch_h5": 0.3553,
-        "p_break_unconditional_h5": 0.1647,
-        "ci95_lo_p_break_unconditional_h5": 0.1165,
-        "ci95_hi_p_break_unconditional_h5": 0.2277,
+        "p_break_unconditional_h5": 0.1637,
+        "ci95_lo_p_break_unconditional_h5": 0.1158,
+        "ci95_hi_p_break_unconditional_h5": 0.2265,
         "n_touched_h10": 128,
-        "p_touch_h10": 0.7529,
-        "ci95_lo_p_touch_h10": 0.683,
-        "ci95_hi_p_touch_h10": 0.8117,
-        "p_approach_h10": 0.7529,
-        "ci95_lo_p_approach_h10": 0.683,
-        "ci95_hi_p_approach_h10": 0.8117,
-        "p_reach_h10": 0.6941,
-        "ci95_lo_p_reach_h10": 0.6212,
-        "ci95_hi_p_reach_h10": 0.7585,
+        "p_touch_h10": 0.7485,
+        "ci95_lo_p_touch_h10": 0.6785,
+        "ci95_hi_p_touch_h10": 0.8076,
+        "p_approach_h10": 0.7485,
+        "ci95_lo_p_approach_h10": 0.6785,
+        "ci95_hi_p_approach_h10": 0.8076,
+        "p_reach_h10": 0.6901,
+        "ci95_lo_p_reach_h10": 0.6172,
+        "ci95_hi_p_reach_h10": 0.7546,
         "p_break_after_touch_h10": 0.4297,
         "ci95_lo_p_break_after_touch_h10": 0.3472,
         "ci95_hi_p_break_after_touch_h10": 0.5163,
-        "p_break_unconditional_h10": 0.3235,
-        "ci95_lo_p_break_unconditional_h10": 0.2578,
-        "ci95_hi_p_break_unconditional_h10": 0.3971
+        "p_break_unconditional_h10": 0.3216,
+        "ci95_lo_p_break_unconditional_h10": 0.2562,
+        "ci95_hi_p_break_unconditional_h10": 0.3949
       }
     },
     {
-      "price": 763.74,
+      "price": 763.65,
       "type": "pivot_camarilla",
       "subtype": "CAM_S4",
       "side": "support",
@@ -588,8 +588,8 @@
       "touches": null,
       "age_days": null,
       "raw_meta": {},
-      "distance_pct_to_spot": -1.846,
-      "distance_in_atr": -0.465,
+      "distance_pct_to_spot": -1.844,
+      "distance_in_atr": -0.464,
       "confluence_count": 8,
       "confluence_concepts": [
         "S1",
@@ -674,7 +674,7 @@
       }
     },
     {
-      "price": 764.25,
+      "price": 764.245,
       "type": "moving_average",
       "subtype": "MA20",
       "side": "support",
@@ -683,8 +683,8 @@
       "touches": null,
       "age_days": null,
       "raw_meta": {},
-      "distance_pct_to_spot": -1.78,
-      "distance_in_atr": -0.448,
+      "distance_pct_to_spot": -1.768,
+      "distance_in_atr": -0.445,
       "confluence_count": 8,
       "confluence_concepts": [
         "S1",
@@ -769,7 +769,7 @@
       }
     },
     {
-      "price": 764.25,
+      "price": 764.245,
       "type": "bollinger",
       "subtype": "BB_MIDDLE",
       "side": "support",
@@ -778,8 +778,8 @@
       "touches": null,
       "age_days": null,
       "raw_meta": {},
-      "distance_pct_to_spot": -1.78,
-      "distance_in_atr": -0.448,
+      "distance_pct_to_spot": -1.768,
+      "distance_in_atr": -0.445,
       "confluence_count": 8,
       "confluence_concepts": [
         "S1",
@@ -863,7 +863,7 @@
       }
     },
     {
-      "price": 766.93,
+      "price": 766.87,
       "type": "pivot_classical",
       "subtype": "S1",
       "side": "support",
@@ -872,8 +872,8 @@
       "touches": null,
       "age_days": null,
       "raw_meta": {},
-      "distance_pct_to_spot": -1.436,
-      "distance_in_atr": -0.361,
+      "distance_pct_to_spot": -1.431,
+      "distance_in_atr": -0.36,
       "confluence_count": 11,
       "confluence_concepts": [
         "HVN",
@@ -958,7 +958,7 @@
       }
     },
     {
-      "price": 770.92,
+      "price": 770.82,
       "type": "pivot_camarilla",
       "subtype": "CAM_S3",
       "side": "support",
@@ -1053,7 +1053,7 @@
       }
     },
     {
-      "price": 773.31,
+      "price": 773.22,
       "type": "pivot_camarilla",
       "subtype": "CAM_S2",
       "side": "support",
@@ -1062,7 +1062,7 @@
       "touches": null,
       "age_days": null,
       "raw_meta": {},
-      "distance_pct_to_spot": -0.616,
+      "distance_pct_to_spot": -0.614,
       "distance_in_atr": -0.155,
       "confluence_count": 13,
       "confluence_concepts": [
@@ -1148,7 +1148,7 @@
       }
     },
     {
-      "price": 775.71,
+      "price": 775.61,
       "type": "pivot_camarilla",
       "subtype": "CAM_S1",
       "side": "support",
@@ -1252,8 +1252,8 @@
       "touches": null,
       "age_days": null,
       "raw_meta": {},
-      "distance_pct_to_spot": 0.247,
-      "distance_in_atr": 0.062,
+      "distance_pct_to_spot": 0.26,
+      "distance_in_atr": 0.066,
       "confluence_count": 12,
       "confluence_concepts": [
         "PP",
@@ -1338,7 +1338,7 @@
       }
     },
     {
-      "price": 780.49,
+      "price": 780.39,
       "type": "pivot_camarilla",
       "subtype": "CAM_R1",
       "side": "resistance",
@@ -1433,7 +1433,7 @@
       }
     },
     {
-      "price": 781.87,
+      "price": 781.83,
       "type": "pivot_classical",
       "subtype": "PP",
       "side": "resistance",
@@ -1442,8 +1442,8 @@
       "touches": null,
       "age_days": null,
       "raw_meta": {},
-      "distance_pct_to_spot": 0.485,
-      "distance_in_atr": 0.122,
+      "distance_pct_to_spot": 0.492,
+      "distance_in_atr": 0.124,
       "confluence_count": 12,
       "confluence_concepts": [
         "HVN",
@@ -1528,22 +1528,22 @@
       }
     },
     {
-      "price": 782.4312,
+      "price": 782.4552,
       "type": "anchored_vwap",
       "subtype": "AVWAP_swing_high",
       "side": "resistance",
       "source": "anchored_vwap.anchors[2026-11-27]",
       "source_weight": 0.75,
       "touches": null,
-      "age_days": 10,
+      "age_days": 11,
       "raw_meta": {
         "anchor_date": "2026-11-27",
         "anchor_event": "swing_high",
         "anchor_price": 814.0,
         "bars_since_anchor": 6
       },
-      "distance_pct_to_spot": 0.557,
-      "distance_in_atr": 0.14,
+      "distance_pct_to_spot": 0.573,
+      "distance_in_atr": 0.144,
       "confluence_count": 11,
       "confluence_concepts": [
         "HVN",
@@ -1628,7 +1628,7 @@
       }
     },
     {
-      "price": 782.88,
+      "price": 782.78,
       "type": "pivot_camarilla",
       "subtype": "CAM_R2",
       "side": "resistance",
@@ -1723,7 +1723,7 @@
       }
     },
     {
-      "price": 785.28,
+      "price": 785.18,
       "type": "pivot_camarilla",
       "subtype": "CAM_R3",
       "side": "resistance",
@@ -1818,7 +1818,7 @@
       }
     },
     {
-      "price": 792.45,
+      "price": 792.35,
       "type": "pivot_camarilla",
       "subtype": "CAM_R4",
       "side": "resistance",
@@ -1913,7 +1913,7 @@
       }
     },
     {
-      "price": 792.9561,
+      "price": 792.9466,
       "type": "moving_average",
       "subtype": "EMA20",
       "side": "resistance",
@@ -1922,8 +1922,8 @@
       "touches": null,
       "age_days": null,
       "raw_meta": {},
-      "distance_pct_to_spot": 1.909,
-      "distance_in_atr": 0.481,
+      "distance_pct_to_spot": 1.921,
+      "distance_in_atr": 0.483,
       "confluence_count": 9,
       "confluence_concepts": [
         "HVN",
@@ -2008,7 +2008,7 @@
       }
     },
     {
-      "price": 793.03,
+      "price": 792.97,
       "type": "pivot_classical",
       "subtype": "R1",
       "side": "resistance",
@@ -2017,8 +2017,8 @@
       "touches": null,
       "age_days": null,
       "raw_meta": {},
-      "distance_pct_to_spot": 1.919,
-      "distance_in_atr": 0.483,
+      "distance_pct_to_spot": 1.924,
+      "distance_in_atr": 0.484,
       "confluence_count": 9,
       "confluence_concepts": [
         "HVN",
@@ -2103,7 +2103,7 @@
       }
     },
     {
-      "price": 807.97,
+      "price": 807.93,
       "type": "pivot_classical",
       "subtype": "R2",
       "side": "resistance",
@@ -2112,8 +2112,8 @@
       "touches": null,
       "age_days": null,
       "raw_meta": {},
-      "distance_pct_to_spot": 3.839,
-      "distance_in_atr": 0.966,
+      "distance_pct_to_spot": 3.847,
+      "distance_in_atr": 0.968,
       "confluence_count": 4,
       "confluence_concepts": [
         "S/R_DBSCAN_WEAK",
@@ -2140,9 +2140,9 @@
         "p_approach_h1": 0.4489,
         "ci95_lo_p_approach_h1": 0.4206,
         "ci95_hi_p_approach_h1": 0.4776,
-        "p_reach_h1": 0.2635,
-        "ci95_lo_p_reach_h1": 0.239,
-        "ci95_hi_p_reach_h1": 0.2895,
+        "p_reach_h1": 0.2627,
+        "ci95_lo_p_reach_h1": 0.2382,
+        "ci95_hi_p_reach_h1": 0.2887,
         "n_touched_h3": 774,
         "p_touch_h3": 0.6644,
         "ci95_lo_p_touch_h3": 0.6368,
@@ -2150,9 +2150,9 @@
         "p_approach_h3": 0.6644,
         "ci95_lo_p_approach_h3": 0.6368,
         "ci95_hi_p_approach_h3": 0.6909,
-        "p_reach_h3": 0.5279,
-        "ci95_lo_p_reach_h3": 0.4992,
-        "ci95_hi_p_reach_h3": 0.5564,
+        "p_reach_h3": 0.527,
+        "ci95_lo_p_reach_h3": 0.4983,
+        "ci95_hi_p_reach_h3": 0.5555,
         "p_break_after_touch_h3": 0.1395,
         "ci95_lo_p_break_after_touch_h3": 0.1169,
         "ci95_hi_p_break_after_touch_h3": 0.1657,
@@ -2166,9 +2166,9 @@
         "p_approach_h5": 0.7425,
         "ci95_lo_p_approach_h5": 0.7166,
         "ci95_hi_p_approach_h5": 0.7668,
-        "p_reach_h5": 0.6421,
-        "ci95_lo_p_reach_h5": 0.6141,
-        "ci95_hi_p_reach_h5": 0.6691,
+        "p_reach_h5": 0.6412,
+        "ci95_lo_p_reach_h5": 0.6132,
+        "ci95_hi_p_reach_h5": 0.6682,
         "p_break_after_touch_h5": 0.2867,
         "ci95_lo_p_break_after_touch_h5": 0.2576,
         "ci95_hi_p_break_after_touch_h5": 0.3177,
@@ -2203,7 +2203,7 @@
       "touches": 1.0,
       "age_days": null,
       "raw_meta": {
-        "distance_pct": 4.61,
+        "distance_pct": 4.63,
         "strength": "weak",
         "cluster_sigma": null,
         "classification": "single",
@@ -2211,8 +2211,8 @@
         "cluster_range_low": 814.0,
         "cluster_range_high": 814.0
       },
-      "distance_pct_to_spot": 4.614,
-      "distance_in_atr": 1.161,
+      "distance_pct_to_spot": 4.627,
+      "distance_in_atr": 1.165,
       "confluence_count": 2,
       "confluence_concepts": [
         "R2",
@@ -2290,7 +2290,7 @@
       }
     },
     {
-      "price": 819.13,
+      "price": 819.07,
       "type": "pivot_classical",
       "subtype": "R3",
       "side": "resistance",
@@ -2299,8 +2299,8 @@
       "touches": null,
       "age_days": null,
       "raw_meta": {},
-      "distance_pct_to_spot": 5.273,
-      "distance_in_atr": 1.327,
+      "distance_pct_to_spot": 5.279,
+      "distance_in_atr": 1.329,
       "confluence_count": 3,
       "confluence_concepts": [
         "S/R_DBSCAN_WEAK",
@@ -2380,7 +2380,7 @@
       }
     },
     {
-      "price": 831.3822,
+      "price": 831.3728,
       "type": "bollinger",
       "subtype": "BB_UPPER",
       "side": "resistance",
@@ -2389,8 +2389,8 @@
       "touches": null,
       "age_days": null,
       "raw_meta": {},
-      "distance_pct_to_spot": 6.848,
-      "distance_in_atr": 1.724,
+      "distance_pct_to_spot": 6.86,
+      "distance_in_atr": 1.726,
       "confluence_count": 1,
       "confluence_concepts": [
         "R3"
@@ -2468,22 +2468,22 @@
       }
     },
     {
-      "price": 847.8384,
+      "price": 848.3477,
       "type": "anchored_vwap",
       "subtype": "AVWAP_swing_high",
       "side": "resistance",
       "source": "anchored_vwap.anchors[2026-10-16]",
       "source_weight": 0.75,
       "touches": null,
-      "age_days": 52,
+      "age_days": 53,
       "raw_meta": {
         "anchor_date": "2026-10-16",
         "anchor_event": "swing_high",
         "anchor_price": 1096.6,
         "bars_since_anchor": 36
       },
-      "distance_pct_to_spot": 8.963,
-      "distance_in_atr": 2.256,
+      "distance_pct_to_spot": 9.042,
+      "distance_in_atr": 2.276,
       "confluence_count": 0,
       "confluence_concepts": [],
       "robustness_score": 74.1,
@@ -2554,7 +2554,7 @@
       }
     },
     {
-      "price": 893.716,
+      "price": 893.714,
       "type": "moving_average",
       "subtype": "MA50",
       "side": "resistance",
@@ -2563,8 +2563,8 @@
       "touches": null,
       "age_days": null,
       "raw_meta": {},
-      "distance_pct_to_spot": 14.859,
-      "distance_in_atr": 3.74,
+      "distance_pct_to_spot": 14.873,
+      "distance_in_atr": 3.743,
       "confluence_count": 0,
       "confluence_concepts": [],
       "robustness_score": 80.0,
@@ -2645,8 +2645,8 @@
       "raw_meta": {
         "fib_ratio": "236"
       },
-      "distance_pct_to_spot": 17.221,
-      "distance_in_atr": 4.335,
+      "distance_pct_to_spot": 17.236,
+      "distance_in_atr": 4.338,
       "confluence_count": 1,
       "confluence_concepts": [
         "S/R_DBSCAN_MEDIUM"
@@ -2724,7 +2724,7 @@
       "touches": 3.0,
       "age_days": null,
       "raw_meta": {
-        "distance_pct": 18.84,
+        "distance_pct": 18.85,
         "strength": "medium",
         "cluster_sigma": 14.0632,
         "classification": "wide",
@@ -2732,8 +2732,8 @@
         "cluster_range_low": 909.0,
         "cluster_range_high": 936.2
       },
-      "distance_pct_to_spot": 18.836,
-      "distance_in_atr": 4.741,
+      "distance_pct_to_spot": 18.852,
+      "distance_in_atr": 4.744,
       "confluence_count": 1,
       "confluence_concepts": [
         "FIB_236"
@@ -2811,8 +2811,8 @@
       "touches": null,
       "age_days": null,
       "raw_meta": {},
-      "distance_pct_to_spot": 23.776,
-      "distance_in_atr": 5.984,
+      "distance_pct_to_spot": 23.792,
+      "distance_in_atr": 5.988,
       "confluence_count": 0,
       "confluence_concepts": [],
       "robustness_score": 65.0,
@@ -2884,7 +2884,7 @@
       "touches": 2.0,
       "age_days": null,
       "raw_meta": {
-        "distance_pct": 26.15,
+        "distance_pct": 26.16,
         "strength": "medium",
         "cluster_sigma": 7.8489,
         "classification": "wide",
@@ -2892,8 +2892,8 @@
         "cluster_range_low": 976.0,
         "cluster_range_high": 987.1
       },
-      "distance_pct_to_spot": 26.147,
-      "distance_in_atr": 6.581,
+      "distance_pct_to_spot": 26.163,
+      "distance_in_atr": 6.584,
       "confluence_count": 0,
       "confluence_concepts": [],
       "robustness_score": 83.8,
@@ -2920,8 +2920,8 @@
       "touches": null,
       "age_days": null,
       "raw_meta": {},
-      "distance_pct_to_spot": 30.639,
-      "distance_in_atr": 7.712,
+      "distance_pct_to_spot": 30.656,
+      "distance_in_atr": 7.715,
       "confluence_count": 1,
       "confluence_concepts": [
         "FIB_382"
@@ -2952,8 +2952,8 @@
       "raw_meta": {
         "fib_ratio": "382"
       },
-      "distance_pct_to_spot": 32.049,
-      "distance_in_atr": 8.067,
+      "distance_pct_to_spot": 32.066,
+      "distance_in_atr": 8.07,
       "confluence_count": 1,
       "confluence_concepts": [
         "POC"
@@ -2982,8 +2982,8 @@
       "touches": null,
       "age_days": null,
       "raw_meta": {},
-      "distance_pct_to_spot": 38.482,
-      "distance_in_atr": 9.686,
+      "distance_pct_to_spot": 38.5,
+      "distance_in_atr": 9.689,
       "confluence_count": 0,
       "confluence_concepts": [],
       "robustness_score": 75.0,
@@ -3012,8 +3012,8 @@
       "raw_meta": {
         "fib_ratio": "50"
       },
-      "distance_pct_to_spot": 44.033,
-      "distance_in_atr": 11.083,
+      "distance_pct_to_spot": 44.052,
+      "distance_in_atr": 11.086,
       "confluence_count": 0,
       "confluence_concepts": [],
       "robustness_score": 75.0,
@@ -3026,12 +3026,12 @@
       "probabilities": {
         "available": false,
         "reason": "distance_out_of_calibrated_range",
-        "distance_in_atr": 11.08,
+        "distance_in_atr": 11.09,
         "max_dist_atr": 6.0
       }
     },
     {
-      "price": 1146.3906,
+      "price": 1146.3901,
       "type": "moving_average",
       "subtype": "MA200",
       "side": "resistance",
@@ -3040,8 +3040,8 @@
       "touches": null,
       "age_days": null,
       "raw_meta": {},
-      "distance_pct_to_spot": 47.332,
-      "distance_in_atr": 11.913,
+      "distance_pct_to_spot": 47.351,
+      "distance_in_atr": 11.917,
       "confluence_count": 0,
       "confluence_concepts": [],
       "robustness_score": 95.0,
@@ -3054,7 +3054,7 @@
       "probabilities": {
         "available": false,
         "reason": "distance_out_of_calibrated_range",
-        "distance_in_atr": 11.91,
+        "distance_in_atr": 11.92,
         "max_dist_atr": 6.0
       }
     },
@@ -3070,8 +3070,8 @@
       "raw_meta": {
         "fib_ratio": "618"
       },
-      "distance_pct_to_spot": 56.018,
-      "distance_in_atr": 14.099,
+      "distance_pct_to_spot": 56.038,
+      "distance_in_atr": 14.103,
       "confluence_count": 0,
       "confluence_concepts": [],
       "robustness_score": 85.0,
@@ -3100,8 +3100,8 @@
       "raw_meta": {
         "fib_ratio": "786"
       },
-      "distance_pct_to_spot": 73.08,
-      "distance_in_atr": 18.394,
+      "distance_pct_to_spot": 73.102,
+      "distance_in_atr": 18.397,
       "confluence_count": 0,
       "confluence_concepts": [],
       "robustness_score": 65.0,
@@ -3114,7 +3114,7 @@
       "probabilities": {
         "available": false,
         "reason": "distance_out_of_calibrated_range",
-        "distance_in_atr": 18.39,
+        "distance_in_atr": 18.4,
         "max_dist_atr": 6.0
       }
     }

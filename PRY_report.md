@@ -1,12 +1,12 @@
 # PRY
 
-**Generated** : 2026-12-07T21:50:23.323169+00:00  
+**Generated** : 2026-12-08T01:13:53.337588+00:00  
 **Couverture** : bulletin complet  
 **Santé technique** : 4/10 — **Rating** : Pass  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
 **Subtitle** : indeterminate · volatilite normal · €104.60  
 
-> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-1 sess · macro taux)  
+> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-09 — US FOMC Rate Decision (J-1 sess · macro taux)  
 > ↳ spot €104.60 (+7.6% vs entrée) · entrée €97.25 · stop €92.03 · T1 €103.08 · R/R 1.12  
 > ↳ ¼-Kelly 0.0 · _first-passage empirique daily (historique réel, n≈215) · non recalibrée track-record (n=0)_  
 
@@ -60,8 +60,8 @@ _Cloture 2026-12-07 : 104.6 · ATR Wilder 4.94 (4.72 %)_
    - _fenêtre arrêtée : rupture de regime a 360 seances en arriere (volatilite 1.79 % contre 3.10 % aujourd'hui, rapport 0.58)_
    - _C'est CETTE fenêtre qu'il faut utiliser pour dimensionner : ni l'année civile (arbitraire) ni l'historique complet (qui mélange des régimes sans rapport)._
 - 5 jours **mesuré** : VaR -6.82 % vs -8.17 % si l'on extrapolait par √5 _(rapport 0.835 ; < 1 = le √5 surestime)_
-- **β de baisse : 1.071** (β de hausse 1.2271, asymétrie 0.8728) vs FTSEMIB — 568 séances de repli, historique complet
-   - ⚠ le β de baisse récent vaut 1.594× celui de l'historique complet : la sensibilité du titre au marché a changé.
+- **β de baisse : 1.0706** (β de hausse 1.2271, asymétrie 0.8725) vs FTSEMIB — 568 séances de repli, historique complet
+   - ⚠ le β de baisse récent vaut 1.591× celui de l'historique complet : la sensibilité du titre au marché a changé.
 
 
 ## Echelle Warden — OU poser le stop
@@ -318,9 +318,9 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 ## Event risk & invalidation
 
 **Gate event par horizon** _(gel = ne pas ouvrir un plan qui couvrirait l'event)_ :
-- **intraday** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-1 sess · macro taux)
-- **swing** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-1 sess · macro taux)
-- **deep** : ❄️ GELÉ jusqu'au 2026-12-08 — US FOMC Rate Decision — December 2026 (J-1 sess · macro taux)
+- **intraday** : ❄️ GELÉ jusqu'au 2026-12-09 — US FOMC Rate Decision (J-1 sess · macro taux)
+- **swing** : ❄️ GELÉ jusqu'au 2026-12-09 — US FOMC Rate Decision (J-1 sess · macro taux)
+- **deep** : ❄️ GELÉ jusqu'au 2026-12-09 — US FOMC Rate Decision (J-1 sess · macro taux)
 
 
 ## Indicateurs (résumé)
@@ -330,8 +330,8 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 - **MACD** : hist 0.85  _(pas de croisement recent)_
 - **BB** : %B 0.46 · largeur 17.8%
 - **ATR** : 5.22 (55.0e pct 1a)  _(volatilite normale)_
-- **OBV/CMF** : OBV rising · CMF -0.164  _(distribution)_
-- **Vol ratio** : 0.68  _(volume normal)_
+- **OBV/CMF** : OBV rising · CMF -0.159  _(distribution)_
+- **Vol ratio** : 0.27  _(volume atone)_
 - **Choppiness** : 50.3  _(transition)_
 - **MA** : MA20 105.44 · MA50 110.25 · MA200 122.51  _(prix < MA20)_
 - **Dist MA** : MA20 -0.8% · MA50 -5.1% · MA200 -14.6%
@@ -339,5 +339,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (536706 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (536466 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._
