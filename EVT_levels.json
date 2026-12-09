@@ -2,15 +2,15 @@
   "schema_version": "2.0",
   "meta": {
     "ticker": "EVT",
-    "generated_at": "2026-12-08T22:05:12Z",
+    "generated_at": "2026-12-09T01:34:10Z",
     "generated_by": "vps_precompute@1.2",
     "trust_phase": 1,
-    "valid_from": "2026-12-09T08:00:00Z",
-    "valid_until": "2026-12-09T21:00:00Z",
+    "valid_from": "2026-12-10T08:00:00Z",
+    "valid_until": "2026-12-10T21:00:00Z",
     "source_precomputed": "EVT_precomputed.json"
   },
   "context": {
-    "last_price": 2.85,
+    "last_price": 2.832,
     "ta_score": {
       "value": 4,
       "max": 10,
@@ -19,32 +19,32 @@
     "alignment_flag": "mixed",
     "hmm_regime": {
       "state": "sideways",
-      "probability": 0.7598,
-      "expected_duration_days": 25.27
+      "probability": 0.7573,
+      "expected_duration_days": 25.24
     },
     "volatility_regime": "low",
     "signals_counter": {
-      "buy": 4,
+      "buy": 3,
       "sell": 1,
-      "neutral": 10,
+      "neutral": 11,
       "total": 15,
       "verdict": "neutral"
     },
     "mean_reversion_score": {
-      "setup": "rsi_50-60_dist_ma20_+2_+5",
-      "win_rate": 0.62,
-      "sample_size": 8,
-      "median_bounce_pct": 2.07,
-      "confidence": "low"
+      "setup": "rsi_50-60_dist_ma20_-2_+2",
+      "win_rate": 0.25,
+      "sample_size": 16,
+      "median_bounce_pct": -0.69,
+      "confidence": "medium"
     },
-    "narrative_short": "TA score 4/10 (neutral), alignment mixed, HMM sideways (0.76), vol low, signals neutral (4b/1s/10n)."
+    "narrative_short": "TA score 4/10 (neutral), alignment mixed, HMM sideways (0.76), vol low, signals neutral (3b/1s/11n)."
   },
   "notes": {
     "atr_daily": 0.1414,
     "atr_pct_daily": null,
-    "beta_60d": 0.6795,
+    "beta_60d": 0.6776,
     "beta_benchmark": "GDAXI",
-    "beta_corr_60d": 0.2056,
+    "beta_corr_60d": 0.2055,
     "btc_corr_high": null,
     "candlestick": {
       "name": "doji",
@@ -61,7 +61,7 @@
       }
     ],
     "drawdown": {
-      "current_dd_pct": -93.61,
+      "current_dd_pct": -93.65,
       "ath_price": 44.58,
       "ath_date": "2021-12-15",
       "max_dd_1y_pct": -62.7,
@@ -77,31 +77,31 @@
       "side": "long",
       "entry_zone": {
         "min": 2.72,
-        "max": 2.8238
+        "max": 2.8234
       },
       "stop": {
-        "price": 2.6371,
+        "price": 2.629,
         "basis": "swing_plan_below_confluence_support",
-        "distance_pct": -4.86
+        "distance_pct": -5.15
       },
       "targets": [
         {
           "level": 1,
           "price": 3.0408,
           "basis": "sous VPVR VAH à 3.055 (−0,1 ATR) · atteinte hist. 37% (sans stop)",
-          "rr": 1.99
+          "rr": 1.89
         },
         {
           "level": 2,
           "price": 3.1989,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 3.17
+          "rr": 2.99
         },
         {
           "level": 3,
           "price": 3.357,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 2% (sans stop)",
-          "rr": 4.34
+          "rr": 4.1
         }
       ],
       "preferred_target": 1,
@@ -117,32 +117,32 @@
       "priority": 2,
       "side": "long",
       "entry_zone": {
-        "min": 2.8629,
-        "max": 2.8743
+        "min": 3.127,
+        "max": 3.1395
       },
       "stop": {
-        "price": 2.7893,
-        "basis": "fallback_pivot_camarilla_r1",
-        "distance_pct": -2.76
+        "price": 3.0396,
+        "basis": "below_broken_resistance",
+        "distance_pct": -2.99
       },
       "targets": [
         {
           "level": 1,
-          "price": 3.0408,
-          "basis": "sous VPVR VAH à 3.055 (−0,1 ATR) · atteinte hist. 37% (sans stop)",
-          "rr": 2.17
+          "price": 3.2257,
+          "basis": "next_confluence_resistance",
+          "rr": 0.99
         },
         {
           "level": 2,
-          "price": 3.1989,
-          "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 4.17
+          "price": 3.248,
+          "basis": "fib_236",
+          "rr": 1.23
         },
         {
           "level": 3,
-          "price": 3.357,
-          "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 2% (sans stop)",
-          "rr": 6.16
+          "price": 3.707,
+          "basis": "fib_382",
+          "rr": 6.13
         }
       ],
       "preferred_target": 1,
@@ -150,7 +150,7 @@
         "session_eu_xetra_open"
       ],
       "max_budget_pct": 25,
-      "rationale": "Fallback (aucune confluence qualifiante) — niveau reel pivot_camarilla_r1. Prix d'entree/sortie indicatifs pour analyse ; setup mecanique degrade (cf. bot_actionable)."
+      "rationale": "Breakout au-dessus confluence resistance VPVR_VAH + S/R_resistance (strength 7.0)."
     },
     {
       "id": "C",
@@ -158,13 +158,13 @@
       "priority": 3,
       "side": "long",
       "entry_zone": {
-        "min": 2.3532,
+        "min": 2.3527,
         "max": 2.417
       },
       "stop": {
-        "price": 2.2591,
+        "price": 2.2586,
         "basis": "deep_below_confluence_support_4pct",
-        "distance_pct": -5.28
+        "distance_pct": -5.29
       },
       "targets": [
         {
@@ -177,13 +177,13 @@
           "level": 2,
           "price": 3.1989,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 6.46
+          "rr": 6.45
         },
         {
           "level": 3,
           "price": 3.357,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 2% (sans stop)",
-          "rr": 7.71
+          "rr": 7.7
         }
       ],
       "preferred_target": 1,
@@ -207,7 +207,7 @@
     }
   ],
   "invalidation": {
-    "price": 2.2365,
+    "price": 2.236,
     "rule": "if daily_close <= invalidation.price -> cancel all pending orders + flag ticker invalidated (stop le plus bas, ie le plan le plus profond, casse -> these abandonnee)"
   }
 }
