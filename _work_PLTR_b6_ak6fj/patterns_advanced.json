@@ -1,0 +1,47 @@
+{
+  "n_candidates_evaluated": 100,
+  "n_passing_threshold": 3,
+  "patterns": [
+    {
+      "name": "rounded_bottom",
+      "confidence": 0.895,
+      "stage": "forming",
+      "key_levels": {
+        "window_bars": 30,
+        "quadratic_a": 0.15879926,
+        "r2": 0.711,
+        "apex_bars_ago": 15.38,
+        "apex_price": 159.3707,
+        "amplitude_pct": 31.13
+      }
+    },
+    {
+      "name": "flag_bull",
+      "confidence": 0.727,
+      "stage": "forming",
+      "key_levels": {
+        "impulse_start_idx": 187,
+        "impulse_end_idx": 197,
+        "impulse_move_pct": 16.12,
+        "consolidation_end_idx": 202,
+        "consolidation_slope_pct_per_bar": -0.3193,
+        "consolidation_high": 194.68,
+        "consolidation_low": 184.81
+      }
+    },
+    {
+      "name": "flag_bear",
+      "confidence": 0.678,
+      "stage": "forming",
+      "key_levels": {
+        "impulse_start_idx": 219,
+        "impulse_end_idx": 228,
+        "impulse_move_pct": -19.34,
+        "consolidation_end_idx": 234,
+        "consolidation_slope_pct_per_bar": 0.0079,
+        "consolidation_high": 175.41,
+        "consolidation_low": 157.24
+      }
+    }
+  ]
+}

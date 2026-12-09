@@ -1,0 +1,106 @@
+{
+ "available": true,
+ "generated_at": "2026-12-09T22:04:19.965431+00:00",
+ "method": "premier passage empirique sur barres journalieres, echelle de sortie 1/3-1/3-1/3, ambiguite intra-barre resolue au STOP (conservateur)",
+ "min_neff": 30.0,
+ "halflife_sessions": 500.0,
+ "cost_pct_per_leg": 0.08,
+ "by_horizon": {
+  "intraday": {
+   "available": true,
+   "ev_pct_risk": -0.3593,
+   "p_target_first": 0.1125,
+   "n_episodes": 195,
+   "n_eff_weighted": 193.1,
+   "fill_rate": 0.7863,
+   "ci95_block_bootstrap": [
+    -0.5179,
+    -0.1865
+   ],
+   "ci95_block_bootstrap_meta": {
+    "method": "bootstrap circulaire par blocs d'episodes consecutifs (episodes chevauchants), percentiles 2,5 / 97,5 ; poids recence d'origine conserves",
+    "conditioning": "fill (episodes remplis seulement), comme ev_pct_risk",
+    "block_episodes": 2,
+    "n_episodes": 195,
+    "n_blocks": 97.5,
+    "n_boot": 800,
+    "seed": 7
+   },
+   "plan_pct": {
+    "dip": 0.369,
+    "stop": 2.523,
+    "targets": [
+     5.047,
+     7.539,
+     10.032
+    ]
+   },
+   "horizon_sessions": 1,
+   "n_bars": 251
+  },
+  "swing": {
+   "available": true,
+   "ev_pct_risk": -0.2646,
+   "p_target_first": 0.3068,
+   "n_episodes": 208,
+   "n_eff_weighted": 206.1,
+   "fill_rate": 0.8667,
+   "ci95_block_bootstrap": [
+    -0.5219,
+    0.0218
+   ],
+   "ci95_block_bootstrap_meta": {
+    "method": "bootstrap circulaire par blocs d'episodes consecutifs (episodes chevauchants), percentiles 2,5 / 97,5 ; poids recence d'origine conserves",
+    "conditioning": "fill (episodes remplis seulement), comme ev_pct_risk",
+    "block_episodes": 10,
+    "n_episodes": 208,
+    "n_blocks": 20.8,
+    "n_boot": 800,
+    "seed": 7
+   },
+   "plan_pct": {
+    "dip": 0.639,
+    "stop": 4.999,
+    "targets": [
+     5.332,
+     13.247,
+     18.836
+    ]
+   },
+   "horizon_sessions": 5,
+   "n_bars": 251
+  },
+  "deep": {
+   "available": true,
+   "ev_pct_risk": -0.1869,
+   "p_target_first": 0.1538,
+   "n_episodes": 210,
+   "n_eff_weighted": 208.2,
+   "fill_rate": 0.913,
+   "ci95_block_bootstrap": [
+    -0.5296,
+    0.1848
+   ],
+   "ci95_block_bootstrap_meta": {
+    "method": "bootstrap circulaire par blocs d'episodes consecutifs (episodes chevauchants), percentiles 2,5 / 97,5 ; poids recence d'origine conserves",
+    "conditioning": "fill (episodes remplis seulement), comme ev_pct_risk",
+    "block_episodes": 20,
+    "n_episodes": 210,
+    "n_blocks": 10.5,
+    "n_boot": 800,
+    "seed": 7
+   },
+   "plan_pct": {
+    "dip": 0.842,
+    "stop": 7.514,
+    "targets": [
+     13.478,
+     21.398,
+     29.319
+    ]
+   },
+   "horizon_sessions": 10,
+   "n_bars": 251
+  }
+ }
+}
