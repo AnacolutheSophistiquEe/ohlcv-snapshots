@@ -1,12 +1,12 @@
 # PRY
 
-**Generated** : 2026-12-09T21:51:16.599029+00:00  
+**Generated** : 2026-12-10T01:14:02.251175+00:00  
 **Couverture** : bulletin complet  
 **Santé technique** : 4/10 — **Rating** : Unknown  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
 **Subtitle** : indeterminate · volatilite normal · €102.25  
 
-> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-10 — US CPI (headline) (J-1 sess · macro taux)  
+> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-10 — US Core CPI (ex food & energy) (J-0 sess · macro taux)  
 > ↳ spot €102.25 (+2.2% vs entrée) · entrée €100.04 · stop €92.04 · T1 €102.55 · R/R 0.31  
 > ↳ _probas brutes, non calibrées · n=0_  
 > ↳ stop −8.0% cohérent avec le bruit 5 s (EV-optimal ≈ −8.0%)  
@@ -53,7 +53,7 @@ _Cloture 2026-12-09 : 102.25 · ATR Wilder 4.68 (4.58 %)_
    - _fenêtre arrêtée : rupture de regime a 360 seances en arriere (volatilite 1.86 % contre 3.08 % aujourd'hui, rapport 0.60)_
    - _C'est CETTE fenêtre qu'il faut utiliser pour dimensionner : ni l'année civile (arbitraire) ni l'historique complet (qui mélange des régimes sans rapport)._
 - 5 jours **mesuré** : VaR -6.82 % vs -8.17 % si l'on extrapolait par √5 _(rapport 0.835 ; < 1 = le √5 surestime)_
-- **β de baisse : 1.0699** (β de hausse 1.2221, asymétrie 0.8754) vs FTSEMIB — 567 séances de repli, historique complet
+- **β de baisse : 1.0699** (β de hausse 1.2223, asymétrie 0.8753) vs FTSEMIB — 567 séances de repli, historique complet
    - ⚠ le β de baisse récent vaut 1.573× celui de l'historique complet : la sensibilité du titre au marché a changé.
 
 
@@ -303,7 +303,7 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ## Positioning & factor
 
-**Factor** : R² 0.7 · part idiosyncratique 0.3
+**Factor** : R² 0.71 · part idiosyncratique 0.28
 **Short/Insider** : SI —% | insider — | verdict neutral
 **Options** : indisponible
 
@@ -311,9 +311,9 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 ## Event risk & invalidation
 
 **Gate event par horizon** _(gel = ne pas ouvrir un plan qui couvrirait l'event)_ :
-- **intraday** : ❄️ GELÉ jusqu'au 2026-12-10 — US CPI (headline) (J-1 sess · macro taux)
-- **swing** : ❄️ GELÉ jusqu'au 2026-12-10 — US CPI (headline) (J-1 sess · macro taux)
-- **deep** : ❄️ GELÉ jusqu'au 2026-12-10 — US CPI (headline) (J-1 sess · macro taux)
+- **intraday** : ❄️ GELÉ jusqu'au 2026-12-10 — US Core CPI (ex food & energy) (J-0 sess · macro taux)
+- **swing** : ❄️ GELÉ jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-5 sess · macro taux)
+- **deep** : ❄️ GELÉ jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-5 sess · macro taux)
 
 
 ## Indicateurs (résumé)
@@ -323,8 +323,8 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 - **MACD** : hist 0.365  _(pas de croisement recent)_
 - **BB** : %B 0.36 · largeur 17.1%
 - **ATR** : 5.01 (51.0e pct 1a)  _(volatilite normale)_
-- **OBV/CMF** : OBV falling · CMF -0.217  _(distribution)_
-- **Vol ratio** : 1.01  _(volume normal)_
+- **OBV/CMF** : OBV falling · CMF -0.225  _(distribution)_
+- **Vol ratio** : 0.5  _(volume atone)_
 - **Choppiness** : 48.8  _(transition)_
 - **MA** : MA20 104.78 · MA50 109.38 · MA200 122.53  _(prix < MA20)_
 - **Dist MA** : MA20 -2.4% · MA50 -6.5% · MA200 -16.6%
@@ -332,5 +332,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (530648 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (530829 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._
