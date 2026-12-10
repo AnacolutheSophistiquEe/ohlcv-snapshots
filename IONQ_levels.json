@@ -2,15 +2,15 @@
   "schema_version": "2.0",
   "meta": {
     "ticker": "IONQ",
-    "generated_at": "2026-12-09T22:05:08Z",
+    "generated_at": "2026-12-10T01:33:14Z",
     "generated_by": "vps_precompute@1.2",
     "trust_phase": 1,
-    "valid_from": "2026-12-10T08:00:00Z",
-    "valid_until": "2026-12-10T21:00:00Z",
+    "valid_from": "2026-12-11T08:00:00Z",
+    "valid_until": "2026-12-11T21:00:00Z",
     "source_precomputed": "IONQ_precomputed.json"
   },
   "context": {
-    "last_price": 31.055,
+    "last_price": 32.22,
     "ta_score": {
       "value": 6,
       "max": 10,
@@ -20,13 +20,13 @@
     "hmm_regime": {
       "state": "bull",
       "probability": 0.9,
-      "expected_duration_days": 6.13
+      "expected_duration_days": 5.96
     },
     "volatility_regime": "normal",
     "signals_counter": {
       "buy": 4,
-      "sell": 3,
-      "neutral": 8,
+      "sell": 2,
+      "neutral": 9,
       "total": 15,
       "verdict": "neutral"
     },
@@ -37,14 +37,14 @@
       "median_bounce_pct": 9.32,
       "confidence": "medium"
     },
-    "narrative_short": "TA score 6/10 (neutral), alignment mixed, HMM bull (0.90), vol normal, signals neutral (4b/3s/8n)."
+    "narrative_short": "TA score 6/10 (neutral), alignment mixed, HMM bull (0.90), vol normal, signals neutral (4b/2s/9n)."
   },
   "notes": {
-    "atr_daily": 3.1031,
+    "atr_daily": 3.1094,
     "atr_pct_daily": null,
-    "beta_60d": 2.9447,
+    "beta_60d": 2.9603,
     "beta_benchmark": "IWM",
-    "beta_corr_60d": 0.5758,
+    "beta_corr_60d": 0.5782,
     "btc_corr_high": null,
     "candlestick": {
       "name": "",
@@ -53,11 +53,11 @@
     },
     "divergences": [],
     "drawdown": {
-      "current_dd_pct": -62.17,
+      "current_dd_pct": -60.75,
       "ath_price": 82.09,
       "ath_date": "2025-10-13",
       "max_dd_1y_pct": -71.25,
-      "days_in_dd": 421,
+      "days_in_dd": 422,
       "median_recovery_days": null
     }
   },
@@ -68,32 +68,32 @@
       "priority": 1,
       "side": "long",
       "entry_zone": {
-        "min": 30.6777,
-        "max": 30.8623
+        "min": 31.894,
+        "max": 32.086
       },
       "stop": {
-        "price": 26.4004,
+        "price": 27.5559,
         "basis": "fallback_pivot_camarilla_s1",
-        "distance_pct": -14.2
+        "distance_pct": -13.86
       },
       "targets": [
         {
           "level": 1,
-          "price": 34.2622,
+          "price": 34.2616,
           "basis": "sous résistance (strong) à 34.57 (−0,1 ATR) · atteinte hist. 37% (sans stop)",
-          "rr": 0.8
+          "rr": 0.51
         },
         {
           "level": 2,
-          "price": 37.7315,
-          "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 1.59
+          "price": 39.4541,
+          "basis": "sous résistance (weak) à 39.77 (−0,1 ATR) · atteinte hist. 12% (sans stop)",
+          "rr": 1.68
         },
         {
           "level": 3,
-          "price": 41.2009,
+          "price": 42.9305,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 2.39
+          "rr": 2.47
         }
       ],
       "preferred_target": 1,
@@ -109,32 +109,32 @@
       "priority": 2,
       "side": "long",
       "entry_zone": {
-        "min": 34.6071,
-        "max": 34.7454
+        "min": 35.836,
+        "max": 35.9792
       },
       "stop": {
-        "price": 33.7942,
+        "price": 34.3996,
         "basis": "below_broken_resistance",
-        "distance_pct": -2.54
+        "distance_pct": -4.2
       },
       "targets": [
         {
           "level": 1,
           "price": 39.765,
           "basis": "next_confluence_resistance",
-          "rr": 5.77
+          "rr": 2.56
         },
         {
           "level": 2,
-          "price": 41.118,
+          "price": 40.3357,
           "basis": "fib_382",
-          "rr": 7.3
+          "rr": 2.94
         },
         {
           "level": 3,
-          "price": 46.9,
-          "basis": "fib_50",
-          "rr": 13.86
+          "price": 45.2237,
+          "basis": "next_confluence_resistance",
+          "rr": 6.18
         }
       ],
       "preferred_target": 1,
@@ -142,7 +142,7 @@
         "session_us_open"
       ],
       "max_budget_pct": 25,
-      "rationale": "Breakout au-dessus confluence resistance FIB_236 + S/R_resistance (strength 9.0)."
+      "rationale": "Breakout au-dessus confluence resistance S/R_resistance + BB_UPPER (strength 8.0)."
     },
     {
       "id": "C",
@@ -150,32 +150,32 @@
       "priority": 3,
       "side": "long",
       "entry_zone": {
-        "min": 19.9758,
-        "max": 20.3814
+        "min": 25.0215,
+        "max": 25.5295
       },
       "stop": {
-        "price": 15.6254,
+        "price": 20.7384,
         "basis": "fallback_sr_support",
-        "distance_pct": -22.56
+        "distance_pct": -17.95
       },
       "targets": [
         {
           "level": 1,
-          "price": 34.2622,
+          "price": 34.2616,
           "basis": "sous résistance (strong) à 34.57 (−0,1 ATR) · atteinte hist. 37% (sans stop)",
-          "rr": 3.09
+          "rr": 1.98
         },
         {
           "level": 2,
-          "price": 37.7315,
-          "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 3.86
+          "price": 39.4541,
+          "basis": "sous résistance (weak) à 39.77 (−0,1 ATR) · atteinte hist. 12% (sans stop)",
+          "rr": 3.13
         },
         {
           "level": 3,
-          "price": 41.2009,
+          "price": 42.9305,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 4.62
+          "rr": 3.89
         }
       ],
       "preferred_target": 1,
@@ -199,7 +199,7 @@
     }
   ],
   "invalidation": {
-    "price": 15.4691,
+    "price": 20.531,
     "rule": "if daily_close <= invalidation.price -> cancel all pending orders + flag ticker invalidated (stop le plus bas, ie le plan le plus profond, casse -> these abandonnee)"
   }
 }
