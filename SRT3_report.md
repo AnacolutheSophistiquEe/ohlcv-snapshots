@@ -1,12 +1,12 @@
 # SRT3
 
-**Generated** : 2026-12-10T21:41:09.292547+00:00  
+**Generated** : 2026-12-11T01:05:27.749677+00:00  
 **Couverture** : bulletin complet  
 **Santé technique** : 9/10 — **Rating** : Pass  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
 **Subtitle** : indeterminate · volatilite low · €299.50  
 
-> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-5 sess · macro taux)  
+> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-4 sess · macro taux)  
 > ↳ spot €299.50 (+4.8% vs entrée) · entrée €285.78 · stop €277.83 · T1 €301.68 · R/R 2.0  
 > ↳ ¼-Kelly 0.02 · _first-passage empirique daily (historique réel, n≈216) · non recalibrée track-record (n=0)_  
 
@@ -51,7 +51,7 @@ _Cloture 2026-12-10 : 299.5 · ATR Wilder 7.25 (2.42 %)_
    - _fenêtre arrêtée : rupture de regime a 660 seances en arriere (volatilite 3.76 % contre 2.23 % aujourd'hui, rapport 1.69)_
    - _C'est CETTE fenêtre qu'il faut utiliser pour dimensionner : ni l'année civile (arbitraire) ni l'historique complet (qui mélange des régimes sans rapport)._
 - 5 jours **mesuré** : VaR -9.98 % vs -9.13 % si l'on extrapolait par √5 _(rapport 1.092 ; < 1 = le √5 surestime)_
-- **β de baisse : 1.1391** (β de hausse 1.1723, asymétrie 0.9717) vs GDAXI — 600 séances de repli, historique complet
+- **β de baisse : 1.1384** (β de hausse 1.1723, asymétrie 0.9711) vs GDAXI — 599 séances de repli, historique complet
 
 
 ## Echelle Warden — OU poser le stop
@@ -65,14 +65,14 @@ _Cloture 2026-12-10 : 299.5 · ATR Wilder 7.25 (2.42 %)_
    - ⚪ atr_based a 1.5 ATR (stop 3.377 %) — p(stop avant cible) 0.5256 [0.47 ; 0.58], R/R 1.659, perte reelle 3.473 % (gap inclus), EV 0.4672 % — **REFUSE**
       - refuse : p_stop_first 0.526, borne haute 0.578 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)
       - refuse : R/R 1.66 < plancher 3.00 (mesure vs SPOT, gap inclus)
-   - ⚪ swing_based a 2.48 ATR (stop 7.195 %) — p(stop avant cible) 0.2359 [0.19 ; 0.28], R/R 0.791, perte reelle 7.282 % (gap inclus), EV 1.007 % — **REFUSE**
-      - refuse : R/R 0.79 < plancher 3.00 (mesure vs SPOT, gap inclus)
-   - ⚪ sr_based a 3.8 ATR (stop 10.157 %) — p(stop avant cible) 0.1237 [0.09 ; 0.16], R/R 0.563, perte reelle 10.241 % (gap inclus), EV 1.0586 % — **REFUSE**
-      - refuse : R/R 0.56 < plancher 3.00 (mesure vs SPOT, gap inclus)
-   - 🟢 support a 4.85 ATR (stop 12.528 %) — p(stop avant cible) 0.0663 [0.04 ; 0.10], R/R 0.459, perte reelle 12.556 % (gap inclus), EV 1.1124 % — **REFUSE**
-      - refuse : R/R 0.46 < plancher 3.00 (mesure vs SPOT, gap inclus)
-      - refuse : CVaR 95 % 12.57 % > budget 12.00 %
-   - 🟢 support a 15.08 ATR (stop 35.553 %) — p(stop avant cible) 0.0 [0.00 ; 0.01], R/R 0.162, perte reelle 35.553 % (gap inclus), EV 1.2619 % — **REFUSE**
+   - ⚪ swing_based a 2.48 ATR (stop 7.017 %) — p(stop avant cible) 0.2443 [0.20 ; 0.29], R/R 0.812, perte reelle 7.097 % (gap inclus), EV 0.9988 % — **REFUSE**
+      - refuse : R/R 0.81 < plancher 3.00 (mesure vs SPOT, gap inclus)
+   - ⚪ sr_based a 3.8 ATR (stop 9.979 %) — p(stop avant cible) 0.1269 [0.10 ; 0.17], R/R 0.572, perte reelle 10.08 % (gap inclus), EV 1.0665 % — **REFUSE**
+      - refuse : R/R 0.57 < plancher 3.00 (mesure vs SPOT, gap inclus)
+   - 🟢 support a 4.85 ATR (stop 12.35 %) — p(stop avant cible) 0.0672 [0.04 ; 0.10], R/R 0.465, perte reelle 12.382 % (gap inclus), EV 1.1211 % — **REFUSE**
+      - refuse : R/R 0.47 < plancher 3.00 (mesure vs SPOT, gap inclus)
+      - refuse : CVaR 95 % 12.39 % > budget 12.00 %
+   - 🟢 support a 15.08 ATR (stop 35.376 %) — p(stop avant cible) 0.0 [0.00 ; 0.01], R/R 0.163, perte reelle 35.376 % (gap inclus), EV 1.2619 % — **REFUSE**
       - refuse : R/R 0.16 < plancher 3.00 (mesure vs SPOT, gap inclus)
       - refuse : CVaR 95 % 12.21 % > budget 12.00 %
    - ⚪ atr_grid a 0.25 ATR (stop 0.563 %) — p(stop avant cible) 0.892 [0.86 ; 0.92], R/R 9.879, perte reelle 0.583 % (gap inclus), EV 0.0975 % — **REFUSE**
@@ -94,8 +94,6 @@ _Cloture 2026-12-10 : 299.5 · ATR Wilder 7.25 (2.42 %)_
       - refuse : R/R 1.25 < plancher 3.00 (mesure vs SPOT, gap inclus)
    - ⚪ grid_snapped a 2.48 ATR (stop 6.268 %) — p(stop avant cible) 0.2693 [0.22 ; 0.32], R/R 0.907, perte reelle 6.355 % (gap inclus), EV 1.0511 % — **REFUSE**
       - refuse : R/R 0.91 < plancher 3.00 (mesure vs SPOT, gap inclus)
-   - ⚪ atr_grid a 3.0 ATR (stop 6.754 %) — p(stop avant cible) 0.256 [0.21 ; 0.30], R/R 0.84, perte reelle 6.861 % (gap inclus), EV 1.0024 % — **REFUSE**
-      - refuse : R/R 0.84 < plancher 3.00 (mesure vs SPOT, gap inclus)
    - ⚪ atr_grid a 3.5 ATR (stop 7.88 %) — p(stop avant cible) 0.1904 [0.15 ; 0.23], R/R 0.718, perte reelle 8.019 % (gap inclus), EV 1.0567 % — **REFUSE**
       - refuse : R/R 0.72 < plancher 3.00 (mesure vs SPOT, gap inclus)
    - ⚪ grid_snapped a 3.8 ATR (stop 9.229 %) — p(stop avant cible) 0.142 [0.11 ; 0.18], R/R 0.615, perte reelle 9.361 % (gap inclus), EV 1.0529 % — **REFUSE**
@@ -265,7 +263,7 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ## Positioning & factor
 
-**Factor** : R² 0.08 · part idiosyncratique 0.92
+**Factor** : R² 0.07 · part idiosyncratique 0.93
 **Short/Insider** : SI —% | insider — | verdict neutral
 **Options** : indisponible
 
@@ -273,9 +271,9 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 ## Event risk & invalidation
 
 **Gate event par horizon** _(gel = ne pas ouvrir un plan qui couvrirait l'event)_ :
-- **intraday** : ❄️ GELÉ jusqu'au 2026-12-10 — US Core CPI (ex food & energy) (J-0 sess · macro taux)
-- **swing** : ❄️ GELÉ jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-5 sess · macro taux)
-- **deep** : ❄️ GELÉ jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-5 sess · macro taux)
+- **intraday** : 🟢 LIVE
+- **swing** : ❄️ GELÉ jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-4 sess · macro taux)
+- **deep** : ❄️ GELÉ jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-4 sess · macro taux)
 
 
 ## Indicateurs (résumé)
@@ -285,8 +283,8 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 - **MACD** : hist 0.171  _(pas de croisement recent)_
 - **BB** : %B 0.65 · largeur 9.2%
 - **ATR** : 6.74 (4.0e pct 1a)  _(volatilite basse)_
-- **OBV/CMF** : OBV rising · CMF 0.052  _(accumulation)_
-- **Vol ratio** : 0.84  _(volume normal)_
+- **OBV/CMF** : OBV rising · CMF 0.083  _(accumulation)_
+- **Vol ratio** : 0.24  _(volume atone)_
 - **Choppiness** : 51.0  _(transition)_
 - **MA** : MA20 295.46 · MA50 282.85 · MA200 243.06  _(prix > MA20)_
 - **Dist MA** : MA20 +1.4% · MA50 +5.9% · MA200 +23.2%
@@ -294,5 +292,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (869150 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (831586 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._
