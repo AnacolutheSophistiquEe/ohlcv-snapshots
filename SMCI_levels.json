@@ -2,11 +2,11 @@
   "schema_version": "2.0",
   "meta": {
     "ticker": "SMCI",
-    "generated_at": "2026-12-11T22:05:01Z",
+    "generated_at": "2026-12-14T01:34:39Z",
     "generated_by": "vps_precompute@1.2",
     "trust_phase": 1,
-    "valid_from": "2026-12-14T08:00:00Z",
-    "valid_until": "2026-12-14T21:00:00Z",
+    "valid_from": "2026-12-15T08:00:00Z",
+    "valid_until": "2026-12-15T21:00:00Z",
     "source_precomputed": "SMCI_precomputed.json"
   },
   "context": {
@@ -93,7 +93,7 @@
         },
         {
           "level": 2,
-          "price": 25.6738,
+          "price": 25.6739,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
           "rr": 1.9
         },
@@ -162,7 +162,7 @@
         "max": 19.5774
       },
       "stop": {
-        "price": 16.5272,
+        "price": 16.5271,
         "basis": "fallback_sr_support",
         "distance_pct": -14.73
       },
@@ -175,7 +175,7 @@
         },
         {
           "level": 2,
-          "price": 25.6738,
+          "price": 25.6739,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
           "rr": 2.2
         },
@@ -207,7 +207,7 @@
     }
   ],
   "invalidation": {
-    "price": 16.3619,
+    "price": 16.3618,
     "rule": "if daily_close <= invalidation.price -> cancel all pending orders + flag ticker invalidated (stop le plus bas, ie le plan le plus profond, casse -> these abandonnee)"
   }
 }

@@ -2,15 +2,15 @@
   "schema_version": "2.0",
   "meta": {
     "ticker": "SMR",
-    "generated_at": "2026-12-11T22:05:01Z",
+    "generated_at": "2026-12-14T01:34:39Z",
     "generated_by": "vps_precompute@1.2",
     "trust_phase": 1,
-    "valid_from": "2026-12-14T08:00:00Z",
-    "valid_until": "2026-12-14T21:00:00Z",
+    "valid_from": "2026-12-15T08:00:00Z",
+    "valid_until": "2026-12-15T21:00:00Z",
     "source_precomputed": "SMR_precomputed.json"
   },
   "context": {
-    "last_price": 2.775,
+    "last_price": 2.74,
     "ta_score": {
       "value": 1,
       "max": 10,
@@ -20,7 +20,7 @@
     "hmm_regime": {
       "state": "bear",
       "probability": 0.9,
-      "expected_duration_days": 12.09
+      "expected_duration_days": 12.2
     },
     "volatility_regime": "low",
     "signals_counter": {
@@ -32,19 +32,19 @@
     },
     "mean_reversion_score": {
       "setup": "rsi_30-40_dist_ma20_<-10",
-      "win_rate": 0.81,
-      "sample_size": 37,
-      "median_bounce_pct": 4.43,
+      "win_rate": 0.82,
+      "sample_size": 38,
+      "median_bounce_pct": 4.54,
       "confidence": "high"
     },
     "narrative_short": "TA score 1/10 (very_bearish), alignment triple_bearish, HMM bear (0.90), vol low, signals strong_sell (2b/9s/5n)."
   },
   "notes": {
-    "atr_daily": 0.345,
+    "atr_daily": 0.3193,
     "atr_pct_daily": null,
-    "beta_60d": 2.7895,
+    "beta_60d": 2.7315,
     "beta_benchmark": "IWM",
-    "beta_corr_60d": 0.6823,
+    "beta_corr_60d": 0.6888,
     "btc_corr_high": null,
     "candlestick": {
       "name": "hammer",
@@ -55,17 +55,17 @@
       {
         "indicator": "macd_hist",
         "type": "hidden_bearish",
-        "confidence": 0.33,
-        "bars_ago": 5,
+        "confidence": 0.35,
+        "bars_ago": 6,
         "at_price": null
       }
     ],
     "drawdown": {
-      "current_dd_pct": -94.81,
+      "current_dd_pct": -94.87,
       "ath_price": 53.43,
       "ath_date": "2025-10-15",
-      "max_dd_1y_pct": -86.92,
-      "days_in_dd": 421,
+      "max_dd_1y_pct": -86.72,
+      "days_in_dd": 422,
       "median_recovery_days": null
     }
   },
@@ -76,26 +76,26 @@
       "priority": 1,
       "side": "long",
       "entry_zone": {
-        "min": 2.7418,
-        "max": 2.7582
+        "min": 2.7218,
+        "max": 2.7382
       },
       "stop": {
-        "price": 2.2575,
+        "price": 2.2611,
         "basis": "fallback_pivot_camarilla_s1",
-        "distance_pct": -17.91
+        "distance_pct": -17.18
       },
       "targets": [
         {
           "level": 2,
-          "price": 2.8564,
+          "price": 2.8154,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 0.22
+          "rr": 0.18
         },
         {
           "level": 3,
-          "price": 3.2422,
+          "price": 3.1723,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 1.0
+          "rr": 0.94
         }
       ],
       "preferred_target": 1,
@@ -111,26 +111,32 @@
       "priority": 2,
       "side": "long",
       "entry_zone": {
-        "min": 2.8028,
-        "max": 2.814
+        "min": 3.0934,
+        "max": 3.1058
       },
       "stop": {
-        "price": 2.6275,
-        "basis": "fallback_pivot_camarilla_r1",
-        "distance_pct": -6.44
+        "price": 2.9552,
+        "basis": "below_broken_resistance",
+        "distance_pct": -4.66
       },
       "targets": [
         {
+          "level": 1,
+          "price": 5.3856,
+          "basis": "fib_236",
+          "rr": 15.83
+        },
+        {
           "level": 2,
-          "price": 2.8564,
-          "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 0.27
+          "price": 5.3856,
+          "basis": "next_confluence_resistance",
+          "rr": 15.83
         },
         {
           "level": 3,
-          "price": 3.2422,
-          "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 2.4
+          "price": 7.0222,
+          "basis": "fib_382",
+          "rr": 27.16
         }
       ],
       "preferred_target": 1,
@@ -138,7 +144,7 @@
         "session_us_open"
       ],
       "max_budget_pct": 25,
-      "rationale": "Fallback (aucune confluence qualifiante) — niveau reel pivot_camarilla_r1. Prix d'entree/sortie indicatifs pour analyse ; setup mecanique degrade (cf. bot_actionable)."
+      "rationale": "Breakout au-dessus confluence resistance S/R_resistance + VPVR_VAL (strength 5.0)."
     },
     {
       "id": "C",
@@ -146,32 +152,26 @@
       "priority": 3,
       "side": "long",
       "entry_zone": {
-        "min": 2.364,
-        "max": 2.412
+        "min": 2.5019,
+        "max": 2.5527
       },
       "stop": {
-        "price": 1.8825,
+        "price": 2.0611,
         "basis": "fallback_pivot_classical_s3",
-        "distance_pct": -21.17
+        "distance_pct": -18.45
       },
       "targets": [
         {
-          "level": 1,
-          "price": 2.4707,
-          "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 37% (sans stop)",
-          "rr": 0.16
-        },
-        {
           "level": 2,
-          "price": 2.8564,
+          "price": 2.8154,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 0.93
+          "rr": 0.62
         },
         {
           "level": 3,
-          "price": 3.2422,
+          "price": 3.1723,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 1.69
+          "rr": 1.38
         }
       ],
       "preferred_target": 1,
@@ -195,7 +195,7 @@
     }
   ],
   "invalidation": {
-    "price": 1.8637,
+    "price": 2.0405,
     "rule": "if daily_close <= invalidation.price -> cancel all pending orders + flag ticker invalidated (stop le plus bas, ie le plan le plus profond, casse -> these abandonnee)"
   }
 }
