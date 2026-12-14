@@ -1,0 +1,137 @@
+{
+  "available": true,
+  "probabilities": {
+    "bull": 0.4504,
+    "bear": 0.25,
+    "sideways": 0.2996
+  },
+  "probabilities_raw_hmm": {
+    "bull": 0.4504,
+    "bear": 0.25,
+    "sideways": 0.2996
+  },
+  "probabilities_source": "hmm_regime CLAMP [0.05, 0.85] + renormalisation (fix audit 2026-05-23)",
+  "probabilities_clamp_range": [
+    0.05,
+    0.85
+  ],
+  "probabilities_mode": "markov_horizon_projection",
+  "projection_p0": "hmm_regime.probabilities (posterior publié, NON clampé)",
+  "stationary_distribution": {
+    "bull": 0.0677,
+    "bear": 0.896,
+    "sideways": 0.0363
+  },
+  "transition_matrix_available": true,
+  "drift_source": "hmm_drift_by_state",
+  "sigma_daily_pct": 4.1055,
+  "move_band_z": 1.959964,
+  "mu_cap_pct_daily": 2.0528,
+  "regime_duration_sessions": 1.2,
+  "long_run_drift_pct_daily": 0.1,
+  "by_horizon": {
+    "intraday": {
+      "horizon_sessions": 1,
+      "move_band_95_pct": 8.05,
+      "sessions_in_regime": 1.0,
+      "sessions_post_regime": 0.0,
+      "long_run_drift_pct_daily": 0.1,
+      "probabilities_horizon": {
+        "bull": 0.1127,
+        "bear": 0.6456,
+        "sideways": 0.2417
+      },
+      "probabilities_horizon_unclamped": {
+        "bull": 0.1127,
+        "bear": 0.6456,
+        "sideways": 0.2417
+      },
+      "scenarios": {
+        "bull": {
+          "probability": 0.1127,
+          "expected_return_pct": 2.05,
+          "drift_regime_pct_daily": 2.0528
+        },
+        "bear": {
+          "probability": 0.6456,
+          "expected_return_pct": -0.07,
+          "drift_regime_pct_daily": -0.0695
+        },
+        "sideways": {
+          "probability": 0.2417,
+          "expected_return_pct": 0.28,
+          "drift_regime_pct_daily": 0.2762
+        }
+      }
+    },
+    "swing": {
+      "horizon_sessions": 5,
+      "move_band_95_pct": 17.99,
+      "sessions_in_regime": 1.2,
+      "sessions_post_regime": 3.8,
+      "long_run_drift_pct_daily": 0.1,
+      "probabilities_horizon": {
+        "bull": 0.0732,
+        "bear": 0.7548,
+        "sideways": 0.172
+      },
+      "probabilities_horizon_unclamped": {
+        "bull": 0.0732,
+        "bear": 0.7548,
+        "sideways": 0.172
+      },
+      "scenarios": {
+        "bull": {
+          "probability": 0.0732,
+          "expected_return_pct": 2.96,
+          "drift_regime_pct_daily": 2.0528
+        },
+        "bear": {
+          "probability": 0.7548,
+          "expected_return_pct": 0.29,
+          "drift_regime_pct_daily": -0.0695
+        },
+        "sideways": {
+          "probability": 0.172,
+          "expected_return_pct": 0.72,
+          "drift_regime_pct_daily": 0.2762
+        }
+      }
+    },
+    "deep": {
+      "horizon_sessions": 10,
+      "move_band_95_pct": 25.45,
+      "sessions_in_regime": 1.2,
+      "sessions_post_regime": 8.8,
+      "long_run_drift_pct_daily": 0.1,
+      "probabilities_horizon": {
+        "bull": 0.0692,
+        "bear": 0.8055,
+        "sideways": 0.1253
+      },
+      "probabilities_horizon_unclamped": {
+        "bull": 0.0692,
+        "bear": 0.8054,
+        "sideways": 0.1253
+      },
+      "scenarios": {
+        "bull": {
+          "probability": 0.0692,
+          "expected_return_pct": 3.47,
+          "drift_regime_pct_daily": 2.0528
+        },
+        "bear": {
+          "probability": 0.8055,
+          "expected_return_pct": 0.79,
+          "drift_regime_pct_daily": -0.0695
+        },
+        "sideways": {
+          "probability": 0.1253,
+          "expected_return_pct": 1.23,
+          "drift_regime_pct_daily": 0.2762
+        }
+      }
+    }
+  },
+  "note": "squelette probabiliste observe-only : proba PAR HORIZON = projection Markov moyennée p0·Pᵗ (tend vers la stationnaire sur horizon long ; fallback posterior clampé si pas de matrice — audit §B1) ; expected_return = drift à 2 phases (drift d'état capé sur ~regime_duration sessions, puis drift long-terme mu_effective capé au-delà) composé en log puis CLIPPÉ au cône ±band95 (audit §B2 — deep s'écarte de swing dans le sens du drift long-terme, sans +120 %). band95 = 1.959964·σ·√H (bande CENTRALE 95 %, loi normale). trigger/path/assumption = narratif SKILL. sanity-check vs edge_metrics.p_hit = skill (§9.3)."
+}
