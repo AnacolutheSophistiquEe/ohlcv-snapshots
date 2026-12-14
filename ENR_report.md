@@ -1,12 +1,12 @@
 # ENR
 
-**Generated** : 2026-12-11T21:44:21.070816+00:00  
+**Generated** : 2026-12-14T01:09:09.022472+00:00  
 **Couverture** : bulletin complet  
 **Santé technique** : 3/10 — **Rating** : Pass  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
 **Subtitle** : indeterminate · volatilite normal · €123.02  
 
-> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-4 sess · macro taux)  
+> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-2 sess · macro taux)  
 > ↳ spot €123.02 (+4.7% vs entrée) · entrée €117.53 · stop €111.71 · T1 €124.05 · R/R 1.12  
 > ↳ ¼-Kelly 0.0 · _first-passage empirique daily (historique réel, n≈216) · non recalibrée track-record (n=0)_  
 
@@ -71,15 +71,15 @@ _Cloture 2026-12-11 : 123.02 · ATR Wilder 6.1 (4.96 %)_
       - refuse : CVaR 95 % 12.47 % > budget 12.00 %
       - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-1.52 %) : P(cible) 0.1 % x 52.44 % + P(rien) 48.6 % x 4.92 % ne couvrent pas P(stop) 51.3 % x 7.67 %.
         -> ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+52.4 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure.
-   - ⚪ sr_based a 1.81 ATR (stop 11.049 %) — p(stop avant cible) 0.2668 [0.22 ; 0.32], R/R 4.505, perte reelle 11.642 % (gap inclus), EV -1.1076 % — **REFUSE**
-      - refuse : cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 4.50 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+   - ⚪ sr_based a 1.81 ATR (stop 10.973 %) — p(stop avant cible) 0.2767 [0.23 ; 0.33], R/R 4.534, perte reelle 11.566 % (gap inclus), EV -1.1938 % — **REFUSE**
+      - refuse : cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 4.53 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
       - refuse : CVaR 95 % 13.76 % > budget 12.00 %
-      - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-1.11 %) : P(cible) 0.1 % x 52.44 % + P(rien) 73.3 % x 2.69 % ne couvrent pas P(stop) 26.7 % x 11.64 %.
+      - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-1.19 %) : P(cible) 0.1 % x 52.44 % + P(rien) 72.3 % x 2.74 % ne couvrent pas P(stop) 27.7 % x 11.57 %.
         -> ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+52.4 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure.
-   - 🟢 support a 2.08 ATR (stop 12.304 %) — p(stop avant cible) 0.2041 [0.16 ; 0.25], R/R 4.112, perte reelle 12.753 % (gap inclus), EV -0.8382 % — **REFUSE**
-      - refuse : cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 4.11 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+   - 🟢 support a 2.08 ATR (stop 12.228 %) — p(stop avant cible) 0.2148 [0.17 ; 0.26], R/R 4.138, perte reelle 12.674 % (gap inclus), EV -0.9437 % — **REFUSE**
+      - refuse : cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 4.14 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
       - refuse : CVaR 95 % 14.13 % > budget 12.00 %
-      - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-0.84 %) : P(cible) 0.1 % x 52.44 % + P(rien) 79.5 % x 2.19 % ne couvrent pas P(stop) 20.4 % x 12.75 %.
+      - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-0.94 %) : P(cible) 0.1 % x 52.44 % + P(rien) 78.5 % x 2.23 % ne couvrent pas P(stop) 21.5 % x 12.67 %.
         -> ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+52.4 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure.
    - ⚪ atr_grid a 0.25 ATR (stop 1.184 %) — p(stop avant cible) 0.9274 [0.90 ; 0.95], R/R 42.382, perte reelle 1.237 % (gap inclus), EV -0.4159 % — **REFUSE**
       - refuse : cible atteinte seulement 0.0 % du temps (< 15 %) meme a 10 seances : le R/R de 42.38 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
@@ -318,8 +318,8 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 **Gate event par horizon** _(gel = ne pas ouvrir un plan qui couvrirait l'event)_ :
 - **intraday** : 🟢 LIVE
-- **swing** : ❄️ GELÉ jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-4 sess · macro taux)
-- **deep** : ❄️ GELÉ jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-4 sess · macro taux)
+- **swing** : ❄️ GELÉ jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-2 sess · macro taux)
+- **deep** : ❄️ GELÉ jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-2 sess · macro taux)
 
 
 ## Indicateurs (résumé)
@@ -338,5 +338,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (869991 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (831125 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._

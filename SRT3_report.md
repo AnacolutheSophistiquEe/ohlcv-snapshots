@@ -1,12 +1,12 @@
 # SRT3
 
-**Generated** : 2026-12-11T21:41:14.317457+00:00  
+**Generated** : 2026-12-14T01:06:42.809848+00:00  
 **Couverture** : bulletin complet  
 **Santé technique** : 6/10 — **Rating** : Pass  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
 **Subtitle** : indeterminate · volatilite low · €295.00  
 
-> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-4 sess · macro taux)  
+> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-2 sess · macro taux)  
 > ↳ spot €295.00 (+4.0% vs entrée) · entrée €283.76 · stop €275.45 · T1 €300.37 · R/R 2.0  
 > ↳ ¼-Kelly 0.022 · _first-passage empirique daily (historique réel, n≈216) · non recalibrée track-record (n=0)_  
 
@@ -66,13 +66,13 @@ _Cloture 2026-12-11 : 295.0 · ATR Wilder 7.53 (2.55 %)_
    - ⚪ atr_based a 1.5 ATR (stop 3.483 %) — p(stop avant cible) 0.5365 [0.48 ; 0.59], R/R 1.958, perte reelle 3.58 % (gap inclus), EV 0.587 % — **REFUSE**
       - refuse : p_stop_first 0.536, borne haute 0.589 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)
       - refuse : R/R 1.96 < plancher 3.00 (mesure vs SPOT, gap inclus)
-   - ⚪ swing_based a 1.79 ATR (stop 5.755 %) — p(stop avant cible) 0.3056 [0.26 ; 0.36], R/R 1.196, perte reelle 5.864 % (gap inclus), EV 1.1514 % — **REFUSE**
-      - refuse : R/R 1.20 < plancher 3.00 (mesure vs SPOT, gap inclus)
-   - ⚪ sr_based a 3.08 ATR (stop 8.758 %) — p(stop avant cible) 0.1561 [0.12 ; 0.20], R/R 0.786, perte reelle 8.918 % (gap inclus), EV 1.1706 % — **REFUSE**
-      - refuse : R/R 0.79 < plancher 3.00 (mesure vs SPOT, gap inclus)
-   - 🟢 support a 4.12 ATR (stop 11.161 %) — p(stop avant cible) 0.1011 [0.07 ; 0.14], R/R 0.625, perte reelle 11.214 % (gap inclus), EV 1.2012 % — **REFUSE**
+   - ⚪ swing_based a 1.79 ATR (stop 5.659 %) — p(stop avant cible) 0.3138 [0.27 ; 0.36], R/R 1.214, perte reelle 5.776 % (gap inclus), EV 1.1455 % — **REFUSE**
+      - refuse : R/R 1.21 < plancher 3.00 (mesure vs SPOT, gap inclus)
+   - ⚪ sr_based a 3.08 ATR (stop 8.662 %) — p(stop avant cible) 0.1674 [0.13 ; 0.21], R/R 0.797, perte reelle 8.797 % (gap inclus), EV 1.1612 % — **REFUSE**
+      - refuse : R/R 0.80 < plancher 3.00 (mesure vs SPOT, gap inclus)
+   - 🟢 support a 4.12 ATR (stop 11.066 %) — p(stop avant cible) 0.1022 [0.07 ; 0.14], R/R 0.63, perte reelle 11.124 % (gap inclus), EV 1.2027 % — **REFUSE**
       - refuse : R/R 0.63 < plancher 3.00 (mesure vs SPOT, gap inclus)
-   - 🟢 support a 14.19 ATR (stop 34.538 %) — p(stop avant cible) 0.0 [0.00 ; 0.01], R/R 0.203, perte reelle 34.538 % (gap inclus), EV 1.4138 % — **REFUSE**
+   - 🟢 support a 14.19 ATR (stop 34.443 %) — p(stop avant cible) 0.0 [0.00 ; 0.01], R/R 0.204, perte reelle 34.443 % (gap inclus), EV 1.4138 % — **REFUSE**
       - refuse : R/R 0.20 < plancher 3.00 (mesure vs SPOT, gap inclus)
       - refuse : CVaR 95 % 12.20 % > budget 12.00 %
    - ⚪ atr_grid a 0.25 ATR (stop 0.581 %) — p(stop avant cible) 0.9146 [0.88 ; 0.94], R/R 11.64, perte reelle 0.602 % (gap inclus), EV 0.0408 % — **REFUSE**
@@ -278,8 +278,8 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 **Gate event par horizon** _(gel = ne pas ouvrir un plan qui couvrirait l'event)_ :
 - **intraday** : 🟢 LIVE
-- **swing** : ❄️ GELÉ jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-4 sess · macro taux)
-- **deep** : ❄️ GELÉ jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-4 sess · macro taux)
+- **swing** : ❄️ GELÉ jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-2 sess · macro taux)
+- **deep** : ❄️ GELÉ jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-2 sess · macro taux)
 
 
 ## Indicateurs (résumé)
@@ -298,5 +298,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (868865 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (830015 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._

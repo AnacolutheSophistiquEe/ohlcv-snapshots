@@ -1,6 +1,6 @@
 # SMCI
 
-**Generated** : 2026-12-11T22:04:41.137034+00:00  
+**Generated** : 2026-12-14T01:24:58.769025+00:00  
 **Couverture** : bulletin complet  
 > ⚠️ **Données suspectes** : volatilité réalisée 5.7 %/j très élevée — vérifier la qualité des barres avant de se fier au bulletin.  
 
@@ -104,7 +104,7 @@ _Cloture 2026-12-11 : 21.58 · ATR Wilder 2.07 (9.58 %)_
       - refuse : CVaR 95 % 24.68 % > budget 12.00 %
       - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-0.61 %) : P(cible) 1.2 % x 56.69 % + P(rien) 78.4 % x 3.92 % ne couvrent pas P(stop) 20.4 % x 21.56 %.
         -> ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon.
-   - ⚪ atr_grid a 2.5 ATR (stop 22.805 %) — p(stop avant cible) 0.1684 [0.13 ; 0.21], R/R 2.396, perte reelle 23.663 % (gap inclus), EV -0.6763 % — **REFUSE**
+   - ⚪ atr_grid a 2.5 ATR (stop 22.806 %) — p(stop avant cible) 0.1684 [0.13 ; 0.21], R/R 2.396, perte reelle 23.664 % (gap inclus), EV -0.6764 % — **REFUSE**
       - refuse : cible atteinte seulement 1.3 % du temps (< 15 %) meme a 10 seances : le R/R de 2.40 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
       - refuse : R/R 2.40 < plancher 3.00 (mesure vs SPOT, gap inclus)
       - refuse : CVaR 95 % 25.70 % > budget 12.00 %
@@ -170,13 +170,13 @@ _Cloture 2026-12-11 : 21.58 · ATR Wilder 2.07 (9.58 %)_
       - refuse : CVaR 95 % 32.66 % > budget 12.00 %
       - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-0.67 %) : P(cible) 1.3 % x 56.69 % + P(rien) 98.7 % x -1.42 % ne couvrent pas P(stop) 0.0 % x 63.85 %.
         -> ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon.
-   - ⚪ atr_grid a 7.5 ATR (stop 68.416 %) — p(stop avant cible) 0.0 [0.00 ; 0.01], R/R 0.829, perte reelle 68.416 % (gap inclus), EV -0.6732 % — **REFUSE**
+   - ⚪ atr_grid a 7.5 ATR (stop 68.417 %) — p(stop avant cible) 0.0 [0.00 ; 0.01], R/R 0.829, perte reelle 68.417 % (gap inclus), EV -0.6732 % — **REFUSE**
       - refuse : cible atteinte seulement 1.3 % du temps (< 15 %) meme a 10 seances : le R/R de 0.83 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
       - refuse : R/R 0.83 < plancher 3.00 (mesure vs SPOT, gap inclus)
       - refuse : CVaR 95 % 32.66 % > budget 12.00 %
       - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-0.67 %) : P(cible) 1.3 % x 56.69 % + P(rien) 98.7 % x -1.42 % ne couvrent pas P(stop) 0.0 % x 68.42 %.
         -> ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon.
-   - ⚪ atr_grid a 8.0 ATR (stop 72.977 %) — p(stop avant cible) 0.0 [0.00 ; 0.01], R/R 0.777, perte reelle 72.977 % (gap inclus), EV -0.6732 % — **REFUSE**
+   - ⚪ atr_grid a 8.0 ATR (stop 72.978 %) — p(stop avant cible) 0.0 [0.00 ; 0.01], R/R 0.777, perte reelle 72.978 % (gap inclus), EV -0.6732 % — **REFUSE**
       - refuse : cible atteinte seulement 1.3 % du temps (< 15 %) meme a 10 seances : le R/R de 0.78 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
       - refuse : R/R 0.78 < plancher 3.00 (mesure vs SPOT, gap inclus)
       - refuse : CVaR 95 % 32.66 % > budget 12.00 %
@@ -204,9 +204,9 @@ _Cloture 2026-12-11 : 21.58 · ATR Wilder 2.07 (9.58 %)_
 | 0.75 ATR | 6.842 % | 20.1036 | 17.4 % | 34.14 % | 44.35 % | 56.67 % | 68.12 % | 76.72 % |
 | 1.0 ATR | 9.122 % | 19.6114 | 7.85 % | 22.05 % | 31.45 % | 45.25 % | 58.98 % | 70.15 % |
 | 1.25 ATR | 11.403 % | 19.1193 | 3.62 % | 15.31 % | 23.08 % | 34.44 % | 49.75 % | 62.67 % |
-| 1.5 ATR | 13.683 % | 18.6272 | 1.41 % | 9.87 % | 16.83 % | 26.97 % | 43.25 % | 56.62 % |
+| 1.5 ATR | 13.683 % | 18.6271 | 1.41 % | 9.87 % | 16.83 % | 26.97 % | 43.25 % | 56.62 % |
 | 2.0 ATR | 18.244 % | 17.6429 | 0.3 % | 3.63 % | 8.57 % | 16.67 % | 31.37 % | 46.05 % |
-| 2.5 ATR | 22.805 % | 16.6586 | 0.2 % | 1.41 % | 4.23 % | 10.2 % | 21.12 % | 34.36 % |
+| 2.5 ATR | 22.806 % | 16.6586 | 0.2 % | 1.41 % | 4.23 % | 10.2 % | 21.12 % | 34.36 % |
 | 3.0 ATR | 27.367 % | 15.6743 | 0.2 % | 1.21 % | 2.52 % | 5.86 % | 15.03 % | 26.67 % |
 | 4.0 ATR | 36.489 % | 13.7057 | 0.0 % | 0.6 % | 1.51 % | 2.83 % | 8.12 % | 16.72 % |
 | 6.0 ATR | 54.733 % | 9.7686 | 0.0 % | 0.2 % | 0.4 % | 0.71 % | 2.03 % | 5.95 % |
@@ -329,15 +329,15 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 **Factor** : R² 0.56 · part idiosyncratique 0.44
 **Short/Insider** : SI —% | insider — | verdict sell_bias_strong
-**Options** : neutral_cautious
+**Options** : bearish
 
 
 ## Event risk & invalidation
 
 **Gate event par horizon** _(gel = ne pas ouvrir un plan qui couvrirait l'event)_ :
 - **intraday** : 🟢 LIVE
-- **swing** : ❄️ GELÉ jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-4 sess · macro taux)
-- **deep** : ❄️ GELÉ jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-4 sess · macro taux)
+- **swing** : ❄️ GELÉ jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-2 sess · macro taux)
+- **deep** : ❄️ GELÉ jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-2 sess · macro taux)
 
 
 ## Indicateurs (résumé)

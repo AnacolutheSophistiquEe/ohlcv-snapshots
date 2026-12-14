@@ -6,7 +6,7 @@
     "exchange": "Euronext Paris",
     "currency": "EUR",
     "isin": "FR0013227113",
-    "generated_at": "2026-12-11T21:48:56.455504+00:00",
+    "generated_at": "2026-12-14T01:12:39.443119+00:00",
     "schema_version": "2.1",
     "pipeline_version": "2.1",
     "source": "yfinance via fetch_local",
@@ -1966,7 +1966,7 @@
           "placement": "sous_niveau",
           "level_price": 108.3488,
           "beyond_band95": false,
-          "p_touch": 0.2499,
+          "p_touch": 0.25,
           "p_touch_ref": "entry_mid",
           "distance_pct": 21.84
         },
@@ -1979,7 +1979,7 @@
           "placement": "ecart_minimal",
           "level_price": null,
           "beyond_band95": true,
-          "p_touch": 0.0524,
+          "p_touch": 0.0523,
           "p_touch_ref": "entry_mid",
           "distance_pct": 33.73
         },
@@ -2584,7 +2584,7 @@
   },
   "intraday_5s": {
     "available": true,
-    "generated_at": "2026-12-11T21:48:24.031631+00:00",
+    "generated_at": "2026-12-14T01:12:14.793539+00:00",
     "n_sessions": 125,
     "sessions_distinct": 125,
     "regime_window": "recent",
@@ -8848,7 +8848,7 @@
   },
   "empirical_fp_daily": {
     "available": true,
-    "generated_at": "2026-12-11T21:48:05.094915+00:00",
+    "generated_at": "2026-12-14T01:12:00.012006+00:00",
     "method": "premier passage empirique sur barres journalieres, echelle de sortie 1/3-1/3-1/3, ambiguite intra-barre resolue au STOP (conservateur)",
     "min_neff": 30.0,
     "halflife_sessions": 500.0,
@@ -9129,7 +9129,7 @@
   },
   "upcoming_events": {
     "available": true,
-    "generated_at": "2026-12-11T21:48:34.675471+00:00",
+    "generated_at": "2026-12-14T01:12:23.046325+00:00",
     "ticker": "SOI",
     "horizons_days": {
       "intraday": 2,
@@ -9143,9 +9143,10 @@
         "type": "macro",
         "label": "US PPI Final Demand (headline)",
         "importance": "medium",
-        "sessions_to_event": 3,
-        "calendar_days": 4,
+        "sessions_to_event": 1,
+        "calendar_days": 1,
         "in_plan_horizon": [
+          "intraday",
           "swing",
           "deep"
         ],
@@ -9158,9 +9159,10 @@
         "type": "macro",
         "label": "US Core PPI (ex food, energy & trade)",
         "importance": "medium",
-        "sessions_to_event": 3,
-        "calendar_days": 4,
+        "sessions_to_event": 1,
+        "calendar_days": 1,
         "in_plan_horizon": [
+          "intraday",
           "swing",
           "deep"
         ],
@@ -9173,9 +9175,10 @@
         "type": "macro",
         "label": "German ZEW Economic Sentiment",
         "importance": "medium",
-        "sessions_to_event": 3,
-        "calendar_days": 4,
+        "sessions_to_event": 1,
+        "calendar_days": 1,
         "in_plan_horizon": [
+          "intraday",
           "swing",
           "deep"
         ],
@@ -9188,9 +9191,10 @@
         "type": "macro",
         "label": "US Retail Sales (headline + control group)",
         "importance": "medium",
-        "sessions_to_event": 4,
-        "calendar_days": 5,
+        "sessions_to_event": 1,
+        "calendar_days": 2,
         "in_plan_horizon": [
+          "intraday",
           "swing",
           "deep"
         ],
@@ -9203,9 +9207,10 @@
         "type": "macro",
         "label": "US Industrial Production & Capacity Utilization",
         "importance": "low",
-        "sessions_to_event": 4,
-        "calendar_days": 5,
+        "sessions_to_event": 1,
+        "calendar_days": 2,
         "in_plan_horizon": [
+          "intraday",
           "swing",
           "deep"
         ],
@@ -9218,8 +9223,8 @@
         "type": "macro",
         "label": "US Initial Jobless Claims (weekly)",
         "importance": "medium",
-        "sessions_to_event": 4,
-        "calendar_days": 6,
+        "sessions_to_event": 2,
+        "calendar_days": 3,
         "in_plan_horizon": [
           "swing",
           "deep"
@@ -9233,8 +9238,8 @@
         "type": "macro",
         "label": "US Continuing Jobless Claims (weekly, insured unemployment)",
         "importance": "low",
-        "sessions_to_event": 4,
-        "calendar_days": 6,
+        "sessions_to_event": 2,
+        "calendar_days": 3,
         "in_plan_horizon": [
           "swing",
           "deep"
@@ -9248,8 +9253,8 @@
         "type": "macro",
         "label": "US Housing Starts",
         "importance": "low",
-        "sessions_to_event": 4,
-        "calendar_days": 6,
+        "sessions_to_event": 2,
+        "calendar_days": 3,
         "in_plan_horizon": [
           "swing",
           "deep"
@@ -9263,8 +9268,8 @@
         "type": "macro",
         "label": "US Building Permits",
         "importance": "low",
-        "sessions_to_event": 4,
-        "calendar_days": 6,
+        "sessions_to_event": 2,
+        "calendar_days": 3,
         "in_plan_horizon": [
           "swing",
           "deep"
@@ -9278,8 +9283,8 @@
         "type": "macro",
         "label": "ECB Monetary Policy Decision",
         "importance": "high",
-        "sessions_to_event": 4,
-        "calendar_days": 6,
+        "sessions_to_event": 2,
+        "calendar_days": 3,
         "in_plan_horizon": [
           "swing",
           "deep"
@@ -9293,8 +9298,8 @@
         "type": "macro",
         "label": "German Ifo Business Climate Index",
         "importance": "medium",
-        "sessions_to_event": 4,
-        "calendar_days": 6,
+        "sessions_to_event": 2,
+        "calendar_days": 3,
         "in_plan_horizon": [
           "swing",
           "deep"
@@ -9308,8 +9313,8 @@
         "type": "macro",
         "label": "US University of Michigan Consumer Sentiment (prelim + final)",
         "importance": "medium",
-        "sessions_to_event": 5,
-        "calendar_days": 7,
+        "sessions_to_event": 3,
+        "calendar_days": 4,
         "in_plan_horizon": [
           "swing",
           "deep"
@@ -9323,8 +9328,8 @@
         "type": "macro",
         "label": "US PCE Price Index (headline) — Personal Income & Outlays",
         "importance": "high",
-        "sessions_to_event": 9,
-        "calendar_days": 12,
+        "sessions_to_event": 6,
+        "calendar_days": 9,
         "in_plan_horizon": [
           "deep"
         ],
@@ -9337,8 +9342,8 @@
         "type": "macro",
         "label": "US Core PCE Price Index (ex food & energy)",
         "importance": "high",
-        "sessions_to_event": 9,
-        "calendar_days": 12,
+        "sessions_to_event": 6,
+        "calendar_days": 9,
         "in_plan_horizon": [
           "deep"
         ],
@@ -9351,8 +9356,8 @@
         "type": "macro",
         "label": "US Personal Income & Spending",
         "importance": "medium",
-        "sessions_to_event": 9,
-        "calendar_days": 12,
+        "sessions_to_event": 6,
+        "calendar_days": 9,
         "in_plan_horizon": [
           "deep"
         ],
@@ -9365,8 +9370,8 @@
         "type": "macro",
         "label": "US GDP (advance / second / third estimate)",
         "importance": "high",
-        "sessions_to_event": 9,
-        "calendar_days": 12,
+        "sessions_to_event": 6,
+        "calendar_days": 9,
         "in_plan_horizon": [
           "deep"
         ],
@@ -9379,8 +9384,8 @@
         "type": "macro",
         "label": "US Durable Goods Orders",
         "importance": "low",
-        "sessions_to_event": 9,
-        "calendar_days": 12,
+        "sessions_to_event": 6,
+        "calendar_days": 9,
         "in_plan_horizon": [
           "deep"
         ],
@@ -9393,8 +9398,8 @@
         "type": "macro",
         "label": "US New Home Sales",
         "importance": "low",
-        "sessions_to_event": 9,
-        "calendar_days": 12,
+        "sessions_to_event": 6,
+        "calendar_days": 9,
         "in_plan_horizon": [
           "deep"
         ],
@@ -9832,7 +9837,7 @@
   },
   "factor_attribution": {
     "available": true,
-    "generated_at": "2026-12-11T21:48:33.178422+00:00",
+    "generated_at": "2026-12-14T01:12:21.820070+00:00",
     "ticker": "SOI",
     "window_sessions": 60,
     "n_observations_aligned": 59,
@@ -10025,7 +10030,7 @@
   },
   "fundamentals": {
     "available": true,
-    "generated_at": "2026-12-11T21:48:30.209198+00:00",
+    "generated_at": "2026-12-14T01:12:19.694651+00:00",
     "ticker": "SOI",
     "yahoo": "SOI.PA",
     "source": "yfinance.Ticker.info",
@@ -10049,13 +10054,13 @@
       "market_cap": 3838682112.0,
       "market_cap_musd": 3838.68,
       "market_cap_str": "3.84 Md EUR",
-      "enterprise_value": 3662630656.0,
+      "enterprise_value": 3682317056.0,
       "shares_outstanding": 35791907.0,
       "float_shares": 27208114.0,
       "free_float_pct": 76.0,
-      "avg_volume_3m": 340656.0,
-      "adv_str": "340.7 k titres",
-      "avg_volume_10d": 256507.0,
+      "avg_volume_3m": 339069.0,
+      "adv_str": "339.1 k titres",
+      "avg_volume_10d": 249824.0,
       "archetype_suggested": "croissance non rentable",
       "archetype_basis": "marge nette -29.2 % < 0 et croissance 37 % > 30 %",
       "business_summary_raw": "Soitec SA develops and manufactures semiconductor materials in Asia, Europe, and the United States. The company offers CONNECT Radio Frequency Silicon-on-Insulator for smartphone front-end modules; CONNECT FD SOI for AI applications; CONNECT Piezoelectric-on-Insulator RF filters for smartphones; photonics and optical sensing solution for the integration of silicon optical components in data centers; and CONNECT RF gallium nitride which increases the frequency system efficiency and power density of next generation sub 6GHz and mmWave-band cellular 5G infrastructures and mobile devices. It also provides Power-SOI products for the automotive and industrial power electronic devices; Auto Smartsic for cost optimization of electric vehicles and industrial applications; and Photonics SOI that integrates photonic components on a silicon-on-insulator (SOI) substrate to enhance optical communication capabilities, as well as AUTO FD-SOI for automotive radar and processors. In addition, the company offers Imager-SOI, a compact solution for high-resolution 3D images and small form factor; PD -SOI offers complex computation capabilities and functionalities in cloud computing and network equipment; FD-SOI technology which provides the optimal balance between digital performance, mixed signal/RF compatibility, and power consumption and cost; and MEMS-SOI, an insulating oxide layer, and a supporting handle layer. It serves mobile communication, automotive, industry, edge AI and Internet of Things, and cloud AI and network infrastructure market. Soitec SA was incorporated in 1992 and is headquartered in Bernin, France."
@@ -10079,7 +10084,7 @@
       "net_debt": -156541952.0,
       "net_debt_str": "-156.54 M EUR",
       "net_debt_ebitda": -1.49,
-      "ebitda_implied": 104973507.66673355,
+      "ebitda_implied": 104972121.66823456,
       "debt_to_equity": 84.2,
       "current_ratio": 4.77,
       "quick_ratio": 4.04,
@@ -10105,11 +10110,11 @@
       "statements_note": "3 champs repris des etats financiers (exercice clos 2026-03-31), `.info` ne les publiant pas pour cette place"
     },
     "valuation": {
-      "ev_ebitda_ttm": 34.89,
+      "ev_ebitda_ttm": 35.08,
       "ev_definition": "enterpriseValue du fournisseur : capitalisation + dette totale Y COMPRIS obligations locatives - tresorerie et placements court terme",
       "earnings_metric": "EBITDA TTM du fournisseur (apres loyers)",
       "leases_treatment": "loyers dans l'EV mais PAS reintegres a l'EBITDA : le multiple est sureleve pour un gros locataire ; apparier EV ajuste <-> EBITDAR, ou EV hors loyers <-> EBITDA",
-      "ev_revenue_ttm": 5.4,
+      "ev_revenue_ttm": 5.43,
       "ps_ttm": 5.66,
       "pe_trailing": null,
       "pe_fwd": 25.47,
@@ -10132,14 +10137,14 @@
     },
     "ownership": {
       "insiders_pct": 15.67,
-      "institutions_pct": 48.59,
+      "institutions_pct": 48.58,
       "short_pct_float": null,
       "short_ratio_days": null
     },
     "market": {
       "beta": 1.81,
       "beta_note": "beta statique de la source — `beta_dynamic` du precompute est mesure et prime",
-      "change_52w_pct": 313.57,
+      "change_52w_pct": 321.41,
       "low_52w": 22.64,
       "high_52w": 200.5
     },
@@ -10396,7 +10401,7 @@
       },
       {
         "field": "identity.adv_str",
-        "value": "340.7 k titres",
+        "value": "339.1 k titres",
         "from": "fundamentals.identity.adv_str"
       },
       {
@@ -10481,7 +10486,7 @@
       },
       {
         "field": "valuation.ev_ebitda_ttm",
-        "value": 34.89,
+        "value": 35.08,
         "from": "fundamentals.valuation.ev_ebitda_ttm"
       },
       {
@@ -10611,7 +10616,7 @@
       },
       {
         "field": "ownership.institutions_pct",
-        "value": 48.59,
+        "value": 48.58,
         "from": "fundamentals.ownership.institutions_pct"
       },
       {
@@ -10675,7 +10680,7 @@
       "scope": "univers suivi par le pipeline",
       "not_market_median": "mediane des titres SUIVIS par ce pipeline dans le meme secteur Yahoo — PAS une mediane de marche, de secteur GICS complet ni d'indice",
       "sector": "Technology",
-      "aggregate_generated_at": "2026-12-11T21:38:22.131313+00:00",
+      "aggregate_generated_at": "2026-12-14T01:04:29.782320+00:00",
       "aggregate_file": "sector_multiples.json",
       "aggregate_age_days": 0.0,
       "n_titles": 142,
@@ -10683,55 +10688,55 @@
       "metrics": {
         "pe_trailing": {
           "n": 101,
-          "q1": 20.5,
-          "median": 34.99,
-          "q3": 57.28,
-          "min": 2.69,
-          "max": 2132.45,
+          "q1": 20.85,
+          "median": 36.75,
+          "q3": 56.69,
+          "min": 2.83,
+          "max": 1928.33,
           "self": null,
           "self_vs_median_pct": null,
           "thin": false
         },
         "pe_fwd": {
           "n": 126,
-          "q1": 10.32,
-          "median": 15.63,
-          "q3": 22.91,
-          "min": 2.25,
-          "max": 1059.81,
+          "q1": 10.38,
+          "median": 16.04,
+          "q3": 23.73,
+          "min": 2.19,
+          "max": 1064.97,
           "self": 25.47,
-          "self_vs_median_pct": 63.0,
+          "self_vs_median_pct": 58.8,
           "thin": false
         },
         "ev_ebitda_ttm": {
           "n": 121,
-          "q1": 12.07,
-          "median": 19.98,
-          "q3": 32.14,
-          "min": 1.22,
-          "max": 1236.58,
-          "self": 34.89,
-          "self_vs_median_pct": 74.6,
+          "q1": 12.26,
+          "median": 20.28,
+          "q3": 30.26,
+          "min": 1.23,
+          "max": 1219.56,
+          "self": 35.08,
+          "self_vs_median_pct": 73.0,
           "thin": false
         },
         "ev_revenue_ttm": {
           "n": 140,
-          "q1": 2.81,
-          "median": 5.46,
-          "q3": 11.87,
-          "min": 0.39,
-          "max": 255.75,
-          "self": 5.4,
-          "self_vs_median_pct": -1.1,
+          "q1": 2.83,
+          "median": 5.52,
+          "q3": 11.81,
+          "min": 0.38,
+          "max": 245.32,
+          "self": 5.43,
+          "self_vs_median_pct": -1.6,
           "thin": false
         },
         "ps_ttm": {
           "n": 142,
-          "q1": 3.02,
+          "q1": 3.04,
           "median": 5.79,
-          "q3": 12.0,
-          "min": 0.27,
-          "max": 285.1,
+          "q3": 12.16,
+          "min": 0.26,
+          "max": 278.75,
           "self": 5.66,
           "self_vs_median_pct": -2.2,
           "thin": false
@@ -10739,23 +10744,23 @@
         "price_to_book": {
           "n": 128,
           "q1": 2.35,
-          "median": 4.8,
-          "q3": 9.83,
+          "median": 4.94,
+          "q3": 10.13,
           "min": 0.29,
-          "max": 1070.74,
+          "max": 1127.5,
           "self": 2.94,
-          "self_vs_median_pct": -38.7,
+          "self_vs_median_pct": -40.5,
           "thin": false
         },
         "fcf_yield_pct": {
           "n": 142,
-          "q1": 0.02,
-          "median": 1.75,
-          "q3": 3.26,
-          "min": -101.77,
-          "max": 67.33,
+          "q1": 0.09,
+          "median": 1.79,
+          "q3": 3.21,
+          "min": -113.45,
+          "max": 63.94,
           "self": 5.5,
-          "self_vs_median_pts": 3.75,
+          "self_vs_median_pts": 3.71,
           "thin": false
         },
         "dividend_yield_pct": {
@@ -10764,7 +10769,7 @@
           "median": 0.0,
           "q3": 0.89,
           "min": 0.0,
-          "max": 13.58,
+          "max": 13.47,
           "self": 0.0,
           "self_vs_median_pts": 0.0,
           "thin": false
@@ -10942,7 +10947,7 @@
   },
   "gap_risk": {
     "available": true,
-    "generated_at": "2026-12-11T21:48:02.880781+00:00",
+    "generated_at": "2026-12-14T01:11:58.430657+00:00",
     "source_csv": "/home/ibkr/ohlcv-snapshots/SOI_daily_long.csv",
     "input_window": "daily_long (5 ans)",
     "n_sessions": 1280,
@@ -11350,7 +11355,7 @@
   },
   "first_passage_daily": {
     "available": true,
-    "generated_at": "2026-12-11T21:48:04.790195+00:00",
+    "generated_at": "2026-12-14T01:11:59.810963+00:00",
     "ticker": "SOI",
     "source_csv": "SOI_daily_long.csv",
     "n_sessions": 1281,
@@ -23966,13 +23971,13 @@
       },
       "freshness": {
         "last_bar_date": "2026-12-11T00:00:00",
-        "days_since_last_bar": 0,
+        "days_since_last_bar": 3,
         "freshness_status": "fresh",
         "sessions_since_last_bar": 0,
         "last_bar_synthetic": false,
         "last_bar_in_progress": false,
         "freshness_reserve": null,
-        "asof_utc": "2026-12-11T21:48:53.230778+00:00",
+        "asof_utc": "2026-12-14T01:12:37.033844+00:00",
         "venue": "EURONEXT",
         "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
       },
@@ -24030,13 +24035,13 @@
       },
       "freshness": {
         "last_bar_date": "2026-12-11T16:00:00+00:00",
-        "days_since_last_bar": 0,
+        "days_since_last_bar": 3,
         "freshness_status": "fresh",
         "sessions_since_last_bar": 0,
         "last_bar_synthetic": false,
         "last_bar_in_progress": false,
         "freshness_reserve": null,
-        "asof_utc": "2026-12-11T21:48:53.230778+00:00",
+        "asof_utc": "2026-12-14T01:12:37.033844+00:00",
         "venue": "EURONEXT",
         "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
       },
@@ -24086,13 +24091,13 @@
       },
       "freshness": {
         "last_bar_date": "2026-12-11T16:00:00+00:00",
-        "days_since_last_bar": 0,
+        "days_since_last_bar": 3,
         "freshness_status": "fresh",
         "sessions_since_last_bar": 0,
         "last_bar_synthetic": false,
         "last_bar_in_progress": false,
         "freshness_reserve": null,
-        "asof_utc": "2026-12-11T21:48:53.230778+00:00",
+        "asof_utc": "2026-12-14T01:12:37.033844+00:00",
         "venue": "EURONEXT",
         "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
       },
@@ -24264,7 +24269,7 @@
         }
       }
     ],
-    "generated_at": "2026-12-11T21:48:57.753891+00:00",
+    "generated_at": "2026-12-14T01:12:40.441305+00:00",
     "history_file": "data/v3/episodes/SOI_episodes.json"
   },
   "setup": {
@@ -24300,6 +24305,12 @@
       }
     ],
     "counts_by_class": {
+      "20": {
+        "NOISE": 76,
+        "PULLBACK": 68,
+        "CORRECTION": 15,
+        "CAPITULATION": 18
+      },
       "252": {
         "NOISE": 4,
         "PULLBACK": 7,
@@ -24317,21 +24328,15 @@
         "PULLBACK": 12,
         "CORRECTION": 0,
         "CAPITULATION": 9
-      },
-      "20": {
-        "NOISE": 76,
-        "PULLBACK": 68,
-        "CORRECTION": 15,
-        "CAPITULATION": 18
       }
     },
-    "generated_at": "2026-12-11T21:48:57.877860+00:00"
+    "generated_at": "2026-12-14T01:12:40.539264+00:00"
   },
   "profiles": {
     "version": "profiles/1.0",
     "provenance": "v3",
     "status": "UNVALIDATED",
-    "generated_at": "2026-12-11T21:37:44.708466+00:00",
+    "generated_at": "2026-12-14T01:03:57.871638+00:00",
     "n_occasions": 2599,
     "zones_open_episodes": [],
     "cells_retained": {

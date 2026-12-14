@@ -1,6 +1,6 @@
 # MSTR
 
-**Generated** : 2026-12-11T22:03:02.267368+00:00  
+**Generated** : 2026-12-14T01:23:39.352533+00:00  
 **Couverture** : bulletin complet  
 > ⚠️ **Données suspectes** : volatilité réalisée 6.7 %/j très élevée — vérifier la qualité des barres avant de se fier au bulletin.  
 
@@ -57,7 +57,7 @@ _Cloture 2026-12-11 : 60.16 · ATR Wilder 7.52 (12.5 %)_
    - _fenêtre arrêtée : rupture de regime a 360 seances en arriere (volatilite 3.30 % contre 5.68 % aujourd'hui, rapport 0.58)_
    - _C'est CETTE fenêtre qu'il faut utiliser pour dimensionner : ni l'année civile (arbitraire) ni l'historique complet (qui mélange des régimes sans rapport)._
 - 5 jours **mesuré** : VaR -17.93 % vs -18.43 % si l'on extrapolait par √5 _(rapport 0.973 ; < 1 = le √5 surestime)_
-- **β de baisse : 2.3422** (β de hausse 1.8743, asymétrie 1.2497) vs IWM — 603 séances de repli, historique complet
+- **β de baisse : 2.3422** (β de hausse 1.8743, asymétrie 1.2496) vs IWM — 603 séances de repli, historique complet
 
 
 ## Echelle Warden — OU poser le stop
@@ -362,8 +362,8 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 **Gate event par horizon** _(gel = ne pas ouvrir un plan qui couvrirait l'event)_ :
 - **intraday** : 🟢 LIVE
-- **swing** : ❄️ GELÉ jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-4 sess · macro taux)
-- **deep** : ❄️ GELÉ jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-4 sess · macro taux)
+- **swing** : ❄️ GELÉ jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-2 sess · macro taux)
+- **deep** : ❄️ GELÉ jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-2 sess · macro taux)
 
 
 ## Indicateurs (résumé)
@@ -373,8 +373,8 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 - **MACD** : hist -0.059  _(pas de croisement recent)_
 - **BB** : %B 0.14 · largeur 68.5%
 - **ATR** : 7.29 (15.0e pct 1a)  _(volatilite basse)_
-- **OBV/CMF** : OBV falling · CMF -0.346  _(distribution)_
-- **Vol ratio** : 0.83  _(volume normal)_
+- **OBV/CMF** : OBV falling · CMF -0.347  _(distribution)_
+- **Vol ratio** : 0.85  _(volume normal)_
 - **Choppiness** : 44.8  _(transition)_
 - **MA** : MA20 79.86 · MA50 117.1 · MA200 127.81  _(prix < MA20)_
 - **Dist MA** : MA20 -24.7% · MA50 -48.6% · MA200 -52.9%

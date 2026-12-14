@@ -1,12 +1,12 @@
 # EVT
 
-**Generated** : 2026-12-11T21:42:47.899024+00:00  
+**Generated** : 2026-12-14T01:07:55.914877+00:00  
 **Couverture** : bulletin complet  
 **Santé technique** : 4/10 — **Rating** : Unknown  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
 **Subtitle** : indeterminate · volatilite low · €2.74  
 
-> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-4 sess · macro taux)  
+> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-2 sess · macro taux)  
 > ↳ spot €2.74 (+0.7% vs entrée) · entrée €2.72 · stop €2.59 · T1 €2.87 · R/R 1.15  
 > ↳ ¼-Kelly 0.004 · _first-passage empirique daily (historique réel, n≈216) · non recalibrée track-record (n=0)_  
 
@@ -63,22 +63,22 @@ _Cloture 2026-12-11 : 2.74 · ATR Wilder 0.1366 (4.99 %)_
    - viole : CVaR 95 % 13.68 % > budget 12.00 %
 - Budget de queue : **12.0 %** du notionnel — ⚠ VALEUR FIGEE (valeur de repli (ligne absente de l'allocation)), PAS une mesure. L'allocation derivee de la contrainte du compte n'etait pas disponible.
 - Candidats (la structure propose, la statistique elimine) :
-   - 🔴 support a 0.23 ATR (stop 3.577 %) — p(stop avant cible) 0.7041 [0.65 ; 0.75], R/R 10.871, perte reelle 3.97 % (gap inclus), EV -0.3289 % — **REFUSE**
-      - refuse : cible atteinte seulement 0.0 % du temps (< 15 %) meme a 10 seances : le R/R de 10.87 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
-      - refuse : p_stop_first 0.704, borne haute 0.750 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)
-      - ⚠ support DETECTE a 0.15 ATR du spot — compartiment <1, mesure a 51.4 % de casse (IC clusterise [0.481 ; 0.546] sur 1222 touches, registre point-in-time). C'est un pile ou face : l'ancrage n'apporte rien de plus qu'une distance arbitraire et rapproche le stop du bruit. Si c'est le seul disponible, la ligne n'est pas ancrable et le levier redevient la TAILLE.
-      - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-0.33 %) : P(cible) 0.0 % x 43.16 % + P(rien) 29.6 % x 8.30 % ne couvrent pas P(stop) 70.4 % x 3.97 %.
+   - 🔴 support a 0.23 ATR (stop 3.5 %) — p(stop avant cible) 0.7046 [0.66 ; 0.75], R/R 11.095, perte reelle 3.89 % (gap inclus), EV -0.276 % — **REFUSE**
+      - refuse : cible atteinte seulement 0.0 % du temps (< 15 %) meme a 10 seances : le R/R de 11.10 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+      - refuse : p_stop_first 0.705, borne haute 0.751 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)
+      - ⚠ support DETECTE a 0.15 ATR du spot — compartiment <1, mesure a 50.6 % de casse (IC clusterise [0.474 ; 0.539] sur 1283 touches, registre point-in-time). C'est un pile ou face : l'ancrage n'apporte rien de plus qu'une distance arbitraire et rapproche le stop du bruit. Si c'est le seul disponible, la ligne n'est pas ancrable et le levier redevient la TAILLE.
+      - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-0.28 %) : P(cible) 0.0 % x 43.16 % + P(rien) 29.5 % x 8.31 % ne couvrent pas P(stop) 70.5 % x 3.89 %.
         -> ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+43.2 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure.
    - ⚪ atr_based a 1.5 ATR (stop 7.15 %) — p(stop avant cible) 0.4703 [0.42 ; 0.52], R/R 5.271, perte reelle 8.188 % (gap inclus), EV -0.8148 % — **REFUSE**
       - refuse : cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 5.27 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
       - refuse : CVaR 95 % 16.66 % > budget 12.00 %
       - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-0.81 %) : P(cible) 0.1 % x 43.16 % + P(rien) 52.9 % x 5.67 % ne couvrent pas P(stop) 47.0 % x 8.19 %.
         -> ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+43.2 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure.
-   - 🟢 support a 2.56 ATR (stop 14.672 %) — p(stop avant cible) 0.1912 [0.15 ; 0.24], R/R 2.674, perte reelle 16.138 % (gap inclus), EV -1.4451 % — **REFUSE**
-      - refuse : cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 2.67 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
-      - refuse : R/R 2.67 < plancher 3.00 (mesure vs SPOT, gap inclus)
-      - refuse : CVaR 95 % 20.28 % > budget 12.00 %
-      - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-1.45 %) : P(cible) 0.1 % x 43.16 % + P(rien) 80.8 % x 1.98 % ne couvrent pas P(stop) 19.1 % x 16.14 %.
+   - 🟢 support a 2.56 ATR (stop 14.595 %) — p(stop avant cible) 0.1976 [0.16 ; 0.24], R/R 2.696, perte reelle 16.007 % (gap inclus), EV -1.4419 % — **REFUSE**
+      - refuse : cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 2.70 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+      - refuse : R/R 2.70 < plancher 3.00 (mesure vs SPOT, gap inclus)
+      - refuse : CVaR 95 % 20.18 % > budget 12.00 %
+      - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-1.44 %) : P(cible) 0.1 % x 43.16 % + P(rien) 80.2 % x 2.10 % ne couvrent pas P(stop) 19.8 % x 16.01 %.
         -> ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+43.2 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure.
    - 🔴 grid_snapped a 0.23 ATR (stop 2.525 %) — p(stop avant cible) 0.7999 [0.76 ; 0.84], R/R 15.237, perte reelle 2.832 % (gap inclus), EV -0.4416 % — **REFUSE**
       - refuse : cible atteinte seulement 0.0 % du temps (< 15 %) meme a 10 seances : le R/R de 15.24 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
@@ -334,8 +334,8 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 **Gate event par horizon** _(gel = ne pas ouvrir un plan qui couvrirait l'event)_ :
 - **intraday** : 🟢 LIVE
-- **swing** : ❄️ GELÉ jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-4 sess · macro taux)
-- **deep** : ❄️ GELÉ jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-4 sess · macro taux)
+- **swing** : ❄️ GELÉ jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-2 sess · macro taux)
+- **deep** : ❄️ GELÉ jusqu'au 2026-12-17 — ECB Monetary Policy Decision (J-2 sess · macro taux)
 
 
 ## Indicateurs (résumé)
@@ -346,7 +346,7 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 - **BB** : %B 0.48 · largeur 26.1%
 - **ATR** : 0.13 (15.0e pct 1a)  _(volatilite basse)_
 - **OBV/CMF** : OBV rising · CMF 0.262  _(accumulation)_
-- **Vol ratio** : 0.59  _(volume atone)_
+- **Vol ratio** : 0.6  _(volume atone)_
 - **Choppiness** : 39.8  _(transition)_
 - **MA** : MA20 2.75 · MA50 2.81 · MA200 3.9  _(prix < MA20)_
 - **Dist MA** : MA20 -0.4% · MA50 -2.6% · MA200 -29.7%
@@ -354,5 +354,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (885094 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (846220 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._
