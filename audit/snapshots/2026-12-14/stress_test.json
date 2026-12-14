@@ -1,0 +1,2837 @@
+{
+  "available": true,
+  "generated_at": "2026-12-14T01:36:32.034398+00:00",
+  "weights_eur": {
+    "000660": 834.73,
+    "005930": 753.04,
+    "012450": 494.06,
+    "042660": 178.21,
+    "196170": 119.14,
+    "ACMR": 212.96,
+    "ADBE": 192.86,
+    "AL2SI": 232.8,
+    "ALCPB": 32.63,
+    "ALHC": 193.38,
+    "AMD": 390.82,
+    "AMKR": 28.65,
+    "ANT": 224.94,
+    "7TMWB": 76.62,
+    "AVGO": 326.36,
+    "BESI": 408.0,
+    "CBRS": 195.04,
+    "CEG": 210.57,
+    "CLVT": 19.1,
+    "CRM": 305.84,
+    "FATE": 238.66,
+    "FFAI": 178.89,
+    "FIG": 174.24,
+    "HOOD": 439.72,
+    "IFX": 452.55,
+    "INFQ": 117.8,
+    "IONQ": 405.0,
+    "JOBY": 196.29,
+    "LPTH": 230.29,
+    "LQQ": 940.32,
+    "LRCX": 338.8,
+    "MEEQ": 1945.4,
+    "MRVL": 277.66,
+    "MSTR": 798.57,
+    "MU": 709.3,
+    "NEX": 513.5,
+    "NNE": 259.61,
+    "NOK": 90.16,
+    "NVDA": 356.82,
+    "NVTS": 355.95,
+    "O4J0": 2754.82,
+    "OKLO": 203.06,
+    "PSLV": 331.14,
+    "PSQL": 289.28,
+    "QURE": 194.34,
+    "SERV": 151.32,
+    "SMCI": 523.6,
+    "SMR": 153.54,
+    "SNDK": 559.66,
+    "STLAP": 266.56,
+    "STNE": 270.74,
+    "XNAS": 2040.84
+  },
+  "total_notional_eur": 22188.19,
+  "capital_total_eur": 7708.65,
+  "periods_tested": [
+    "Lehman_2008",
+    "COVID_Mar_2020",
+    "2022_selloff",
+    "Q4_2018_Powell_pivot",
+    "Aug_2024_flash_crash"
+  ],
+  "per_period": [
+    {
+      "status": "ok",
+      "label": "Lehman_2008",
+      "start_date": "2008-09-15",
+      "end_dd_date": "2009-03-09",
+      "end_recovery_date": "2009-09-30",
+      "context": "Lehman bankruptcy → S&P -57%, recovery ~12 mois",
+      "severity": "extreme",
+      "coverage_pct": 98.0,
+      "coverage_note": null,
+      "portfolio_initial_eur": 21742.69,
+      "portfolio_min_eur": 1484.43,
+      "portfolio_final_eur": 23282.17,
+      "max_dd_panel_pct": -93.17,
+      "final_pnl_pct": 7.08,
+      "recovery_sessions": 1,
+      "recovered_within_window": true,
+      "pct_time_in_drawdown": 88.2,
+      "best_ticker": "AVGO",
+      "worst_ticker": "IFX",
+      "proxies_used": [
+        {
+          "original": "196170",
+          "proxy": "^KS11",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "ACMR",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "AL2SI",
+          "proxy": "^FCHI",
+          "reason": "IPO posterieure au debut de la periode"
+        },
+        {
+          "original": "ALCPB",
+          "proxy": "^FCHI",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "ALHC",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "ANT",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "7TMWB",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "CBRS",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "CEG",
+          "proxy": "XLU",
+          "reason": "IPO posterieure au debut de la periode"
+        },
+        {
+          "original": "CLVT",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "FATE",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "FFAI",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "FIG",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "HOOD",
+          "proxy": "IAI",
+          "reason": "IPO posterieure au debut de la periode"
+        },
+        {
+          "original": "INFQ",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "IONQ",
+          "proxy": "ARKQ",
+          "reason": "IPO posterieure au debut de la periode"
+        },
+        {
+          "original": "IONQ",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "JOBY",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "LQQ",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "MEEQ",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "MSTR",
+          "proxy": "^IXIC",
+          "reason": "IPO posterieure au debut de la periode"
+        },
+        {
+          "original": "NNE",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "NVTS",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "O4J0",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "OKLO",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "PSLV",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "PSQL",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "QURE",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "SERV",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "SMR",
+          "proxy": "XLU",
+          "reason": "IPO posterieure au debut de la periode"
+        },
+        {
+          "original": "SNDK",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "STNE",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "XNAS",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        }
+      ],
+      "fetch_errors": [],
+      "tickers_perf": {
+        "000660": {
+          "proxy_used": null,
+          "initial_value_eur": 834.73,
+          "min_value_eur": 239.37,
+          "final_value_eur": 868.91,
+          "max_dd_pct": -71.32,
+          "final_pnl_pct": 4.09
+        },
+        "005930": {
+          "proxy_used": null,
+          "initial_value_eur": 753.04,
+          "min_value_eur": 557.5,
+          "final_value_eur": 1139.54,
+          "max_dd_pct": -25.97,
+          "final_pnl_pct": 51.32
+        },
+        "012450": {
+          "proxy_used": null,
+          "initial_value_eur": 494.06,
+          "min_value_eur": 351.02,
+          "final_value_eur": 1746.54,
+          "max_dd_pct": -28.95,
+          "final_pnl_pct": 253.51
+        },
+        "042660": {
+          "proxy_used": null,
+          "initial_value_eur": 178.21,
+          "min_value_eur": 49.2,
+          "final_value_eur": 107.25,
+          "max_dd_pct": -72.39,
+          "final_pnl_pct": -39.82
+        },
+        "196170": {
+          "proxy_used": "^KS11",
+          "initial_value_eur": 119.14,
+          "min_value_eur": 80.59,
+          "final_value_eur": 145.09,
+          "max_dd_pct": -32.35,
+          "final_pnl_pct": 21.78
+        },
+        "ACMR": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 212.96,
+          "min_value_eur": 120.8,
+          "final_value_eur": 189.37,
+          "max_dd_pct": -43.28,
+          "final_pnl_pct": -11.07
+        },
+        "ADBE": {
+          "proxy_used": null,
+          "initial_value_eur": 192.86,
+          "min_value_eur": 80.93,
+          "final_value_eur": 165.51,
+          "max_dd_pct": -58.04,
+          "final_pnl_pct": -14.18
+        },
+        "AL2SI": {
+          "proxy_used": "^FCHI",
+          "initial_value_eur": 232.8,
+          "min_value_eur": 140.68,
+          "final_value_eur": 212.98,
+          "max_dd_pct": -39.57,
+          "final_pnl_pct": -8.51
+        },
+        "ALCPB": {
+          "proxy_used": "^FCHI",
+          "initial_value_eur": 32.63,
+          "min_value_eur": 19.72,
+          "final_value_eur": 29.85,
+          "max_dd_pct": -39.57,
+          "final_pnl_pct": -8.51
+        },
+        "ALHC": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 193.38,
+          "min_value_eur": 109.69,
+          "final_value_eur": 171.97,
+          "max_dd_pct": -43.28,
+          "final_pnl_pct": -11.07
+        },
+        "AMD": {
+          "proxy_used": null,
+          "initial_value_eur": 390.82,
+          "min_value_eur": 135.81,
+          "final_value_eur": 436.09,
+          "max_dd_pct": -65.25,
+          "final_pnl_pct": 11.58
+        },
+        "AMKR": {
+          "proxy_used": null,
+          "initial_value_eur": 28.65,
+          "min_value_eur": 6.81,
+          "final_value_eur": 30.63,
+          "max_dd_pct": -76.23,
+          "final_pnl_pct": 6.9
+        },
+        "ANT": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 224.94,
+          "min_value_eur": 127.59,
+          "final_value_eur": 200.03,
+          "max_dd_pct": -43.28,
+          "final_pnl_pct": -11.07
+        },
+        "7TMWB": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 76.62,
+          "min_value_eur": 43.46,
+          "final_value_eur": 68.13,
+          "max_dd_pct": -43.28,
+          "final_pnl_pct": -11.07
+        },
+        "AVGO": {
+          "proxy_used": null,
+          "initial_value_eur": 326.36,
+          "min_value_eur": 316.08,
+          "final_value_eur": 343.51,
+          "max_dd_pct": -3.15,
+          "final_pnl_pct": 5.25
+        },
+        "BESI": {
+          "proxy_used": null,
+          "initial_value_eur": 408.0,
+          "min_value_eur": 154.23,
+          "final_value_eur": 368.74,
+          "max_dd_pct": -62.2,
+          "final_pnl_pct": -9.62
+        },
+        "CBRS": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 195.04,
+          "min_value_eur": 110.63,
+          "final_value_eur": 173.44,
+          "max_dd_pct": -43.28,
+          "final_pnl_pct": -11.07
+        },
+        "CEG": {
+          "proxy_used": "XLU",
+          "initial_value_eur": 210.57,
+          "min_value_eur": 138.93,
+          "final_value_eur": 186.26,
+          "max_dd_pct": -34.02,
+          "final_pnl_pct": -11.54
+        },
+        "CLVT": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 19.1,
+          "min_value_eur": 10.83,
+          "final_value_eur": 16.98,
+          "max_dd_pct": -43.28,
+          "final_pnl_pct": -11.07
+        },
+        "CRM": {
+          "proxy_used": null,
+          "initial_value_eur": 305.84,
+          "min_value_eur": 122.56,
+          "final_value_eur": 319.02,
+          "max_dd_pct": -59.93,
+          "final_pnl_pct": 4.31
+        },
+        "FATE": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 238.66,
+          "min_value_eur": 135.37,
+          "final_value_eur": 212.23,
+          "max_dd_pct": -43.28,
+          "final_pnl_pct": -11.07
+        },
+        "FFAI": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 178.89,
+          "min_value_eur": 101.47,
+          "final_value_eur": 159.08,
+          "max_dd_pct": -43.28,
+          "final_pnl_pct": -11.07
+        },
+        "FIG": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 174.24,
+          "min_value_eur": 98.83,
+          "final_value_eur": 154.94,
+          "max_dd_pct": -43.28,
+          "final_pnl_pct": -11.07
+        },
+        "HOOD": {
+          "proxy_used": "IAI",
+          "initial_value_eur": 439.72,
+          "min_value_eur": 222.81,
+          "final_value_eur": 473.57,
+          "max_dd_pct": -49.33,
+          "final_pnl_pct": 7.7
+        },
+        "IFX": {
+          "proxy_used": null,
+          "initial_value_eur": 452.55,
+          "min_value_eur": 29.74,
+          "final_value_eur": 313.88,
+          "max_dd_pct": -93.43,
+          "final_pnl_pct": -30.64
+        },
+        "INFQ": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 117.8,
+          "min_value_eur": 66.82,
+          "final_value_eur": 104.75,
+          "max_dd_pct": -43.28,
+          "final_pnl_pct": -11.07
+        },
+        "IONQ": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 405.0,
+          "min_value_eur": 229.73,
+          "final_value_eur": 360.15,
+          "max_dd_pct": -43.28,
+          "final_pnl_pct": -11.07
+        },
+        "JOBY": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 196.29,
+          "min_value_eur": 111.34,
+          "final_value_eur": 174.55,
+          "max_dd_pct": -43.28,
+          "final_pnl_pct": -11.07
+        },
+        "LPTH": {
+          "proxy_used": null,
+          "initial_value_eur": 230.29,
+          "min_value_eur": 66.75,
+          "final_value_eur": 468.92,
+          "max_dd_pct": -71.01,
+          "final_pnl_pct": 103.62
+        },
+        "LQQ": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 940.32,
+          "min_value_eur": 533.37,
+          "final_value_eur": 836.18,
+          "max_dd_pct": -43.28,
+          "final_pnl_pct": -11.07
+        },
+        "LRCX": {
+          "proxy_used": null,
+          "initial_value_eur": 338.8,
+          "min_value_eur": 163.2,
+          "final_value_eur": 365.23,
+          "max_dd_pct": -51.83,
+          "final_pnl_pct": 7.8
+        },
+        "MEEQ": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 1945.4,
+          "min_value_eur": 1103.48,
+          "final_value_eur": 1729.95,
+          "max_dd_pct": -43.28,
+          "final_pnl_pct": -11.07
+        },
+        "MRVL": {
+          "proxy_used": null,
+          "initial_value_eur": 277.66,
+          "min_value_eur": 122.89,
+          "final_value_eur": 409.29,
+          "max_dd_pct": -55.74,
+          "final_pnl_pct": 47.41
+        },
+        "MSTR": {
+          "proxy_used": "^IXIC",
+          "initial_value_eur": 798.57,
+          "min_value_eur": 464.74,
+          "final_value_eur": 778.11,
+          "max_dd_pct": -41.8,
+          "final_pnl_pct": -2.56
+        },
+        "MU": {
+          "proxy_used": null,
+          "initial_value_eur": 709.3,
+          "min_value_eur": 276.2,
+          "final_value_eur": 1372.84,
+          "max_dd_pct": -61.06,
+          "final_pnl_pct": 93.55
+        },
+        "NEX": {
+          "proxy_used": null,
+          "initial_value_eur": 513.5,
+          "min_value_eur": 189.1,
+          "final_value_eur": 413.83,
+          "max_dd_pct": -63.17,
+          "final_pnl_pct": -19.41
+        },
+        "NNE": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 259.61,
+          "min_value_eur": 147.26,
+          "final_value_eur": 230.86,
+          "max_dd_pct": -43.28,
+          "final_pnl_pct": -11.07
+        },
+        "NOK": {
+          "proxy_used": null,
+          "initial_value_eur": 90.16,
+          "min_value_eur": 39.24,
+          "final_value_eur": 68.58,
+          "max_dd_pct": -56.47,
+          "final_pnl_pct": -23.94
+        },
+        "NVDA": {
+          "proxy_used": null,
+          "initial_value_eur": 356.82,
+          "min_value_eur": 226.37,
+          "final_value_eur": 558.64,
+          "max_dd_pct": -36.56,
+          "final_pnl_pct": 56.56
+        },
+        "NVTS": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 355.95,
+          "min_value_eur": 201.9,
+          "final_value_eur": 316.53,
+          "max_dd_pct": -43.28,
+          "final_pnl_pct": -11.07
+        },
+        "O4J0": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 2754.82,
+          "min_value_eur": 1562.6,
+          "final_value_eur": 2449.73,
+          "max_dd_pct": -43.28,
+          "final_pnl_pct": -11.07
+        },
+        "OKLO": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 203.06,
+          "min_value_eur": 115.18,
+          "final_value_eur": 180.57,
+          "max_dd_pct": -43.28,
+          "final_pnl_pct": -11.07
+        },
+        "PSLV": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 331.14,
+          "min_value_eur": 187.83,
+          "final_value_eur": 294.46,
+          "max_dd_pct": -43.28,
+          "final_pnl_pct": -11.07
+        },
+        "PSQL": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 289.28,
+          "min_value_eur": 164.09,
+          "final_value_eur": 257.25,
+          "max_dd_pct": -43.28,
+          "final_pnl_pct": -11.07
+        },
+        "QURE": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 194.34,
+          "min_value_eur": 110.23,
+          "final_value_eur": 172.82,
+          "max_dd_pct": -43.28,
+          "final_pnl_pct": -11.07
+        },
+        "SERV": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 151.32,
+          "min_value_eur": 85.83,
+          "final_value_eur": 134.56,
+          "max_dd_pct": -43.28,
+          "final_pnl_pct": -11.07
+        },
+        "SMCI": {
+          "proxy_used": null,
+          "initial_value_eur": 523.6,
+          "min_value_eur": 203.01,
+          "final_value_eur": 460.86,
+          "max_dd_pct": -61.23,
+          "final_pnl_pct": -11.98
+        },
+        "SMR": {
+          "proxy_used": "XLU",
+          "initial_value_eur": 153.54,
+          "min_value_eur": 101.31,
+          "final_value_eur": 135.82,
+          "max_dd_pct": -34.02,
+          "final_pnl_pct": -11.54
+        },
+        "SNDK": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 559.66,
+          "min_value_eur": 317.46,
+          "final_value_eur": 497.68,
+          "max_dd_pct": -43.28,
+          "final_pnl_pct": -11.07
+        },
+        "STLAP": {
+          "proxy_used": null,
+          "initial_value_eur": 266.56,
+          "min_value_eur": 85.47,
+          "final_value_eur": 220.91,
+          "max_dd_pct": -67.94,
+          "final_pnl_pct": -17.13
+        },
+        "STNE": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 270.74,
+          "min_value_eur": 153.57,
+          "final_value_eur": 240.76,
+          "max_dd_pct": -43.28,
+          "final_pnl_pct": -11.07
+        },
+        "XNAS": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 2040.84,
+          "min_value_eur": 1157.62,
+          "final_value_eur": 1814.82,
+          "max_dd_pct": -43.28,
+          "final_pnl_pct": -11.07
+        }
+      }
+    },
+    {
+      "status": "ok",
+      "label": "COVID_Mar_2020",
+      "start_date": "2020-02-19",
+      "end_dd_date": "2020-03-23",
+      "end_recovery_date": "2020-08-18",
+      "context": "COVID-19 shock → S&P -34% en 23 sessions, recovery 5 mois",
+      "severity": "severe_fast",
+      "coverage_pct": 100.0,
+      "coverage_note": null,
+      "portfolio_initial_eur": 22188.19,
+      "portfolio_min_eur": 1880.99,
+      "portfolio_final_eur": 21125.08,
+      "max_dd_panel_pct": -91.52,
+      "final_pnl_pct": -4.79,
+      "recovery_sessions": 104,
+      "recovered_within_window": true,
+      "pct_time_in_drawdown": 82.9,
+      "best_ticker": "STLAP",
+      "worst_ticker": "STNE",
+      "proxies_used": [
+        {
+          "original": "ALHC",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "ANT",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "7TMWB",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "CBRS",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "CEG",
+          "proxy": "XLU",
+          "reason": "IPO posterieure au debut de la periode"
+        },
+        {
+          "original": "FFAI",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "FIG",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "HOOD",
+          "proxy": "IAI",
+          "reason": "IPO posterieure au debut de la periode"
+        },
+        {
+          "original": "INFQ",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "IONQ",
+          "proxy": "ARKQ",
+          "reason": "IPO posterieure au debut de la periode"
+        },
+        {
+          "original": "JOBY",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "LQQ",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "MEEQ",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "MSTR",
+          "proxy": "^IXIC",
+          "reason": "IPO posterieure au debut de la periode"
+        },
+        {
+          "original": "NNE",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "NVTS",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "O4J0",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "OKLO",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "PSQL",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "SERV",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "SMR",
+          "proxy": "XLU",
+          "reason": "IPO posterieure au debut de la periode"
+        },
+        {
+          "original": "SNDK",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "XNAS",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        }
+      ],
+      "fetch_errors": [],
+      "tickers_perf": {
+        "000660": {
+          "proxy_used": null,
+          "initial_value_eur": 834.73,
+          "min_value_eur": 556.49,
+          "final_value_eur": 646.82,
+          "max_dd_pct": -33.33,
+          "final_pnl_pct": -22.51
+        },
+        "005930": {
+          "proxy_used": null,
+          "initial_value_eur": 753.04,
+          "min_value_eur": 531.63,
+          "final_value_eur": 735.77,
+          "max_dd_pct": -29.4,
+          "final_pnl_pct": -2.29
+        },
+        "012450": {
+          "proxy_used": null,
+          "initial_value_eur": 494.06,
+          "min_value_eur": 226.29,
+          "final_value_eur": 408.82,
+          "max_dd_pct": -54.2,
+          "final_pnl_pct": -17.25
+        },
+        "042660": {
+          "proxy_used": null,
+          "initial_value_eur": 178.21,
+          "min_value_eur": 80.16,
+          "final_value_eur": 183.57,
+          "max_dd_pct": -55.02,
+          "final_pnl_pct": 3.01
+        },
+        "196170": {
+          "proxy_used": null,
+          "initial_value_eur": 119.14,
+          "min_value_eur": 71.24,
+          "final_value_eur": 418.73,
+          "max_dd_pct": -40.2,
+          "final_pnl_pct": 251.47
+        },
+        "ACMR": {
+          "proxy_used": null,
+          "initial_value_eur": 212.96,
+          "min_value_eur": 92.02,
+          "final_value_eur": 568.88,
+          "max_dd_pct": -56.79,
+          "final_pnl_pct": 167.13
+        },
+        "ADBE": {
+          "proxy_used": null,
+          "initial_value_eur": 192.86,
+          "min_value_eur": 143.4,
+          "final_value_eur": 227.22,
+          "max_dd_pct": -25.64,
+          "final_pnl_pct": 17.82
+        },
+        "AL2SI": {
+          "proxy_used": null,
+          "initial_value_eur": 232.8,
+          "min_value_eur": 99.94,
+          "final_value_eur": 199.0,
+          "max_dd_pct": -57.07,
+          "final_pnl_pct": -14.52
+        },
+        "ALCPB": {
+          "proxy_used": null,
+          "initial_value_eur": 32.63,
+          "min_value_eur": 20.73,
+          "final_value_eur": 126.0,
+          "max_dd_pct": -36.47,
+          "final_pnl_pct": 286.16
+        },
+        "ALHC": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 193.38,
+          "min_value_eur": 127.78,
+          "final_value_eur": 193.15,
+          "max_dd_pct": -33.92,
+          "final_pnl_pct": -0.12
+        },
+        "AMD": {
+          "proxy_used": null,
+          "initial_value_eur": 390.82,
+          "min_value_eur": 256.85,
+          "final_value_eur": 546.88,
+          "max_dd_pct": -34.28,
+          "final_pnl_pct": 39.93
+        },
+        "AMKR": {
+          "proxy_used": null,
+          "initial_value_eur": 28.65,
+          "min_value_eur": 13.38,
+          "final_value_eur": 31.91,
+          "max_dd_pct": -53.31,
+          "final_pnl_pct": 11.39
+        },
+        "ANT": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 224.94,
+          "min_value_eur": 148.63,
+          "final_value_eur": 224.66,
+          "max_dd_pct": -33.92,
+          "final_pnl_pct": -0.12
+        },
+        "7TMWB": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 76.62,
+          "min_value_eur": 50.63,
+          "final_value_eur": 76.53,
+          "max_dd_pct": -33.92,
+          "final_pnl_pct": -0.12
+        },
+        "AVGO": {
+          "proxy_used": null,
+          "initial_value_eur": 326.36,
+          "min_value_eur": 173.55,
+          "final_value_eur": 350.87,
+          "max_dd_pct": -46.82,
+          "final_pnl_pct": 7.51
+        },
+        "BESI": {
+          "proxy_used": null,
+          "initial_value_eur": 408.0,
+          "min_value_eur": 221.5,
+          "final_value_eur": 427.49,
+          "max_dd_pct": -45.71,
+          "final_pnl_pct": 4.78
+        },
+        "CBRS": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 195.04,
+          "min_value_eur": 128.88,
+          "final_value_eur": 194.8,
+          "max_dd_pct": -33.92,
+          "final_pnl_pct": -0.12
+        },
+        "CEG": {
+          "proxy_used": "XLU",
+          "initial_value_eur": 210.57,
+          "min_value_eur": 136.1,
+          "final_value_eur": 184.18,
+          "max_dd_pct": -35.37,
+          "final_pnl_pct": -12.53
+        },
+        "CLVT": {
+          "proxy_used": null,
+          "initial_value_eur": 19.1,
+          "min_value_eur": 14.15,
+          "final_value_eur": 24.89,
+          "max_dd_pct": -25.94,
+          "final_pnl_pct": 30.31
+        },
+        "CRM": {
+          "proxy_used": null,
+          "initial_value_eur": 305.84,
+          "min_value_eur": 197.11,
+          "final_value_eur": 311.98,
+          "max_dd_pct": -35.55,
+          "final_pnl_pct": 2.01
+        },
+        "FATE": {
+          "proxy_used": null,
+          "initial_value_eur": 238.66,
+          "min_value_eur": 139.28,
+          "final_value_eur": 286.29,
+          "max_dd_pct": -41.64,
+          "final_pnl_pct": 19.96
+        },
+        "FFAI": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 178.89,
+          "min_value_eur": 118.2,
+          "final_value_eur": 178.67,
+          "max_dd_pct": -33.92,
+          "final_pnl_pct": -0.12
+        },
+        "FIG": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 174.24,
+          "min_value_eur": 115.13,
+          "final_value_eur": 174.02,
+          "max_dd_pct": -33.92,
+          "final_pnl_pct": -0.12
+        },
+        "HOOD": {
+          "proxy_used": "IAI",
+          "initial_value_eur": 439.72,
+          "min_value_eur": 263.58,
+          "final_value_eur": 395.01,
+          "max_dd_pct": -40.06,
+          "final_pnl_pct": -10.17
+        },
+        "IFX": {
+          "proxy_used": null,
+          "initial_value_eur": 452.55,
+          "min_value_eur": 220.56,
+          "final_value_eur": 464.75,
+          "max_dd_pct": -51.26,
+          "final_pnl_pct": 2.7
+        },
+        "INFQ": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 117.8,
+          "min_value_eur": 77.84,
+          "final_value_eur": 117.66,
+          "max_dd_pct": -33.92,
+          "final_pnl_pct": -0.12
+        },
+        "IONQ": {
+          "proxy_used": "ARKQ",
+          "initial_value_eur": 405.0,
+          "min_value_eur": 256.19,
+          "final_value_eur": 511.35,
+          "max_dd_pct": -36.74,
+          "final_pnl_pct": 26.26
+        },
+        "JOBY": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 196.29,
+          "min_value_eur": 129.7,
+          "final_value_eur": 196.05,
+          "max_dd_pct": -33.92,
+          "final_pnl_pct": -0.12
+        },
+        "LPTH": {
+          "proxy_used": null,
+          "initial_value_eur": 230.29,
+          "min_value_eur": 137.85,
+          "final_value_eur": 476.79,
+          "max_dd_pct": -40.14,
+          "final_pnl_pct": 107.04
+        },
+        "LQQ": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 940.32,
+          "min_value_eur": 621.32,
+          "final_value_eur": 939.16,
+          "max_dd_pct": -33.92,
+          "final_pnl_pct": -0.12
+        },
+        "LRCX": {
+          "proxy_used": null,
+          "initial_value_eur": 338.8,
+          "min_value_eur": 190.67,
+          "final_value_eur": 388.54,
+          "max_dd_pct": -43.72,
+          "final_pnl_pct": 14.68
+        },
+        "MEEQ": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 1945.4,
+          "min_value_eur": 1285.42,
+          "final_value_eur": 1943.01,
+          "max_dd_pct": -33.92,
+          "final_pnl_pct": -0.12
+        },
+        "MRVL": {
+          "proxy_used": null,
+          "initial_value_eur": 277.66,
+          "min_value_eur": 189.99,
+          "final_value_eur": 373.67,
+          "max_dd_pct": -31.57,
+          "final_pnl_pct": 34.58
+        },
+        "MSTR": {
+          "proxy_used": "^IXIC",
+          "initial_value_eur": 798.57,
+          "min_value_eur": 558.08,
+          "final_value_eur": 905.34,
+          "max_dd_pct": -30.12,
+          "final_pnl_pct": 13.37
+        },
+        "MU": {
+          "proxy_used": null,
+          "initial_value_eur": 709.3,
+          "min_value_eur": 407.56,
+          "final_value_eur": 534.67,
+          "max_dd_pct": -42.54,
+          "final_pnl_pct": -24.62
+        },
+        "NEX": {
+          "proxy_used": null,
+          "initial_value_eur": 513.5,
+          "min_value_eur": 255.46,
+          "final_value_eur": 491.95,
+          "max_dd_pct": -50.25,
+          "final_pnl_pct": -4.2
+        },
+        "NNE": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 259.61,
+          "min_value_eur": 171.54,
+          "final_value_eur": 259.3,
+          "max_dd_pct": -33.92,
+          "final_pnl_pct": -0.12
+        },
+        "NOK": {
+          "proxy_used": null,
+          "initial_value_eur": 90.16,
+          "min_value_eur": 51.95,
+          "final_value_eur": 108.84,
+          "max_dd_pct": -42.38,
+          "final_pnl_pct": 20.71
+        },
+        "NVDA": {
+          "proxy_used": null,
+          "initial_value_eur": 356.82,
+          "min_value_eur": 222.82,
+          "final_value_eur": 560.12,
+          "max_dd_pct": -37.55,
+          "final_pnl_pct": 56.98
+        },
+        "NVTS": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 355.95,
+          "min_value_eur": 235.19,
+          "final_value_eur": 355.51,
+          "max_dd_pct": -33.92,
+          "final_pnl_pct": -0.12
+        },
+        "O4J0": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 2754.82,
+          "min_value_eur": 1820.25,
+          "final_value_eur": 2751.44,
+          "max_dd_pct": -33.92,
+          "final_pnl_pct": -0.12
+        },
+        "OKLO": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 203.06,
+          "min_value_eur": 134.17,
+          "final_value_eur": 202.81,
+          "max_dd_pct": -33.92,
+          "final_pnl_pct": -0.12
+        },
+        "PSLV": {
+          "proxy_used": null,
+          "initial_value_eur": 331.14,
+          "min_value_eur": 224.03,
+          "final_value_eur": 472.63,
+          "max_dd_pct": -32.34,
+          "final_pnl_pct": 42.73
+        },
+        "PSQL": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 289.28,
+          "min_value_eur": 191.14,
+          "final_value_eur": 288.93,
+          "max_dd_pct": -33.92,
+          "final_pnl_pct": -0.12
+        },
+        "QURE": {
+          "proxy_used": null,
+          "initial_value_eur": 194.34,
+          "min_value_eur": 112.96,
+          "final_value_eur": 123.26,
+          "max_dd_pct": -41.88,
+          "final_pnl_pct": -36.58
+        },
+        "SERV": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 151.32,
+          "min_value_eur": 99.98,
+          "final_value_eur": 151.13,
+          "max_dd_pct": -33.92,
+          "final_pnl_pct": -0.12
+        },
+        "SMCI": {
+          "proxy_used": null,
+          "initial_value_eur": 523.6,
+          "min_value_eur": 303.6,
+          "final_value_eur": 489.03,
+          "max_dd_pct": -42.02,
+          "final_pnl_pct": -6.6
+        },
+        "SMR": {
+          "proxy_used": "XLU",
+          "initial_value_eur": 153.54,
+          "min_value_eur": 99.24,
+          "final_value_eur": 134.3,
+          "max_dd_pct": -35.37,
+          "final_pnl_pct": -12.53
+        },
+        "SNDK": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 559.66,
+          "min_value_eur": 369.8,
+          "final_value_eur": 558.98,
+          "max_dd_pct": -33.92,
+          "final_pnl_pct": -0.12
+        },
+        "STLAP": {
+          "proxy_used": null,
+          "initial_value_eur": 266.56,
+          "min_value_eur": 266.56,
+          "final_value_eur": 266.56,
+          "max_dd_pct": 0.0,
+          "final_pnl_pct": 0.0
+        },
+        "STNE": {
+          "proxy_used": null,
+          "initial_value_eur": 270.74,
+          "min_value_eur": 108.88,
+          "final_value_eur": 298.54,
+          "max_dd_pct": -59.78,
+          "final_pnl_pct": 10.27
+        },
+        "XNAS": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 2040.84,
+          "min_value_eur": 1348.49,
+          "final_value_eur": 2038.33,
+          "max_dd_pct": -33.92,
+          "final_pnl_pct": -0.12
+        }
+      }
+    },
+    {
+      "status": "ok",
+      "label": "2022_selloff",
+      "start_date": "2022-01-03",
+      "end_dd_date": "2022-10-12",
+      "end_recovery_date": "2024-01-19",
+      "context": "Fed hikes + inflation → S&P -25% sur 10 mois, recovery 15 mois",
+      "severity": "long",
+      "coverage_pct": 89.3,
+      "coverage_note": "panier RECONSTITUE a 89 % du notionnel a l'ouverture de la periode : les lignes dont la serie DEBUTE plus tard rejoignent le panier en cours de route. Leur arrivee gonfle la valeur du portefeuille sans qu'aucun gain n'ait ete realise, ce qui DEFORME le drawdown (mesure contre la valeur initiale). Le chiffre ci-dessous n'est donc pas le drawdown qu'aurait subi le portefeuille ACTUEL. Remplacement prevu : `portfolio_stress()` (chantier B2), qui propage un choc par les betas au lieu de rejouer les prix ligne a ligne.",
+      "portfolio_initial_eur": 19809.01,
+      "portfolio_min_eur": 1797.54,
+      "portfolio_final_eur": 25445.3,
+      "max_dd_panel_pct": -90.93,
+      "final_pnl_pct": 28.45,
+      "recovery_sessions": 1,
+      "recovered_within_window": true,
+      "pct_time_in_drawdown": 64.8,
+      "best_ticker": "OKLO",
+      "worst_ticker": "FFAI",
+      "proxies_used": [
+        {
+          "original": "ANT",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "7TMWB",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "CBRS",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "CEG",
+          "proxy": "XLU",
+          "reason": "IPO posterieure au debut de la periode"
+        },
+        {
+          "original": "FIG",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "INFQ",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "LQQ",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "MEEQ",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "NNE",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "O4J0",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "PSQL",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "SERV",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "SMR",
+          "proxy": "XLU",
+          "reason": "IPO posterieure au debut de la periode"
+        },
+        {
+          "original": "SNDK",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "XNAS",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        }
+      ],
+      "fetch_errors": [],
+      "tickers_perf": {
+        "000660": {
+          "proxy_used": null,
+          "initial_value_eur": 834.73,
+          "min_value_eur": 493.7,
+          "final_value_eur": 906.29,
+          "max_dd_pct": -40.86,
+          "final_pnl_pct": 8.57
+        },
+        "005930": {
+          "proxy_used": null,
+          "initial_value_eur": 753.04,
+          "min_value_eur": 511.9,
+          "final_value_eur": 717.66,
+          "max_dd_pct": -32.02,
+          "final_pnl_pct": -4.7
+        },
+        "012450": {
+          "proxy_used": null,
+          "initial_value_eur": 494.06,
+          "min_value_eur": 408.28,
+          "final_value_eur": 1425.23,
+          "max_dd_pct": -17.36,
+          "final_pnl_pct": 188.48
+        },
+        "042660": {
+          "proxy_used": null,
+          "initial_value_eur": 178.21,
+          "min_value_eur": 133.18,
+          "final_value_eur": 188.07,
+          "max_dd_pct": -25.27,
+          "final_pnl_pct": 5.53
+        },
+        "196170": {
+          "proxy_used": null,
+          "initial_value_eur": 119.14,
+          "min_value_eur": 56.84,
+          "final_value_eur": 164.58,
+          "max_dd_pct": -52.29,
+          "final_pnl_pct": 38.14
+        },
+        "ACMR": {
+          "proxy_used": null,
+          "initial_value_eur": 212.96,
+          "min_value_eur": 42.55,
+          "final_value_eur": 142.08,
+          "max_dd_pct": -80.02,
+          "final_pnl_pct": -33.28
+        },
+        "ADBE": {
+          "proxy_used": null,
+          "initial_value_eur": 192.86,
+          "min_value_eur": 94.04,
+          "final_value_eur": 202.88,
+          "max_dd_pct": -51.24,
+          "final_pnl_pct": 5.2
+        },
+        "AL2SI": {
+          "proxy_used": null,
+          "initial_value_eur": 232.8,
+          "min_value_eur": 41.17,
+          "final_value_eur": 87.53,
+          "max_dd_pct": -82.31,
+          "final_pnl_pct": -62.4
+        },
+        "ALCPB": {
+          "proxy_used": null,
+          "initial_value_eur": 32.63,
+          "min_value_eur": 2.03,
+          "final_value_eur": 2.31,
+          "max_dd_pct": -93.77,
+          "final_pnl_pct": -92.92
+        },
+        "ALHC": {
+          "proxy_used": null,
+          "initial_value_eur": 193.38,
+          "min_value_eur": 70.98,
+          "final_value_eur": 103.28,
+          "max_dd_pct": -63.3,
+          "final_pnl_pct": -46.59
+        },
+        "AMD": {
+          "proxy_used": null,
+          "initial_value_eur": 390.82,
+          "min_value_eur": 145.52,
+          "final_value_eur": 423.16,
+          "max_dd_pct": -62.77,
+          "final_pnl_pct": 8.27
+        },
+        "AMKR": {
+          "proxy_used": null,
+          "initial_value_eur": 28.65,
+          "min_value_eur": 16.94,
+          "final_value_eur": 35.62,
+          "max_dd_pct": -40.89,
+          "final_pnl_pct": 24.33
+        },
+        "ANT": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 224.94,
+          "min_value_eur": 167.75,
+          "final_value_eur": 224.2,
+          "max_dd_pct": -25.43,
+          "final_pnl_pct": -0.33
+        },
+        "7TMWB": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 76.62,
+          "min_value_eur": 57.14,
+          "final_value_eur": 76.37,
+          "max_dd_pct": -25.43,
+          "final_pnl_pct": -0.33
+        },
+        "AVGO": {
+          "proxy_used": null,
+          "initial_value_eur": 326.36,
+          "min_value_eur": 215.1,
+          "final_value_eur": 594.14,
+          "max_dd_pct": -34.09,
+          "final_pnl_pct": 82.05
+        },
+        "BESI": {
+          "proxy_used": null,
+          "initial_value_eur": 408.0,
+          "min_value_eur": 237.68,
+          "final_value_eur": 849.99,
+          "max_dd_pct": -41.74,
+          "final_pnl_pct": 108.33
+        },
+        "CBRS": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 195.04,
+          "min_value_eur": 145.45,
+          "final_value_eur": 194.41,
+          "max_dd_pct": -25.43,
+          "final_pnl_pct": -0.33
+        },
+        "CEG": {
+          "proxy_used": "XLU",
+          "initial_value_eur": 210.57,
+          "min_value_eur": 176.03,
+          "final_value_eur": 193.09,
+          "max_dd_pct": -16.4,
+          "final_pnl_pct": -8.3
+        },
+        "CLVT": {
+          "proxy_used": null,
+          "initial_value_eur": 19.1,
+          "min_value_eur": 4.83,
+          "final_value_eur": 7.04,
+          "max_dd_pct": -74.7,
+          "final_pnl_pct": -63.16
+        },
+        "CRM": {
+          "proxy_used": null,
+          "initial_value_eur": 305.84,
+          "min_value_eur": 153.57,
+          "final_value_eur": 328.59,
+          "max_dd_pct": -49.79,
+          "final_pnl_pct": 7.44
+        },
+        "FATE": {
+          "proxy_used": null,
+          "initial_value_eur": 238.66,
+          "min_value_eur": 6.53,
+          "final_value_eur": 17.14,
+          "max_dd_pct": -97.26,
+          "final_pnl_pct": -92.82
+        },
+        "FFAI": {
+          "proxy_used": null,
+          "initial_value_eur": 178.89,
+          "min_value_eur": 0.06,
+          "final_value_eur": 0.06,
+          "max_dd_pct": -99.97,
+          "final_pnl_pct": -99.97
+        },
+        "FIG": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 174.24,
+          "min_value_eur": 129.94,
+          "final_value_eur": 173.67,
+          "max_dd_pct": -25.43,
+          "final_pnl_pct": -0.33
+        },
+        "HOOD": {
+          "proxy_used": null,
+          "initial_value_eur": 439.72,
+          "min_value_eur": 164.3,
+          "final_value_eur": 254.44,
+          "max_dd_pct": -62.64,
+          "final_pnl_pct": -42.14
+        },
+        "IFX": {
+          "proxy_used": null,
+          "initial_value_eur": 452.55,
+          "min_value_eur": 235.04,
+          "final_value_eur": 383.89,
+          "max_dd_pct": -48.06,
+          "final_pnl_pct": -15.17
+        },
+        "INFQ": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 117.8,
+          "min_value_eur": 87.85,
+          "final_value_eur": 117.42,
+          "max_dd_pct": -25.43,
+          "final_pnl_pct": -0.33
+        },
+        "IONQ": {
+          "proxy_used": null,
+          "initial_value_eur": 405.0,
+          "min_value_eur": 71.87,
+          "final_value_eur": 248.52,
+          "max_dd_pct": -82.26,
+          "final_pnl_pct": -38.64
+        },
+        "JOBY": {
+          "proxy_used": null,
+          "initial_value_eur": 196.29,
+          "min_value_eur": 83.45,
+          "final_value_eur": 146.95,
+          "max_dd_pct": -57.49,
+          "final_pnl_pct": -25.13
+        },
+        "LPTH": {
+          "proxy_used": null,
+          "initial_value_eur": 230.29,
+          "min_value_eur": 90.66,
+          "final_value_eur": 119.68,
+          "max_dd_pct": -60.63,
+          "final_pnl_pct": -48.03
+        },
+        "LQQ": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 940.32,
+          "min_value_eur": 701.24,
+          "final_value_eur": 937.26,
+          "max_dd_pct": -25.43,
+          "final_pnl_pct": -0.33
+        },
+        "LRCX": {
+          "proxy_used": null,
+          "initial_value_eur": 338.8,
+          "min_value_eur": 148.63,
+          "final_value_eur": 376.67,
+          "max_dd_pct": -56.13,
+          "final_pnl_pct": 11.18
+        },
+        "MEEQ": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 1945.4,
+          "min_value_eur": 1450.78,
+          "final_value_eur": 1939.06,
+          "max_dd_pct": -25.43,
+          "final_pnl_pct": -0.33
+        },
+        "MRVL": {
+          "proxy_used": null,
+          "initial_value_eur": 277.66,
+          "min_value_eur": 108.31,
+          "final_value_eur": 214.02,
+          "max_dd_pct": -60.99,
+          "final_pnl_pct": -22.92
+        },
+        "MSTR": {
+          "proxy_used": null,
+          "initial_value_eur": 798.57,
+          "min_value_eur": 195.44,
+          "final_value_eur": 696.07,
+          "max_dd_pct": -75.53,
+          "final_pnl_pct": -12.84
+        },
+        "MU": {
+          "proxy_used": null,
+          "initial_value_eur": 709.3,
+          "min_value_eur": 363.3,
+          "final_value_eur": 637.58,
+          "max_dd_pct": -48.78,
+          "final_pnl_pct": -10.11
+        },
+        "NEX": {
+          "proxy_used": null,
+          "initial_value_eur": 513.5,
+          "min_value_eur": 389.33,
+          "final_value_eur": 508.58,
+          "max_dd_pct": -24.18,
+          "final_pnl_pct": -0.96
+        },
+        "NNE": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 259.61,
+          "min_value_eur": 193.61,
+          "final_value_eur": 258.77,
+          "max_dd_pct": -25.43,
+          "final_pnl_pct": -0.33
+        },
+        "NOK": {
+          "proxy_used": null,
+          "initial_value_eur": 90.16,
+          "min_value_eur": 44.94,
+          "final_value_eur": 51.98,
+          "max_dd_pct": -50.15,
+          "final_pnl_pct": -42.34
+        },
+        "NVDA": {
+          "proxy_used": null,
+          "initial_value_eur": 356.82,
+          "min_value_eur": 133.09,
+          "final_value_eur": 677.44,
+          "max_dd_pct": -62.7,
+          "final_pnl_pct": 89.85
+        },
+        "NVTS": {
+          "proxy_used": null,
+          "initial_value_eur": 355.95,
+          "min_value_eur": 70.49,
+          "final_value_eur": 134.63,
+          "max_dd_pct": -80.2,
+          "final_pnl_pct": -62.18
+        },
+        "O4J0": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 2754.82,
+          "min_value_eur": 2054.4,
+          "final_value_eur": 2745.85,
+          "max_dd_pct": -25.43,
+          "final_pnl_pct": -0.33
+        },
+        "OKLO": {
+          "proxy_used": null,
+          "initial_value_eur": 203.06,
+          "min_value_eur": 198.73,
+          "final_value_eur": 219.02,
+          "max_dd_pct": -2.13,
+          "final_pnl_pct": 7.86
+        },
+        "PSLV": {
+          "proxy_used": null,
+          "initial_value_eur": 331.14,
+          "min_value_eur": 261.64,
+          "final_value_eur": 320.25,
+          "max_dd_pct": -20.99,
+          "final_pnl_pct": -3.29
+        },
+        "PSQL": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 289.28,
+          "min_value_eur": 215.73,
+          "final_value_eur": 288.34,
+          "max_dd_pct": -25.43,
+          "final_pnl_pct": -0.33
+        },
+        "QURE": {
+          "proxy_used": null,
+          "initial_value_eur": 194.34,
+          "min_value_eur": 49.9,
+          "final_value_eur": 49.9,
+          "max_dd_pct": -74.33,
+          "final_pnl_pct": -74.33
+        },
+        "SERV": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 151.32,
+          "min_value_eur": 112.85,
+          "final_value_eur": 150.83,
+          "max_dd_pct": -25.43,
+          "final_pnl_pct": -0.33
+        },
+        "SMCI": {
+          "proxy_used": null,
+          "initial_value_eur": 523.6,
+          "min_value_eur": 399.76,
+          "final_value_eur": 3574.56,
+          "max_dd_pct": -23.65,
+          "final_pnl_pct": 582.68
+        },
+        "SMR": {
+          "proxy_used": "XLU",
+          "initial_value_eur": 153.54,
+          "min_value_eur": 128.36,
+          "final_value_eur": 140.8,
+          "max_dd_pct": -16.4,
+          "final_pnl_pct": -8.3
+        },
+        "SNDK": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 559.66,
+          "min_value_eur": 417.37,
+          "final_value_eur": 557.84,
+          "max_dd_pct": -25.43,
+          "final_pnl_pct": -0.33
+        },
+        "STLAP": {
+          "proxy_used": null,
+          "initial_value_eur": 266.56,
+          "min_value_eur": 186.19,
+          "final_value_eur": 359.85,
+          "max_dd_pct": -30.15,
+          "final_pnl_pct": 35.0
+        },
+        "STNE": {
+          "proxy_used": null,
+          "initial_value_eur": 270.74,
+          "min_value_eur": 101.46,
+          "final_value_eur": 243.55,
+          "max_dd_pct": -62.53,
+          "final_pnl_pct": -10.04
+        },
+        "XNAS": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 2040.84,
+          "min_value_eur": 1521.95,
+          "final_value_eur": 2034.19,
+          "max_dd_pct": -25.43,
+          "final_pnl_pct": -0.33
+        }
+      }
+    },
+    {
+      "status": "ok",
+      "label": "Q4_2018_Powell_pivot",
+      "start_date": "2018-10-03",
+      "end_dd_date": "2018-12-24",
+      "end_recovery_date": "2019-04-12",
+      "context": "Powell pivot tardif → S&P -20% en 12 semaines, recovery 4 mois",
+      "severity": "moderate",
+      "coverage_pct": 85.9,
+      "coverage_note": "panier RECONSTITUE a 86 % du notionnel a l'ouverture de la periode : les lignes dont la serie DEBUTE plus tard rejoignent le panier en cours de route. Leur arrivee gonfle la valeur du portefeuille sans qu'aucun gain n'ait ete realise, ce qui DEFORME le drawdown (mesure contre la valeur initiale). Le chiffre ci-dessous n'est donc pas le drawdown qu'aurait subi le portefeuille ACTUEL. Remplacement prevu : `portfolio_stress()` (chantier B2), qui propage un choc par les betas au lieu de rejouer les prix ligne a ligne.",
+      "portfolio_initial_eur": 19066.62,
+      "portfolio_min_eur": 4160.44,
+      "portfolio_final_eur": 22826.63,
+      "max_dd_panel_pct": -78.18,
+      "final_pnl_pct": 19.72,
+      "recovery_sessions": 1,
+      "recovered_within_window": true,
+      "pct_time_in_drawdown": 12.6,
+      "best_ticker": "STLAP",
+      "worst_ticker": "ALCPB",
+      "proxies_used": [
+        {
+          "original": "ALHC",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "ANT",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "7TMWB",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "CBRS",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "CEG",
+          "proxy": "XLU",
+          "reason": "IPO posterieure au debut de la periode"
+        },
+        {
+          "original": "FFAI",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "FIG",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "HOOD",
+          "proxy": "IAI",
+          "reason": "IPO posterieure au debut de la periode"
+        },
+        {
+          "original": "INFQ",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "IONQ",
+          "proxy": "ARKQ",
+          "reason": "IPO posterieure au debut de la periode"
+        },
+        {
+          "original": "JOBY",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "LQQ",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "MEEQ",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "MSTR",
+          "proxy": "^IXIC",
+          "reason": "IPO posterieure au debut de la periode"
+        },
+        {
+          "original": "NNE",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "NVTS",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "O4J0",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "OKLO",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "PSQL",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "SERV",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "SMR",
+          "proxy": "XLU",
+          "reason": "IPO posterieure au debut de la periode"
+        },
+        {
+          "original": "SNDK",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "XNAS",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        }
+      ],
+      "fetch_errors": [],
+      "tickers_perf": {
+        "000660": {
+          "proxy_used": null,
+          "initial_value_eur": 834.73,
+          "min_value_eur": 698.79,
+          "final_value_eur": 958.83,
+          "max_dd_pct": -16.29,
+          "final_pnl_pct": 14.87
+        },
+        "005930": {
+          "proxy_used": null,
+          "initial_value_eur": 753.04,
+          "min_value_eur": 636.78,
+          "final_value_eur": 792.6,
+          "max_dd_pct": -15.44,
+          "final_pnl_pct": 5.25
+        },
+        "012450": {
+          "proxy_used": null,
+          "initial_value_eur": 494.06,
+          "min_value_eur": 479.94,
+          "final_value_eur": 555.81,
+          "max_dd_pct": -2.86,
+          "final_pnl_pct": 12.5
+        },
+        "042660": {
+          "proxy_used": null,
+          "initial_value_eur": 178.21,
+          "min_value_eur": 127.83,
+          "final_value_eur": 138.19,
+          "max_dd_pct": -28.27,
+          "final_pnl_pct": -22.46
+        },
+        "196170": {
+          "proxy_used": null,
+          "initial_value_eur": 119.14,
+          "min_value_eur": 85.19,
+          "final_value_eur": 151.04,
+          "max_dd_pct": -28.49,
+          "final_pnl_pct": 26.78
+        },
+        "ACMR": {
+          "proxy_used": null,
+          "initial_value_eur": 212.96,
+          "min_value_eur": 176.54,
+          "final_value_eur": 293.41,
+          "max_dd_pct": -17.1,
+          "final_pnl_pct": 37.78
+        },
+        "ADBE": {
+          "proxy_used": null,
+          "initial_value_eur": 192.86,
+          "min_value_eur": 146.27,
+          "final_value_eur": 193.85,
+          "max_dd_pct": -24.16,
+          "final_pnl_pct": 0.51
+        },
+        "AL2SI": {
+          "proxy_used": null,
+          "initial_value_eur": 232.8,
+          "min_value_eur": 198.89,
+          "final_value_eur": 232.8,
+          "max_dd_pct": -14.57,
+          "final_pnl_pct": 0.0
+        },
+        "ALCPB": {
+          "proxy_used": null,
+          "initial_value_eur": 32.63,
+          "min_value_eur": 11.73,
+          "final_value_eur": 14.54,
+          "max_dd_pct": -64.06,
+          "final_pnl_pct": -55.43
+        },
+        "ALHC": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 193.38,
+          "min_value_eur": 155.41,
+          "final_value_eur": 190.93,
+          "max_dd_pct": -19.63,
+          "final_pnl_pct": -1.27
+        },
+        "AMD": {
+          "proxy_used": null,
+          "initial_value_eur": 390.82,
+          "min_value_eur": 228.88,
+          "final_value_eur": 382.02,
+          "max_dd_pct": -41.44,
+          "final_pnl_pct": -2.25
+        },
+        "AMKR": {
+          "proxy_used": null,
+          "initial_value_eur": 28.65,
+          "min_value_eur": 21.99,
+          "final_value_eur": 34.4,
+          "max_dd_pct": -23.26,
+          "final_pnl_pct": 20.05
+        },
+        "ANT": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 224.94,
+          "min_value_eur": 180.77,
+          "final_value_eur": 222.08,
+          "max_dd_pct": -19.63,
+          "final_pnl_pct": -1.27
+        },
+        "7TMWB": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 76.62,
+          "min_value_eur": 61.58,
+          "final_value_eur": 75.65,
+          "max_dd_pct": -19.63,
+          "final_pnl_pct": -1.27
+        },
+        "AVGO": {
+          "proxy_used": null,
+          "initial_value_eur": 326.36,
+          "min_value_eur": 276.74,
+          "final_value_eur": 412.78,
+          "max_dd_pct": -15.2,
+          "final_pnl_pct": 26.48
+        },
+        "BESI": {
+          "proxy_used": null,
+          "initial_value_eur": 408.0,
+          "min_value_eur": 340.25,
+          "final_value_eur": 567.8,
+          "max_dd_pct": -16.61,
+          "final_pnl_pct": 39.17
+        },
+        "CBRS": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 195.04,
+          "min_value_eur": 156.75,
+          "final_value_eur": 192.56,
+          "max_dd_pct": -19.63,
+          "final_pnl_pct": -1.27
+        },
+        "CEG": {
+          "proxy_used": "XLU",
+          "initial_value_eur": 210.57,
+          "min_value_eur": 208.39,
+          "final_value_eur": 235.92,
+          "max_dd_pct": -1.03,
+          "final_pnl_pct": 12.04
+        },
+        "CLVT": {
+          "proxy_used": null,
+          "initial_value_eur": 19.1,
+          "min_value_eur": 18.98,
+          "final_value_eur": 27.14,
+          "max_dd_pct": -0.63,
+          "final_pnl_pct": 42.08
+        },
+        "CRM": {
+          "proxy_used": null,
+          "initial_value_eur": 305.84,
+          "min_value_eur": 231.97,
+          "final_value_eur": 308.98,
+          "max_dd_pct": -24.15,
+          "final_pnl_pct": 1.02
+        },
+        "FATE": {
+          "proxy_used": null,
+          "initial_value_eur": 238.66,
+          "min_value_eur": 170.49,
+          "final_value_eur": 249.8,
+          "max_dd_pct": -28.56,
+          "final_pnl_pct": 4.67
+        },
+        "FFAI": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 178.89,
+          "min_value_eur": 143.77,
+          "final_value_eur": 176.62,
+          "max_dd_pct": -19.63,
+          "final_pnl_pct": -1.27
+        },
+        "FIG": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 174.24,
+          "min_value_eur": 140.03,
+          "final_value_eur": 172.02,
+          "max_dd_pct": -19.63,
+          "final_pnl_pct": -1.27
+        },
+        "HOOD": {
+          "proxy_used": "IAI",
+          "initial_value_eur": 439.72,
+          "min_value_eur": 369.49,
+          "final_value_eur": 431.22,
+          "max_dd_pct": -15.97,
+          "final_pnl_pct": -1.93
+        },
+        "IFX": {
+          "proxy_used": null,
+          "initial_value_eur": 452.55,
+          "min_value_eur": 362.49,
+          "final_value_eur": 458.06,
+          "max_dd_pct": -19.9,
+          "final_pnl_pct": 1.22
+        },
+        "INFQ": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 117.8,
+          "min_value_eur": 94.67,
+          "final_value_eur": 116.3,
+          "max_dd_pct": -19.63,
+          "final_pnl_pct": -1.27
+        },
+        "IONQ": {
+          "proxy_used": "ARKQ",
+          "initial_value_eur": 405.0,
+          "min_value_eur": 323.75,
+          "final_value_eur": 407.89,
+          "max_dd_pct": -20.06,
+          "final_pnl_pct": 0.71
+        },
+        "JOBY": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 196.29,
+          "min_value_eur": 157.75,
+          "final_value_eur": 193.79,
+          "max_dd_pct": -19.63,
+          "final_pnl_pct": -1.27
+        },
+        "LPTH": {
+          "proxy_used": null,
+          "initial_value_eur": 230.29,
+          "min_value_eur": 162.01,
+          "final_value_eur": 172.43,
+          "max_dd_pct": -29.65,
+          "final_pnl_pct": -25.13
+        },
+        "LQQ": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 940.32,
+          "min_value_eur": 755.69,
+          "final_value_eur": 928.37,
+          "max_dd_pct": -19.63,
+          "final_pnl_pct": -1.27
+        },
+        "LRCX": {
+          "proxy_used": null,
+          "initial_value_eur": 338.8,
+          "min_value_eur": 276.36,
+          "final_value_eur": 431.5,
+          "max_dd_pct": -18.43,
+          "final_pnl_pct": 27.36
+        },
+        "MEEQ": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 1945.4,
+          "min_value_eur": 1563.43,
+          "final_value_eur": 1920.67,
+          "max_dd_pct": -19.63,
+          "final_pnl_pct": -1.27
+        },
+        "MRVL": {
+          "proxy_used": null,
+          "initial_value_eur": 277.66,
+          "min_value_eur": 205.27,
+          "final_value_eur": 323.47,
+          "max_dd_pct": -26.07,
+          "final_pnl_pct": 16.5
+        },
+        "MSTR": {
+          "proxy_used": "^IXIC",
+          "initial_value_eur": 798.57,
+          "min_value_eur": 616.25,
+          "final_value_eur": 790.84,
+          "max_dd_pct": -22.83,
+          "final_pnl_pct": -0.97
+        },
+        "MU": {
+          "proxy_used": null,
+          "initial_value_eur": 709.3,
+          "min_value_eur": 455.9,
+          "final_value_eur": 664.22,
+          "max_dd_pct": -35.73,
+          "final_pnl_pct": -6.36
+        },
+        "NEX": {
+          "proxy_used": null,
+          "initial_value_eur": 513.5,
+          "min_value_eur": 422.52,
+          "final_value_eur": 576.9,
+          "max_dd_pct": -17.72,
+          "final_pnl_pct": 12.35
+        },
+        "NNE": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 259.61,
+          "min_value_eur": 208.64,
+          "final_value_eur": 256.31,
+          "max_dd_pct": -19.63,
+          "final_pnl_pct": -1.27
+        },
+        "NOK": {
+          "proxy_used": null,
+          "initial_value_eur": 90.16,
+          "min_value_eur": 84.89,
+          "final_value_eur": 96.75,
+          "max_dd_pct": -5.85,
+          "final_pnl_pct": 7.31
+        },
+        "NVDA": {
+          "proxy_used": null,
+          "initial_value_eur": 356.82,
+          "min_value_eur": 158.3,
+          "final_value_eur": 238.85,
+          "max_dd_pct": -55.64,
+          "final_pnl_pct": -33.06
+        },
+        "NVTS": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 355.95,
+          "min_value_eur": 286.06,
+          "final_value_eur": 351.42,
+          "max_dd_pct": -19.63,
+          "final_pnl_pct": -1.27
+        },
+        "O4J0": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 2754.82,
+          "min_value_eur": 2213.92,
+          "final_value_eur": 2719.8,
+          "max_dd_pct": -19.63,
+          "final_pnl_pct": -1.27
+        },
+        "OKLO": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 203.06,
+          "min_value_eur": 163.19,
+          "final_value_eur": 200.47,
+          "max_dd_pct": -19.63,
+          "final_pnl_pct": -1.27
+        },
+        "PSLV": {
+          "proxy_used": null,
+          "initial_value_eur": 331.14,
+          "min_value_eur": 310.64,
+          "final_value_eur": 339.21,
+          "max_dd_pct": -6.19,
+          "final_pnl_pct": 2.44
+        },
+        "PSQL": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 289.28,
+          "min_value_eur": 232.48,
+          "final_value_eur": 285.61,
+          "max_dd_pct": -19.63,
+          "final_pnl_pct": -1.27
+        },
+        "QURE": {
+          "proxy_used": null,
+          "initial_value_eur": 194.34,
+          "min_value_eur": 133.91,
+          "final_value_eur": 341.11,
+          "max_dd_pct": -31.1,
+          "final_pnl_pct": 75.52
+        },
+        "SERV": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 151.32,
+          "min_value_eur": 121.61,
+          "final_value_eur": 149.39,
+          "max_dd_pct": -19.63,
+          "final_pnl_pct": -1.27
+        },
+        "SMCI": {
+          "proxy_used": null,
+          "initial_value_eur": 523.6,
+          "min_value_eur": 285.05,
+          "final_value_eur": 538.29,
+          "max_dd_pct": -45.56,
+          "final_pnl_pct": 2.8
+        },
+        "SMR": {
+          "proxy_used": "XLU",
+          "initial_value_eur": 153.54,
+          "min_value_eur": 151.96,
+          "final_value_eur": 172.03,
+          "max_dd_pct": -1.03,
+          "final_pnl_pct": 12.04
+        },
+        "SNDK": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 559.66,
+          "min_value_eur": 449.78,
+          "final_value_eur": 552.55,
+          "max_dd_pct": -19.63,
+          "final_pnl_pct": -1.27
+        },
+        "STLAP": {
+          "proxy_used": null,
+          "initial_value_eur": 266.56,
+          "min_value_eur": 266.56,
+          "final_value_eur": 266.56,
+          "max_dd_pct": 0.0,
+          "final_pnl_pct": 0.0
+        },
+        "STNE": {
+          "proxy_used": null,
+          "initial_value_eur": 270.74,
+          "min_value_eur": 144.31,
+          "final_value_eur": 307.96,
+          "max_dd_pct": -46.7,
+          "final_pnl_pct": 13.75
+        },
+        "XNAS": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 2040.84,
+          "min_value_eur": 1640.13,
+          "final_value_eur": 2014.9,
+          "max_dd_pct": -19.63,
+          "final_pnl_pct": -1.27
+        }
+      }
+    },
+    {
+      "status": "ok",
+      "label": "Aug_2024_flash_crash",
+      "start_date": "2024-07-31",
+      "end_dd_date": "2024-08-05",
+      "end_recovery_date": "2024-08-26",
+      "context": "Yen carry unwind → S&P -6% en 3 sessions, recovery 3 semaines",
+      "severity": "mild",
+      "coverage_pct": 100.0,
+      "coverage_note": null,
+      "portfolio_initial_eur": 22188.19,
+      "portfolio_min_eur": 19124.6,
+      "portfolio_final_eur": 21782.12,
+      "max_dd_panel_pct": -13.81,
+      "final_pnl_pct": -1.83,
+      "recovery_sessions": 17,
+      "recovered_within_window": false,
+      "pct_time_in_drawdown": 94.4,
+      "best_ticker": "NOK",
+      "worst_ticker": "FFAI",
+      "proxies_used": [
+        {
+          "original": "ANT",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "7TMWB",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "CBRS",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "FIG",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "INFQ",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "LQQ",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "MEEQ",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "O4J0",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "PSQL",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "SNDK",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        },
+        {
+          "original": "XNAS",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+        }
+      ],
+      "fetch_errors": [],
+      "tickers_perf": {
+        "000660": {
+          "proxy_used": null,
+          "initial_value_eur": 834.73,
+          "min_value_eur": 669.59,
+          "final_value_eur": 795.7,
+          "max_dd_pct": -19.78,
+          "final_pnl_pct": -4.68
+        },
+        "005930": {
+          "proxy_used": null,
+          "initial_value_eur": 753.04,
+          "min_value_eur": 640.85,
+          "final_value_eur": 697.4,
+          "max_dd_pct": -14.9,
+          "final_pnl_pct": -7.39
+        },
+        "012450": {
+          "proxy_used": null,
+          "initial_value_eur": 494.06,
+          "min_value_eur": 452.88,
+          "final_value_eur": 472.61,
+          "max_dd_pct": -8.33,
+          "final_pnl_pct": -4.34
+        },
+        "042660": {
+          "proxy_used": null,
+          "initial_value_eur": 178.21,
+          "min_value_eur": 157.21,
+          "final_value_eur": 193.37,
+          "max_dd_pct": -11.78,
+          "final_pnl_pct": 8.51
+        },
+        "196170": {
+          "proxy_used": null,
+          "initial_value_eur": 119.14,
+          "min_value_eur": 98.9,
+          "final_value_eur": 119.14,
+          "max_dd_pct": -16.98,
+          "final_pnl_pct": 0.0
+        },
+        "ACMR": {
+          "proxy_used": null,
+          "initial_value_eur": 212.96,
+          "min_value_eur": 178.08,
+          "final_value_eur": 231.23,
+          "max_dd_pct": -16.38,
+          "final_pnl_pct": 8.58
+        },
+        "ADBE": {
+          "proxy_used": null,
+          "initial_value_eur": 192.86,
+          "min_value_eur": 178.06,
+          "final_value_eur": 195.18,
+          "max_dd_pct": -7.67,
+          "final_pnl_pct": 1.21
+        },
+        "AL2SI": {
+          "proxy_used": null,
+          "initial_value_eur": 232.8,
+          "min_value_eur": 196.13,
+          "final_value_eur": 219.51,
+          "max_dd_pct": -15.75,
+          "final_pnl_pct": -5.71
+        },
+        "ALCPB": {
+          "proxy_used": null,
+          "initial_value_eur": 32.63,
+          "min_value_eur": 28.81,
+          "final_value_eur": 52.21,
+          "max_dd_pct": -11.71,
+          "final_pnl_pct": 60.0
+        },
+        "ALHC": {
+          "proxy_used": null,
+          "initial_value_eur": 193.38,
+          "min_value_eur": 182.76,
+          "final_value_eur": 205.11,
+          "max_dd_pct": -5.49,
+          "final_pnl_pct": 6.06
+        },
+        "AMD": {
+          "proxy_used": null,
+          "initial_value_eur": 390.82,
+          "min_value_eur": 348.05,
+          "final_value_eur": 419.22,
+          "max_dd_pct": -10.94,
+          "final_pnl_pct": 7.27
+        },
+        "AMKR": {
+          "proxy_used": null,
+          "initial_value_eur": 28.65,
+          "min_value_eur": 24.64,
+          "final_value_eur": 29.27,
+          "max_dd_pct": -13.99,
+          "final_pnl_pct": 2.17
+        },
+        "ANT": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 224.94,
+          "min_value_eur": 211.25,
+          "final_value_eur": 229.51,
+          "max_dd_pct": -6.08,
+          "final_pnl_pct": 2.03
+        },
+        "7TMWB": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 76.62,
+          "min_value_eur": 71.96,
+          "final_value_eur": 78.18,
+          "max_dd_pct": -6.08,
+          "final_pnl_pct": 2.03
+        },
+        "AVGO": {
+          "proxy_used": null,
+          "initial_value_eur": 326.36,
+          "min_value_eur": 276.78,
+          "final_value_eur": 337.9,
+          "max_dd_pct": -15.19,
+          "final_pnl_pct": 3.53
+        },
+        "BESI": {
+          "proxy_used": null,
+          "initial_value_eur": 408.0,
+          "min_value_eur": 357.49,
+          "final_value_eur": 409.37,
+          "max_dd_pct": -12.38,
+          "final_pnl_pct": 0.34
+        },
+        "CBRS": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 195.04,
+          "min_value_eur": 183.18,
+          "final_value_eur": 199.01,
+          "max_dd_pct": -6.08,
+          "final_pnl_pct": 2.03
+        },
+        "CEG": {
+          "proxy_used": null,
+          "initial_value_eur": 210.57,
+          "min_value_eur": 185.36,
+          "final_value_eur": 216.73,
+          "max_dd_pct": -11.97,
+          "final_pnl_pct": 2.93
+        },
+        "CLVT": {
+          "proxy_used": null,
+          "initial_value_eur": 19.1,
+          "min_value_eur": 14.4,
+          "final_value_eur": 18.85,
+          "max_dd_pct": -24.63,
+          "final_pnl_pct": -1.34
+        },
+        "CRM": {
+          "proxy_used": null,
+          "initial_value_eur": 305.84,
+          "min_value_eur": 281.76,
+          "final_value_eur": 311.99,
+          "max_dd_pct": -7.87,
+          "final_pnl_pct": 2.01
+        },
+        "FATE": {
+          "proxy_used": null,
+          "initial_value_eur": 238.66,
+          "min_value_eur": 146.42,
+          "final_value_eur": 171.94,
+          "max_dd_pct": -38.65,
+          "final_pnl_pct": -27.95
+        },
+        "FFAI": {
+          "proxy_used": null,
+          "initial_value_eur": 178.89,
+          "min_value_eur": 38.33,
+          "final_value_eur": 92.39,
+          "max_dd_pct": -78.57,
+          "final_pnl_pct": -48.36
+        },
+        "FIG": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 174.24,
+          "min_value_eur": 163.64,
+          "final_value_eur": 177.78,
+          "max_dd_pct": -6.08,
+          "final_pnl_pct": 2.03
+        },
+        "HOOD": {
+          "proxy_used": null,
+          "initial_value_eur": 439.72,
+          "min_value_eur": 351.01,
+          "final_value_eur": 451.48,
+          "max_dd_pct": -20.18,
+          "final_pnl_pct": 2.67
+        },
+        "IFX": {
+          "proxy_used": null,
+          "initial_value_eur": 452.55,
+          "min_value_eur": 416.97,
+          "final_value_eur": 454.67,
+          "max_dd_pct": -7.86,
+          "final_pnl_pct": 0.47
+        },
+        "INFQ": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 117.8,
+          "min_value_eur": 110.63,
+          "final_value_eur": 120.2,
+          "max_dd_pct": -6.08,
+          "final_pnl_pct": 2.03
+        },
+        "IONQ": {
+          "proxy_used": null,
+          "initial_value_eur": 405.0,
+          "min_value_eur": 326.48,
+          "final_value_eur": 366.73,
+          "max_dd_pct": -19.39,
+          "final_pnl_pct": -9.45
+        },
+        "JOBY": {
+          "proxy_used": null,
+          "initial_value_eur": 196.29,
+          "min_value_eur": 161.17,
+          "final_value_eur": 167.73,
+          "max_dd_pct": -17.89,
+          "final_pnl_pct": -14.55
+        },
+        "LPTH": {
+          "proxy_used": null,
+          "initial_value_eur": 230.29,
+          "min_value_eur": 209.5,
+          "final_value_eur": 219.09,
+          "max_dd_pct": -9.03,
+          "final_pnl_pct": -4.86
+        },
+        "LQQ": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 940.32,
+          "min_value_eur": 883.11,
+          "final_value_eur": 959.44,
+          "max_dd_pct": -6.08,
+          "final_pnl_pct": 2.03
+        },
+        "LRCX": {
+          "proxy_used": null,
+          "initial_value_eur": 338.8,
+          "min_value_eur": 275.1,
+          "final_value_eur": 311.63,
+          "max_dd_pct": -18.8,
+          "final_pnl_pct": -8.02
+        },
+        "MEEQ": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 1945.4,
+          "min_value_eur": 1827.04,
+          "final_value_eur": 1984.96,
+          "max_dd_pct": -6.08,
+          "final_pnl_pct": 2.03
+        },
+        "MRVL": {
+          "proxy_used": null,
+          "initial_value_eur": 277.66,
+          "min_value_eur": 232.76,
+          "final_value_eur": 297.8,
+          "max_dd_pct": -16.17,
+          "final_pnl_pct": 7.26
+        },
+        "MSTR": {
+          "proxy_used": null,
+          "initial_value_eur": 798.57,
+          "min_value_eur": 616.75,
+          "final_value_eur": 742.02,
+          "max_dd_pct": -22.77,
+          "final_pnl_pct": -7.08
+        },
+        "MU": {
+          "proxy_used": null,
+          "initial_value_eur": 709.3,
+          "min_value_eur": 560.62,
+          "final_value_eur": 664.29,
+          "max_dd_pct": -20.96,
+          "final_pnl_pct": -6.35
+        },
+        "NEX": {
+          "proxy_used": null,
+          "initial_value_eur": 513.5,
+          "min_value_eur": 476.58,
+          "final_value_eur": 522.09,
+          "max_dd_pct": -7.19,
+          "final_pnl_pct": 1.67
+        },
+        "NNE": {
+          "proxy_used": null,
+          "initial_value_eur": 259.61,
+          "min_value_eur": 146.18,
+          "final_value_eur": 224.22,
+          "max_dd_pct": -43.69,
+          "final_pnl_pct": -13.63
+        },
+        "NOK": {
+          "proxy_used": null,
+          "initial_value_eur": 90.16,
+          "min_value_eur": 85.33,
+          "final_value_eur": 95.91,
+          "max_dd_pct": -5.36,
+          "final_pnl_pct": 6.38
+        },
+        "NVDA": {
+          "proxy_used": null,
+          "initial_value_eur": 356.82,
+          "min_value_eur": 301.6,
+          "final_value_eur": 394.48,
+          "max_dd_pct": -15.48,
+          "final_pnl_pct": 10.55
+        },
+        "NVTS": {
+          "proxy_used": null,
+          "initial_value_eur": 355.95,
+          "min_value_eur": 275.36,
+          "final_value_eur": 296.46,
+          "max_dd_pct": -22.64,
+          "final_pnl_pct": -16.71
+        },
+        "O4J0": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 2754.82,
+          "min_value_eur": 2587.22,
+          "final_value_eur": 2810.85,
+          "max_dd_pct": -6.08,
+          "final_pnl_pct": 2.03
+        },
+        "OKLO": {
+          "proxy_used": null,
+          "initial_value_eur": 203.06,
+          "min_value_eur": 151.06,
+          "final_value_eur": 157.31,
+          "max_dd_pct": -25.6,
+          "final_pnl_pct": -22.53
+        },
+        "PSLV": {
+          "proxy_used": null,
+          "initial_value_eur": 331.14,
+          "min_value_eur": 306.41,
+          "final_value_eur": 339.16,
+          "max_dd_pct": -7.47,
+          "final_pnl_pct": 2.42
+        },
+        "PSQL": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 289.28,
+          "min_value_eur": 271.68,
+          "final_value_eur": 295.17,
+          "max_dd_pct": -6.08,
+          "final_pnl_pct": 2.03
+        },
+        "QURE": {
+          "proxy_used": null,
+          "initial_value_eur": 194.34,
+          "min_value_eur": 157.04,
+          "final_value_eur": 157.04,
+          "max_dd_pct": -19.19,
+          "final_pnl_pct": -19.19
+        },
+        "SERV": {
+          "proxy_used": null,
+          "initial_value_eur": 151.32,
+          "min_value_eur": 87.19,
+          "final_value_eur": 88.01,
+          "max_dd_pct": -42.38,
+          "final_pnl_pct": -41.84
+        },
+        "SMCI": {
+          "proxy_used": null,
+          "initial_value_eur": 523.6,
+          "min_value_eur": 367.68,
+          "final_value_eur": 457.63,
+          "max_dd_pct": -29.78,
+          "final_pnl_pct": -12.6
+        },
+        "SMR": {
+          "proxy_used": null,
+          "initial_value_eur": 153.54,
+          "min_value_eur": 120.64,
+          "final_value_eur": 130.26,
+          "max_dd_pct": -21.43,
+          "final_pnl_pct": -15.17
+        },
+        "SNDK": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 559.66,
+          "min_value_eur": 525.61,
+          "final_value_eur": 571.05,
+          "max_dd_pct": -6.08,
+          "final_pnl_pct": 2.03
+        },
+        "STLAP": {
+          "proxy_used": null,
+          "initial_value_eur": 266.56,
+          "min_value_eur": 240.19,
+          "final_value_eur": 258.84,
+          "max_dd_pct": -9.89,
+          "final_pnl_pct": -2.89
+        },
+        "STNE": {
+          "proxy_used": null,
+          "initial_value_eur": 270.74,
+          "min_value_eur": 249.9,
+          "final_value_eur": 287.66,
+          "max_dd_pct": -7.7,
+          "final_pnl_pct": 6.25
+        },
+        "XNAS": {
+          "proxy_used": "^GSPC",
+          "initial_value_eur": 2040.84,
+          "min_value_eur": 1916.68,
+          "final_value_eur": 2082.35,
+          "max_dd_pct": -6.08,
+          "final_pnl_pct": 2.03
+        }
+      }
+    }
+  ],
+  "panel_summary": {
+    "n_periods_ok": 5,
+    "n_periods_total": 5,
+    "coverage_min_pct": 85.9,
+    "periods_low_coverage": [
+      "2022_selloff",
+      "Q4_2018_Powell_pivot"
+    ],
+    "coverage_caveat": "certaines periodes n'ouvrent qu'avec une partie du notionnel : les lignes dont la serie debute plus tard rejoignent le panier en cours de periode, ce qui DEFORME le drawdown (mesure contre la valeur initiale). Ces periodes ne decrivent pas le portefeuille actuel et la moyenne en herite. A remplacer par `portfolio_stress()` (chantier B2) : propager un choc par les betas plutot que rejouer les prix ligne a ligne rend le probleme sans objet.",
+    "max_dd_avg_pct": -73.52,
+    "max_dd_median_pct": -90.93,
+    "max_dd_worst_pct": -93.17,
+    "recovery_sessions_avg": 27,
+    "recovery_sessions_median": 1,
+    "recovery_sessions_worst": 104,
+    "n_recovered_within_window": 4,
+    "prob_severe_event_5y_base_rate": 0.35,
+    "resilience_score": 3.57
+  },
+  "proxies_legend": {
+    "IONQ": "ARKQ (used for periods before 2021-10-01)",
+    "HOOD": "IAI (used for periods before 2021-07-29)",
+    "SMCI": "SOXX (used for periods before 2007-03-30)",
+    "CEG": "XLU (used for periods before 2022-01-31)",
+    "SMR": "XLU (used for periods before 2022-05-09)",
+    "MSTR": "^IXIC (used for periods before 2020-08-11)",
+    "NEX": "^FCHI (used for periods before 2001-06-13)",
+    "AL2SI": "^FCHI (used for periods before 2018-06-14)",
+    "000660": "^KS11 (used for periods before 1996-12-26)",
+    "005930": "^KS11 (used for periods before 1975-06-11)",
+    "012450": "^KS11 (used for periods before 2000-01-04)"
+  },
+  "note": "Backtest avec ETF proxies pour tickers IPO post-période. yfinance pull live — si offline ou erreur, ce ticker est skippé (fetch_errors loggé). Ne tient pas compte du sizing dynamique (hold-and-suffer constant). Stop loss non simulé."
+}
