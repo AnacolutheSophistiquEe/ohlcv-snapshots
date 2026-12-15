@@ -2,15 +2,15 @@
   "schema_version": "2.0",
   "meta": {
     "ticker": "CEG",
-    "generated_at": "2026-12-14T22:05:23Z",
+    "generated_at": "2026-12-15T01:33:58Z",
     "generated_by": "vps_precompute@1.2",
     "trust_phase": 1,
-    "valid_from": "2026-12-15T08:00:00Z",
-    "valid_until": "2026-12-15T21:00:00Z",
+    "valid_from": "2026-12-16T08:00:00Z",
+    "valid_until": "2026-12-16T21:00:00Z",
     "source_precomputed": "CEG_precomputed.json"
   },
   "context": {
-    "last_price": 225.93,
+    "last_price": 235.72,
     "ta_score": {
       "value": 1,
       "max": 10,
@@ -20,31 +20,31 @@
     "hmm_regime": {
       "state": "bull",
       "probability": 0.9,
-      "expected_duration_days": 4.32
+      "expected_duration_days": 4.45
     },
     "volatility_regime": "normal",
     "signals_counter": {
-      "buy": 3,
-      "sell": 7,
-      "neutral": 5,
+      "buy": 0,
+      "sell": 6,
+      "neutral": 9,
       "total": 15,
-      "verdict": "strong_sell"
+      "verdict": "neutral"
     },
     "mean_reversion_score": {
-      "setup": "rsi_40-50_dist_ma20_-10_-5",
-      "win_rate": 0.89,
-      "sample_size": 19,
-      "median_bounce_pct": 7.62,
+      "setup": "rsi_40-50_dist_ma20_-5_-2",
+      "win_rate": 0.83,
+      "sample_size": 12,
+      "median_bounce_pct": 4.83,
       "confidence": "medium"
     },
-    "narrative_short": "TA score 1/10 (very_bearish), alignment mixed, HMM bull (0.90), vol normal, signals strong_sell (3b/7s/5n)."
+    "narrative_short": "TA score 1/10 (very_bearish), alignment mixed, HMM bull (0.90), vol normal, signals neutral (0b/6s/9n)."
   },
   "notes": {
-    "atr_daily": 11.3329,
+    "atr_daily": 10.9054,
     "atr_pct_daily": null,
-    "beta_60d": 1.5265,
+    "beta_60d": 1.4784,
     "beta_benchmark": "SPY",
-    "beta_corr_60d": 0.5458,
+    "beta_corr_60d": 0.5274,
     "btc_corr_high": null,
     "candlestick": {
       "name": "bearish_engulfing",
@@ -53,11 +53,11 @@
     },
     "divergences": [],
     "drawdown": {
-      "current_dd_pct": -43.67,
+      "current_dd_pct": -41.23,
       "ath_price": 401.0923,
       "ath_date": "2025-10-15",
       "max_dd_1y_pct": -37.94,
-      "days_in_dd": 422,
+      "days_in_dd": 425,
       "median_recovery_days": null
     }
   },
@@ -68,26 +68,26 @@
       "priority": 1,
       "side": "long",
       "entry_zone": {
-        "min": 224.0159,
-        "max": 225.3641
+        "min": 233.7267,
+        "max": 235.1333
       },
       "stop": {
-        "price": 208.9307,
+        "price": 219.362,
         "basis": "fallback_pivot_camarilla_s1",
-        "distance_pct": -7.01
+        "distance_pct": -6.43
       },
       "targets": [
         {
           "level": 2,
-          "price": 228.6053,
+          "price": 238.2944,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 0.25
+          "rr": 0.26
         },
         {
           "level": 3,
-          "price": 241.2758,
+          "price": 250.487,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 1.05
+          "rr": 1.07
         }
       ],
       "preferred_target": 1,
@@ -103,32 +103,32 @@
       "priority": 2,
       "side": "long",
       "entry_zone": {
-        "min": 250.1681,
-        "max": 251.1678
+        "min": 261.1286,
+        "max": 262.172
       },
       "stop": {
-        "price": 247.1938,
+        "price": 253.8971,
         "basis": "below_broken_resistance",
-        "distance_pct": -1.39
+        "distance_pct": -2.96
       },
       "targets": [
         {
           "level": 1,
-          "price": 259.8677,
-          "basis": "next_confluence_resistance",
-          "rr": 2.65
+          "price": 267.4796,
+          "basis": "fib_382",
+          "rr": 0.75
         },
         {
           "level": 2,
-          "price": 262.3592,
-          "basis": "fib_382",
-          "rr": 3.37
+          "price": 273.2589,
+          "basis": "next_confluence_resistance",
+          "rr": 1.5
         },
         {
           "level": 3,
-          "price": 273.6121,
+          "price": 277.4261,
           "basis": "fib_50",
-          "rr": 6.6
+          "rr": 2.03
         }
       ],
       "preferred_target": 1,
@@ -136,7 +136,7 @@
         "session_us_open"
       ],
       "max_budget_pct": 25,
-      "rationale": "Breakout au-dessus confluence resistance FIB_236 + MA20 (strength 5.0)."
+      "rationale": "Breakout au-dessus confluence resistance FIB_236 + VPVR_POC + MA50 (strength 12.0)."
     },
     {
       "id": "C",
@@ -144,32 +144,32 @@
       "priority": 3,
       "side": "long",
       "entry_zone": {
-        "min": 204.5549,
-        "max": 208.7083
+        "min": 210.3861,
+        "max": 214.6579
       },
       "stop": {
-        "price": 190.6707,
+        "price": 197.232,
         "basis": "fallback_pivot_classical_s3",
-        "distance_pct": -7.72
+        "distance_pct": -7.19
       },
       "targets": [
         {
           "level": 1,
-          "price": 215.9348,
+          "price": 226.1018,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 37% (sans stop)",
-          "rr": 0.58
+          "rr": 0.89
         },
         {
           "level": 2,
-          "price": 228.6053,
+          "price": 238.2944,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 1.38
+          "rr": 1.69
         },
         {
           "level": 3,
-          "price": 241.2758,
+          "price": 250.487,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 2.17
+          "rr": 2.48
         }
       ],
       "preferred_target": 1,
@@ -193,7 +193,7 @@
     }
   ],
   "invalidation": {
-    "price": 188.764,
+    "price": 195.2597,
     "rule": "if daily_close <= invalidation.price -> cancel all pending orders + flag ticker invalidated (stop le plus bas, ie le plan le plus profond, casse -> these abandonnee)"
   }
 }
