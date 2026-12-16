@@ -2,15 +2,15 @@
   "schema_version": "2.0",
   "meta": {
     "ticker": "SRT3",
-    "generated_at": "2026-12-15T22:05:04Z",
+    "generated_at": "2026-12-16T01:38:02Z",
     "generated_by": "vps_precompute@1.2",
     "trust_phase": 1,
-    "valid_from": "2026-12-16T08:00:00Z",
-    "valid_until": "2026-12-16T21:00:00Z",
+    "valid_from": "2026-12-17T08:00:00Z",
+    "valid_until": "2026-12-17T21:00:00Z",
     "source_precomputed": "SRT3_precomputed.json"
   },
   "context": {
-    "last_price": 287.0,
+    "last_price": 286.9,
     "ta_score": {
       "value": 6,
       "max": 10,
@@ -20,7 +20,7 @@
     "hmm_regime": {
       "state": "bull",
       "probability": 0.9,
-      "expected_duration_days": 6.69
+      "expected_duration_days": 6.83
     },
     "volatility_regime": "low",
     "signals_counter": {
@@ -42,14 +42,14 @@
   "notes": {
     "atr_daily": 6.6214,
     "atr_pct_daily": null,
-    "beta_60d": 0.4847,
+    "beta_60d": 0.483,
     "beta_benchmark": "GDAXI",
-    "beta_corr_60d": 0.2634,
+    "beta_corr_60d": 0.2601,
     "btc_corr_high": null,
     "candlestick": {
       "name": "doji",
       "date": "2026-12-15",
-      "confidence": 0.467
+      "confidence": 0.6
     },
     "divergences": [
       {
@@ -68,8 +68,8 @@
       }
     ],
     "drawdown": {
-      "current_dd_pct": -51.02,
-      "ath_price": 585.9883,
+      "current_dd_pct": -51.04,
+      "ath_price": 585.9884,
       "ath_date": "2021-12-30",
       "max_dd_1y_pct": -22.5,
       "days_in_dd": 1811,
@@ -83,32 +83,32 @@
       "priority": 1,
       "side": "long",
       "entry_zone": {
-        "min": 281.2531,
-        "max": 285.0
+        "min": 281.2356,
+        "max": 284.998
       },
       "stop": {
-        "price": 273.5345,
+        "price": 273.4895,
         "basis": "swing_plan_below_confluence_support",
-        "distance_pct": -3.39
+        "distance_pct": -3.4
       },
       "targets": [
         {
           "level": 1,
           "price": 292.6954,
           "basis": "sous VPVR VAH à 293.4 (−0,1 ATR) · atteinte hist. 37% (sans stop)",
-          "rr": 1.0
+          "rr": 0.99
         },
         {
           "level": 2,
           "price": 300.0983,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 1.77
+          "rr": 1.76
         },
         {
           "level": 3,
           "price": 307.5013,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 2% (sans stop)",
-          "rr": 2.54
+          "rr": 2.53
         }
       ],
       "preferred_target": 1,
@@ -124,8 +124,8 @@
       "priority": 2,
       "side": "long",
       "entry_zone": {
-        "min": 295.6053,
-        "max": 296.7865
+        "min": 295.6003,
+        "max": 296.7815
       },
       "stop": {
         "price": 291.8907,
@@ -135,19 +135,19 @@
       "targets": [
         {
           "level": 1,
-          "price": 300.5011,
+          "price": 300.4911,
           "basis": "r_multiple_1",
           "rr": 1.0
         },
         {
           "level": 2,
-          "price": 304.8064,
+          "price": 304.7913,
           "basis": "r_multiple_2",
           "rr": 2.0
         },
         {
           "level": 3,
-          "price": 309.1116,
+          "price": 309.0915,
           "basis": "r_multiple_3",
           "rr": 3.0
         }
