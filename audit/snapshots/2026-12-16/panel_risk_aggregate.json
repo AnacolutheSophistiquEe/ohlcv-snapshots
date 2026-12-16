@@ -1,0 +1,871 @@
+{
+  "available": true,
+  "generated_at": "2026-12-16T01:38:06.686193+00:00",
+  "window_sessions": 55,
+  "tickers_used": [
+    "000660",
+    "005930",
+    "012450",
+    "042660",
+    "196170",
+    "AL2SI",
+    "ALCPB",
+    "AMD",
+    "BESI",
+    "CBRS",
+    "CEG",
+    "FFAI",
+    "FIG",
+    "HOOD",
+    "IFX",
+    "IONQ",
+    "LRCX",
+    "MSTR",
+    "MU",
+    "NEX",
+    "NNE",
+    "NOK",
+    "NVDA",
+    "NVTS",
+    "SMCI",
+    "SMR",
+    "SNDK",
+    "STLAP"
+  ],
+  "tickers_skipped": [
+    "ACMR",
+    "ADBE",
+    "ALHC",
+    "AMKR",
+    "ANT",
+    "7TMWB",
+    "AVGO",
+    "CLVT",
+    "CRM",
+    "FATE",
+    "INFQ",
+    "JOBY",
+    "LPTH",
+    "LQQ",
+    "MEEQ",
+    "MRVL",
+    "NTLA",
+    "O4J0",
+    "OKLO",
+    "PSLV",
+    "PSQL",
+    "QURE",
+    "SERV",
+    "STNE",
+    "XNAS"
+  ],
+  "weights_eur": {
+    "000660": 774.93,
+    "005930": 694.92,
+    "012450": 450.65,
+    "042660": 174.51,
+    "196170": 120.44,
+    "AL2SI": 230.16,
+    "ALCPB": 30.79,
+    "AMD": 383.0,
+    "BESI": 397.95,
+    "CBRS": 504.65,
+    "CEG": 224.23,
+    "FFAI": 158.73,
+    "FIG": 161.46,
+    "HOOD": 412.38,
+    "IFX": 443.0,
+    "IONQ": 408.66,
+    "LRCX": 634.83,
+    "MSTR": 206.54,
+    "MU": 689.46,
+    "NEX": 514.5,
+    "NNE": 239.73,
+    "NOK": 89.51,
+    "NVDA": 328.24,
+    "NVTS": 340.88,
+    "SMCI": 504.93,
+    "SMR": 148.3,
+    "SNDK": 527.38,
+    "STLAP": 241.83
+  },
+  "weights_source": {
+    "source": "tws_live_state",
+    "status": "ok",
+    "age_days": 0.0,
+    "n_positions": 53,
+    "total_notional_eur": 21720.57,
+    "account": {
+      "nlv_eur": 7144.61,
+      "gross_position_value_eur": 21722.9,
+      "maint_margin_eur": 5765.05,
+      "excess_liquidity_eur": 1379.56,
+      "leverage": 3.04,
+      "excess_over_maint_pct": 23.9
+    },
+    "skipped": []
+  },
+  "total_notional_eur": 10036.57,
+  "capital_total_eur": 7144.61,
+  "var_95_historical": {
+    "method": "historical_empirical",
+    "basket": "portefeuille complet",
+    "n_lines": 28,
+    "notional_eur": 10036.57,
+    "n_sessions": 154,
+    "window_start": "2026-05-15",
+    "window_end": "2026-12-16",
+    "var_eur": 569.99,
+    "cvar_eur": 742.92,
+    "var_pct_notional": 5.68,
+    "cvar_pct_notional": 7.4,
+    "worst_session_eur": 1089.66,
+    "window_binding_ticker": "CBRS",
+    "window_binding_first_date": "2026-05-14",
+    "caveat": "fenetre TRONQUEE au debut commun a toutes les lignes : c'est l'historique le plus court (CBRS) qui la fixe. Panier complet, fenetre courte.",
+    "per_line_observed_pct": {
+      "000660": 94.8,
+      "005930": 94.8,
+      "012450": 94.8,
+      "042660": 94.8,
+      "196170": 94.8,
+      "AL2SI": 99.4,
+      "ALCPB": 99.4,
+      "AMD": 96.1,
+      "BESI": 99.4,
+      "CBRS": 96.1,
+      "CEG": 96.1,
+      "FFAI": 96.1,
+      "FIG": 96.1,
+      "HOOD": 96.1,
+      "IFX": 99.4,
+      "IONQ": 96.1,
+      "LRCX": 96.1,
+      "MSTR": 96.1,
+      "MU": 96.1,
+      "NEX": 99.4,
+      "NNE": 96.1,
+      "NOK": 96.1,
+      "NVDA": 96.1,
+      "NVTS": 96.1,
+      "SMCI": 96.1,
+      "SMR": 96.1,
+      "SNDK": 96.1,
+      "STLAP": 99.4
+    },
+    "long_window_restricted_basket": {
+      "method": "historical_empirical",
+      "basket": "lignes a historique profond",
+      "n_lines": 24,
+      "notional_eur": 8603.35,
+      "n_sessions": 1245,
+      "window_start": "2022-03-02",
+      "window_end": "2026-12-16",
+      "var_eur": 288.24,
+      "cvar_eur": 408.34,
+      "var_pct_notional": 3.35,
+      "cvar_pct_notional": 4.75,
+      "worst_session_eur": 860.82,
+      "min_sessions_required": 750,
+      "notional_share_pct": 85.7,
+      "lines_excluded": [
+        "CBRS",
+        "FIG",
+        "NNE",
+        "SNDK"
+      ],
+      "caveat": "fenetre LONGUE mais panier INCOMPLET : les lignes trop recentes sont exclues, leur risque n'est pas compte ici."
+    },
+    "note": "quantile empirique de la serie du panier pondere ; aucune hypothese de distribution — a preferer a la version gaussienne sur des titres a queues epaisses. Les jours de fermeture d'une place recoivent un rendement 0 par report du dernier cours (correct) ; les periodes ANTERIEURES a l'historique d'une ligne sont exclues par troncature (un 0 y serait une sous-estimation)."
+  },
+  "var_95": {
+    "method": "gaussian_1d",
+    "method_caveat": "VaR 95 % seule : ne dit rien de la QUEUE. Le CVaR de `var_95_historical` est 28-36 % au-dessus, et la pire seance 1,7-2,4x au-dessus. Sensible a la fenetre.",
+    "z_95": 1.6448536269514722,
+    "sigma_portfolio_daily_eur": 362.94,
+    "value_eur": 596.98,
+    "pct_total_notional": 5.95,
+    "pct_capital": 8.36
+  },
+  "panel_beta_weighted": {},
+  "panel_beta_partial": {
+    "FCHI": 1.4917,
+    "KS11": 1.2442,
+    "SPY": 2.8697,
+    "IWM": 2.349
+  },
+  "panel_beta_status": "aucun beta ne couvre >= 50 % du portefeuille — le livre s'etale sur 5 places et aucun indice unique ne le decrit ; les valeurs sont dans `panel_beta_partial` AVEC leur couverture. Un beta net SYNCHRONE par place, pondere par le poids de chaque place, est le livrable du chantier B1.",
+  "panel_beta_coverage": {
+    "FCHI": {
+      "notional_covered_eur": 744.66,
+      "notional_total_eur": 10036.57,
+      "coverage_pct": 7.4,
+      "lines_missing_beta": [
+        "000660",
+        "005930",
+        "012450",
+        "042660",
+        "196170",
+        "ALCPB",
+        "AMD",
+        "BESI",
+        "CBRS",
+        "CEG",
+        "FFAI",
+        "FIG",
+        "HOOD",
+        "IFX",
+        "IONQ",
+        "LRCX",
+        "MSTR",
+        "MU",
+        "NNE",
+        "NOK",
+        "NVDA",
+        "NVTS",
+        "SMCI",
+        "SMR",
+        "SNDK",
+        "STLAP"
+      ]
+    },
+    "KS11": {
+      "notional_covered_eur": 1920.49,
+      "notional_total_eur": 10036.57,
+      "coverage_pct": 19.1,
+      "lines_missing_beta": [
+        "042660",
+        "196170",
+        "AL2SI",
+        "ALCPB",
+        "AMD",
+        "BESI",
+        "CBRS",
+        "CEG",
+        "FFAI",
+        "FIG",
+        "HOOD",
+        "IFX",
+        "IONQ",
+        "LRCX",
+        "MSTR",
+        "MU",
+        "NEX",
+        "NNE",
+        "NOK",
+        "NVDA",
+        "NVTS",
+        "SMCI",
+        "SMR",
+        "SNDK",
+        "STLAP"
+      ]
+    },
+    "SPY": {
+      "notional_covered_eur": 2804.21,
+      "notional_total_eur": 10036.57,
+      "coverage_pct": 27.9,
+      "lines_missing_beta": [
+        "000660",
+        "005930",
+        "012450",
+        "042660",
+        "196170",
+        "AL2SI",
+        "AMD",
+        "CBRS",
+        "FFAI",
+        "HOOD",
+        "IONQ",
+        "MSTR",
+        "MU",
+        "NEX",
+        "NVDA",
+        "SMCI",
+        "SMR",
+        "SNDK"
+      ]
+    },
+    "IWM": {
+      "notional_covered_eur": 1680.81,
+      "notional_total_eur": 10036.57,
+      "coverage_pct": 16.7,
+      "lines_missing_beta": [
+        "000660",
+        "005930",
+        "012450",
+        "042660",
+        "196170",
+        "AL2SI",
+        "ALCPB",
+        "AMD",
+        "BESI",
+        "CBRS",
+        "CEG",
+        "FFAI",
+        "FIG",
+        "IFX",
+        "LRCX",
+        "MU",
+        "NEX",
+        "NNE",
+        "NOK",
+        "NVDA",
+        "NVTS",
+        "SNDK",
+        "STLAP"
+      ]
+    }
+  },
+  "concentration_flags": [],
+  "high_corr_pairs_in_panel": [
+    {
+      "pair": "000660_005930",
+      "rho": 0.9314,
+      "share_pct": 14.6,
+      "flag": "red"
+    },
+    {
+      "pair": "MU_SNDK",
+      "rho": 0.905,
+      "share_pct": 12.1,
+      "flag": "red"
+    },
+    {
+      "pair": "NNE_SMR",
+      "rho": 0.8866,
+      "share_pct": 3.9,
+      "flag": "red"
+    },
+    {
+      "pair": "LRCX_MU",
+      "rho": 0.878,
+      "share_pct": 13.2,
+      "flag": "red"
+    },
+    {
+      "pair": "AMD_LRCX",
+      "rho": 0.8664,
+      "share_pct": 10.1,
+      "flag": "red"
+    },
+    {
+      "pair": "LRCX_SNDK",
+      "rho": 0.8379,
+      "share_pct": 11.6,
+      "flag": "red"
+    },
+    {
+      "pair": "AMD_NVTS",
+      "rho": 0.8295,
+      "share_pct": 7.2,
+      "flag": "red"
+    },
+    {
+      "pair": "LRCX_NOK",
+      "rho": 0.8232,
+      "share_pct": 7.2,
+      "flag": "red"
+    },
+    {
+      "pair": "AMD_MU",
+      "rho": 0.8097,
+      "share_pct": 10.7,
+      "flag": "red"
+    },
+    {
+      "pair": "AMD_SNDK",
+      "rho": 0.8013,
+      "share_pct": 9.1,
+      "flag": "red"
+    },
+    {
+      "pair": "HOOD_NVTS",
+      "rho": 0.8008,
+      "share_pct": 7.5,
+      "flag": "red"
+    },
+    {
+      "pair": "IONQ_SMR",
+      "rho": 0.7992,
+      "share_pct": 5.5,
+      "flag": "red"
+    },
+    {
+      "pair": "012450_042660",
+      "rho": 0.7987,
+      "share_pct": 6.2,
+      "flag": "red"
+    },
+    {
+      "pair": "BESI_IFX",
+      "rho": 0.7978,
+      "share_pct": 8.4,
+      "flag": "red"
+    },
+    {
+      "pair": "LRCX_NVTS",
+      "rho": 0.7972,
+      "share_pct": 9.7,
+      "flag": "red"
+    },
+    {
+      "pair": "NVTS_SMCI",
+      "rho": 0.794,
+      "share_pct": 8.4,
+      "flag": "red"
+    },
+    {
+      "pair": "MU_NVTS",
+      "rho": 0.7918,
+      "share_pct": 10.3,
+      "flag": "red"
+    },
+    {
+      "pair": "AMD_NOK",
+      "rho": 0.7817,
+      "share_pct": 4.7,
+      "flag": "red"
+    },
+    {
+      "pair": "NVTS_SNDK",
+      "rho": 0.7734,
+      "share_pct": 8.7,
+      "flag": "red"
+    },
+    {
+      "pair": "MU_SMCI",
+      "rho": 0.7727,
+      "share_pct": 11.9,
+      "flag": "red"
+    },
+    {
+      "pair": "HOOD_MSTR",
+      "rho": 0.7697,
+      "share_pct": 6.2,
+      "flag": "red"
+    },
+    {
+      "pair": "NVTS_SMR",
+      "rho": 0.7496,
+      "share_pct": 4.9,
+      "flag": "red"
+    },
+    {
+      "pair": "MU_NVDA",
+      "rho": 0.7491,
+      "share_pct": 10.1,
+      "flag": "red"
+    },
+    {
+      "pair": "IFX_LRCX",
+      "rho": 0.7471,
+      "share_pct": 10.7,
+      "flag": "red"
+    },
+    {
+      "pair": "IONQ_NVTS",
+      "rho": 0.7455,
+      "share_pct": 7.5,
+      "flag": "red"
+    },
+    {
+      "pair": "MU_NOK",
+      "rho": 0.7425,
+      "share_pct": 7.8,
+      "flag": "red"
+    },
+    {
+      "pair": "NOK_SNDK",
+      "rho": 0.7402,
+      "share_pct": 6.1,
+      "flag": "red"
+    },
+    {
+      "pair": "AMD_NNE",
+      "rho": 0.7367,
+      "share_pct": 6.2,
+      "flag": "red"
+    },
+    {
+      "pair": "NOK_NVTS",
+      "rho": 0.736,
+      "share_pct": 4.3,
+      "flag": "red"
+    },
+    {
+      "pair": "IONQ_NNE",
+      "rho": 0.7344,
+      "share_pct": 6.5,
+      "flag": "red"
+    },
+    {
+      "pair": "NNE_NVTS",
+      "rho": 0.7337,
+      "share_pct": 5.8,
+      "flag": "red"
+    },
+    {
+      "pair": "HOOD_SMCI",
+      "rho": 0.7332,
+      "share_pct": 9.1,
+      "flag": "red"
+    },
+    {
+      "pair": "CBRS_NVTS",
+      "rho": 0.7099,
+      "share_pct": 8.4,
+      "flag": "red"
+    },
+    {
+      "pair": "SMCI_SNDK",
+      "rho": 0.7095,
+      "share_pct": 10.3,
+      "flag": "red"
+    },
+    {
+      "pair": "LRCX_NVDA",
+      "rho": 0.7046,
+      "share_pct": 9.6,
+      "flag": "red"
+    },
+    {
+      "pair": "AMD_HOOD",
+      "rho": 0.7041,
+      "share_pct": 7.9,
+      "flag": "red"
+    },
+    {
+      "pair": "IFX_NOK",
+      "rho": 0.7038,
+      "share_pct": 5.3,
+      "flag": "red"
+    },
+    {
+      "pair": "AMD_SMR",
+      "rho": 0.7026,
+      "share_pct": 5.3,
+      "flag": "red"
+    },
+    {
+      "pair": "NNE_NOK",
+      "rho": 0.7001,
+      "share_pct": 3.3,
+      "flag": "red"
+    },
+    {
+      "pair": "NVDA_NVTS",
+      "rho": 0.6979,
+      "share_pct": 6.7,
+      "flag": "red"
+    },
+    {
+      "pair": "IFX_SNDK",
+      "rho": 0.6971,
+      "share_pct": 9.7,
+      "flag": "red"
+    },
+    {
+      "pair": "AMD_IFX",
+      "rho": 0.6969,
+      "share_pct": 8.2,
+      "flag": "red"
+    },
+    {
+      "pair": "LRCX_NNE",
+      "rho": 0.6935,
+      "share_pct": 8.7,
+      "flag": "red"
+    },
+    {
+      "pair": "CBRS_MU",
+      "rho": 0.6913,
+      "share_pct": 11.9,
+      "flag": "red"
+    },
+    {
+      "pair": "HOOD_NOK",
+      "rho": 0.6901,
+      "share_pct": 5.0,
+      "flag": "red"
+    },
+    {
+      "pair": "LRCX_SMR",
+      "rho": 0.689,
+      "share_pct": 7.8,
+      "flag": "red"
+    },
+    {
+      "pair": "SMR_SNDK",
+      "rho": 0.6864,
+      "share_pct": 6.7,
+      "flag": "red"
+    },
+    {
+      "pair": "NOK_SMR",
+      "rho": 0.6856,
+      "share_pct": 2.4,
+      "flag": "red"
+    },
+    {
+      "pair": "NVDA_SMCI",
+      "rho": 0.6826,
+      "share_pct": 8.3,
+      "flag": "red"
+    },
+    {
+      "pair": "HOOD_MU",
+      "rho": 0.6776,
+      "share_pct": 11.0,
+      "flag": "red"
+    },
+    {
+      "pair": "IONQ_SMCI",
+      "rho": 0.6762,
+      "share_pct": 9.1,
+      "flag": "red"
+    },
+    {
+      "pair": "CBRS_SMCI",
+      "rho": 0.6757,
+      "share_pct": 10.1,
+      "flag": "red"
+    },
+    {
+      "pair": "LRCX_SMCI",
+      "rho": 0.6751,
+      "share_pct": 11.4,
+      "flag": "red"
+    },
+    {
+      "pair": "IFX_MU",
+      "rho": 0.6734,
+      "share_pct": 11.3,
+      "flag": "red"
+    },
+    {
+      "pair": "HOOD_SMR",
+      "rho": 0.6715,
+      "share_pct": 5.6,
+      "flag": "red"
+    },
+    {
+      "pair": "CEG_NOK",
+      "rho": 0.67,
+      "share_pct": 3.1,
+      "flag": "red"
+    },
+    {
+      "pair": "AMD_SMCI",
+      "rho": 0.6685,
+      "share_pct": 8.8,
+      "flag": "red"
+    },
+    {
+      "pair": "NNE_SMCI",
+      "rho": 0.668,
+      "share_pct": 7.4,
+      "flag": "red"
+    },
+    {
+      "pair": "MU_SMR",
+      "rho": 0.6651,
+      "share_pct": 8.3,
+      "flag": "red"
+    },
+    {
+      "pair": "NNE_SNDK",
+      "rho": 0.6637,
+      "share_pct": 7.6,
+      "flag": "red"
+    },
+    {
+      "pair": "CEG_NNE",
+      "rho": 0.6622,
+      "share_pct": 4.6,
+      "flag": "red"
+    },
+    {
+      "pair": "HOOD_NNE",
+      "rho": 0.6611,
+      "share_pct": 6.5,
+      "flag": "red"
+    },
+    {
+      "pair": "MU_NNE",
+      "rho": 0.6603,
+      "share_pct": 9.3,
+      "flag": "red"
+    },
+    {
+      "pair": "CBRS_NNE",
+      "rho": 0.6599,
+      "share_pct": 7.4,
+      "flag": "red"
+    },
+    {
+      "pair": "CBRS_IONQ",
+      "rho": 0.6596,
+      "share_pct": 9.1,
+      "flag": "red"
+    },
+    {
+      "pair": "HOOD_LRCX",
+      "rho": 0.6587,
+      "share_pct": 10.4,
+      "flag": "red"
+    },
+    {
+      "pair": "AMD_IONQ",
+      "rho": 0.6572,
+      "share_pct": 7.9,
+      "flag": "red"
+    },
+    {
+      "pair": "NOK_SMCI",
+      "rho": 0.6553,
+      "share_pct": 5.9,
+      "flag": "red"
+    },
+    {
+      "pair": "SMCI_SMR",
+      "rho": 0.6514,
+      "share_pct": 6.5,
+      "flag": "red"
+    },
+    {
+      "pair": "005930_042660",
+      "rho": 0.6476,
+      "share_pct": 8.7,
+      "flag": "red"
+    },
+    {
+      "pair": "HOOD_IONQ",
+      "rho": 0.6462,
+      "share_pct": 8.2,
+      "flag": "red"
+    },
+    {
+      "pair": "ALCPB_MSTR",
+      "rho": 0.6413,
+      "share_pct": 2.4,
+      "flag": "red"
+    },
+    {
+      "pair": "HOOD_SNDK",
+      "rho": 0.6408,
+      "share_pct": 9.4,
+      "flag": "red"
+    },
+    {
+      "pair": "HOOD_NVDA",
+      "rho": 0.6395,
+      "share_pct": 7.4,
+      "flag": "red"
+    },
+    {
+      "pair": "CBRS_SMR",
+      "rho": 0.6357,
+      "share_pct": 6.5,
+      "flag": "red"
+    },
+    {
+      "pair": "IONQ_LRCX",
+      "rho": 0.634,
+      "share_pct": 10.4,
+      "flag": "red"
+    },
+    {
+      "pair": "IFX_NVTS",
+      "rho": 0.6299,
+      "share_pct": 7.8,
+      "flag": "red"
+    },
+    {
+      "pair": "CBRS_LRCX",
+      "rho": 0.6283,
+      "share_pct": 11.4,
+      "flag": "red"
+    },
+    {
+      "pair": "BESI_LRCX",
+      "rho": 0.6269,
+      "share_pct": 10.3,
+      "flag": "red"
+    },
+    {
+      "pair": "IONQ_NOK",
+      "rho": 0.6267,
+      "share_pct": 5.0,
+      "flag": "red"
+    },
+    {
+      "pair": "000660_042660",
+      "rho": 0.6241,
+      "share_pct": 9.5,
+      "flag": "red"
+    },
+    {
+      "pair": "MSTR_NVTS",
+      "rho": 0.6221,
+      "share_pct": 5.5,
+      "flag": "red"
+    },
+    {
+      "pair": "AMD_CBRS",
+      "rho": 0.6195,
+      "share_pct": 8.8,
+      "flag": "red"
+    },
+    {
+      "pair": "NVDA_SNDK",
+      "rho": 0.617,
+      "share_pct": 8.5,
+      "flag": "red"
+    },
+    {
+      "pair": "BESI_NVTS",
+      "rho": 0.6151,
+      "share_pct": 7.4,
+      "flag": "red"
+    },
+    {
+      "pair": "MSTR_SMCI",
+      "rho": 0.6148,
+      "share_pct": 7.1,
+      "flag": "red"
+    },
+    {
+      "pair": "IONQ_MU",
+      "rho": 0.613,
+      "share_pct": 10.9,
+      "flag": "red"
+    },
+    {
+      "pair": "NOK_NVDA",
+      "rho": 0.6119,
+      "share_pct": 4.2,
+      "flag": "red"
+    },
+    {
+      "pair": "CBRS_HOOD",
+      "rho": 0.602,
+      "share_pct": 9.1,
+      "flag": "red"
+    },
+    {
+      "pair": "AMD_CEG",
+      "rho": 0.6001,
+      "share_pct": 6.1,
+      "flag": "red"
+    }
+  ],
+  "scaling": {
+    "var_threshold_pct": 8.0,
+    "var_ref_metric": "var_95_pct_capital",
+    "scale_factor": 0.9574,
+    "scaling_applied": true,
+    "note": "Scale factor < 1 → réduire tous les sizings × scale_factor pour ramener la VaR sous le seuil."
+  },
+  "note": "Modèle Gaussien — ne capte pas les queues épaisses. Pour stress, utiliser compute_stress_test.py. Net beta = combinaison linéaire pondérée des betas par ticker × benchmark."
+}
