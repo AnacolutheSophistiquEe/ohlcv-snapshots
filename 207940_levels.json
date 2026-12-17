@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "meta": {
     "ticker": "207940",
-    "generated_at": "2026-12-17T01:36:54Z",
+    "generated_at": "2026-12-17T22:05:26Z",
     "generated_by": "vps_precompute@1.2",
     "trust_phase": 1,
     "valid_from": "2026-12-18T08:00:00Z",
@@ -10,7 +10,7 @@
     "source_precomputed": "207940_precomputed.json"
   },
   "context": {
-    "last_price": 1404000.0,
+    "last_price": 1402000.0,
     "ta_score": {
       "value": 6,
       "max": 10,
@@ -20,7 +20,7 @@
     "hmm_regime": {
       "state": "sideways",
       "probability": 0.9,
-      "expected_duration_days": 6.12
+      "expected_duration_days": 5.97
     },
     "volatility_regime": "normal",
     "signals_counter": {
@@ -40,16 +40,16 @@
     "narrative_short": "TA score 6/10 (neutral), alignment mixed, HMM sideways (0.90), vol normal, signals neutral (3b/1s/11n)."
   },
   "notes": {
-    "atr_daily": 56607.1429,
+    "atr_daily": 57178.5714,
     "atr_pct_daily": null,
-    "beta_60d": -0.0762,
+    "beta_60d": -0.0734,
     "beta_benchmark": "KS11",
-    "beta_corr_60d": -0.0741,
+    "beta_corr_60d": -0.071,
     "btc_corr_high": null,
     "candlestick": {
-      "name": "hammer",
-      "date": "2026-12-16",
-      "confidence": 0.664
+      "name": "doji",
+      "date": "2026-12-17",
+      "confidence": 0.722
     },
     "divergences": [
       {
@@ -61,7 +61,7 @@
       }
     ],
     "drawdown": {
-      "current_dd_pct": -28.55,
+      "current_dd_pct": -28.65,
       "ath_price": 1965000.0,
       "ath_date": "2026-01-15",
       "max_dd_1y_pct": -39.85,
@@ -76,32 +76,38 @@
       "priority": 1,
       "side": "long",
       "entry_zone": {
-        "min": 1355710.0,
-        "max": 1403500.0
+        "min": 1285533.3333,
+        "max": 1296580.0
       },
       "stop": {
-        "price": 1207692.8571,
+        "price": 1206221.4286,
         "basis": "swing_plan_below_confluence_support",
-        "distance_pct": -12.46
+        "distance_pct": -6.57
       },
       "targets": [
         {
+          "level": 1,
+          "price": 1327327.5863,
+          "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 37% (sans stop)",
+          "rr": 0.43
+        },
+        {
           "level": 2,
-          "price": 1390877.4194,
+          "price": 1391255.1726,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 0.07
+          "rr": 1.18
         },
         {
           "level": 3,
-          "price": 1454166.1292,
+          "price": 1455182.7589,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 0.43
+          "rr": 1.93
         }
       ],
       "preferred_target": 1,
       "conditions": [],
       "max_budget_pct": 50,
-      "rationale": "Confluence support FIB_382 + MA20 + VPVR_POC + MA50 + FIB_50 (strength 32.5). Bounce mecanique."
+      "rationale": "Confluence support VPVR_VAL + FIB_236 (strength 6.0). Bounce mecanique."
     },
     {
       "id": "B",
@@ -109,30 +115,30 @@
       "priority": 2,
       "side": "long",
       "entry_zone": {
-        "min": 1531207.0968,
-        "max": 1537325.8065
+        "min": 1529594.7334,
+        "max": 1535707.0
       },
       "stop": {
-        "price": 1442305.2922,
+        "price": 1442295.3422,
         "basis": "below_broken_resistance",
-        "distance_pct": -5.99
+        "distance_pct": -5.9
       },
       "targets": [
         {
           "level": 1,
-          "price": 1626227.6111,
+          "price": 1623006.3912,
           "basis": "r_multiple_1",
           "rr": 1.0
         },
         {
           "level": 2,
-          "price": 1718188.7705,
+          "price": 1713361.9157,
           "basis": "r_multiple_2",
           "rr": 2.0
         },
         {
           "level": 3,
-          "price": 1810149.93,
+          "price": 1803717.4402,
           "basis": "r_multiple_3",
           "rr": 3.0
         }
@@ -148,45 +154,45 @@
       "priority": 3,
       "side": "long",
       "entry_zone": {
-        "min": 1281161.2903,
-        "max": 1296580.0
+        "min": 1132750.0,
+        "max": 1155750.0
       },
       "stop": {
-        "price": 1229914.8387,
-        "basis": "deep_below_confluence_support_4pct",
-        "distance_pct": -4.57
+        "price": 1064232.1429,
+        "basis": "fallback_sr_support",
+        "distance_pct": -6.99
       },
       "targets": [
         {
           "level": 1,
-          "price": 1327588.7097,
+          "price": 1327327.5863,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 37% (sans stop)",
-          "rr": 0.66
+          "rr": 2.29
         },
         {
           "level": 2,
-          "price": 1390877.4194,
+          "price": 1391255.1726,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 1.73
+          "rr": 3.09
         },
         {
           "level": 3,
-          "price": 1454166.1292,
+          "price": 1455182.7589,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 2.8
+          "rr": 3.89
         }
       ],
       "preferred_target": 1,
       "conditions": [],
       "max_budget_pct": 35,
-      "rationale": "Deep value mecanique : entree sur confluence support basse VPVR_VAL + FIB_236 (strength 6.0). Dip-buy contrarian, taille reduite, activation sur correction supplementaire uniquement."
+      "rationale": "Fallback (aucune confluence qualifiante) — niveau reel sr_support. Prix d'entree/sortie indicatifs pour analyse ; setup mecanique degrade (cf. bot_actionable)."
     }
   ],
   "bot_actionable": true,
   "bot_actionable_reason": "ok",
   "global_conditions": [],
   "invalidation": {
-    "price": 1195615.9285,
+    "price": 1053589.8215,
     "rule": "if daily_close <= invalidation.price -> cancel all pending orders + flag ticker invalidated (stop le plus bas, ie le plan le plus profond, casse -> these abandonnee)"
   }
 }
