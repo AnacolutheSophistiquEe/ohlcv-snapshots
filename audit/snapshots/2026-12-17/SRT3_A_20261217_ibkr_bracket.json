@@ -1,6 +1,6 @@
 {
   "available": true,
-  "generated_at": "2026-12-17T01:06:34.994689+00:00",
+  "generated_at": "2026-12-17T21:42:36.847546+00:00",
   "prediction_id": "SRT3_A_20261217",
   "account": "${IBKR_ACCOUNT_ID}",
   "symbol": "SRT3",
@@ -14,22 +14,22 @@
     "entry_source": "stops_targets_by_horizon.intraday.entry_mid (zone entry_low..entry_high)",
     "stop_source": "stops_targets_by_horizon.intraday.stop_price",
     "targets_source": "stops_targets_by_horizon.intraday.targets.t1..t3",
-    "stop_basis": "plancher anti-bruit 5 s — stop EV-optimal −2.5% (first-passage 5 s réel)",
+    "stop_basis": "plancher anti-bruit 5 s — stop EV-optimal −1.5% (first-passage 5 s réel)",
     "entry_zone_raw": [
-      286.8503,
-      287.9778
+      280.5715,
+      281.6748
     ],
-    "entry_mid_raw": 287.4141,
-    "spot": 291.70001220703125,
-    "entry_vs_spot_pct": -1.47
+    "entry_mid_raw": 281.1231,
+    "spot": 295.70001220703125,
+    "entry_vs_spot_pct": -4.94
   },
   "parent": {
     "action": "BUY",
     "order_type": "LMT",
-    "limit_price": 287.4,
+    "limit_price": 281.1,
     "limit_price_range": [
-      286.85,
-      287.95
+      280.55,
+      281.65
     ],
     "quantity": 1,
     "tif": "DAY"
@@ -38,7 +38,7 @@
     {
       "action": "SELL",
       "order_type": "LMT",
-      "limit_price": 293.95,
+      "limit_price": 284.8,
       "quantity": 1,
       "tif": "GTC",
       "tag": "T1",
@@ -49,7 +49,7 @@
     {
       "action": "SELL",
       "order_type": "STP",
-      "stop_price": 280.2,
+      "stop_price": 276.9,
       "quantity": 1,
       "tif": "GTC",
       "tag": "SL",
@@ -69,8 +69,8 @@
         "oca_group": "SRT3_A_intraday_20261217_T1",
         "tranche": "T1",
         "quantity": 1,
-        "target_price": 293.95,
-        "stop_price": 280.2
+        "target_price": 284.8,
+        "stop_price": 276.9
       }
     ],
     "legacy_oca_group_role": "préfixe des groupes de tranche : NE PAS l'appliquer à tous les enfants (un groupe unique SL(q) + LMT partiels annulerait le stop au premier fill — audit B04)",
@@ -97,17 +97,17 @@
       "offset_sessions": 0,
       "sessions_counted": 1,
       "convention": "N séances DE LA PLACE, séance de référence incluse ; séance de référence = première séance dont la clôture réelle est postérieure à l'ancre (la séance en cours si elle n'est pas close, sinon la suivante) ; expiration à la clôture RÉELLE de la N-ième séance (demi-séances et heure d'été incluses) ; DAY = 1 séance",
-      "anchor_utc": "2026-12-17T01:06:33.711629+00:00",
+      "anchor_utc": "2026-12-17T21:42:34.378029+00:00",
       "anchor_source": "meta.generated_at",
       "calendar": "XETRA",
-      "good_till_date": "2026-12-17T16:30:00+00:00",
-      "good_till_date_ibkr_utc": "20261217-16:30:00",
-      "reference_session": "2026-12-17",
-      "expiry_session": "2026-12-17",
+      "good_till_date": "2026-12-18T16:30:00+00:00",
+      "good_till_date_ibkr_utc": "20261218-16:30:00",
+      "reference_session": "2026-12-18",
+      "expiry_session": "2026-12-18",
       "expiry_is_early_close": false,
       "status": "ok",
       "sessions": [
-        "2026-12-17"
+        "2026-12-18"
       ]
     },
     "venue_calendar": {
@@ -164,30 +164,26 @@
     "plan_id": "A",
     "horizon": "intraday",
     "horizon_label_long": "intraday",
-    "composite_score": 7.0,
+    "composite_score": 9.0,
     "composite_score_source": "horizon_ta_score.plan_a.score",
-    "ev_pct_risk": 0.0592,
-    "ev_pct_risk_source": "edge_metrics.by_horizon.intraday.blended_scale_out.ev_pct_risk",
-    "ev_pct_risk_basis_price": 287.4141,
+    "ev_pct_risk": null,
+    "ev_pct_risk_source": "absent",
+    "ev_pct_risk_basis_price": 281.1231,
     "ev_pct_risk_threshold": 0.3,
-    "ev_status": "below_threshold",
+    "ev_status": null,
     "ev_status_basis": "ev_pct_risk d'edge_metrics (ci-dessus) — PAS l'EV du rating (rating_ev_pct_risk)",
-    "p_hit_upper": {
-      "T1": 0.3752,
-      "T2": 0.1795,
-      "T3": 0.0621
-    },
-    "p_hit_source": "edge_metrics.by_horizon.intraday.targets.{t1,t2,t3}.p_hit_upper",
-    "p_fill": null,
-    "p_fill_source": "absent",
-    "p_fill_note": "conviction_rating.by_horizon.intraday absent : p_fill non disponible (moteur de trajectoires, SPEC_07 Lot 3)",
-    "rating": "Unknown",
+    "p_hit_upper": null,
+    "p_hit_source": "absent",
+    "p_fill": 0.0362,
+    "p_fill_source": "conviction_rating.by_horizon.intraday.inputs.p_fill (empirical_5s)",
+    "p_fill_note": "p_fill telle qu'utilisée par le rating, reprise sans recalcul",
+    "rating": "Pass",
     "rating_source": "conviction_rating.by_horizon.intraday",
-    "rating_note": "NON_ESTIMABLE : source empirical_5s inéligible — source périmée (38 séance(s) de retard, drapeau lu sur first_passage_by_horizon) ; usable=false (intervalle le plus large 25.6 pt > 25) (aucun repli sur un autre moteur, R09)",
+    "rating_note": "ENTRÉE RAREMENT ATTEINTE : l'entrée du plan est touchée dans 5/125 fenêtres (p_fill pondéré 4 %) — plan quasi jamais exécutable tel que construit ; EV conditionnelle non estimable",
     "rating_ev_pct_risk": null,
     "rating_ev_source": "empirical_5s",
-    "notional_eur": 291.7,
-    "hold_tolerance_breach_price": 218.775,
+    "notional_eur": 295.7,
+    "hold_tolerance_breach_price": 221.775,
     "hold_fallback_active": true,
     "prediction_id": "SRT3_A_20261217"
   },
@@ -202,11 +198,11 @@
     "geometry_ok": true,
     "rr_basis": "parent.limit_price (entrée posée, après arrondi)",
     "rr_on_posted_entry": {
-      "T1": 0.91,
-      "T2": 1.38,
-      "T3": 1.85
+      "T1": 0.88,
+      "T2": 1.74,
+      "T3": 2.61
     },
-    "rr_blended_on_posted_entry": 0.91,
+    "rr_blended_on_posted_entry": 0.88,
     "oca_per_tranche": true,
     "stop_qty_equals_total": true,
     "max_joint_sales_le_held": true,
