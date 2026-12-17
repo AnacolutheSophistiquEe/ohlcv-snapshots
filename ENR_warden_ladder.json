@@ -1,10 +1,10 @@
 {
   "available": true,
-  "generated_at": "2026-12-16T21:46:16.644685+00:00",
+  "generated_at": "2026-12-17T01:09:05.097259+00:00",
   "ticker": "ENR",
-  "spot": 123.8,
+  "spot": 123.66,
   "atr_14": 4.9271,
-  "target_pct_used": 51.698,
+  "target_pct_used": 51.87,
   "target_source": "resistance a 3 touche(s), force medium (prix 189.2800, visee 187.8019 apres tampon)",
   "target_anchor": {
     "origin": "resistance",
@@ -15,9 +15,9 @@
   "target_note": "la cible sert a mesurer le R/R vs SPOT. Elle est prise sur une RESISTANCE reelle quand il en existe une au-dessus du spot — jamais sur la cible d'un plan d'entree sur repli, qui peut se situer SOUS le prix courant et rendrait tout R/R absurde.",
   "anchor_evidence": {
     "source": "registre point-in-time",
-    "measured_at": "2026-12-16T01:39:20.093059+00:00",
+    "measured_at": "2026-12-16T21:46:18.307663+00:00",
     "stale": false,
-    "generated_at": "2026-12-16T01:39:20.093059+00:00",
+    "generated_at": "2026-12-16T21:46:18.307663+00:00",
     "buckets": [
       {
         "bucket": "<1",
@@ -25,12 +25,12 @@
           0.0,
           1.0
         ],
-        "n": 1141,
+        "n": 1166,
         "n_tickers": 61,
-        "p_break": 0.5022,
+        "p_break": 0.4794,
         "ci95": [
-          0.4671,
-          0.5374
+          0.4454,
+          0.5124
         ],
         "coinflip": true,
         "usable": true
@@ -41,12 +41,12 @@
           1.0,
           3.0
         ],
-        "n": 1310,
+        "n": 1289,
         "n_tickers": 61,
-        "p_break": 0.3916,
+        "p_break": 0.3863,
         "ci95": [
-          0.3607,
-          0.4229
+          0.3561,
+          0.4167
         ],
         "coinflip": false,
         "usable": true
@@ -57,12 +57,12 @@
           3.0,
           6.0
         ],
-        "n": 463,
+        "n": 440,
         "n_tickers": 60,
-        "p_break": 0.3477,
+        "p_break": 0.3523,
         "ci95": [
-          0.3028,
-          0.3943
+          0.3014,
+          0.4051
         ],
         "coinflip": false,
         "usable": true
@@ -73,12 +73,12 @@
           6.0,
           null
         ],
-        "n": 56,
-        "n_tickers": 31,
-        "p_break": 0.4107,
+        "n": 61,
+        "n_tickers": 32,
+        "p_break": 0.4098,
         "ci95": [
           0.2881,
-          0.5371
+          0.5385
         ],
         "coinflip": false,
         "usable": true
@@ -94,7 +94,7 @@
     "cvar95_budget_stale": true,
     "cvar95_budget_measured_at": null,
     "cvar95_budget_default_witness": 12.0,
-    "anchor_buffer_atr": 0.628,
+    "anchor_buffer_atr": 0.605,
     "anchor_buffer_source": {
       "source": "registre point-in-time, quantile 90 % par classe d'ATR",
       "stale": false,
@@ -102,15 +102,15 @@
       "class": "atr_faible",
       "atr_pct_range": [
         0.0,
-        4.122
+        4.094
       ],
-      "n": 558,
+      "n": 567,
       "ci95": [
-        0.491,
-        0.774
+        0.494,
+        0.756
       ],
-      "survival_at_0_30": 0.8065,
-      "measured_at": "2026-12-16T01:39:20.093059+00:00"
+      "survival_at_0_30": 0.7989,
+      "measured_at": "2026-12-16T21:46:18.307663+00:00"
     },
     "target_buffer_atr": 0.3,
     "anchor_buffer_default_witness": 0.3,
@@ -131,8 +131,8 @@
   },
   "candidates": [
     {
-      "anchor_price": 116.4093,
-      "stop_price": 116.4093,
+      "anchor_price": 116.2693,
+      "stop_price": 116.2693,
       "origin": "atr_based",
       "strength": "n/a",
       "touches": null,
@@ -141,7 +141,7 @@
       "anchor_distance_atr": 1.5,
       "anchor_quality": "non mesure",
       "anchor_quality_basis": "la mesure des 51 %% porte sur les supports DETECTES, pas sur ce type d'ancre",
-      "distance_pct": 5.97,
+      "distance_pct": 5.977,
       "p_stop_first": 0.5671,
       "p_target_first": 0.0005,
       "p_no_touch": 0.4324,
@@ -156,23 +156,23 @@
       "n_windows": 1265,
       "n_eff": 345.8,
       "grid_point": null,
-      "gap_overshoot_pt": 1.725,
+      "gap_overshoot_pt": 1.718,
       "gap_overshoot_note": "depassement moyen QUAND la seance de touche ouvre sous le stop, mesure sur les sorties au stop des fenetres rejouees",
-      "loss_if_stop_pct": 6.279,
+      "loss_if_stop_pct": 6.285,
       "p_gap_through_given_stop": 0.1792,
-      "expected_overshoot_given_stop_pt": 0.3092,
-      "gain_if_tp_pct": 51.698,
-      "rr_vs_spot": 8.233,
+      "expected_overshoot_given_stop_pt": 0.3079,
+      "gain_if_tp_pct": 51.87,
+      "rr_vs_spot": 8.253,
       "cvar95_pct": 9.026,
       "var95_pct": 6.794,
       "cvar95_horizon_sessions": 10,
       "cvar95_method": "fenetres rejouees (first-passage exact, 10 seances), sortie au stop au prix du stop ou a l'ouverture si gap franchissant ; EV et CVaR lues sur ce meme echantillon pondere",
       "cvar95_budget_pct": 12.0,
-      "cost": 1.2273,
-      "ev_pct": -1.2273,
+      "cost": 1.23048,
+      "ev_pct": -1.2305,
       "ev_terms": {
-        "target": 0.0258,
-        "stop": -3.5609,
+        "target": 0.0259,
+        "stop": -3.5642,
         "no_touch": 2.3078,
         "pnl_no_touch_pct": 5.3371
       },
@@ -180,13 +180,13 @@
       "flags": [
         {
           "flag": "LIGNE_EV_NEGATIVE",
-          "detail": "le meilleur bracket disponible perd de l'argent en esperance (-1.23 %) : P(cible) 0.1 % x 51.70 % + P(rien) 43.2 % x 5.34 % ne couvrent pas P(stop) 56.7 % x 6.28 %.",
-          "reading": "ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+51.7 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure."
+          "detail": "le meilleur bracket disponible perd de l'argent en esperance (-1.23 %) : P(cible) 0.1 % x 51.87 % + P(rien) 43.2 % x 5.34 % ne couvrent pas P(stop) 56.7 % x 6.28 %.",
+          "reading": "ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+51.9 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure."
         }
       ],
       "feasible": false,
       "rejected_because": [
-        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 8.23 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
+        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 8.25 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
         "p_stop_first 0.567, borne haute 0.619 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)"
       ],
       "violations": [
@@ -207,62 +207,62 @@
     },
     {
       "anchor_price": 116.8146,
-      "stop_price": 113.7204,
+      "stop_price": 113.8337,
       "origin": "swing_based",
       "strength": null,
       "touches": null,
       "touch_weight": null,
       "why": "sous le dernier creux de swing — invalidation structurelle",
-      "anchor_distance_atr": 1.42,
+      "anchor_distance_atr": 1.39,
       "anchor_quality": "non mesure",
       "anchor_quality_basis": "la mesure des 51 %% porte sur les supports DETECTES, pas sur ce type d'ancre",
-      "distance_pct": 8.142,
-      "p_stop_first": 0.4397,
+      "distance_pct": 7.946,
+      "p_stop_first": 0.4551,
       "p_target_first": 0.0005,
-      "p_no_touch": 0.5598,
+      "p_no_touch": 0.5444,
       "p_stop_ci95": [
-        0.3881,
-        0.4923
+        0.4032,
+        0.5078
       ],
-      "p_stop_ci_width_pt": 10.4,
+      "p_stop_ci_width_pt": 10.5,
       "prob_source": "calcul DIRECT sur 1265 seances daily, horizon deep (10 j)",
       "horizon_used": "deep",
       "horizon_sessions": 10,
       "n_windows": 1265,
       "n_eff": 345.8,
       "grid_point": null,
-      "gap_overshoot_pt": 3.13,
+      "gap_overshoot_pt": 3.305,
       "gap_overshoot_note": "depassement moyen QUAND la seance de touche ouvre sous le stop, mesure sur les sorties au stop des fenetres rejouees",
-      "loss_if_stop_pct": 8.785,
-      "p_gap_through_given_stop": 0.2056,
-      "expected_overshoot_given_stop_pt": 0.6435,
-      "gain_if_tp_pct": 51.698,
-      "rr_vs_spot": 5.884,
-      "cvar95_pct": 12.993,
+      "loss_if_stop_pct": 8.575,
+      "p_gap_through_given_stop": 0.1902,
+      "expected_overshoot_given_stop_pt": 0.6285,
+      "gain_if_tp_pct": 51.87,
+      "rr_vs_spot": 6.049,
+      "cvar95_pct": 12.941,
       "var95_pct": 10.764,
       "cvar95_horizon_sessions": 10,
       "cvar95_method": "fenetres rejouees (first-passage exact, 10 seances), sortie au stop au prix du stop ou a l'ouverture si gap franchissant ; EV et CVaR lues sur ce meme echantillon pondere",
       "cvar95_budget_pct": 12.0,
-      "cost": 1.44925,
-      "ev_pct": -1.4492,
+      "cost": 1.50346,
+      "ev_pct": -1.5035,
       "ev_terms": {
-        "target": 0.0258,
-        "stop": -3.863,
-        "no_touch": 2.3879,
-        "pnl_no_touch_pct": 4.2656
+        "target": 0.0259,
+        "stop": -3.9023,
+        "no_touch": 2.3729,
+        "pnl_no_touch_pct": 4.3587
       },
-      "p_stop_upper": 0.4923,
+      "p_stop_upper": 0.5078,
       "flags": [
         {
           "flag": "LIGNE_EV_NEGATIVE",
-          "detail": "le meilleur bracket disponible perd de l'argent en esperance (-1.45 %) : P(cible) 0.1 % x 51.70 % + P(rien) 56.0 % x 4.27 % ne couvrent pas P(stop) 44.0 % x 8.79 %.",
-          "reading": "ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+51.7 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure."
+          "detail": "le meilleur bracket disponible perd de l'argent en esperance (-1.50 %) : P(cible) 0.1 % x 51.87 % + P(rien) 54.4 % x 4.36 % ne couvrent pas P(stop) 45.5 % x 8.57 %.",
+          "reading": "ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+51.9 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure."
         }
       ],
       "feasible": false,
       "rejected_because": [
-        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 5.88 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
-        "CVaR 95 % 12.99 % > budget 12.00 %"
+        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 6.05 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
+        "CVaR 95 % 12.94 % > budget 12.00 %"
       ],
       "violations": [
         {
@@ -273,70 +273,70 @@
         },
         {
           "constraint": "cvar95",
-          "value": 12.9934,
+          "value": 12.9415,
           "limit": 12.0,
-          "excess_ratio": 0.0828
+          "excess_ratio": 0.0785
         }
       ],
-      "violation_severity": 1.0795
+      "violation_severity": 1.0752
     },
     {
       "anchor_price": 112.554,
-      "stop_price": 109.4598,
+      "stop_price": 109.5731,
       "origin": "sr_based",
       "strength": "medium",
       "touches": null,
       "touch_weight": null,
       "why": "sous le S/R le plus proche",
-      "anchor_distance_atr": 2.28,
+      "anchor_distance_atr": 2.25,
       "anchor_quality": "non mesure",
       "anchor_quality_basis": "la mesure des 51 %% porte sur les supports DETECTES, pas sur ce type d'ancre",
-      "distance_pct": 11.583,
-      "p_stop_first": 0.2408,
+      "distance_pct": 11.392,
+      "p_stop_first": 0.2489,
       "p_target_first": 0.0005,
-      "p_no_touch": 0.7587,
+      "p_no_touch": 0.7506,
       "p_stop_ci95": [
-        0.198,
-        0.2879
+        0.2055,
+        0.2964
       ],
-      "p_stop_ci_width_pt": 9.0,
+      "p_stop_ci_width_pt": 9.1,
       "prob_source": "calcul DIRECT sur 1265 seances daily, horizon deep (10 j)",
       "horizon_used": "deep",
       "horizon_sessions": 10,
       "n_windows": 1265,
       "n_eff": 345.8,
       "grid_point": null,
-      "gap_overshoot_pt": 1.722,
+      "gap_overshoot_pt": 1.832,
       "gap_overshoot_note": "depassement moyen QUAND la seance de touche ouvre sous le stop, mesure sur les sorties au stop des fenetres rejouees",
-      "loss_if_stop_pct": 12.082,
-      "p_gap_through_given_stop": 0.2897,
-      "expected_overshoot_given_stop_pt": 0.499,
-      "gain_if_tp_pct": 51.698,
-      "rr_vs_spot": 4.279,
+      "loss_if_stop_pct": 11.929,
+      "p_gap_through_given_stop": 0.2933,
+      "expected_overshoot_given_stop_pt": 0.5372,
+      "gain_if_tp_pct": 51.87,
+      "rr_vs_spot": 4.348,
       "cvar95_pct": 13.825,
       "var95_pct": 12.239,
       "cvar95_horizon_sessions": 10,
       "cvar95_method": "fenetres rejouees (first-passage exact, 10 seances), sortie au stop au prix du stop ou a l'ouverture si gap franchissant ; EV et CVaR lues sur ce meme echantillon pondere",
       "cvar95_budget_pct": 12.0,
-      "cost": 1.08818,
-      "ev_pct": -1.0882,
+      "cost": 1.06336,
+      "ev_pct": -1.0634,
       "ev_terms": {
-        "target": 0.0258,
-        "stop": -2.9093,
-        "no_touch": 1.7953,
-        "pnl_no_touch_pct": 2.3663
+        "target": 0.0259,
+        "stop": -2.9692,
+        "no_touch": 1.8799,
+        "pnl_no_touch_pct": 2.5045
       },
-      "p_stop_upper": 0.2879,
+      "p_stop_upper": 0.2964,
       "flags": [
         {
           "flag": "LIGNE_EV_NEGATIVE",
-          "detail": "le meilleur bracket disponible perd de l'argent en esperance (-1.09 %) : P(cible) 0.1 % x 51.70 % + P(rien) 75.9 % x 2.37 % ne couvrent pas P(stop) 24.1 % x 12.08 %.",
-          "reading": "ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+51.7 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure."
+          "detail": "le meilleur bracket disponible perd de l'argent en esperance (-1.06 %) : P(cible) 0.1 % x 51.87 % + P(rien) 75.1 % x 2.50 % ne couvrent pas P(stop) 24.9 % x 11.93 %.",
+          "reading": "ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+51.9 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure."
         }
       ],
       "feasible": false,
       "rejected_because": [
-        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 4.28 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
+        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 4.35 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
         "CVaR 95 % 13.82 % > budget 12.00 %"
       ],
       "violations": [
@@ -357,75 +357,75 @@
     },
     {
       "anchor_price": 110.92,
-      "stop_price": 107.8258,
+      "stop_price": 107.9391,
       "origin": "support",
       "strength": "medium",
       "touches": 3,
       "touch_weight": 3.0,
       "why": "support a 3 touche(s), force medium",
-      "level_distance_atr": 2.18,
-      "anchor_distance_atr": 2.61,
+      "level_distance_atr": 2.15,
+      "anchor_distance_atr": 2.59,
       "anchor_quality": "exploitable",
       "anchor_quality_basis": "level_distance_atr",
       "anchor_measure": {
         "bucket": "1-3",
-        "p_break": 0.3916,
+        "p_break": 0.3863,
         "ci95": [
-          0.3607,
-          0.4229
+          0.3561,
+          0.4167
         ],
-        "n": 1310,
+        "n": 1289,
         "source": "registre point-in-time",
-        "measured_at": "2026-12-16T01:39:20.093059+00:00"
+        "measured_at": "2026-12-16T21:46:18.307663+00:00"
       },
       "anchor_warning": null,
-      "distance_pct": 12.903,
-      "p_stop_first": 0.1763,
+      "distance_pct": 12.713,
+      "p_stop_first": 0.1846,
       "p_target_first": 0.0005,
-      "p_no_touch": 0.8232,
+      "p_no_touch": 0.8149,
       "p_stop_ci95": [
-        0.1389,
-        0.2191
+        0.1464,
+        0.228
       ],
-      "p_stop_ci_width_pt": 8.0,
+      "p_stop_ci_width_pt": 8.2,
       "prob_source": "calcul DIRECT sur 1265 seances daily, horizon deep (10 j)",
       "horizon_used": "deep",
       "horizon_sessions": 10,
       "n_windows": 1265,
       "n_eff": 345.8,
       "grid_point": null,
-      "gap_overshoot_pt": 1.893,
+      "gap_overshoot_pt": 1.885,
       "gap_overshoot_note": "depassement moyen QUAND la seance de touche ouvre sous le stop, mesure sur les sorties au stop des fenetres rejouees",
-      "loss_if_stop_pct": 13.371,
-      "p_gap_through_given_stop": 0.247,
-      "expected_overshoot_given_stop_pt": 0.4675,
-      "gain_if_tp_pct": 51.698,
-      "rr_vs_spot": 3.867,
-      "cvar95_pct": 14.552,
-      "var95_pct": 12.903,
+      "loss_if_stop_pct": 13.181,
+      "p_gap_through_given_stop": 0.2482,
+      "expected_overshoot_given_stop_pt": 0.4679,
+      "gain_if_tp_pct": 51.87,
+      "rr_vs_spot": 3.935,
+      "cvar95_pct": 14.44,
+      "var95_pct": 12.713,
       "cvar95_horizon_sessions": 10,
       "cvar95_method": "fenetres rejouees (first-passage exact, 10 seances), sortie au stop au prix du stop ou a l'ouverture si gap franchissant ; EV et CVaR lues sur ce meme echantillon pondere",
       "cvar95_budget_pct": 12.0,
-      "cost": 0.64851,
-      "ev_pct": -0.6485,
+      "cost": 0.7051,
+      "ev_pct": -0.7051,
       "ev_terms": {
-        "target": 0.0258,
-        "stop": -2.3572,
-        "no_touch": 1.6829,
-        "pnl_no_touch_pct": 2.0443
+        "target": 0.0259,
+        "stop": -2.4332,
+        "no_touch": 1.7022,
+        "pnl_no_touch_pct": 2.0888
       },
-      "p_stop_upper": 0.2191,
+      "p_stop_upper": 0.228,
       "flags": [
         {
           "flag": "LIGNE_EV_NEGATIVE",
-          "detail": "le meilleur bracket disponible perd de l'argent en esperance (-0.65 %) : P(cible) 0.1 % x 51.70 % + P(rien) 82.3 % x 2.04 % ne couvrent pas P(stop) 17.6 % x 13.37 %.",
-          "reading": "ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+51.7 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure."
+          "detail": "le meilleur bracket disponible perd de l'argent en esperance (-0.71 %) : P(cible) 0.1 % x 51.87 % + P(rien) 81.5 % x 2.09 % ne couvrent pas P(stop) 18.5 % x 13.18 %.",
+          "reading": "ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+51.9 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure."
         }
       ],
       "feasible": false,
       "rejected_because": [
-        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 3.87 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
-        "CVaR 95 % 14.55 % > budget 12.00 %"
+        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 3.94 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
+        "CVaR 95 % 14.44 % > budget 12.00 %"
       ],
       "violations": [
         {
@@ -436,23 +436,23 @@
         },
         {
           "constraint": "cvar95",
-          "value": 14.5518,
+          "value": 14.4401,
           "limit": 12.0,
-          "excess_ratio": 0.2127
+          "excess_ratio": 0.2033
         }
       ],
-      "violation_severity": 1.2094
+      "violation_severity": 1.2
     },
     {
-      "anchor_price": 122.5682,
-      "stop_price": 122.5682,
+      "anchor_price": 122.4282,
+      "stop_price": 122.4282,
       "origin": "atr_grid",
       "strength": null,
       "touches": null,
       "touch_weight": null,
       "why": "point de grille a 0.25 ATR sous le spot — AUCUNE structure a proximite. Sert la RESOLUTION du reglage, pas la recherche d'un optimum : la frontiere est monotone.",
       "anchor_distance_atr": 0.25,
-      "distance_pct": 0.995,
+      "distance_pct": 0.996,
       "anchor_quality": "non mesure",
       "anchor_quality_basis": "point de grille : la mesure des 51 %% porte sur les supports DETECTES, pas sur une distance en ATR",
       "p_stop_first": 0.9362,
@@ -469,23 +469,23 @@
       "n_windows": 1265,
       "n_eff": 345.8,
       "grid_point": null,
-      "gap_overshoot_pt": 0.992,
+      "gap_overshoot_pt": 0.991,
       "gap_overshoot_note": "depassement moyen QUAND la seance de touche ouvre sous le stop, mesure sur les sorties au stop des fenetres rejouees",
-      "loss_if_stop_pct": 1.051,
+      "loss_if_stop_pct": 1.052,
       "p_gap_through_given_stop": 0.0561,
       "expected_overshoot_given_stop_pt": 0.0556,
-      "gain_if_tp_pct": 51.698,
-      "rr_vs_spot": 49.208,
+      "gain_if_tp_pct": 51.87,
+      "rr_vs_spot": 49.327,
       "cvar95_pct": 2.032,
       "var95_pct": 1.087,
       "cvar95_horizon_sessions": 10,
       "cvar95_method": "fenetres rejouees (first-passage exact, 10 seances), sortie au stop au prix du stop ou a l'ouverture si gap franchissant ; EV et CVaR lues sur ce meme echantillon pondere",
       "cvar95_budget_pct": 12.0,
-      "cost": 0.36085,
-      "ev_pct": -0.3608,
+      "cost": 0.36173,
+      "ev_pct": -0.3617,
       "ev_terms": {
         "target": 0.0,
-        "stop": -0.9836,
+        "stop": -0.9845,
         "no_touch": 0.6227,
         "pnl_no_touch_pct": 9.7607
       },
@@ -493,13 +493,13 @@
       "flags": [
         {
           "flag": "LIGNE_EV_NEGATIVE",
-          "detail": "le meilleur bracket disponible perd de l'argent en esperance (-0.36 %) : P(cible) 0.0 % x 51.70 % + P(rien) 6.4 % x 9.76 % ne couvrent pas P(stop) 93.6 % x 1.05 %.",
-          "reading": "ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+51.7 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure."
+          "detail": "le meilleur bracket disponible perd de l'argent en esperance (-0.36 %) : P(cible) 0.0 % x 51.87 % + P(rien) 6.4 % x 9.76 % ne couvrent pas P(stop) 93.6 % x 1.05 %.",
+          "reading": "ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+51.9 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure."
         }
       ],
       "feasible": false,
       "rejected_because": [
-        "cible atteinte seulement 0.0 % du temps (< 15 %) meme a 10 seances : le R/R de 49.21 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
+        "cible atteinte seulement 0.0 % du temps (< 15 %) meme a 10 seances : le R/R de 49.33 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
         "p_stop_first 0.936, borne haute 0.958 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)"
       ],
       "violations": [
@@ -519,15 +519,15 @@
       "violation_severity": 1.7425
     },
     {
-      "anchor_price": 121.3364,
-      "stop_price": 121.3364,
+      "anchor_price": 121.1964,
+      "stop_price": 121.1964,
       "origin": "atr_grid",
       "strength": null,
       "touches": null,
       "touch_weight": null,
       "why": "point de grille a 0.50 ATR sous le spot — AUCUNE structure a proximite. Sert la RESOLUTION du reglage, pas la recherche d'un optimum : la frontiere est monotone.",
       "anchor_distance_atr": 0.5,
-      "distance_pct": 1.99,
+      "distance_pct": 1.992,
       "anchor_quality": "non mesure",
       "anchor_quality_basis": "point de grille : la mesure des 51 %% porte sur les supports DETECTES, pas sur une distance en ATR",
       "p_stop_first": 0.8604,
@@ -544,23 +544,23 @@
       "n_windows": 1265,
       "n_eff": 345.8,
       "grid_point": null,
-      "gap_overshoot_pt": 1.513,
+      "gap_overshoot_pt": 1.511,
       "gap_overshoot_note": "depassement moyen QUAND la seance de touche ouvre sous le stop, mesure sur les sorties au stop des fenetres rejouees",
-      "loss_if_stop_pct": 2.091,
+      "loss_if_stop_pct": 2.093,
       "p_gap_through_given_stop": 0.0671,
-      "expected_overshoot_given_stop_pt": 0.1015,
-      "gain_if_tp_pct": 51.698,
-      "rr_vs_spot": 24.718,
+      "expected_overshoot_given_stop_pt": 0.1014,
+      "gain_if_tp_pct": 51.87,
+      "rr_vs_spot": 24.778,
       "cvar95_pct": 3.73,
       "var95_pct": 2.188,
       "cvar95_horizon_sessions": 10,
       "cvar95_method": "fenetres rejouees (first-passage exact, 10 seances), sortie au stop au prix du stop ou a l'ouverture si gap franchissant ; EV et CVaR lues sur ce meme echantillon pondere",
       "cvar95_budget_pct": 12.0,
-      "cost": 0.60154,
-      "ev_pct": -0.6015,
+      "cost": 0.60314,
+      "ev_pct": -0.6031,
       "ev_terms": {
         "target": 0.0,
-        "stop": -1.7995,
+        "stop": -1.8011,
         "no_touch": 1.198,
         "pnl_no_touch_pct": 8.5815
       },
@@ -568,13 +568,13 @@
       "flags": [
         {
           "flag": "LIGNE_EV_NEGATIVE",
-          "detail": "le meilleur bracket disponible perd de l'argent en esperance (-0.60 %) : P(cible) 0.0 % x 51.70 % + P(rien) 14.0 % x 8.58 % ne couvrent pas P(stop) 86.0 % x 2.09 %.",
-          "reading": "ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+51.7 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure."
+          "detail": "le meilleur bracket disponible perd de l'argent en esperance (-0.60 %) : P(cible) 0.0 % x 51.87 % + P(rien) 14.0 % x 8.58 % ne couvrent pas P(stop) 86.0 % x 2.09 %.",
+          "reading": "ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+51.9 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure."
         }
       ],
       "feasible": false,
       "rejected_because": [
-        "cible atteinte seulement 0.0 % du temps (< 15 %) meme a 10 seances : le R/R de 24.72 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
+        "cible atteinte seulement 0.0 % du temps (< 15 %) meme a 10 seances : le R/R de 24.78 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
         "p_stop_first 0.860, borne haute 0.894 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)"
       ],
       "violations": [
@@ -594,15 +594,15 @@
       "violation_severity": 1.6253
     },
     {
-      "anchor_price": 120.1046,
-      "stop_price": 120.1046,
+      "anchor_price": 119.9646,
+      "stop_price": 119.9646,
       "origin": "atr_grid",
       "strength": null,
       "touches": null,
       "touch_weight": null,
       "why": "point de grille a 0.75 ATR sous le spot — AUCUNE structure a proximite. Sert la RESOLUTION du reglage, pas la recherche d'un optimum : la frontiere est monotone.",
       "anchor_distance_atr": 0.75,
-      "distance_pct": 2.985,
+      "distance_pct": 2.988,
       "anchor_quality": "non mesure",
       "anchor_quality_basis": "point de grille : la mesure des 51 %% porte sur les supports DETECTES, pas sur une distance en ATR",
       "p_stop_first": 0.7893,
@@ -619,23 +619,23 @@
       "n_windows": 1265,
       "n_eff": 345.8,
       "grid_point": null,
-      "gap_overshoot_pt": 1.225,
+      "gap_overshoot_pt": 1.269,
       "gap_overshoot_note": "depassement moyen QUAND la seance de touche ouvre sous le stop, mesure sur les sorties au stop des fenetres rejouees",
-      "loss_if_stop_pct": 3.133,
-      "p_gap_through_given_stop": 0.1207,
-      "expected_overshoot_given_stop_pt": 0.1479,
-      "gain_if_tp_pct": 51.698,
-      "rr_vs_spot": 16.502,
-      "cvar95_pct": 5.096,
+      "loss_if_stop_pct": 3.136,
+      "p_gap_through_given_stop": 0.1162,
+      "expected_overshoot_given_stop_pt": 0.1476,
+      "gain_if_tp_pct": 51.87,
+      "rr_vs_spot": 16.542,
+      "cvar95_pct": 5.097,
       "var95_pct": 3.498,
       "cvar95_horizon_sessions": 10,
       "cvar95_method": "fenetres rejouees (first-passage exact, 10 seances), sortie au stop au prix du stop ou a l'ouverture si gap franchissant ; EV et CVaR lues sur ce meme echantillon pondere",
       "cvar95_budget_pct": 12.0,
-      "cost": 0.76102,
-      "ev_pct": -0.761,
+      "cost": 0.76306,
+      "ev_pct": -0.7631,
       "ev_terms": {
-        "target": 0.0258,
-        "stop": -2.4728,
+        "target": 0.0259,
+        "stop": -2.4749,
         "no_touch": 1.6859,
         "pnl_no_touch_pct": 8.0205
       },
@@ -643,13 +643,13 @@
       "flags": [
         {
           "flag": "LIGNE_EV_NEGATIVE",
-          "detail": "le meilleur bracket disponible perd de l'argent en esperance (-0.76 %) : P(cible) 0.1 % x 51.70 % + P(rien) 21.0 % x 8.02 % ne couvrent pas P(stop) 78.9 % x 3.13 %.",
-          "reading": "ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+51.7 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure."
+          "detail": "le meilleur bracket disponible perd de l'argent en esperance (-0.76 %) : P(cible) 0.1 % x 51.87 % + P(rien) 21.0 % x 8.02 % ne couvrent pas P(stop) 78.9 % x 3.14 %.",
+          "reading": "ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+51.9 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure."
         }
       ],
       "feasible": false,
       "rejected_because": [
-        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 16.50 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
+        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 16.54 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
         "p_stop_first 0.789, borne haute 0.830 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)"
       ],
       "violations": [
@@ -669,15 +669,15 @@
       "violation_severity": 1.5054
     },
     {
-      "anchor_price": 118.8729,
-      "stop_price": 118.8729,
+      "anchor_price": 118.7329,
+      "stop_price": 118.7329,
       "origin": "atr_grid",
       "strength": null,
       "touches": null,
       "touch_weight": null,
       "why": "point de grille a 1.00 ATR sous le spot — AUCUNE structure a proximite. Sert la RESOLUTION du reglage, pas la recherche d'un optimum : la frontiere est monotone.",
       "anchor_distance_atr": 1.0,
-      "distance_pct": 3.98,
+      "distance_pct": 3.984,
       "anchor_quality": "non mesure",
       "anchor_quality_basis": "point de grille : la mesure des 51 %% porte sur les supports DETECTES, pas sur une distance en ATR",
       "p_stop_first": 0.6943,
@@ -694,23 +694,23 @@
       "n_windows": 1265,
       "n_eff": 345.8,
       "grid_point": null,
-      "gap_overshoot_pt": 1.476,
+      "gap_overshoot_pt": 1.472,
       "gap_overshoot_note": "depassement moyen QUAND la seance de touche ouvre sous le stop, mesure sur les sorties au stop des fenetres rejouees",
-      "loss_if_stop_pct": 4.197,
+      "loss_if_stop_pct": 4.2,
       "p_gap_through_given_stop": 0.1468,
-      "expected_overshoot_given_stop_pt": 0.2166,
-      "gain_if_tp_pct": 51.698,
-      "rr_vs_spot": 12.319,
+      "expected_overshoot_given_stop_pt": 0.216,
+      "gain_if_tp_pct": 51.87,
+      "rr_vs_spot": 12.35,
       "cvar95_pct": 6.527,
       "var95_pct": 4.93,
       "cvar95_horizon_sessions": 10,
       "cvar95_method": "fenetres rejouees (first-passage exact, 10 seances), sortie au stop au prix du stop ou a l'ouverture si gap franchissant ; EV et CVaR lues sur ce meme echantillon pondere",
       "cvar95_budget_pct": 12.0,
-      "cost": 0.84248,
-      "ev_pct": -0.8425,
+      "cost": 0.84476,
+      "ev_pct": -0.8448,
       "ev_terms": {
-        "target": 0.0258,
-        "stop": -2.9137,
+        "target": 0.0259,
+        "stop": -2.9161,
         "no_touch": 2.0454,
         "pnl_no_touch_pct": 6.7018
       },
@@ -718,13 +718,13 @@
       "flags": [
         {
           "flag": "LIGNE_EV_NEGATIVE",
-          "detail": "le meilleur bracket disponible perd de l'argent en esperance (-0.84 %) : P(cible) 0.1 % x 51.70 % + P(rien) 30.5 % x 6.70 % ne couvrent pas P(stop) 69.4 % x 4.20 %.",
-          "reading": "ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+51.7 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure."
+          "detail": "le meilleur bracket disponible perd de l'argent en esperance (-0.84 %) : P(cible) 0.1 % x 51.87 % + P(rien) 30.5 % x 6.70 % ne couvrent pas P(stop) 69.4 % x 4.20 %.",
+          "reading": "ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+51.9 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure."
         }
       ],
       "feasible": false,
       "rejected_because": [
-        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 12.32 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
+        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 12.35 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
         "p_stop_first 0.694, borne haute 0.741 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)"
       ],
       "violations": [
@@ -751,16 +751,16 @@
       "touches": null,
       "touch_weight": null,
       "why": "point de grille a 1.25 ATR, ramene SOUS le niveau swing_based a 116.8146 (moins le tampon mesure)",
-      "anchor_distance_atr": 1.42,
-      "distance_pct": 6.836,
+      "anchor_distance_atr": 1.39,
+      "distance_pct": 6.731,
       "anchor_quality": "non mesure",
       "anchor_quality_basis": "la mesure des 51 %% porte sur les supports DETECTES, pas sur ce type d'ancre",
-      "p_stop_first": 0.5289,
+      "p_stop_first": 0.5306,
       "p_target_first": 0.0005,
-      "p_no_touch": 0.4705,
+      "p_no_touch": 0.4689,
       "p_stop_ci95": [
-        0.4762,
-        0.5811
+        0.4779,
+        0.5828
       ],
       "p_stop_ci_width_pt": 10.5,
       "prob_source": "calcul DIRECT sur 1265 seances daily, horizon deep (10 j)",
@@ -769,38 +769,38 @@
       "n_windows": 1265,
       "n_eff": 345.8,
       "grid_point": null,
-      "gap_overshoot_pt": 3.057,
+      "gap_overshoot_pt": 2.521,
       "gap_overshoot_note": "depassement moyen QUAND la seance de touche ouvre sous le stop, mesure sur les sorties au stop des fenetres rejouees",
-      "loss_if_stop_pct": 7.359,
-      "p_gap_through_given_stop": 0.1711,
-      "expected_overshoot_given_stop_pt": 0.523,
-      "gain_if_tp_pct": 51.698,
-      "rr_vs_spot": 7.025,
-      "cvar95_pct": 11.937,
-      "var95_pct": 8.116,
+      "loss_if_stop_pct": 7.2,
+      "p_gap_through_given_stop": 0.186,
+      "expected_overshoot_given_stop_pt": 0.4688,
+      "gain_if_tp_pct": 51.87,
+      "rr_vs_spot": 7.204,
+      "cvar95_pct": 11.318,
+      "var95_pct": 7.827,
       "cvar95_horizon_sessions": 10,
       "cvar95_method": "fenetres rejouees (first-passage exact, 10 seances), sortie au stop au prix du stop ou a l'ouverture si gap franchissant ; EV et CVaR lues sur ce meme echantillon pondere",
       "cvar95_budget_pct": 12.0,
-      "cost": 1.56189,
-      "ev_pct": -1.5619,
+      "cost": 1.49908,
+      "ev_pct": -1.4991,
       "ev_terms": {
-        "target": 0.0258,
-        "stop": -3.8922,
-        "no_touch": 2.3044,
-        "pnl_no_touch_pct": 4.8978
+        "target": 0.0259,
+        "stop": -3.8202,
+        "no_touch": 2.2952,
+        "pnl_no_touch_pct": 4.8948
       },
-      "p_stop_upper": 0.5811,
+      "p_stop_upper": 0.5828,
       "flags": [
         {
           "flag": "LIGNE_EV_NEGATIVE",
-          "detail": "le meilleur bracket disponible perd de l'argent en esperance (-1.56 %) : P(cible) 0.1 % x 51.70 % + P(rien) 47.0 % x 4.90 % ne couvrent pas P(stop) 52.9 % x 7.36 %.",
-          "reading": "ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+51.7 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure."
+          "detail": "le meilleur bracket disponible perd de l'argent en esperance (-1.50 %) : P(cible) 0.1 % x 51.87 % + P(rien) 46.9 % x 4.89 % ne couvrent pas P(stop) 53.1 % x 7.20 %.",
+          "reading": "ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+51.9 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure."
         }
       ],
       "feasible": false,
       "rejected_because": [
-        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 7.03 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
-        "p_stop_first 0.529, borne haute 0.581 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)"
+        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 7.20 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
+        "p_stop_first 0.531, borne haute 0.583 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)"
       ],
       "violations": [
         {
@@ -811,12 +811,12 @@
         },
         {
           "constraint": "p_stop_first_upper",
-          "value": 0.5811,
+          "value": 0.5828,
           "limit": 0.55,
-          "excess_ratio": 0.0565
+          "excess_ratio": 0.0596
         }
       ],
-      "violation_severity": 1.0532
+      "violation_severity": 1.0563
     },
     {
       "anchor_price": 112.554,
@@ -826,56 +826,56 @@
       "touches": null,
       "touch_weight": null,
       "why": "point de grille a 2.25 ATR, ramene SOUS le niveau sr_based a 112.5540 (moins le tampon mesure)",
-      "anchor_distance_atr": 2.28,
-      "distance_pct": 10.278,
+      "anchor_distance_atr": 2.25,
+      "distance_pct": 10.176,
       "anchor_quality": "non mesure",
       "anchor_quality_basis": "la mesure des 51 %% porte sur les supports DETECTES, pas sur ce type d'ancre",
-      "p_stop_first": 0.3194,
+      "p_stop_first": 0.3319,
       "p_target_first": 0.0005,
-      "p_no_touch": 0.6801,
+      "p_no_touch": 0.6676,
       "p_stop_ci95": [
-        0.2719,
-        0.3699
+        0.2838,
+        0.3828
       ],
-      "p_stop_ci_width_pt": 9.8,
+      "p_stop_ci_width_pt": 9.9,
       "prob_source": "calcul DIRECT sur 1265 seances daily, horizon deep (10 j)",
       "horizon_used": "deep",
       "horizon_sessions": 10,
       "n_windows": 1265,
       "n_eff": 345.8,
       "grid_point": null,
-      "gap_overshoot_pt": 1.929,
+      "gap_overshoot_pt": 1.994,
       "gap_overshoot_note": "depassement moyen QUAND la seance de touche ouvre sous le stop, mesure sur les sorties au stop des fenetres rejouees",
-      "loss_if_stop_pct": 10.823,
-      "p_gap_through_given_stop": 0.2823,
-      "expected_overshoot_given_stop_pt": 0.5445,
-      "gain_if_tp_pct": 51.698,
-      "rr_vs_spot": 4.777,
-      "cvar95_pct": 13.329,
-      "var95_pct": 11.857,
+      "loss_if_stop_pct": 10.702,
+      "p_gap_through_given_stop": 0.2637,
+      "expected_overshoot_given_stop_pt": 0.5259,
+      "gain_if_tp_pct": 51.87,
+      "rr_vs_spot": 4.847,
+      "cvar95_pct": 13.229,
+      "var95_pct": 11.44,
       "cvar95_horizon_sessions": 10,
       "cvar95_method": "fenetres rejouees (first-passage exact, 10 seances), sortie au stop au prix du stop ou a l'ouverture si gap franchissant ; EV et CVaR lues sur ce meme echantillon pondere",
       "cvar95_budget_pct": 12.0,
-      "cost": 1.35187,
-      "ev_pct": -1.3519,
+      "cost": 1.3558,
+      "ev_pct": -1.3558,
       "ev_terms": {
-        "target": 0.0258,
-        "stop": -3.4567,
-        "no_touch": 2.079,
-        "pnl_no_touch_pct": 3.0569
+        "target": 0.0259,
+        "stop": -3.552,
+        "no_touch": 2.1702,
+        "pnl_no_touch_pct": 3.2508
       },
-      "p_stop_upper": 0.3699,
+      "p_stop_upper": 0.3828,
       "flags": [
         {
           "flag": "LIGNE_EV_NEGATIVE",
-          "detail": "le meilleur bracket disponible perd de l'argent en esperance (-1.35 %) : P(cible) 0.1 % x 51.70 % + P(rien) 68.0 % x 3.06 % ne couvrent pas P(stop) 31.9 % x 10.82 %.",
-          "reading": "ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+51.7 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure."
+          "detail": "le meilleur bracket disponible perd de l'argent en esperance (-1.36 %) : P(cible) 0.1 % x 51.87 % + P(rien) 66.8 % x 3.25 % ne couvrent pas P(stop) 33.2 % x 10.70 %.",
+          "reading": "ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+51.9 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure."
         }
       ],
       "feasible": false,
       "rejected_because": [
-        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 4.78 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
-        "CVaR 95 % 13.33 % > budget 12.00 %"
+        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 4.85 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
+        "CVaR 95 % 13.23 % > budget 12.00 %"
       ],
       "violations": [
         {
@@ -886,23 +886,98 @@
         },
         {
           "constraint": "cvar95",
-          "value": 13.3291,
+          "value": 13.2286,
           "limit": 12.0,
-          "excess_ratio": 0.1108
+          "excess_ratio": 0.1024
         }
       ],
-      "violation_severity": 1.1075
+      "violation_severity": 1.0991
     },
     {
-      "anchor_price": 106.555,
-      "stop_price": 106.555,
+      "anchor_price": 108.8786,
+      "stop_price": 108.8786,
+      "origin": "atr_grid",
+      "strength": null,
+      "touches": null,
+      "touch_weight": null,
+      "why": "point de grille a 3.00 ATR sous le spot — AUCUNE structure a proximite. Sert la RESOLUTION du reglage, pas la recherche d'un optimum : la frontiere est monotone.",
+      "anchor_distance_atr": 3.0,
+      "distance_pct": 11.953,
+      "anchor_quality": "non mesure",
+      "anchor_quality_basis": "point de grille : la mesure des 51 %% porte sur les supports DETECTES, pas sur une distance en ATR",
+      "p_stop_first": 0.2158,
+      "p_target_first": 0.0005,
+      "p_no_touch": 0.7837,
+      "p_stop_ci95": [
+        0.1749,
+        0.2614
+      ],
+      "p_stop_ci_width_pt": 8.6,
+      "prob_source": "calcul DIRECT sur 1265 seances daily, horizon deep (10 j)",
+      "horizon_used": "deep",
+      "horizon_sessions": 10,
+      "n_windows": 1265,
+      "n_eff": 345.8,
+      "grid_point": null,
+      "gap_overshoot_pt": 1.65,
+      "gap_overshoot_note": "depassement moyen QUAND la seance de touche ouvre sous le stop, mesure sur les sorties au stop des fenetres rejouees",
+      "loss_if_stop_pct": 12.446,
+      "p_gap_through_given_stop": 0.2987,
+      "expected_overshoot_given_stop_pt": 0.4929,
+      "gain_if_tp_pct": 51.87,
+      "rr_vs_spot": 4.168,
+      "cvar95_pct": 14.029,
+      "var95_pct": 12.239,
+      "cvar95_horizon_sessions": 10,
+      "cvar95_method": "fenetres rejouees (first-passage exact, 10 seances), sortie au stop au prix du stop ou a l'ouverture si gap franchissant ; EV et CVaR lues sur ce meme echantillon pondere",
+      "cvar95_budget_pct": 12.0,
+      "cost": 0.95551,
+      "ev_pct": -0.9555,
+      "ev_terms": {
+        "target": 0.0259,
+        "stop": -2.6858,
+        "no_touch": 1.7044,
+        "pnl_no_touch_pct": 2.1748
+      },
+      "p_stop_upper": 0.2614,
+      "flags": [
+        {
+          "flag": "LIGNE_EV_NEGATIVE",
+          "detail": "le meilleur bracket disponible perd de l'argent en esperance (-0.96 %) : P(cible) 0.1 % x 51.87 % + P(rien) 78.4 % x 2.17 % ne couvrent pas P(stop) 21.6 % x 12.45 %.",
+          "reading": "ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+51.9 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure."
+        }
+      ],
+      "feasible": false,
+      "rejected_because": [
+        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 4.17 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
+        "CVaR 95 % 14.03 % > budget 12.00 %"
+      ],
+      "violations": [
+        {
+          "constraint": "p_target_first",
+          "value": 0.0005,
+          "limit": 0.15,
+          "excess_ratio": 0.9967
+        },
+        {
+          "constraint": "cvar95",
+          "value": 14.029,
+          "limit": 12.0,
+          "excess_ratio": 0.1691
+        }
+      ],
+      "violation_severity": 1.1658
+    },
+    {
+      "anchor_price": 106.415,
+      "stop_price": 106.415,
       "origin": "atr_grid",
       "strength": null,
       "touches": null,
       "touch_weight": null,
       "why": "point de grille a 3.50 ATR sous le spot — AUCUNE structure a proximite. Sert la RESOLUTION du reglage, pas la recherche d'un optimum : la frontiere est monotone.",
       "anchor_distance_atr": 3.5,
-      "distance_pct": 13.93,
+      "distance_pct": 13.945,
       "anchor_quality": "non mesure",
       "anchor_quality_basis": "point de grille : la mesure des 51 %% porte sur les supports DETECTES, pas sur une distance en ATR",
       "p_stop_first": 0.1357,
@@ -919,23 +994,23 @@
       "n_windows": 1265,
       "n_eff": 345.8,
       "grid_point": null,
-      "gap_overshoot_pt": 2.519,
+      "gap_overshoot_pt": 2.504,
       "gap_overshoot_note": "depassement moyen QUAND la seance de touche ouvre sous le stop, mesure sur les sorties au stop des fenetres rejouees",
-      "loss_if_stop_pct": 14.477,
+      "loss_if_stop_pct": 14.489,
       "p_gap_through_given_stop": 0.2172,
-      "expected_overshoot_given_stop_pt": 0.5471,
-      "gain_if_tp_pct": 51.698,
-      "rr_vs_spot": 3.571,
-      "cvar95_pct": 15.415,
-      "var95_pct": 13.93,
+      "expected_overshoot_given_stop_pt": 0.5438,
+      "gain_if_tp_pct": 51.87,
+      "rr_vs_spot": 3.58,
+      "cvar95_pct": 15.421,
+      "var95_pct": 13.945,
       "cvar95_horizon_sessions": 10,
       "cvar95_method": "fenetres rejouees (first-passage exact, 10 seances), sortie au stop au prix du stop ou a l'ouverture si gap franchissant ; EV et CVaR lues sur ce meme echantillon pondere",
       "cvar95_budget_pct": 12.0,
-      "cost": 0.51549,
-      "ev_pct": -0.5155,
+      "cost": 0.517,
+      "ev_pct": -0.517,
       "ev_terms": {
-        "target": 0.0258,
-        "stop": -1.9645,
+        "target": 0.0259,
+        "stop": -1.9661,
         "no_touch": 1.4232,
         "pnl_no_touch_pct": 1.6476
       },
@@ -943,13 +1018,13 @@
       "flags": [
         {
           "flag": "LIGNE_EV_NEGATIVE",
-          "detail": "le meilleur bracket disponible perd de l'argent en esperance (-0.52 %) : P(cible) 0.1 % x 51.70 % + P(rien) 86.4 % x 1.65 % ne couvrent pas P(stop) 13.6 % x 14.48 %.",
-          "reading": "ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+51.7 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure."
+          "detail": "le meilleur bracket disponible perd de l'argent en esperance (-0.52 %) : P(cible) 0.1 % x 51.87 % + P(rien) 86.4 % x 1.65 % ne couvrent pas P(stop) 13.6 % x 14.49 %.",
+          "reading": "ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+51.9 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure."
         }
       ],
       "feasible": false,
       "rejected_because": [
-        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 3.57 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
+        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 3.58 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
         "CVaR 95 % 15.42 % > budget 12.00 %"
       ],
       "violations": [
@@ -961,23 +1036,23 @@
         },
         {
           "constraint": "cvar95",
-          "value": 15.4151,
+          "value": 15.4213,
           "limit": 12.0,
-          "excess_ratio": 0.2846
+          "excess_ratio": 0.2851
         }
       ],
-      "violation_severity": 1.2813
+      "violation_severity": 1.2818
     },
     {
-      "anchor_price": 104.0914,
-      "stop_price": 104.0914,
+      "anchor_price": 103.9514,
+      "stop_price": 103.9514,
       "origin": "atr_grid",
       "strength": null,
       "touches": null,
       "touch_weight": null,
       "why": "point de grille a 4.00 ATR sous le spot — AUCUNE structure a proximite. Sert la RESOLUTION du reglage, pas la recherche d'un optimum : la frontiere est monotone.",
       "anchor_distance_atr": 4.0,
-      "distance_pct": 15.92,
+      "distance_pct": 15.938,
       "anchor_quality": "non mesure",
       "anchor_quality_basis": "point de grille : la mesure des 51 %% porte sur les supports DETECTES, pas sur une distance en ATR",
       "p_stop_first": 0.0483,
@@ -994,23 +1069,23 @@
       "n_windows": 1265,
       "n_eff": 345.8,
       "grid_point": null,
-      "gap_overshoot_pt": 3.284,
+      "gap_overshoot_pt": 3.266,
       "gap_overshoot_note": "depassement moyen QUAND la seance de touche ouvre sous le stop, mesure sur les sorties au stop des fenetres rejouees",
-      "loss_if_stop_pct": 16.816,
+      "loss_if_stop_pct": 16.829,
       "p_gap_through_given_stop": 0.2728,
-      "expected_overshoot_given_stop_pt": 0.8957,
-      "gain_if_tp_pct": 51.698,
-      "rr_vs_spot": 3.074,
-      "cvar95_pct": 16.74,
+      "expected_overshoot_given_stop_pt": 0.8908,
+      "gain_if_tp_pct": 51.87,
+      "rr_vs_spot": 3.082,
+      "cvar95_pct": 16.753,
       "var95_pct": 14.557,
       "cvar95_horizon_sessions": 10,
       "cvar95_method": "fenetres rejouees (first-passage exact, 10 seances), sortie au stop au prix du stop ou a l'ouverture si gap franchissant ; EV et CVaR lues sur ce meme echantillon pondere",
       "cvar95_budget_pct": 12.0,
-      "cost": -0.07829,
-      "ev_pct": 0.0783,
+      "cost": -0.07775,
+      "ev_pct": 0.0777,
       "ev_terms": {
-        "target": 0.0258,
-        "stop": -0.8122,
+        "target": 0.0259,
+        "stop": -0.8128,
         "no_touch": 0.8646,
         "pnl_no_touch_pct": 0.909
       },
@@ -1018,8 +1093,8 @@
       "flags": [],
       "feasible": false,
       "rejected_because": [
-        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 3.07 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
-        "CVaR 95 % 16.74 % > budget 12.00 %"
+        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 3.08 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
+        "CVaR 95 % 16.75 % > budget 12.00 %"
       ],
       "violations": [
         {
@@ -1030,23 +1105,23 @@
         },
         {
           "constraint": "cvar95",
-          "value": 16.7399,
+          "value": 16.7525,
           "limit": 12.0,
-          "excess_ratio": 0.395
+          "excess_ratio": 0.396
         }
       ],
-      "violation_severity": 1.3917
+      "violation_severity": 1.3927
     },
     {
-      "anchor_price": 101.6279,
-      "stop_price": 101.6279,
+      "anchor_price": 101.4879,
+      "stop_price": 101.4879,
       "origin": "atr_grid",
       "strength": null,
       "touches": null,
       "touch_weight": null,
       "why": "point de grille a 4.50 ATR sous le spot — AUCUNE structure a proximite. Sert la RESOLUTION du reglage, pas la recherche d'un optimum : la frontiere est monotone.",
       "anchor_distance_atr": 4.5,
-      "distance_pct": 17.91,
+      "distance_pct": 17.93,
       "anchor_quality": "non mesure",
       "anchor_quality_basis": "point de grille : la mesure des 51 %% porte sur les supports DETECTES, pas sur une distance en ATR",
       "p_stop_first": 0.0347,
@@ -1063,23 +1138,23 @@
       "n_windows": 1265,
       "n_eff": 345.8,
       "grid_point": null,
-      "gap_overshoot_pt": 2.554,
+      "gap_overshoot_pt": 2.534,
       "gap_overshoot_note": "depassement moyen QUAND la seance de touche ouvre sous le stop, mesure sur les sorties au stop des fenetres rejouees",
-      "loss_if_stop_pct": 18.523,
+      "loss_if_stop_pct": 18.538,
       "p_gap_through_given_stop": 0.2401,
-      "expected_overshoot_given_stop_pt": 0.6133,
-      "gain_if_tp_pct": 51.698,
-      "rr_vs_spot": 2.791,
-      "cvar95_pct": 16.959,
+      "expected_overshoot_given_stop_pt": 0.6085,
+      "gain_if_tp_pct": 51.87,
+      "rr_vs_spot": 2.798,
+      "cvar95_pct": 16.97,
       "var95_pct": 12.49,
       "cvar95_horizon_sessions": 10,
       "cvar95_method": "fenetres rejouees (first-passage exact, 10 seances), sortie au stop au prix du stop ou a l'ouverture si gap franchissant ; EV et CVaR lues sur ce meme echantillon pondere",
       "cvar95_budget_pct": 12.0,
-      "cost": -0.17278,
-      "ev_pct": 0.1728,
+      "cost": -0.17234,
+      "ev_pct": 0.1723,
       "ev_terms": {
-        "target": 0.0258,
-        "stop": -0.6428,
+        "target": 0.0259,
+        "stop": -0.6433,
         "no_touch": 0.7897,
         "pnl_no_touch_pct": 0.8185
       },
@@ -1087,9 +1162,9 @@
       "flags": [],
       "feasible": false,
       "rejected_because": [
-        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 2.79 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
-        "R/R 2.79 < plancher 3.00 (mesure vs SPOT, gap inclus)",
-        "CVaR 95 % 16.96 % > budget 12.00 %"
+        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 2.80 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
+        "R/R 2.80 < plancher 3.00 (mesure vs SPOT, gap inclus)",
+        "CVaR 95 % 16.97 % > budget 12.00 %"
       ],
       "violations": [
         {
@@ -1100,29 +1175,29 @@
         },
         {
           "constraint": "rr_vs_spot",
-          "value": 2.791,
+          "value": 2.798,
           "limit": 3.0,
-          "excess_ratio": 0.0697
+          "excess_ratio": 0.0673
         },
         {
           "constraint": "cvar95",
-          "value": 16.9595,
+          "value": 16.97,
           "limit": 12.0,
-          "excess_ratio": 0.4133
+          "excess_ratio": 0.4142
         }
       ],
-      "violation_severity": 1.4797
+      "violation_severity": 1.4782
     },
     {
-      "anchor_price": 99.1643,
-      "stop_price": 99.1643,
+      "anchor_price": 99.0243,
+      "stop_price": 99.0243,
       "origin": "atr_grid",
       "strength": null,
       "touches": null,
       "touch_weight": null,
       "why": "point de grille a 5.00 ATR sous le spot — AUCUNE structure a proximite. Sert la RESOLUTION du reglage, pas la recherche d'un optimum : la frontiere est monotone.",
       "anchor_distance_atr": 5.0,
-      "distance_pct": 19.9,
+      "distance_pct": 19.922,
       "anchor_quality": "non mesure",
       "anchor_quality_basis": "point de grille : la mesure des 51 %% porte sur les supports DETECTES, pas sur une distance en ATR",
       "p_stop_first": 0.0092,
@@ -1139,23 +1214,23 @@
       "n_windows": 1265,
       "n_eff": 345.8,
       "grid_point": null,
-      "gap_overshoot_pt": 5.002,
+      "gap_overshoot_pt": 4.98,
       "gap_overshoot_note": "depassement moyen QUAND la seance de touche ouvre sous le stop, mesure sur les sorties au stop des fenetres rejouees",
-      "loss_if_stop_pct": 21.941,
+      "loss_if_stop_pct": 21.954,
       "p_gap_through_given_stop": 0.408,
-      "expected_overshoot_given_stop_pt": 2.0411,
-      "gain_if_tp_pct": 51.698,
-      "rr_vs_spot": 2.356,
-      "cvar95_pct": 15.528,
+      "expected_overshoot_given_stop_pt": 2.0321,
+      "gain_if_tp_pct": 51.87,
+      "rr_vs_spot": 2.363,
+      "cvar95_pct": 15.531,
       "var95_pct": 11.469,
       "cvar95_horizon_sessions": 10,
       "cvar95_method": "fenetres rejouees (first-passage exact, 10 seances), sortie au stop au prix du stop ou a l'ouverture si gap franchissant ; EV et CVaR lues sur ce meme echantillon pondere",
       "cvar95_budget_pct": 12.0,
-      "cost": -0.29468,
-      "ev_pct": 0.2947,
+      "cost": -0.29465,
+      "ev_pct": 0.2946,
       "ev_terms": {
-        "target": 0.0258,
-        "stop": -0.2019,
+        "target": 0.0259,
+        "stop": -0.202,
         "no_touch": 0.4707,
         "pnl_no_touch_pct": 0.4753
       },
@@ -1176,29 +1251,29 @@
         },
         {
           "constraint": "rr_vs_spot",
-          "value": 2.3562,
+          "value": 2.3627,
           "limit": 3.0,
-          "excess_ratio": 0.2146
+          "excess_ratio": 0.2124
         },
         {
           "constraint": "cvar95",
-          "value": 15.5282,
+          "value": 15.5306,
           "limit": 12.0,
-          "excess_ratio": 0.294
+          "excess_ratio": 0.2942
         }
       ],
-      "violation_severity": 1.5053
+      "violation_severity": 1.5033
     },
     {
-      "anchor_price": 96.7007,
-      "stop_price": 96.7007,
+      "anchor_price": 96.5607,
+      "stop_price": 96.5607,
       "origin": "atr_grid",
       "strength": null,
       "touches": null,
       "touch_weight": null,
       "why": "point de grille a 5.50 ATR sous le spot — AUCUNE structure a proximite. Sert la RESOLUTION du reglage, pas la recherche d'un optimum : la frontiere est monotone.",
       "anchor_distance_atr": 5.5,
-      "distance_pct": 21.89,
+      "distance_pct": 21.914,
       "anchor_quality": "non mesure",
       "anchor_quality_basis": "point de grille : la mesure des 51 %% porte sur les supports DETECTES, pas sur une distance en ATR",
       "p_stop_first": 0.0053,
@@ -1215,22 +1290,22 @@
       "n_windows": 1265,
       "n_eff": 345.8,
       "grid_point": null,
-      "gap_overshoot_pt": 4.89,
+      "gap_overshoot_pt": 4.866,
       "gap_overshoot_note": "depassement moyen QUAND la seance de touche ouvre sous le stop, mesure sur les sorties au stop des fenetres rejouees",
-      "loss_if_stop_pct": 24.884,
+      "loss_if_stop_pct": 24.893,
       "p_gap_through_given_stop": 0.6123,
-      "expected_overshoot_given_stop_pt": 2.9942,
-      "gain_if_tp_pct": 51.698,
-      "rr_vs_spot": 2.078,
-      "cvar95_pct": 15.597,
+      "expected_overshoot_given_stop_pt": 2.9795,
+      "gain_if_tp_pct": 51.87,
+      "rr_vs_spot": 2.084,
+      "cvar95_pct": 15.598,
       "var95_pct": 11.469,
       "cvar95_horizon_sessions": 10,
       "cvar95_method": "fenetres rejouees (first-passage exact, 10 seances), sortie au stop au prix du stop ou a l'ouverture si gap franchissant ; EV et CVaR lues sur ce meme echantillon pondere",
       "cvar95_budget_pct": 12.0,
-      "cost": -0.29453,
-      "ev_pct": 0.2945,
+      "cost": -0.29456,
+      "ev_pct": 0.2946,
       "ev_terms": {
-        "target": 0.0258,
+        "target": 0.0259,
         "stop": -0.1319,
         "no_touch": 0.4006,
         "pnl_no_touch_pct": 0.4029
@@ -1252,29 +1327,29 @@
         },
         {
           "constraint": "rr_vs_spot",
-          "value": 2.0775,
+          "value": 2.0837,
           "limit": 3.0,
-          "excess_ratio": 0.3075
+          "excess_ratio": 0.3054
         },
         {
           "constraint": "cvar95",
-          "value": 15.5971,
+          "value": 15.598,
           "limit": 12.0,
           "excess_ratio": 0.2998
         }
       ],
-      "violation_severity": 1.604
+      "violation_severity": 1.6019
     },
     {
-      "anchor_price": 94.2371,
-      "stop_price": 94.2371,
+      "anchor_price": 94.0971,
+      "stop_price": 94.0971,
       "origin": "atr_grid",
       "strength": null,
       "touches": null,
       "touch_weight": null,
       "why": "point de grille a 6.00 ATR sous le spot — AUCUNE structure a proximite. Sert la RESOLUTION du reglage, pas la recherche d'un optimum : la frontiere est monotone.",
       "anchor_distance_atr": 6.0,
-      "distance_pct": 23.88,
+      "distance_pct": 23.907,
       "anchor_quality": "non mesure",
       "anchor_quality_basis": "point de grille : la mesure des 51 %% porte sur les supports DETECTES, pas sur une distance en ATR",
       "p_stop_first": 0.0038,
@@ -1291,23 +1366,23 @@
       "n_windows": 1265,
       "n_eff": 345.8,
       "grid_point": null,
-      "gap_overshoot_pt": 4.708,
+      "gap_overshoot_pt": 4.681,
       "gap_overshoot_note": "depassement moyen QUAND la seance de touche ouvre sous le stop, mesure sur les sorties au stop des fenetres rejouees",
-      "loss_if_stop_pct": 26.644,
+      "loss_if_stop_pct": 26.656,
       "p_gap_through_given_stop": 0.5872,
-      "expected_overshoot_given_stop_pt": 2.7644,
-      "gain_if_tp_pct": 51.698,
-      "rr_vs_spot": 1.94,
+      "expected_overshoot_given_stop_pt": 2.7486,
+      "gain_if_tp_pct": 51.87,
+      "rr_vs_spot": 1.946,
       "cvar95_pct": 15.421,
       "var95_pct": 11.469,
       "cvar95_horizon_sessions": 10,
       "cvar95_method": "fenetres rejouees (first-passage exact, 10 seances), sortie au stop au prix du stop ou a l'ouverture si gap franchissant ; EV et CVaR lues sur ce meme echantillon pondere",
       "cvar95_budget_pct": 12.0,
-      "cost": -0.31836,
+      "cost": -0.3184,
       "ev_pct": 0.3184,
       "ev_terms": {
-        "target": 0.0258,
-        "stop": -0.1012,
+        "target": 0.0259,
+        "stop": -0.1013,
         "no_touch": 0.3938,
         "pnl_no_touch_pct": 0.3955
       },
@@ -1315,8 +1390,8 @@
       "flags": [],
       "feasible": false,
       "rejected_because": [
-        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 1.94 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
-        "R/R 1.94 < plancher 3.00 (mesure vs SPOT, gap inclus)",
+        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 1.95 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
+        "R/R 1.95 < plancher 3.00 (mesure vs SPOT, gap inclus)",
         "CVaR 95 % 15.42 % > budget 12.00 %"
       ],
       "violations": [
@@ -1328,29 +1403,29 @@
         },
         {
           "constraint": "rr_vs_spot",
-          "value": 1.9403,
+          "value": 1.9459,
           "limit": 3.0,
-          "excess_ratio": 0.3532
+          "excess_ratio": 0.3514
         },
         {
           "constraint": "cvar95",
-          "value": 15.4206,
+          "value": 15.4214,
           "limit": 12.0,
-          "excess_ratio": 0.285
+          "excess_ratio": 0.2851
         }
       ],
-      "violation_severity": 1.6349
+      "violation_severity": 1.6332
     },
     {
-      "anchor_price": 91.7736,
-      "stop_price": 91.7736,
+      "anchor_price": 91.6336,
+      "stop_price": 91.6336,
       "origin": "atr_grid",
       "strength": null,
       "touches": null,
       "touch_weight": null,
       "why": "point de grille a 6.50 ATR sous le spot — AUCUNE structure a proximite. Sert la RESOLUTION du reglage, pas la recherche d'un optimum : la frontiere est monotone.",
       "anchor_distance_atr": 6.5,
-      "distance_pct": 25.869,
+      "distance_pct": 25.899,
       "anchor_quality": "non mesure",
       "anchor_quality_basis": "point de grille : la mesure des 51 %% porte sur les supports DETECTES, pas sur une distance en ATR",
       "p_stop_first": 0.0029,
@@ -1367,22 +1442,22 @@
       "n_windows": 1265,
       "n_eff": 345.8,
       "grid_point": null,
-      "gap_overshoot_pt": 3.761,
+      "gap_overshoot_pt": 3.731,
       "gap_overshoot_note": "depassement moyen QUAND la seance de touche ouvre sous le stop, mesure sur les sorties au stop des fenetres rejouees",
-      "loss_if_stop_pct": 28.201,
+      "loss_if_stop_pct": 28.212,
       "p_gap_through_given_stop": 0.62,
-      "expected_overshoot_given_stop_pt": 2.3319,
-      "gain_if_tp_pct": 51.698,
-      "rr_vs_spot": 1.833,
-      "cvar95_pct": 15.208,
+      "expected_overshoot_given_stop_pt": 2.3133,
+      "gain_if_tp_pct": 51.87,
+      "rr_vs_spot": 1.839,
+      "cvar95_pct": 15.209,
       "var95_pct": 11.469,
       "cvar95_horizon_sessions": 10,
       "cvar95_method": "fenetres rejouees (first-passage exact, 10 seances), sortie au stop au prix du stop ou a l'ouverture si gap franchissant ; EV et CVaR lues sur ce meme echantillon pondere",
       "cvar95_budget_pct": 12.0,
-      "cost": -0.34191,
-      "ev_pct": 0.3419,
+      "cost": -0.34196,
+      "ev_pct": 0.342,
       "ev_terms": {
-        "target": 0.0258,
+        "target": 0.0259,
         "stop": -0.0818,
         "no_touch": 0.3978,
         "pnl_no_touch_pct": 0.3992
@@ -1391,8 +1466,8 @@
       "flags": [],
       "feasible": false,
       "rejected_because": [
-        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 1.83 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
-        "R/R 1.83 < plancher 3.00 (mesure vs SPOT, gap inclus)",
+        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 1.84 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
+        "R/R 1.84 < plancher 3.00 (mesure vs SPOT, gap inclus)",
         "CVaR 95 % 15.21 % > budget 12.00 %"
       ],
       "violations": [
@@ -1404,29 +1479,29 @@
         },
         {
           "constraint": "rr_vs_spot",
-          "value": 1.8332,
+          "value": 1.8386,
           "limit": 3.0,
-          "excess_ratio": 0.3889
+          "excess_ratio": 0.3871
         },
         {
           "constraint": "cvar95",
-          "value": 15.2082,
+          "value": 15.2088,
           "limit": 12.0,
-          "excess_ratio": 0.2673
+          "excess_ratio": 0.2674
         }
       ],
-      "violation_severity": 1.6529
+      "violation_severity": 1.6512
     },
     {
-      "anchor_price": 89.31,
-      "stop_price": 89.31,
+      "anchor_price": 89.17,
+      "stop_price": 89.17,
       "origin": "atr_grid",
       "strength": null,
       "touches": null,
       "touch_weight": null,
       "why": "point de grille a 7.00 ATR sous le spot — AUCUNE structure a proximite. Sert la RESOLUTION du reglage, pas la recherche d'un optimum : la frontiere est monotone.",
       "anchor_distance_atr": 7.0,
-      "distance_pct": 27.859,
+      "distance_pct": 27.891,
       "anchor_quality": "non mesure",
       "anchor_quality_basis": "point de grille : la mesure des 51 %% porte sur les supports DETECTES, pas sur une distance en ATR",
       "p_stop_first": 0.0024,
@@ -1443,22 +1518,22 @@
       "n_windows": 1265,
       "n_eff": 345.8,
       "grid_point": null,
-      "gap_overshoot_pt": 2.768,
+      "gap_overshoot_pt": 2.736,
       "gap_overshoot_note": "depassement moyen QUAND la seance de touche ouvre sous le stop, mesure sur les sorties au stop des fenetres rejouees",
-      "loss_if_stop_pct": 29.361,
+      "loss_if_stop_pct": 29.376,
       "p_gap_through_given_stop": 0.5427,
-      "expected_overshoot_given_stop_pt": 1.502,
-      "gain_if_tp_pct": 51.698,
-      "rr_vs_spot": 1.761,
-      "cvar95_pct": 15.099,
+      "expected_overshoot_given_stop_pt": 1.4847,
+      "gain_if_tp_pct": 51.87,
+      "rr_vs_spot": 1.766,
+      "cvar95_pct": 15.1,
       "var95_pct": 11.469,
       "cvar95_horizon_sessions": 10,
       "cvar95_method": "fenetres rejouees (first-passage exact, 10 seances), sortie au stop au prix du stop ou a l'ouverture si gap franchissant ; EV et CVaR lues sur ce meme echantillon pondere",
       "cvar95_budget_pct": 12.0,
-      "cost": -0.34984,
-      "ev_pct": 0.3498,
+      "cost": -0.34989,
+      "ev_pct": 0.3499,
       "ev_terms": {
-        "target": 0.0258,
+        "target": 0.0259,
         "stop": -0.0705,
         "no_touch": 0.3945,
         "pnl_no_touch_pct": 0.3956
@@ -1467,8 +1542,8 @@
       "flags": [],
       "feasible": false,
       "rejected_because": [
-        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 1.76 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
-        "R/R 1.76 < plancher 3.00 (mesure vs SPOT, gap inclus)",
+        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 1.77 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
+        "R/R 1.77 < plancher 3.00 (mesure vs SPOT, gap inclus)",
         "CVaR 95 % 15.10 % > budget 12.00 %"
       ],
       "violations": [
@@ -1480,29 +1555,29 @@
         },
         {
           "constraint": "rr_vs_spot",
-          "value": 1.7608,
+          "value": 1.7657,
           "limit": 3.0,
-          "excess_ratio": 0.4131
+          "excess_ratio": 0.4114
         },
         {
           "constraint": "cvar95",
-          "value": 15.0994,
+          "value": 15.1001,
           "limit": 12.0,
           "excess_ratio": 0.2583
         }
       ],
-      "violation_severity": 1.6681
+      "violation_severity": 1.6664
     },
     {
-      "anchor_price": 86.8464,
-      "stop_price": 86.8464,
+      "anchor_price": 86.7064,
+      "stop_price": 86.7064,
       "origin": "atr_grid",
       "strength": null,
       "touches": null,
       "touch_weight": null,
       "why": "point de grille a 7.50 ATR sous le spot — AUCUNE structure a proximite. Sert la RESOLUTION du reglage, pas la recherche d'un optimum : la frontiere est monotone.",
       "anchor_distance_atr": 7.5,
-      "distance_pct": 29.849,
+      "distance_pct": 29.883,
       "anchor_quality": "non mesure",
       "anchor_quality_basis": "point de grille : la mesure des 51 %% porte sur les supports DETECTES, pas sur une distance en ATR",
       "p_stop_first": 0.0019,
@@ -1519,23 +1594,23 @@
       "n_windows": 1265,
       "n_eff": 345.8,
       "grid_point": null,
-      "gap_overshoot_pt": 5.62,
+      "gap_overshoot_pt": 5.586,
       "gap_overshoot_note": "depassement moyen QUAND la seance de touche ouvre sous le stop, mesure sur les sorties au stop des fenetres rejouees",
-      "loss_if_stop_pct": 30.805,
+      "loss_if_stop_pct": 30.833,
       "p_gap_through_given_stop": 0.1701,
-      "expected_overshoot_given_stop_pt": 0.956,
-      "gain_if_tp_pct": 51.698,
-      "rr_vs_spot": 1.678,
-      "cvar95_pct": 14.999,
+      "expected_overshoot_given_stop_pt": 0.9502,
+      "gain_if_tp_pct": 51.87,
+      "rr_vs_spot": 1.682,
+      "cvar95_pct": 15.0,
       "var95_pct": 11.469,
       "cvar95_horizon_sessions": 10,
       "cvar95_method": "fenetres rejouees (first-passage exact, 10 seances), sortie au stop au prix du stop ou a l'ouverture si gap franchissant ; EV et CVaR lues sur ce meme echantillon pondere",
       "cvar95_budget_pct": 12.0,
-      "cost": -0.35529,
+      "cost": -0.35532,
       "ev_pct": 0.3553,
       "ev_terms": {
-        "target": 0.0258,
-        "stop": -0.0585,
+        "target": 0.0259,
+        "stop": -0.0586,
         "no_touch": 0.388,
         "pnl_no_touch_pct": 0.3889
       },
@@ -1556,29 +1631,29 @@
         },
         {
           "constraint": "rr_vs_spot",
-          "value": 1.6782,
+          "value": 1.6823,
           "limit": 3.0,
-          "excess_ratio": 0.4406
+          "excess_ratio": 0.4392
         },
         {
           "constraint": "cvar95",
-          "value": 14.9986,
+          "value": 14.9997,
           "limit": 12.0,
-          "excess_ratio": 0.2499
+          "excess_ratio": 0.25
         }
       ],
-      "violation_severity": 1.6872
+      "violation_severity": 1.6859
     },
     {
-      "anchor_price": 84.3829,
-      "stop_price": 84.3829,
+      "anchor_price": 84.2429,
+      "stop_price": 84.2429,
       "origin": "atr_grid",
       "strength": null,
       "touches": null,
       "touch_weight": null,
       "why": "point de grille a 8.00 ATR sous le spot — AUCUNE structure a proximite. Sert la RESOLUTION du reglage, pas la recherche d'un optimum : la frontiere est monotone.",
       "anchor_distance_atr": 8.0,
-      "distance_pct": 31.839,
+      "distance_pct": 31.875,
       "anchor_quality": "non mesure",
       "anchor_quality_basis": "point de grille : la mesure des 51 %% porte sur les supports DETECTES, pas sur une distance en ATR",
       "p_stop_first": 0.0009,
@@ -1595,22 +1670,22 @@
       "n_windows": 1265,
       "n_eff": 345.8,
       "grid_point": null,
-      "gap_overshoot_pt": 3.63,
+      "gap_overshoot_pt": 3.594,
       "gap_overshoot_note": "depassement moyen QUAND la seance de touche ouvre sous le stop, mesure sur les sorties au stop des fenetres rejouees",
-      "loss_if_stop_pct": 33.107,
+      "loss_if_stop_pct": 33.13,
       "p_gap_through_given_stop": 0.3492,
-      "expected_overshoot_given_stop_pt": 1.2679,
-      "gain_if_tp_pct": 51.698,
-      "rr_vs_spot": 1.562,
+      "expected_overshoot_given_stop_pt": 1.2553,
+      "gain_if_tp_pct": 51.87,
+      "rr_vs_spot": 1.566,
       "cvar95_pct": 14.778,
       "var95_pct": 11.469,
       "cvar95_horizon_sessions": 10,
       "cvar95_method": "fenetres rejouees (first-passage exact, 10 seances), sortie au stop au prix du stop ou a l'ouverture si gap franchissant ; EV et CVaR lues sur ce meme echantillon pondere",
       "cvar95_budget_pct": 12.0,
-      "cost": -0.36743,
-      "ev_pct": 0.3674,
+      "cost": -0.3675,
+      "ev_pct": 0.3675,
       "ev_terms": {
-        "target": 0.0258,
+        "target": 0.0259,
         "stop": -0.0298,
         "no_touch": 0.3714,
         "pnl_no_touch_pct": 0.3719
@@ -1619,8 +1694,8 @@
       "flags": [],
       "feasible": false,
       "rejected_because": [
-        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 1.56 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
-        "R/R 1.56 < plancher 3.00 (mesure vs SPOT, gap inclus)",
+        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 1.57 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
+        "R/R 1.57 < plancher 3.00 (mesure vs SPOT, gap inclus)",
         "CVaR 95 % 14.78 % > budget 12.00 %"
       ],
       "violations": [
@@ -1632,25 +1707,25 @@
         },
         {
           "constraint": "rr_vs_spot",
-          "value": 1.5615,
+          "value": 1.5656,
           "limit": 3.0,
-          "excess_ratio": 0.4795
+          "excess_ratio": 0.4781
         },
         {
           "constraint": "cvar95",
-          "value": 14.7778,
+          "value": 14.7782,
           "limit": 12.0,
           "excess_ratio": 0.2315
         }
       ],
-      "violation_severity": 1.7077
+      "violation_severity": 1.7063
     }
   ],
-  "n_candidates": 20,
+  "n_candidates": 21,
   "n_feasible": 0,
-  "n_rejected": 20,
+  "n_rejected": 21,
   "candidate_grid": {
-    "added": 16,
+    "added": 17,
     "snapped_to_levels": 5,
     "dedup_tol_atr": 0.125,
     "self_annihilating": false,
@@ -1666,53 +1741,53 @@
   },
   "target_selection": {
     "rule": "aucune cible n'admet de candidat faisable ; on CONSERVE la cible doctrinale (la plus lointaine retenue par build_targets) et on le declare. Rapprocher la cible pour satisfaire un veto degradait le resultat de 1,23 point par fenetre sur ENR, etabli.",
-    "chosen_pct": 51.698,
-    "doctrinal_first_pct": 51.698,
+    "chosen_pct": 51.87,
+    "doctrinal_first_pct": 51.87,
     "changed": true,
     "p_target_floor": 0.15,
     "horizon_used": "auto",
     "scan": [
       {
-        "pct": 51.698,
+        "pct": 51.87,
         "origin": "resistance",
-        "atr": 12.99,
+        "atr": 13.02,
         "n_feasible": 0,
         "p_target_max": 0.0005,
-        "rr_max": 49.207,
-        "min_severity": 1.053,
+        "rr_max": 49.327,
+        "min_severity": 1.056,
         "below_doctrine_floor": false,
         "why": "resistance a 3 touche(s), force medium (prix 189.2800, visee 187.8019 apres tampon)"
       },
       {
-        "pct": 4.122,
+        "pct": 4.189,
         "origin": "plan_t2",
-        "atr": 1.04,
+        "atr": 1.05,
         "n_feasible": 0,
-        "p_target_max": 0.6632,
-        "rr_max": 3.985,
-        "min_severity": 0.522,
+        "p_target_max": 0.6612,
+        "rr_max": 4.047,
+        "min_severity": 0.525,
         "below_doctrine_floor": true,
         "why": "cible t2 du plan (écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop))"
       },
       {
-        "pct": 8.572,
+        "pct": 8.644,
         "origin": "plan_t3",
-        "atr": 2.15,
+        "atr": 2.17,
         "n_feasible": 0,
-        "p_target_max": 0.3439,
-        "rr_max": 8.254,
-        "min_severity": 0.5,
+        "p_target_max": 0.3423,
+        "rr_max": 8.316,
+        "min_severity": 0.493,
         "below_doctrine_floor": true,
         "why": "cible t3 du plan (écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop))"
       },
       {
-        "pct": 29.286,
+        "pct": 29.432,
         "origin": "resistance",
-        "atr": 7.36,
+        "atr": 7.39,
         "n_feasible": 0,
-        "p_target_max": 0.0039,
-        "rr_max": 27.875,
-        "min_severity": 1.03,
+        "p_target_max": 0.0033,
+        "rr_max": 27.989,
+        "min_severity": 1.038,
         "below_doctrine_floor": true,
         "why": "resistance a 11 touche(s), force strong (prix 161.5337, visee 160.0556 apres tampon)"
       }
@@ -1724,11 +1799,11 @@
     "n_windows": 995,
     "horizon_sessions": 20,
     "stop_atr_tested": 1.5,
-    "target_pct_tested": 51.698,
-    "gain_of_removing_target_pct": -0.0281,
+    "target_pct_tested": 51.87,
+    "gain_of_removing_target_pct": -0.0291,
     "ci95": [
-      -0.0597,
-      -0.0035
+      -0.0613,
+      -0.0038
     ],
     "established": true,
     "target_pays": true,
@@ -1973,10 +2048,10 @@
       },
       {
         "k_atr": 0.15,
-        "distance_pct": 0.597,
+        "distance_pct": 0.598,
         "ordinary_pct": 0.1663,
         "stress_pct": -0.9683,
-        "cash_released_in_stress_pct": 99.403,
+        "cash_released_in_stress_pct": 99.402,
         "exit_rate_in_stress_pct": 100.0,
         "n_stress": 101,
         "pnl_percentiles": [
@@ -2086,10 +2161,10 @@
       },
       {
         "k_atr": 0.2,
-        "distance_pct": 0.796,
+        "distance_pct": 0.797,
         "ordinary_pct": 0.1259,
         "stress_pct": -1.5157,
-        "cash_released_in_stress_pct": 99.204,
+        "cash_released_in_stress_pct": 99.203,
         "exit_rate_in_stress_pct": 100.0,
         "n_stress": 101,
         "pnl_percentiles": [
@@ -2199,10 +2274,10 @@
       },
       {
         "k_atr": 0.25,
-        "distance_pct": 0.995,
+        "distance_pct": 0.996,
         "ordinary_pct": 0.1187,
         "stress_pct": -2.147,
-        "cash_released_in_stress_pct": 99.005,
+        "cash_released_in_stress_pct": 99.004,
         "exit_rate_in_stress_pct": 100.0,
         "n_stress": 101,
         "pnl_percentiles": [
@@ -2312,10 +2387,10 @@
       },
       {
         "k_atr": 0.35,
-        "distance_pct": 1.393,
+        "distance_pct": 1.395,
         "ordinary_pct": 0.3092,
         "stress_pct": -2.5902,
-        "cash_released_in_stress_pct": 98.607,
+        "cash_released_in_stress_pct": 98.605,
         "exit_rate_in_stress_pct": 100.0,
         "n_stress": 101,
         "pnl_percentiles": [
@@ -2425,10 +2500,10 @@
       },
       {
         "k_atr": 0.5,
-        "distance_pct": 1.99,
+        "distance_pct": 1.992,
         "ordinary_pct": 0.4418,
         "stress_pct": -3.3576,
-        "cash_released_in_stress_pct": 98.01,
+        "cash_released_in_stress_pct": 98.008,
         "exit_rate_in_stress_pct": 100.0,
         "n_stress": 101,
         "pnl_percentiles": [
@@ -2538,10 +2613,10 @@
       },
       {
         "k_atr": 0.75,
-        "distance_pct": 2.985,
+        "distance_pct": 2.988,
         "ordinary_pct": 0.4783,
         "stress_pct": -5.0448,
-        "cash_released_in_stress_pct": 97.015,
+        "cash_released_in_stress_pct": 97.012,
         "exit_rate_in_stress_pct": 100.0,
         "n_stress": 101,
         "pnl_percentiles": [
@@ -2651,10 +2726,10 @@
       },
       {
         "k_atr": 1.0,
-        "distance_pct": 3.98,
+        "distance_pct": 3.984,
         "ordinary_pct": 0.4721,
         "stress_pct": -6.0799,
-        "cash_released_in_stress_pct": 95.069,
+        "cash_released_in_stress_pct": 95.065,
         "exit_rate_in_stress_pct": 99.01,
         "n_stress": 101,
         "pnl_percentiles": [
@@ -2764,10 +2839,10 @@
       },
       {
         "k_atr": 1.25,
-        "distance_pct": 4.975,
+        "distance_pct": 4.981,
         "ordinary_pct": 0.5153,
         "stress_pct": -7.1222,
-        "cash_released_in_stress_pct": 91.262,
+        "cash_released_in_stress_pct": 91.256,
         "exit_rate_in_stress_pct": 96.04,
         "n_stress": 101,
         "pnl_percentiles": [
@@ -2877,10 +2952,10 @@
       },
       {
         "k_atr": 1.5,
-        "distance_pct": 5.97,
+        "distance_pct": 5.977,
         "ordinary_pct": 0.6742,
         "stress_pct": -8.13,
-        "cash_released_in_stress_pct": 87.513,
+        "cash_released_in_stress_pct": 87.507,
         "exit_rate_in_stress_pct": 93.07,
         "n_stress": 101,
         "pnl_percentiles": [
@@ -2990,10 +3065,10 @@
       },
       {
         "k_atr": 2.0,
-        "distance_pct": 7.96,
+        "distance_pct": 7.969,
         "ordinary_pct": 0.7751,
         "stress_pct": -9.6917,
-        "cash_released_in_stress_pct": 73.814,
+        "cash_released_in_stress_pct": 73.807,
         "exit_rate_in_stress_pct": 80.2,
         "n_stress": 101,
         "pnl_percentiles": [
@@ -3103,10 +3178,10 @@
       },
       {
         "k_atr": 2.5,
-        "distance_pct": 9.95,
+        "distance_pct": 9.961,
         "ordinary_pct": 0.8728,
         "stress_pct": -10.0902,
-        "cash_released_in_stress_pct": 55.278,
+        "cash_released_in_stress_pct": 55.271,
         "exit_rate_in_stress_pct": 61.39,
         "n_stress": 101,
         "pnl_percentiles": [
@@ -3216,10 +3291,10 @@
       },
       {
         "k_atr": 3.0,
-        "distance_pct": 11.94,
+        "distance_pct": 11.953,
         "ordinary_pct": 0.9633,
         "stress_pct": -9.997,
-        "cash_released_in_stress_pct": 36.619,
+        "cash_released_in_stress_pct": 36.613,
         "exit_rate_in_stress_pct": 41.58,
         "n_stress": 101,
         "pnl_percentiles": [
@@ -3329,10 +3404,10 @@
       },
       {
         "k_atr": 4.0,
-        "distance_pct": 15.92,
+        "distance_pct": 15.938,
         "ordinary_pct": 1.0175,
         "stress_pct": -9.7237,
-        "cash_released_in_stress_pct": 20.812,
+        "cash_released_in_stress_pct": 20.807,
         "exit_rate_in_stress_pct": 24.75,
         "n_stress": 101,
         "pnl_percentiles": [
@@ -3442,10 +3517,10 @@
       },
       {
         "k_atr": 6.0,
-        "distance_pct": 23.88,
+        "distance_pct": 23.907,
         "ordinary_pct": 1.1086,
         "stress_pct": -8.8121,
-        "cash_released_in_stress_pct": 6.783,
+        "cash_released_in_stress_pct": 6.781,
         "exit_rate_in_stress_pct": 8.91,
         "n_stress": 101,
         "pnl_percentiles": [
@@ -3609,7 +3684,7 @@
           "distance_pct": 0.199,
           "ordinary_pct": 0.0263,
           "stress_pct": -0.2072,
-          "cash_released_in_stress_pct": 98.823,
+          "cash_released_in_stress_pct": 98.822,
           "exit_rate_in_stress_pct": 99.02,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -3722,7 +3797,7 @@
           "distance_pct": 0.398,
           "ordinary_pct": 0.0594,
           "stress_pct": -0.4055,
-          "cash_released_in_stress_pct": 96.673,
+          "cash_released_in_stress_pct": 96.672,
           "exit_rate_in_stress_pct": 97.06,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -3832,7 +3907,7 @@
         },
         {
           "k_atr": 0.15,
-          "distance_pct": 0.597,
+          "distance_pct": 0.598,
           "ordinary_pct": 0.0854,
           "stress_pct": -0.6035,
           "cash_released_in_stress_pct": 94.53,
@@ -3945,10 +4020,10 @@
         },
         {
           "k_atr": 0.2,
-          "distance_pct": 0.796,
+          "distance_pct": 0.797,
           "ordinary_pct": 0.0722,
           "stress_pct": -0.772,
-          "cash_released_in_stress_pct": 92.396,
+          "cash_released_in_stress_pct": 92.395,
           "exit_rate_in_stress_pct": 93.14,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -4058,10 +4133,10 @@
         },
         {
           "k_atr": 0.25,
-          "distance_pct": 0.995,
+          "distance_pct": 0.996,
           "ordinary_pct": 0.0849,
           "stress_pct": -0.9361,
-          "cash_released_in_stress_pct": 88.328,
+          "cash_released_in_stress_pct": 88.327,
           "exit_rate_in_stress_pct": 89.22,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -4171,10 +4246,10 @@
         },
         {
           "k_atr": 0.35,
-          "distance_pct": 1.393,
+          "distance_pct": 1.395,
           "ordinary_pct": 0.095,
           "stress_pct": -1.3211,
-          "cash_released_in_stress_pct": 86.039,
+          "cash_released_in_stress_pct": 86.038,
           "exit_rate_in_stress_pct": 87.25,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -4284,10 +4359,10 @@
         },
         {
           "k_atr": 0.5,
-          "distance_pct": 1.99,
+          "distance_pct": 1.992,
           "ordinary_pct": 0.12,
           "stress_pct": -1.8325,
-          "cash_released_in_stress_pct": 75.91,
+          "cash_released_in_stress_pct": 75.908,
           "exit_rate_in_stress_pct": 77.45,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -4397,10 +4472,10 @@
         },
         {
           "k_atr": 0.75,
-          "distance_pct": 2.985,
+          "distance_pct": 2.988,
           "ordinary_pct": 0.1182,
           "stress_pct": -2.2631,
-          "cash_released_in_stress_pct": 51.361,
+          "cash_released_in_stress_pct": 51.359,
           "exit_rate_in_stress_pct": 52.94,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -4510,10 +4585,10 @@
         },
         {
           "k_atr": 1.0,
-          "distance_pct": 3.98,
+          "distance_pct": 3.984,
           "ordinary_pct": 0.0817,
           "stress_pct": -2.5596,
-          "cash_released_in_stress_pct": 36.714,
+          "cash_released_in_stress_pct": 36.712,
           "exit_rate_in_stress_pct": 38.24,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -4623,10 +4698,10 @@
         },
         {
           "k_atr": 1.25,
-          "distance_pct": 4.975,
+          "distance_pct": 4.981,
           "ordinary_pct": 0.0711,
           "stress_pct": -2.7812,
-          "cash_released_in_stress_pct": 24.222,
+          "cash_released_in_stress_pct": 24.221,
           "exit_rate_in_stress_pct": 25.49,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -4736,10 +4811,10 @@
         },
         {
           "k_atr": 1.5,
-          "distance_pct": 5.97,
+          "distance_pct": 5.977,
           "ordinary_pct": 0.0957,
           "stress_pct": -2.7703,
-          "cash_released_in_stress_pct": 12.906,
+          "cash_released_in_stress_pct": 12.905,
           "exit_rate_in_stress_pct": 13.73,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -4849,10 +4924,10 @@
         },
         {
           "k_atr": 2.0,
-          "distance_pct": 7.96,
+          "distance_pct": 7.969,
           "ordinary_pct": 0.1113,
           "stress_pct": -2.7997,
-          "cash_released_in_stress_pct": 4.512,
+          "cash_released_in_stress_pct": 4.511,
           "exit_rate_in_stress_pct": 4.9,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -4962,10 +5037,10 @@
         },
         {
           "k_atr": 2.5,
-          "distance_pct": 9.95,
+          "distance_pct": 9.961,
           "ordinary_pct": 0.111,
           "stress_pct": -2.8566,
-          "cash_released_in_stress_pct": 2.649,
+          "cash_released_in_stress_pct": 2.648,
           "exit_rate_in_stress_pct": 2.94,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -5075,7 +5150,7 @@
         },
         {
           "k_atr": 3.0,
-          "distance_pct": 11.94,
+          "distance_pct": 11.953,
           "ordinary_pct": 0.1169,
           "stress_pct": -2.7978,
           "cash_released_in_stress_pct": 0.863,
@@ -5188,7 +5263,7 @@
         },
         {
           "k_atr": 4.0,
-          "distance_pct": 15.92,
+          "distance_pct": 15.938,
           "ordinary_pct": 0.1099,
           "stress_pct": -2.8681,
           "cash_released_in_stress_pct": 0.824,
@@ -5301,7 +5376,7 @@
         },
         {
           "k_atr": 6.0,
-          "distance_pct": 23.88,
+          "distance_pct": 23.907,
           "ordinary_pct": 0.1079,
           "stress_pct": -2.8871,
           "cash_released_in_stress_pct": 0.0,
@@ -5450,7 +5525,7 @@
         "plateau_ordinary_atr": 0.15,
         "plateau_ordinary_pct": 0.12,
         "cash_floor_pct": 79.058,
-        "cash_max_in_stress_pct": 98.823,
+        "cash_max_in_stress_pct": 98.822,
         "cash_floor_frac_of_max": 0.8,
         "degenerate": false,
         "eps": 0.05,
@@ -5471,7 +5546,7 @@
           "distance_pct": 0.199,
           "ordinary_pct": 0.0246,
           "stress_pct": -0.1648,
-          "cash_released_in_stress_pct": 98.823,
+          "cash_released_in_stress_pct": 98.822,
           "exit_rate_in_stress_pct": 99.02,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -5584,7 +5659,7 @@
           "distance_pct": 0.398,
           "ordinary_pct": 0.1106,
           "stress_pct": -0.4022,
-          "cash_released_in_stress_pct": 98.626,
+          "cash_released_in_stress_pct": 98.625,
           "exit_rate_in_stress_pct": 99.02,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -5694,7 +5769,7 @@
         },
         {
           "k_atr": 0.15,
-          "distance_pct": 0.597,
+          "distance_pct": 0.598,
           "ordinary_pct": 0.1534,
           "stress_pct": -0.7647,
           "cash_released_in_stress_pct": 98.428,
@@ -5807,7 +5882,7 @@
         },
         {
           "k_atr": 0.2,
-          "distance_pct": 0.796,
+          "distance_pct": 0.797,
           "ordinary_pct": 0.0875,
           "stress_pct": -1.3255,
           "cash_released_in_stress_pct": 98.231,
@@ -5920,10 +5995,10 @@
         },
         {
           "k_atr": 0.25,
-          "distance_pct": 0.995,
+          "distance_pct": 0.996,
           "ordinary_pct": 0.1095,
           "stress_pct": -1.5315,
-          "cash_released_in_stress_pct": 96.093,
+          "cash_released_in_stress_pct": 96.092,
           "exit_rate_in_stress_pct": 97.06,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -6033,10 +6108,10 @@
         },
         {
           "k_atr": 0.35,
-          "distance_pct": 1.393,
+          "distance_pct": 1.395,
           "ordinary_pct": 0.1992,
           "stress_pct": -1.9679,
-          "cash_released_in_stress_pct": 94.74,
+          "cash_released_in_stress_pct": 94.739,
           "exit_rate_in_stress_pct": 96.08,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -6146,10 +6221,10 @@
         },
         {
           "k_atr": 0.5,
-          "distance_pct": 1.99,
+          "distance_pct": 1.992,
           "ordinary_pct": 0.2548,
           "stress_pct": -2.6785,
-          "cash_released_in_stress_pct": 91.284,
+          "cash_released_in_stress_pct": 91.282,
           "exit_rate_in_stress_pct": 93.14,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -6259,10 +6334,10 @@
         },
         {
           "k_atr": 0.75,
-          "distance_pct": 2.985,
+          "distance_pct": 2.988,
           "ordinary_pct": 0.304,
           "stress_pct": -3.6357,
-          "cash_released_in_stress_pct": 84.65,
+          "cash_released_in_stress_pct": 84.647,
           "exit_rate_in_stress_pct": 87.25,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -6372,10 +6447,10 @@
         },
         {
           "k_atr": 1.0,
-          "distance_pct": 3.98,
+          "distance_pct": 3.984,
           "ordinary_pct": 0.2524,
           "stress_pct": -4.459,
-          "cash_released_in_stress_pct": 75.31,
+          "cash_released_in_stress_pct": 75.306,
           "exit_rate_in_stress_pct": 78.43,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -6485,10 +6560,10 @@
         },
         {
           "k_atr": 1.25,
-          "distance_pct": 4.975,
+          "distance_pct": 4.981,
           "ordinary_pct": 0.2442,
           "stress_pct": -5.0213,
-          "cash_released_in_stress_pct": 63.35,
+          "cash_released_in_stress_pct": 63.346,
           "exit_rate_in_stress_pct": 66.67,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -6598,10 +6673,10 @@
         },
         {
           "k_atr": 1.5,
-          "distance_pct": 5.97,
+          "distance_pct": 5.977,
           "ordinary_pct": 0.2982,
           "stress_pct": -5.4144,
-          "cash_released_in_stress_pct": 52.546,
+          "cash_released_in_stress_pct": 52.542,
           "exit_rate_in_stress_pct": 55.88,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -6711,10 +6786,10 @@
         },
         {
           "k_atr": 2.0,
-          "distance_pct": 7.96,
+          "distance_pct": 7.969,
           "ordinary_pct": 0.3433,
           "stress_pct": -5.9427,
-          "cash_released_in_stress_pct": 32.485,
+          "cash_released_in_stress_pct": 32.482,
           "exit_rate_in_stress_pct": 35.29,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -6824,10 +6899,10 @@
         },
         {
           "k_atr": 2.5,
-          "distance_pct": 9.95,
+          "distance_pct": 9.961,
           "ordinary_pct": 0.3512,
           "stress_pct": -5.9641,
-          "cash_released_in_stress_pct": 16.774,
+          "cash_released_in_stress_pct": 16.772,
           "exit_rate_in_stress_pct": 18.63,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -6937,10 +7012,10 @@
         },
         {
           "k_atr": 3.0,
-          "distance_pct": 11.94,
+          "distance_pct": 11.953,
           "ordinary_pct": 0.364,
           "stress_pct": -5.8628,
-          "cash_released_in_stress_pct": 7.77,
+          "cash_released_in_stress_pct": 7.769,
           "exit_rate_in_stress_pct": 8.82,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -7050,7 +7125,7 @@
         },
         {
           "k_atr": 4.0,
-          "distance_pct": 15.92,
+          "distance_pct": 15.938,
           "ordinary_pct": 0.3794,
           "stress_pct": -5.7099,
           "cash_released_in_stress_pct": 3.297,
@@ -7163,10 +7238,10 @@
         },
         {
           "k_atr": 6.0,
-          "distance_pct": 23.88,
+          "distance_pct": 23.907,
           "ordinary_pct": 0.3762,
           "stress_pct": -5.7415,
-          "cash_released_in_stress_pct": 1.493,
+          "cash_released_in_stress_pct": 1.492,
           "exit_rate_in_stress_pct": 1.96,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -7312,7 +7387,7 @@
         "plateau_ordinary_atr": 2.0,
         "plateau_ordinary_pct": 0.3794,
         "cash_floor_pct": 79.058,
-        "cash_max_in_stress_pct": 98.823,
+        "cash_max_in_stress_pct": 98.822,
         "cash_floor_frac_of_max": 0.8,
         "degenerate": false,
         "eps": 0.05,
@@ -7446,7 +7521,7 @@
           "distance_pct": 0.398,
           "ordinary_pct": 0.0691,
           "stress_pct": -0.4296,
-          "cash_released_in_stress_pct": 98.626,
+          "cash_released_in_stress_pct": 98.625,
           "exit_rate_in_stress_pct": 99.02,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -7556,7 +7631,7 @@
         },
         {
           "k_atr": 0.15,
-          "distance_pct": 0.597,
+          "distance_pct": 0.598,
           "ordinary_pct": 0.1231,
           "stress_pct": -0.7834,
           "cash_released_in_stress_pct": 98.428,
@@ -7669,10 +7744,10 @@
         },
         {
           "k_atr": 0.2,
-          "distance_pct": 0.796,
+          "distance_pct": 0.797,
           "ordinary_pct": 0.0483,
           "stress_pct": -1.3,
-          "cash_released_in_stress_pct": 97.259,
+          "cash_released_in_stress_pct": 97.258,
           "exit_rate_in_stress_pct": 98.04,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -7782,10 +7857,10 @@
         },
         {
           "k_atr": 0.25,
-          "distance_pct": 0.995,
+          "distance_pct": 0.996,
           "ordinary_pct": 0.0392,
           "stress_pct": -1.8802,
-          "cash_released_in_stress_pct": 97.064,
+          "cash_released_in_stress_pct": 97.063,
           "exit_rate_in_stress_pct": 98.04,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -7895,10 +7970,10 @@
         },
         {
           "k_atr": 0.35,
-          "distance_pct": 1.393,
+          "distance_pct": 1.395,
           "ordinary_pct": 0.2007,
           "stress_pct": -2.2981,
-          "cash_released_in_stress_pct": 96.674,
+          "cash_released_in_stress_pct": 96.672,
           "exit_rate_in_stress_pct": 98.04,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -8008,10 +8083,10 @@
         },
         {
           "k_atr": 0.5,
-          "distance_pct": 1.99,
+          "distance_pct": 1.992,
           "ordinary_pct": 0.2794,
           "stress_pct": -3.0547,
-          "cash_released_in_stress_pct": 96.088,
+          "cash_released_in_stress_pct": 96.086,
           "exit_rate_in_stress_pct": 98.04,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -8121,10 +8196,10 @@
         },
         {
           "k_atr": 0.75,
-          "distance_pct": 2.985,
+          "distance_pct": 2.988,
           "ordinary_pct": 0.3424,
           "stress_pct": -4.0681,
-          "cash_released_in_stress_pct": 92.259,
+          "cash_released_in_stress_pct": 92.256,
           "exit_rate_in_stress_pct": 95.1,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -8234,10 +8309,10 @@
         },
         {
           "k_atr": 1.0,
-          "distance_pct": 3.98,
+          "distance_pct": 3.984,
           "ordinary_pct": 0.3094,
           "stress_pct": -5.0457,
-          "cash_released_in_stress_pct": 87.548,
+          "cash_released_in_stress_pct": 87.544,
           "exit_rate_in_stress_pct": 91.18,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -8347,10 +8422,10 @@
         },
         {
           "k_atr": 1.25,
-          "distance_pct": 4.975,
+          "distance_pct": 4.981,
           "ordinary_pct": 0.3639,
           "stress_pct": -5.8479,
-          "cash_released_in_stress_pct": 81.051,
+          "cash_released_in_stress_pct": 81.046,
           "exit_rate_in_stress_pct": 85.29,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -8460,10 +8535,10 @@
         },
         {
           "k_atr": 1.5,
-          "distance_pct": 5.97,
+          "distance_pct": 5.977,
           "ordinary_pct": 0.4201,
           "stress_pct": -6.5438,
-          "cash_released_in_stress_pct": 75.593,
+          "cash_released_in_stress_pct": 75.587,
           "exit_rate_in_stress_pct": 80.39,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -8573,10 +8648,10 @@
         },
         {
           "k_atr": 2.0,
-          "distance_pct": 7.96,
+          "distance_pct": 7.969,
           "ordinary_pct": 0.5142,
           "stress_pct": -7.3391,
-          "cash_released_in_stress_pct": 54.141,
+          "cash_released_in_stress_pct": 54.136,
           "exit_rate_in_stress_pct": 58.82,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -8686,10 +8761,10 @@
         },
         {
           "k_atr": 2.5,
-          "distance_pct": 9.95,
+          "distance_pct": 9.961,
           "ordinary_pct": 0.5354,
           "stress_pct": -7.7927,
-          "cash_released_in_stress_pct": 32.665,
+          "cash_released_in_stress_pct": 32.661,
           "exit_rate_in_stress_pct": 36.27,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -8799,10 +8874,10 @@
         },
         {
           "k_atr": 3.0,
-          "distance_pct": 11.94,
+          "distance_pct": 11.953,
           "ordinary_pct": 0.5712,
           "stress_pct": -7.6192,
-          "cash_released_in_stress_pct": 18.13,
+          "cash_released_in_stress_pct": 18.127,
           "exit_rate_in_stress_pct": 20.59,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -8912,10 +8987,10 @@
         },
         {
           "k_atr": 4.0,
-          "distance_pct": 15.92,
+          "distance_pct": 15.938,
           "ordinary_pct": 0.5757,
           "stress_pct": -7.5746,
-          "cash_released_in_stress_pct": 9.892,
+          "cash_released_in_stress_pct": 9.89,
           "exit_rate_in_stress_pct": 11.76,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -9025,10 +9100,10 @@
         },
         {
           "k_atr": 6.0,
-          "distance_pct": 23.88,
+          "distance_pct": 23.907,
           "ordinary_pct": 0.6262,
           "stress_pct": -7.0737,
-          "cash_released_in_stress_pct": 2.985,
+          "cash_released_in_stress_pct": 2.984,
           "exit_rate_in_stress_pct": 3.92,
           "n_stress": 102,
           "pnl_percentiles": [
@@ -9416,10 +9491,10 @@
         },
         {
           "k_atr": 0.15,
-          "distance_pct": 0.597,
+          "distance_pct": 0.598,
           "ordinary_pct": 0.1663,
           "stress_pct": -0.9683,
-          "cash_released_in_stress_pct": 99.403,
+          "cash_released_in_stress_pct": 99.402,
           "exit_rate_in_stress_pct": 100.0,
           "n_stress": 101,
           "pnl_percentiles": [
@@ -9529,10 +9604,10 @@
         },
         {
           "k_atr": 0.2,
-          "distance_pct": 0.796,
+          "distance_pct": 0.797,
           "ordinary_pct": 0.1259,
           "stress_pct": -1.5157,
-          "cash_released_in_stress_pct": 99.204,
+          "cash_released_in_stress_pct": 99.203,
           "exit_rate_in_stress_pct": 100.0,
           "n_stress": 101,
           "pnl_percentiles": [
@@ -9642,10 +9717,10 @@
         },
         {
           "k_atr": 0.25,
-          "distance_pct": 0.995,
+          "distance_pct": 0.996,
           "ordinary_pct": 0.1187,
           "stress_pct": -2.147,
-          "cash_released_in_stress_pct": 99.005,
+          "cash_released_in_stress_pct": 99.004,
           "exit_rate_in_stress_pct": 100.0,
           "n_stress": 101,
           "pnl_percentiles": [
@@ -9755,10 +9830,10 @@
         },
         {
           "k_atr": 0.35,
-          "distance_pct": 1.393,
+          "distance_pct": 1.395,
           "ordinary_pct": 0.3092,
           "stress_pct": -2.5902,
-          "cash_released_in_stress_pct": 98.607,
+          "cash_released_in_stress_pct": 98.605,
           "exit_rate_in_stress_pct": 100.0,
           "n_stress": 101,
           "pnl_percentiles": [
@@ -9868,10 +9943,10 @@
         },
         {
           "k_atr": 0.5,
-          "distance_pct": 1.99,
+          "distance_pct": 1.992,
           "ordinary_pct": 0.4418,
           "stress_pct": -3.3576,
-          "cash_released_in_stress_pct": 98.01,
+          "cash_released_in_stress_pct": 98.008,
           "exit_rate_in_stress_pct": 100.0,
           "n_stress": 101,
           "pnl_percentiles": [
@@ -9981,10 +10056,10 @@
         },
         {
           "k_atr": 0.75,
-          "distance_pct": 2.985,
+          "distance_pct": 2.988,
           "ordinary_pct": 0.4783,
           "stress_pct": -5.0448,
-          "cash_released_in_stress_pct": 97.015,
+          "cash_released_in_stress_pct": 97.012,
           "exit_rate_in_stress_pct": 100.0,
           "n_stress": 101,
           "pnl_percentiles": [
@@ -10094,10 +10169,10 @@
         },
         {
           "k_atr": 1.0,
-          "distance_pct": 3.98,
+          "distance_pct": 3.984,
           "ordinary_pct": 0.4721,
           "stress_pct": -6.0799,
-          "cash_released_in_stress_pct": 95.069,
+          "cash_released_in_stress_pct": 95.065,
           "exit_rate_in_stress_pct": 99.01,
           "n_stress": 101,
           "pnl_percentiles": [
@@ -10207,10 +10282,10 @@
         },
         {
           "k_atr": 1.25,
-          "distance_pct": 4.975,
+          "distance_pct": 4.981,
           "ordinary_pct": 0.5153,
           "stress_pct": -7.1222,
-          "cash_released_in_stress_pct": 91.262,
+          "cash_released_in_stress_pct": 91.256,
           "exit_rate_in_stress_pct": 96.04,
           "n_stress": 101,
           "pnl_percentiles": [
@@ -10320,10 +10395,10 @@
         },
         {
           "k_atr": 1.5,
-          "distance_pct": 5.97,
+          "distance_pct": 5.977,
           "ordinary_pct": 0.6742,
           "stress_pct": -8.13,
-          "cash_released_in_stress_pct": 87.513,
+          "cash_released_in_stress_pct": 87.507,
           "exit_rate_in_stress_pct": 93.07,
           "n_stress": 101,
           "pnl_percentiles": [
@@ -10433,10 +10508,10 @@
         },
         {
           "k_atr": 2.0,
-          "distance_pct": 7.96,
+          "distance_pct": 7.969,
           "ordinary_pct": 0.7751,
           "stress_pct": -9.6917,
-          "cash_released_in_stress_pct": 73.814,
+          "cash_released_in_stress_pct": 73.807,
           "exit_rate_in_stress_pct": 80.2,
           "n_stress": 101,
           "pnl_percentiles": [
@@ -10546,10 +10621,10 @@
         },
         {
           "k_atr": 2.5,
-          "distance_pct": 9.95,
+          "distance_pct": 9.961,
           "ordinary_pct": 0.8728,
           "stress_pct": -10.0902,
-          "cash_released_in_stress_pct": 55.278,
+          "cash_released_in_stress_pct": 55.271,
           "exit_rate_in_stress_pct": 61.39,
           "n_stress": 101,
           "pnl_percentiles": [
@@ -10659,10 +10734,10 @@
         },
         {
           "k_atr": 3.0,
-          "distance_pct": 11.94,
+          "distance_pct": 11.953,
           "ordinary_pct": 0.9633,
           "stress_pct": -9.997,
-          "cash_released_in_stress_pct": 36.619,
+          "cash_released_in_stress_pct": 36.613,
           "exit_rate_in_stress_pct": 41.58,
           "n_stress": 101,
           "pnl_percentiles": [
@@ -10772,10 +10847,10 @@
         },
         {
           "k_atr": 4.0,
-          "distance_pct": 15.92,
+          "distance_pct": 15.938,
           "ordinary_pct": 1.0175,
           "stress_pct": -9.7237,
-          "cash_released_in_stress_pct": 20.812,
+          "cash_released_in_stress_pct": 20.807,
           "exit_rate_in_stress_pct": 24.75,
           "n_stress": 101,
           "pnl_percentiles": [
@@ -10885,10 +10960,10 @@
         },
         {
           "k_atr": 6.0,
-          "distance_pct": 23.88,
+          "distance_pct": 23.907,
           "ordinary_pct": 1.1086,
           "stress_pct": -8.8121,
-          "cash_released_in_stress_pct": 6.783,
+          "cash_released_in_stress_pct": 6.781,
           "exit_rate_in_stress_pct": 8.91,
           "n_stress": 101,
           "pnl_percentiles": [
@@ -11274,10 +11349,10 @@
         },
         {
           "k_atr": 0.15,
-          "distance_pct": 0.597,
+          "distance_pct": 0.598,
           "ordinary_pct": 0.2694,
           "stress_pct": -0.898,
-          "cash_released_in_stress_pct": 99.403,
+          "cash_released_in_stress_pct": 99.402,
           "exit_rate_in_stress_pct": 100.0,
           "n_stress": 101,
           "pnl_percentiles": [
@@ -11387,10 +11462,10 @@
         },
         {
           "k_atr": 0.2,
-          "distance_pct": 0.796,
+          "distance_pct": 0.797,
           "ordinary_pct": 0.1971,
           "stress_pct": -1.4391,
-          "cash_released_in_stress_pct": 99.204,
+          "cash_released_in_stress_pct": 99.203,
           "exit_rate_in_stress_pct": 100.0,
           "n_stress": 101,
           "pnl_percentiles": [
@@ -11500,10 +11575,10 @@
         },
         {
           "k_atr": 0.25,
-          "distance_pct": 0.995,
+          "distance_pct": 0.996,
           "ordinary_pct": 0.1709,
           "stress_pct": -1.9981,
-          "cash_released_in_stress_pct": 99.005,
+          "cash_released_in_stress_pct": 99.004,
           "exit_rate_in_stress_pct": 100.0,
           "n_stress": 101,
           "pnl_percentiles": [
@@ -11613,10 +11688,10 @@
         },
         {
           "k_atr": 0.35,
-          "distance_pct": 1.393,
+          "distance_pct": 1.395,
           "ordinary_pct": 0.4172,
           "stress_pct": -2.3831,
-          "cash_released_in_stress_pct": 98.607,
+          "cash_released_in_stress_pct": 98.605,
           "exit_rate_in_stress_pct": 100.0,
           "n_stress": 101,
           "pnl_percentiles": [
@@ -11726,10 +11801,10 @@
         },
         {
           "k_atr": 0.5,
-          "distance_pct": 1.99,
+          "distance_pct": 1.992,
           "ordinary_pct": 0.6914,
           "stress_pct": -3.1242,
-          "cash_released_in_stress_pct": 98.01,
+          "cash_released_in_stress_pct": 98.008,
           "exit_rate_in_stress_pct": 100.0,
           "n_stress": 101,
           "pnl_percentiles": [
@@ -11839,10 +11914,10 @@
         },
         {
           "k_atr": 0.75,
-          "distance_pct": 2.985,
+          "distance_pct": 2.988,
           "ordinary_pct": 0.8242,
           "stress_pct": -4.8672,
-          "cash_released_in_stress_pct": 97.015,
+          "cash_released_in_stress_pct": 97.012,
           "exit_rate_in_stress_pct": 100.0,
           "n_stress": 101,
           "pnl_percentiles": [
@@ -11952,10 +12027,10 @@
         },
         {
           "k_atr": 1.0,
-          "distance_pct": 3.98,
+          "distance_pct": 3.984,
           "ordinary_pct": 0.8629,
           "stress_pct": -5.8969,
-          "cash_released_in_stress_pct": 96.02,
+          "cash_released_in_stress_pct": 96.016,
           "exit_rate_in_stress_pct": 100.0,
           "n_stress": 101,
           "pnl_percentiles": [
@@ -12065,10 +12140,10 @@
         },
         {
           "k_atr": 1.25,
-          "distance_pct": 4.975,
+          "distance_pct": 4.981,
           "ordinary_pct": 0.9644,
           "stress_pct": -7.2994,
-          "cash_released_in_stress_pct": 95.025,
+          "cash_released_in_stress_pct": 95.019,
           "exit_rate_in_stress_pct": 100.0,
           "n_stress": 101,
           "pnl_percentiles": [
@@ -12178,10 +12253,10 @@
         },
         {
           "k_atr": 1.5,
-          "distance_pct": 5.97,
+          "distance_pct": 5.977,
           "ordinary_pct": 1.0732,
           "stress_pct": -8.352,
-          "cash_released_in_stress_pct": 94.03,
+          "cash_released_in_stress_pct": 94.023,
           "exit_rate_in_stress_pct": 100.0,
           "n_stress": 101,
           "pnl_percentiles": [
@@ -12291,10 +12366,10 @@
         },
         {
           "k_atr": 2.0,
-          "distance_pct": 7.96,
+          "distance_pct": 7.969,
           "ordinary_pct": 1.428,
           "stress_pct": -10.5343,
-          "cash_released_in_stress_pct": 91.129,
+          "cash_released_in_stress_pct": 91.12,
           "exit_rate_in_stress_pct": 99.01,
           "n_stress": 101,
           "pnl_percentiles": [
@@ -12404,10 +12479,10 @@
         },
         {
           "k_atr": 2.5,
-          "distance_pct": 9.95,
+          "distance_pct": 9.961,
           "ordinary_pct": 1.6482,
           "stress_pct": -12.4785,
-          "cash_released_in_stress_pct": 80.243,
+          "cash_released_in_stress_pct": 80.233,
           "exit_rate_in_stress_pct": 89.11,
           "n_stress": 101,
           "pnl_percentiles": [
@@ -12517,10 +12592,10 @@
         },
         {
           "k_atr": 3.0,
-          "distance_pct": 11.94,
+          "distance_pct": 11.953,
           "ordinary_pct": 1.8554,
           "stress_pct": -13.8144,
-          "cash_released_in_stress_pct": 69.751,
+          "cash_released_in_stress_pct": 69.74,
           "exit_rate_in_stress_pct": 79.21,
           "n_stress": 101,
           "pnl_percentiles": [
@@ -12630,10 +12705,10 @@
         },
         {
           "k_atr": 4.0,
-          "distance_pct": 15.92,
+          "distance_pct": 15.938,
           "ordinary_pct": 2.0796,
           "stress_pct": -13.4104,
-          "cash_released_in_stress_pct": 49.116,
+          "cash_released_in_stress_pct": 49.106,
           "exit_rate_in_stress_pct": 58.42,
           "n_stress": 101,
           "pnl_percentiles": [
@@ -12743,10 +12818,10 @@
         },
         {
           "k_atr": 6.0,
-          "distance_pct": 23.88,
+          "distance_pct": 23.907,
           "ordinary_pct": 2.3284,
           "stress_pct": -11.4885,
-          "cash_released_in_stress_pct": 16.581,
+          "cash_released_in_stress_pct": 16.575,
           "exit_rate_in_stress_pct": 21.78,
           "n_stress": 101,
           "pnl_percentiles": [
@@ -13133,10 +13208,10 @@
         },
         {
           "k_atr": 0.15,
-          "distance_pct": 0.597,
+          "distance_pct": 0.598,
           "ordinary_pct": 0.3935,
           "stress_pct": -0.7862,
-          "cash_released_in_stress_pct": 99.403,
+          "cash_released_in_stress_pct": 99.402,
           "exit_rate_in_stress_pct": 100.0,
           "n_stress": 100,
           "pnl_percentiles": [
@@ -13246,10 +13321,10 @@
         },
         {
           "k_atr": 0.2,
-          "distance_pct": 0.796,
+          "distance_pct": 0.797,
           "ordinary_pct": 0.3853,
           "stress_pct": -1.3244,
-          "cash_released_in_stress_pct": 99.204,
+          "cash_released_in_stress_pct": 99.203,
           "exit_rate_in_stress_pct": 100.0,
           "n_stress": 100,
           "pnl_percentiles": [
@@ -13359,10 +13434,10 @@
         },
         {
           "k_atr": 0.25,
-          "distance_pct": 0.995,
+          "distance_pct": 0.996,
           "ordinary_pct": 0.3306,
           "stress_pct": -1.8711,
-          "cash_released_in_stress_pct": 99.005,
+          "cash_released_in_stress_pct": 99.004,
           "exit_rate_in_stress_pct": 100.0,
           "n_stress": 100,
           "pnl_percentiles": [
@@ -13472,10 +13547,10 @@
         },
         {
           "k_atr": 0.35,
-          "distance_pct": 1.393,
+          "distance_pct": 1.395,
           "ordinary_pct": 0.7312,
           "stress_pct": -2.2681,
-          "cash_released_in_stress_pct": 98.607,
+          "cash_released_in_stress_pct": 98.605,
           "exit_rate_in_stress_pct": 100.0,
           "n_stress": 100,
           "pnl_percentiles": [
@@ -13585,10 +13660,10 @@
         },
         {
           "k_atr": 0.5,
-          "distance_pct": 1.99,
+          "distance_pct": 1.992,
           "ordinary_pct": 1.2376,
           "stress_pct": -2.9135,
-          "cash_released_in_stress_pct": 98.01,
+          "cash_released_in_stress_pct": 98.008,
           "exit_rate_in_stress_pct": 100.0,
           "n_stress": 100,
           "pnl_percentiles": [
@@ -13698,10 +13773,10 @@
         },
         {
           "k_atr": 0.75,
-          "distance_pct": 2.985,
+          "distance_pct": 2.988,
           "ordinary_pct": 1.4553,
           "stress_pct": -4.5979,
-          "cash_released_in_stress_pct": 97.015,
+          "cash_released_in_stress_pct": 97.012,
           "exit_rate_in_stress_pct": 100.0,
           "n_stress": 100,
           "pnl_percentiles": [
@@ -13811,10 +13886,10 @@
         },
         {
           "k_atr": 1.0,
-          "distance_pct": 3.98,
+          "distance_pct": 3.984,
           "ordinary_pct": 1.6323,
           "stress_pct": -5.7199,
-          "cash_released_in_stress_pct": 96.02,
+          "cash_released_in_stress_pct": 96.016,
           "exit_rate_in_stress_pct": 100.0,
           "n_stress": 100,
           "pnl_percentiles": [
@@ -13924,10 +13999,10 @@
         },
         {
           "k_atr": 1.25,
-          "distance_pct": 4.975,
+          "distance_pct": 4.981,
           "ordinary_pct": 2.0946,
           "stress_pct": -7.1664,
-          "cash_released_in_stress_pct": 95.025,
+          "cash_released_in_stress_pct": 95.019,
           "exit_rate_in_stress_pct": 100.0,
           "n_stress": 100,
           "pnl_percentiles": [
@@ -14037,10 +14112,10 @@
         },
         {
           "k_atr": 1.5,
-          "distance_pct": 5.97,
+          "distance_pct": 5.977,
           "ordinary_pct": 2.4998,
           "stress_pct": -8.2856,
-          "cash_released_in_stress_pct": 94.03,
+          "cash_released_in_stress_pct": 94.023,
           "exit_rate_in_stress_pct": 100.0,
           "n_stress": 100,
           "pnl_percentiles": [
@@ -14150,10 +14225,10 @@
         },
         {
           "k_atr": 2.0,
-          "distance_pct": 7.96,
+          "distance_pct": 7.969,
           "ordinary_pct": 3.0142,
           "stress_pct": -10.7011,
-          "cash_released_in_stress_pct": 91.12,
+          "cash_released_in_stress_pct": 91.111,
           "exit_rate_in_stress_pct": 99.0,
           "n_stress": 100,
           "pnl_percentiles": [
@@ -14263,10 +14338,10 @@
         },
         {
           "k_atr": 2.5,
-          "distance_pct": 9.95,
+          "distance_pct": 9.961,
           "ordinary_pct": 3.3896,
           "stress_pct": -13.4414,
-          "cash_released_in_stress_pct": 87.349,
+          "cash_released_in_stress_pct": 87.338,
           "exit_rate_in_stress_pct": 97.0,
           "n_stress": 100,
           "pnl_percentiles": [
@@ -14376,10 +14451,10 @@
         },
         {
           "k_atr": 3.0,
-          "distance_pct": 11.94,
+          "distance_pct": 11.953,
           "ordinary_pct": 3.6002,
           "stress_pct": -17.0458,
-          "cash_released_in_stress_pct": 84.538,
+          "cash_released_in_stress_pct": 84.525,
           "exit_rate_in_stress_pct": 96.0,
           "n_stress": 100,
           "pnl_percentiles": [
@@ -14489,10 +14564,10 @@
         },
         {
           "k_atr": 4.0,
-          "distance_pct": 15.92,
+          "distance_pct": 15.938,
           "ordinary_pct": 3.9151,
           "stress_pct": -19.756,
-          "cash_released_in_stress_pct": 73.991,
+          "cash_released_in_stress_pct": 73.975,
           "exit_rate_in_stress_pct": 88.0,
           "n_stress": 100,
           "pnl_percentiles": [
@@ -14602,10 +14677,10 @@
         },
         {
           "k_atr": 6.0,
-          "distance_pct": 23.88,
+          "distance_pct": 23.907,
           "ordinary_pct": 4.6359,
           "stress_pct": -14.7942,
-          "cash_released_in_stress_pct": 38.821,
+          "cash_released_in_stress_pct": 38.808,
           "exit_rate_in_stress_pct": 51.0,
           "n_stress": 100,
           "pnl_percentiles": [
@@ -14760,9 +14835,9 @@
   },
   "atr_touch_table": {
     "available": true,
-    "reference_spot": 123.8,
+    "reference_spot": 123.66,
     "atr_14": 4.9271,
-    "atr_pct_of_price": 3.98,
+    "atr_pct_of_price": 3.984,
     "horizons": [
       1,
       2,
@@ -14784,7 +14859,7 @@
       {
         "k_atr": 0.05,
         "distance_pct": 0.199,
-        "stop_price_at_ref_spot": 123.5536,
+        "stop_price_at_ref_spot": 123.4136,
         "p_touch_pct": {
           "1": 91.81,
           "2": 94.57,
@@ -14821,7 +14896,7 @@
       {
         "k_atr": 0.1,
         "distance_pct": 0.398,
-        "stop_price_at_ref_spot": 123.3073,
+        "stop_price_at_ref_spot": 123.1673,
         "p_touch_pct": {
           "1": 83.93,
           "2": 88.65,
@@ -14857,8 +14932,8 @@
       },
       {
         "k_atr": 0.15,
-        "distance_pct": 0.597,
-        "stop_price_at_ref_spot": 123.0609,
+        "distance_pct": 0.598,
+        "stop_price_at_ref_spot": 122.9209,
         "p_touch_pct": {
           "1": 76.63,
           "2": 82.92,
@@ -14894,8 +14969,8 @@
       },
       {
         "k_atr": 0.2,
-        "distance_pct": 0.796,
-        "stop_price_at_ref_spot": 122.8146,
+        "distance_pct": 0.797,
+        "stop_price_at_ref_spot": 122.6746,
         "p_touch_pct": {
           "1": 70.41,
           "2": 79.47,
@@ -14931,8 +15006,8 @@
       },
       {
         "k_atr": 0.25,
-        "distance_pct": 0.995,
-        "stop_price_at_ref_spot": 122.5682,
+        "distance_pct": 0.996,
+        "stop_price_at_ref_spot": 122.4282,
         "p_touch_pct": {
           "1": 63.61,
           "2": 75.12,
@@ -14968,8 +15043,8 @@
       },
       {
         "k_atr": 0.35,
-        "distance_pct": 1.393,
-        "stop_price_at_ref_spot": 122.0755,
+        "distance_pct": 1.395,
+        "stop_price_at_ref_spot": 121.9355,
         "p_touch_pct": {
           "1": 52.17,
           "2": 65.75,
@@ -15005,8 +15080,8 @@
       },
       {
         "k_atr": 0.5,
-        "distance_pct": 1.99,
-        "stop_price_at_ref_spot": 121.3364,
+        "distance_pct": 1.992,
+        "stop_price_at_ref_spot": 121.1964,
         "p_touch_pct": {
           "1": 36.59,
           "2": 52.32,
@@ -15042,8 +15117,8 @@
       },
       {
         "k_atr": 0.75,
-        "distance_pct": 2.985,
-        "stop_price_at_ref_spot": 120.1046,
+        "distance_pct": 2.988,
+        "stop_price_at_ref_spot": 119.9646,
         "p_touch_pct": {
           "1": 19.72,
           "2": 35.83,
@@ -15079,8 +15154,8 @@
       },
       {
         "k_atr": 1.0,
-        "distance_pct": 3.98,
-        "stop_price_at_ref_spot": 118.8729,
+        "distance_pct": 3.984,
+        "stop_price_at_ref_spot": 118.7329,
         "p_touch_pct": {
           "1": 11.24,
           "2": 26.06,
@@ -15116,8 +15191,8 @@
       },
       {
         "k_atr": 1.25,
-        "distance_pct": 4.975,
-        "stop_price_at_ref_spot": 117.6411,
+        "distance_pct": 4.981,
+        "stop_price_at_ref_spot": 117.5011,
         "p_touch_pct": {
           "1": 6.31,
           "2": 17.57,
@@ -15153,8 +15228,8 @@
       },
       {
         "k_atr": 1.5,
-        "distance_pct": 5.97,
-        "stop_price_at_ref_spot": 116.4093,
+        "distance_pct": 5.977,
+        "stop_price_at_ref_spot": 116.2693,
         "p_touch_pct": {
           "1": 2.96,
           "2": 11.45,
@@ -15190,8 +15265,8 @@
       },
       {
         "k_atr": 2.0,
-        "distance_pct": 7.96,
-        "stop_price_at_ref_spot": 113.9457,
+        "distance_pct": 7.969,
+        "stop_price_at_ref_spot": 113.8057,
         "p_touch_pct": {
           "1": 0.79,
           "2": 4.34,
@@ -15227,8 +15302,8 @@
       },
       {
         "k_atr": 2.5,
-        "distance_pct": 9.95,
-        "stop_price_at_ref_spot": 111.4821,
+        "distance_pct": 9.961,
+        "stop_price_at_ref_spot": 111.3421,
         "p_touch_pct": {
           "1": 0.3,
           "2": 2.07,
@@ -15264,8 +15339,8 @@
       },
       {
         "k_atr": 3.0,
-        "distance_pct": 11.94,
-        "stop_price_at_ref_spot": 109.0186,
+        "distance_pct": 11.953,
+        "stop_price_at_ref_spot": 108.8786,
         "p_touch_pct": {
           "1": 0.1,
           "2": 0.89,
@@ -15301,8 +15376,8 @@
       },
       {
         "k_atr": 4.0,
-        "distance_pct": 15.92,
-        "stop_price_at_ref_spot": 104.0914,
+        "distance_pct": 15.938,
+        "stop_price_at_ref_spot": 103.9514,
         "p_touch_pct": {
           "1": 0.1,
           "2": 0.39,
@@ -15338,8 +15413,8 @@
       },
       {
         "k_atr": 6.0,
-        "distance_pct": 23.88,
-        "stop_price_at_ref_spot": 94.2371,
+        "distance_pct": 23.907,
+        "stop_price_at_ref_spot": 94.0971,
         "p_touch_pct": {
           "1": 0.0,
           "2": 0.2,
@@ -15376,7 +15451,7 @@
     ],
     "noise_floor": {
       "median_daily_excursion_atr": 0.371,
-      "median_daily_excursion_pct": 1.477,
+      "median_daily_excursion_pct": 1.478,
       "deep_noise_atr": 0.163,
       "quiet_atr": 0.672,
       "definition": "excursion adverse MEDIANE d'une seance, en ATR : la distance que le prix vient chercher une seance sur deux. Mesuree, pas modelisee — c'est exactement p(touche)=50 %% a l'horizon 1 seance.",
@@ -15395,247 +15470,247 @@
         "p75": {
           "k_atr": 0.163,
           "distance_pct": 0.649,
-          "stop_price_at_ref_spot": 122.9969
+          "stop_price_at_ref_spot": 122.8569
         },
         "p50": {
           "k_atr": 0.371,
-          "distance_pct": 1.477,
-          "stop_price_at_ref_spot": 121.972
+          "distance_pct": 1.478,
+          "stop_price_at_ref_spot": 121.832
         },
         "p45": {
           "k_atr": 0.419,
-          "distance_pct": 1.668,
-          "stop_price_at_ref_spot": 121.7355
+          "distance_pct": 1.669,
+          "stop_price_at_ref_spot": 121.5955
         },
         "p33": {
           "k_atr": 0.553,
-          "distance_pct": 2.201,
-          "stop_price_at_ref_spot": 121.0753
+          "distance_pct": 2.203,
+          "stop_price_at_ref_spot": 120.9353
         },
         "p25": {
           "k_atr": 0.672,
-          "distance_pct": 2.675,
-          "stop_price_at_ref_spot": 120.489
+          "distance_pct": 2.678,
+          "stop_price_at_ref_spot": 120.349
         },
         "p20": {
           "k_atr": 0.746,
-          "distance_pct": 2.969,
-          "stop_price_at_ref_spot": 120.1244
+          "distance_pct": 2.972,
+          "stop_price_at_ref_spot": 119.9844
         },
         "p10": {
           "k_atr": 1.063,
-          "distance_pct": 4.231,
-          "stop_price_at_ref_spot": 118.5624
+          "distance_pct": 4.235,
+          "stop_price_at_ref_spot": 118.4225
         },
         "p5": {
           "k_atr": 1.348,
-          "distance_pct": 5.365,
-          "stop_price_at_ref_spot": 117.1582
+          "distance_pct": 5.371,
+          "stop_price_at_ref_spot": 117.0182
         }
       },
       "2": {
         "p75": {
           "k_atr": 0.251,
-          "distance_pct": 0.999,
-          "stop_price_at_ref_spot": 122.5633
+          "distance_pct": 1.0,
+          "stop_price_at_ref_spot": 122.4233
         },
         "p50": {
           "k_atr": 0.535,
-          "distance_pct": 2.129,
-          "stop_price_at_ref_spot": 121.164
+          "distance_pct": 2.132,
+          "stop_price_at_ref_spot": 121.024
         },
         "p45": {
           "k_atr": 0.611,
-          "distance_pct": 2.432,
-          "stop_price_at_ref_spot": 120.7895
+          "distance_pct": 2.434,
+          "stop_price_at_ref_spot": 120.6495
         },
         "p33": {
           "k_atr": 0.822,
-          "distance_pct": 3.271,
-          "stop_price_at_ref_spot": 119.7499
+          "distance_pct": 3.275,
+          "stop_price_at_ref_spot": 119.6099
         },
         "p25": {
           "k_atr": 1.031,
-          "distance_pct": 4.103,
-          "stop_price_at_ref_spot": 118.7201
+          "distance_pct": 4.108,
+          "stop_price_at_ref_spot": 118.5801
         },
         "p20": {
           "k_atr": 1.178,
-          "distance_pct": 4.688,
-          "stop_price_at_ref_spot": 117.9958
+          "distance_pct": 4.694,
+          "stop_price_at_ref_spot": 117.8558
         },
         "p10": {
           "k_atr": 1.602,
-          "distance_pct": 6.376,
-          "stop_price_at_ref_spot": 115.9067
+          "distance_pct": 6.383,
+          "stop_price_at_ref_spot": 115.7667
         },
         "p5": {
           "k_atr": 1.954,
-          "distance_pct": 7.777,
-          "stop_price_at_ref_spot": 114.1724
+          "distance_pct": 7.786,
+          "stop_price_at_ref_spot": 114.0324
         }
       },
       "3": {
         "p75": {
           "k_atr": 0.306,
-          "distance_pct": 1.218,
-          "stop_price_at_ref_spot": 122.2923
+          "distance_pct": 1.219,
+          "stop_price_at_ref_spot": 122.1523
         },
         "p50": {
           "k_atr": 0.678,
-          "distance_pct": 2.698,
-          "stop_price_at_ref_spot": 120.4594
+          "distance_pct": 2.701,
+          "stop_price_at_ref_spot": 120.3194
         },
         "p45": {
           "k_atr": 0.77,
-          "distance_pct": 3.065,
-          "stop_price_at_ref_spot": 120.0061
+          "distance_pct": 3.068,
+          "stop_price_at_ref_spot": 119.8661
         },
         "p33": {
           "k_atr": 1.063,
-          "distance_pct": 4.231,
-          "stop_price_at_ref_spot": 118.5624
+          "distance_pct": 4.235,
+          "stop_price_at_ref_spot": 118.4225
         },
         "p25": {
           "k_atr": 1.281,
-          "distance_pct": 5.098,
-          "stop_price_at_ref_spot": 117.4883
+          "distance_pct": 5.104,
+          "stop_price_at_ref_spot": 117.3483
         },
         "p20": {
           "k_atr": 1.454,
-          "distance_pct": 5.787,
-          "stop_price_at_ref_spot": 116.6359
+          "distance_pct": 5.793,
+          "stop_price_at_ref_spot": 116.4959
         },
         "p10": {
           "k_atr": 1.957,
-          "distance_pct": 7.789,
-          "stop_price_at_ref_spot": 114.1576
+          "distance_pct": 7.798,
+          "stop_price_at_ref_spot": 114.0176
         },
         "p5": {
           "k_atr": 2.416,
-          "distance_pct": 9.615,
-          "stop_price_at_ref_spot": 111.896
+          "distance_pct": 9.626,
+          "stop_price_at_ref_spot": 111.756
         }
       },
       "5": {
         "p75": {
           "k_atr": 0.383,
-          "distance_pct": 1.524,
-          "stop_price_at_ref_spot": 121.9129
+          "distance_pct": 1.526,
+          "stop_price_at_ref_spot": 121.7729
         },
         "p50": {
           "k_atr": 0.894,
-          "distance_pct": 3.558,
-          "stop_price_at_ref_spot": 119.3951
+          "distance_pct": 3.562,
+          "stop_price_at_ref_spot": 119.2551
         },
         "p45": {
           "k_atr": 1.027,
-          "distance_pct": 4.087,
-          "stop_price_at_ref_spot": 118.7398
+          "distance_pct": 4.092,
+          "stop_price_at_ref_spot": 118.5998
         },
         "p33": {
           "k_atr": 1.382,
-          "distance_pct": 5.5,
-          "stop_price_at_ref_spot": 116.9907
+          "distance_pct": 5.506,
+          "stop_price_at_ref_spot": 116.8507
         },
         "p25": {
           "k_atr": 1.679,
-          "distance_pct": 6.682,
-          "stop_price_at_ref_spot": 115.5273
+          "distance_pct": 6.69,
+          "stop_price_at_ref_spot": 115.3873
         },
         "p20": {
           "k_atr": 1.891,
-          "distance_pct": 7.526,
-          "stop_price_at_ref_spot": 114.4828
+          "distance_pct": 7.535,
+          "stop_price_at_ref_spot": 114.3428
         },
         "p10": {
           "k_atr": 2.521,
-          "distance_pct": 10.033,
-          "stop_price_at_ref_spot": 111.3787
+          "distance_pct": 10.045,
+          "stop_price_at_ref_spot": 111.2387
         },
         "p5": {
           "k_atr": 3.122,
-          "distance_pct": 12.425,
-          "stop_price_at_ref_spot": 108.4175
+          "distance_pct": 12.439,
+          "stop_price_at_ref_spot": 108.2775
         }
       },
       "10": {
         "p75": {
           "k_atr": 0.536,
-          "distance_pct": 2.133,
-          "stop_price_at_ref_spot": 121.1591
+          "distance_pct": 2.136,
+          "stop_price_at_ref_spot": 121.0191
         },
         "p50": {
           "k_atr": 1.285,
-          "distance_pct": 5.114,
-          "stop_price_at_ref_spot": 117.4686
+          "distance_pct": 5.12,
+          "stop_price_at_ref_spot": 117.3286
         },
         "p45": {
           "k_atr": 1.452,
-          "distance_pct": 5.779,
-          "stop_price_at_ref_spot": 116.6458
+          "distance_pct": 5.785,
+          "stop_price_at_ref_spot": 116.5058
         },
         "p33": {
           "k_atr": 1.906,
-          "distance_pct": 7.586,
-          "stop_price_at_ref_spot": 114.4089
+          "distance_pct": 7.594,
+          "stop_price_at_ref_spot": 114.2689
         },
         "p25": {
           "k_atr": 2.288,
-          "distance_pct": 9.106,
-          "stop_price_at_ref_spot": 112.5267
+          "distance_pct": 9.116,
+          "stop_price_at_ref_spot": 112.3867
         },
         "p20": {
           "k_atr": 2.56,
-          "distance_pct": 10.189,
-          "stop_price_at_ref_spot": 111.1865
+          "distance_pct": 10.2,
+          "stop_price_at_ref_spot": 111.0465
         },
         "p10": {
           "k_atr": 3.538,
-          "distance_pct": 14.081,
-          "stop_price_at_ref_spot": 106.3678
+          "distance_pct": 14.097,
+          "stop_price_at_ref_spot": 106.2278
         },
         "p5": {
           "k_atr": 4.846,
-          "distance_pct": 19.287,
-          "stop_price_at_ref_spot": 99.9231
+          "distance_pct": 19.309,
+          "stop_price_at_ref_spot": 99.7831
         }
       },
       "20": {
         "p75": {
           "k_atr": 0.787,
-          "distance_pct": 3.132,
-          "stop_price_at_ref_spot": 119.9223
+          "distance_pct": 3.136,
+          "stop_price_at_ref_spot": 119.7823
         },
         "p50": {
           "k_atr": 1.73,
-          "distance_pct": 6.885,
-          "stop_price_at_ref_spot": 115.276
+          "distance_pct": 6.893,
+          "stop_price_at_ref_spot": 115.136
         },
         "p45": {
           "k_atr": 1.952,
-          "distance_pct": 7.769,
-          "stop_price_at_ref_spot": 114.1822
+          "distance_pct": 7.778,
+          "stop_price_at_ref_spot": 114.0422
         },
         "p33": {
           "k_atr": 2.517,
-          "distance_pct": 10.017,
-          "stop_price_at_ref_spot": 111.3984
+          "distance_pct": 10.029,
+          "stop_price_at_ref_spot": 111.2584
         },
         "p25": {
           "k_atr": 3.012,
-          "distance_pct": 11.988,
-          "stop_price_at_ref_spot": 108.9594
+          "distance_pct": 12.001,
+          "stop_price_at_ref_spot": 108.8194
         },
         "p20": {
           "k_atr": 3.468,
-          "distance_pct": 13.802,
-          "stop_price_at_ref_spot": 106.7127
+          "distance_pct": 13.818,
+          "stop_price_at_ref_spot": 106.5727
         },
         "p10": {
           "k_atr": 5.012,
-          "distance_pct": 19.947,
-          "stop_price_at_ref_spot": 99.1052
+          "distance_pct": 19.97,
+          "stop_price_at_ref_spot": 98.9652
         },
         "p5": {
           "k_atr": null,
@@ -15685,14 +15760,14 @@
         "alternatives": [
           {
             "k_atr": 0.75,
-            "distance_pct": 2.985,
+            "distance_pct": 2.988,
             "p_touch_pct": 35.83,
             "ordinary_pct": 0.304,
             "regret_pct": 0.4297
           }
         ],
-        "best_distance_pct": 2.985,
-        "best_stop_price_at_ref_spot": 120.1046,
+        "best_distance_pct": 2.988,
+        "best_stop_price_at_ref_spot": 119.965,
         "p_touch_pct": 35.83,
         "p_touch_in_stress_pct": 87.25,
         "why_range": "borne HAUTE = derniere distance ou le cash rendu en stress reste >= 79 %. Critere de PORTEFEUILLE, insensible a la tendance du titre — le plateau du rendement, lui, reimportait le biais haussier (ENR rendait 6,00 ATR contre 1,25-1,50 en mediane inter-titres). Borne BASSE = plus petite distance mesuree ; en dessous, ce sont le reglage et les bornes de l'operateur qui decident, pas un plancher fixe."
@@ -15714,21 +15789,21 @@
         "alternatives": [
           {
             "k_atr": 1.0,
-            "distance_pct": 3.98,
+            "distance_pct": 3.984,
             "p_touch_pct": 35.38,
             "ordinary_pct": 0.3094,
             "regret_pct": 0.6729
           },
           {
             "k_atr": 1.25,
-            "distance_pct": 4.975,
+            "distance_pct": 4.981,
             "p_touch_pct": 25.89,
             "ordinary_pct": 0.3639,
             "regret_pct": 0.4968
           }
         ],
-        "best_distance_pct": 3.98,
-        "best_stop_price_at_ref_spot": 118.8728,
+        "best_distance_pct": 3.984,
+        "best_stop_price_at_ref_spot": 118.7334,
         "p_touch_pct": 35.38,
         "p_touch_in_stress_pct": 91.18,
         "why_range": "borne HAUTE = derniere distance ou le cash rendu en stress reste >= 80 %. Critere de PORTEFEUILLE, insensible a la tendance du titre — le plateau du rendement, lui, reimportait le biais haussier (ENR rendait 6,00 ATR contre 1,25-1,50 en mediane inter-titres). Borne BASSE = plus petite distance mesuree ; en dessous, ce sont le reglage et les bornes de l'operateur qui decident, pas un plancher fixe."
@@ -15750,21 +15825,21 @@
         "alternatives": [
           {
             "k_atr": 1.25,
-            "distance_pct": 4.975,
+            "distance_pct": 4.981,
             "p_touch_pct": 37.23,
             "ordinary_pct": 0.5153,
             "regret_pct": 1.0154
           },
           {
             "k_atr": 1.5,
-            "distance_pct": 5.97,
+            "distance_pct": 5.977,
             "p_touch_pct": 29.21,
             "ordinary_pct": 0.6742,
             "regret_pct": 0.7514
           }
         ],
-        "best_distance_pct": 4.975,
-        "best_stop_price_at_ref_spot": 117.641,
+        "best_distance_pct": 4.981,
+        "best_stop_price_at_ref_spot": 117.5005,
         "p_touch_pct": 37.23,
         "p_touch_in_stress_pct": 96.04,
         "why_range": "borne HAUTE = derniere distance ou le cash rendu en stress reste >= 80 %. Critere de PORTEFEUILLE, insensible a la tendance du titre — le plateau du rendement, lui, reimportait le biais haussier (ENR rendait 6,00 ATR contre 1,25-1,50 en mediane inter-titres). Borne BASSE = plus petite distance mesuree ; en dessous, ce sont le reglage et les bornes de l'operateur qui decident, pas un plancher fixe."
@@ -15786,28 +15861,28 @@
         "alternatives": [
           {
             "k_atr": 1.5,
-            "distance_pct": 5.97,
+            "distance_pct": 5.977,
             "p_touch_pct": 43.58,
             "ordinary_pct": 1.0732,
             "regret_pct": 2.0054
           },
           {
             "k_atr": 2.0,
-            "distance_pct": 7.96,
+            "distance_pct": 7.969,
             "p_touch_pct": 30.55,
             "ordinary_pct": 1.428,
             "regret_pct": 1.4285
           },
           {
             "k_atr": 2.5,
-            "distance_pct": 9.95,
+            "distance_pct": 9.961,
             "p_touch_pct": 20.9,
             "ordinary_pct": 1.6482,
             "regret_pct": 1.0126
           }
         ],
-        "best_distance_pct": 5.97,
-        "best_stop_price_at_ref_spot": 116.4091,
+        "best_distance_pct": 5.977,
+        "best_stop_price_at_ref_spot": 116.2688,
         "p_touch_pct": 43.58,
         "p_touch_in_stress_pct": 100.0,
         "why_range": "borne HAUTE = derniere distance ou le cash rendu en stress reste >= 80 %. Critere de PORTEFEUILLE, insensible a la tendance du titre — le plateau du rendement, lui, reimportait le biais haussier (ENR rendait 6,00 ATR contre 1,25-1,50 en mediane inter-titres). Borne BASSE = plus petite distance mesuree ; en dessous, ce sont le reglage et les bornes de l'operateur qui decident, pas un plancher fixe."
@@ -15829,28 +15904,28 @@
         "alternatives": [
           {
             "k_atr": 2.0,
-            "distance_pct": 7.96,
+            "distance_pct": 7.969,
             "p_touch_pct": 43.92,
             "ordinary_pct": 3.0142,
             "regret_pct": 2.9518
           },
           {
             "k_atr": 2.5,
-            "distance_pct": 9.95,
+            "distance_pct": 9.961,
             "p_touch_pct": 33.27,
             "ordinary_pct": 3.3896,
             "regret_pct": 2.2911
           },
           {
             "k_atr": 3.0,
-            "distance_pct": 11.94,
+            "distance_pct": 11.953,
             "p_touch_pct": 25.13,
             "ordinary_pct": 3.6002,
             "regret_pct": 1.7566
           }
         ],
-        "best_distance_pct": 7.96,
-        "best_stop_price_at_ref_spot": 113.9455,
+        "best_distance_pct": 7.969,
+        "best_stop_price_at_ref_spot": 113.8055,
         "p_touch_pct": 43.92,
         "p_touch_in_stress_pct": 99.0,
         "why_range": "borne HAUTE = derniere distance ou le cash rendu en stress reste >= 80 %. Critere de PORTEFEUILLE, insensible a la tendance du titre — le plateau du rendement, lui, reimportait le biais haussier (ENR rendait 6,00 ATR contre 1,25-1,50 en mediane inter-titres). Borne BASSE = plus petite distance mesuree ; en dessous, ce sont le reglage et les bornes de l'operateur qui decident, pas un plancher fixe."
@@ -15861,144 +15936,144 @@
     "how_to_use": "1) LIRE L'HORIZON DANS LA CONSIGNE : « intraday » -> 1 seance, « positionnel »/« long » -> 20 ; SANS PRECISION c'est SWING, donc 5. 2) Prendre `optimal_by_horizon[<H>]` : `range_atr` borne les distances qui valent la peine, `best_atr` est le meilleur point unique de cette plage. 3) Verifier `p_touch_pct` a CET horizon — c'est la probabilite d'etre sorti. 4) Les prix publies sont ancres sur `reference_spot` (cloture) : les REANCRER sur le prix vivant avant de poser (les multiples d'ATR gardent leur distance en points, les niveaux structurels gardent leur prix).",
     "warning_same_price_different_meaning": "le meme stop n'a pas le meme sens selon l'horizon : a 1 ATR il part rarement sur une seance et souvent sur vingt. Choisir la distance sans choisir l'horizon n'a pas de sens."
   },
-  "target_recommended_pct": 51.698,
+  "target_recommended_pct": 51.87,
   "target_recommendation": "POSER LA CIBLE — la retirer coute 0.03 point par fenetre (etabli)",
   "targets_considered": [
     {
-      "pct": 51.698,
+      "pct": 51.87,
       "origin": "resistance",
       "why": "resistance a 3 touche(s), force medium (prix 189.2800, visee 187.8019 apres tampon)"
     },
     {
-      "pct": 4.122,
+      "pct": 4.189,
       "origin": "plan_t2",
       "why": "cible t2 du plan (écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop))"
     },
     {
-      "pct": 8.572,
+      "pct": 8.644,
       "origin": "plan_t3",
       "why": "cible t3 du plan (écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop))"
     },
     {
-      "pct": 29.286,
+      "pct": 29.432,
       "origin": "resistance",
       "why": "resistance a 11 touche(s), force strong (prix 161.5337, visee 160.0556 apres tampon)"
     }
   ],
   "pairs": [
     {
-      "stop_price": 84.3829,
+      "stop_price": 84.2429,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 31.839,
-      "target_pct": 4.122,
+      "stop_distance_pct": 31.875,
+      "target_pct": 4.189,
       "target_origin": "plan_t2",
       "target_why": "cible t2 du plan (écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop))",
-      "rr_vs_spot": 0.124,
+      "rr_vs_spot": 0.126,
       "p_stop_first": 0.0009,
-      "cvar95_pct": 14.423,
-      "cost": -0.91749,
-      "feasible": false,
-      "rejected_because": [
-        "R/R 0.12 < plancher 3.00 (mesure vs SPOT, gap inclus)",
-        "CVaR 95 % 14.42 % > budget 12.00 %"
-      ]
-    },
-    {
-      "stop_price": 86.8464,
-      "stop_origin": "atr_grid",
-      "stop_distance_pct": 29.849,
-      "target_pct": 4.122,
-      "target_origin": "plan_t2",
-      "target_why": "cible t2 du plan (écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop))",
-      "rr_vs_spot": 0.134,
-      "p_stop_first": 0.0018,
-      "cvar95_pct": 14.645,
-      "cost": -0.90809,
+      "cvar95_pct": 14.436,
+      "cost": -0.94623,
       "feasible": false,
       "rejected_because": [
         "R/R 0.13 < plancher 3.00 (mesure vs SPOT, gap inclus)",
-        "CVaR 95 % 14.64 % > budget 12.00 %"
+        "CVaR 95 % 14.44 % > budget 12.00 %"
       ]
     },
     {
-      "stop_price": 89.31,
+      "stop_price": 86.7064,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 27.859,
-      "target_pct": 4.122,
+      "stop_distance_pct": 29.883,
+      "target_pct": 4.189,
       "target_origin": "plan_t2",
       "target_why": "cible t2 du plan (écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop))",
-      "rr_vs_spot": 0.14,
-      "p_stop_first": 0.0023,
-      "cvar95_pct": 14.747,
-      "cost": -0.90258,
+      "rr_vs_spot": 0.136,
+      "p_stop_first": 0.0019,
+      "cvar95_pct": 14.657,
+      "cost": -0.93419,
       "feasible": false,
       "rejected_because": [
         "R/R 0.14 < plancher 3.00 (mesure vs SPOT, gap inclus)",
-        "CVaR 95 % 14.75 % > budget 12.00 %"
+        "CVaR 95 % 14.66 % > budget 12.00 %"
       ]
     },
     {
-      "stop_price": 91.7736,
+      "stop_price": 89.17,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 25.869,
-      "target_pct": 4.122,
+      "stop_distance_pct": 27.891,
+      "target_pct": 4.189,
       "target_origin": "plan_t2",
       "target_why": "cible t2 du plan (écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop))",
-      "rr_vs_spot": 0.146,
-      "p_stop_first": 0.0028,
-      "cvar95_pct": 14.864,
-      "cost": -0.89453,
+      "rr_vs_spot": 0.143,
+      "p_stop_first": 0.0024,
+      "cvar95_pct": 14.758,
+      "cost": -0.92888,
+      "feasible": false,
+      "rejected_because": [
+        "R/R 0.14 < plancher 3.00 (mesure vs SPOT, gap inclus)",
+        "CVaR 95 % 14.76 % > budget 12.00 %"
+      ]
+    },
+    {
+      "stop_price": 91.6336,
+      "stop_origin": "atr_grid",
+      "stop_distance_pct": 25.899,
+      "target_pct": 4.189,
+      "target_origin": "plan_t2",
+      "target_why": "cible t2 du plan (écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop))",
+      "rr_vs_spot": 0.148,
+      "p_stop_first": 0.0029,
+      "cvar95_pct": 14.873,
+      "cost": -0.92097,
       "feasible": false,
       "rejected_because": [
         "R/R 0.15 < plancher 3.00 (mesure vs SPOT, gap inclus)",
-        "CVaR 95 % 14.86 % > budget 12.00 %"
+        "CVaR 95 % 14.87 % > budget 12.00 %"
       ]
     },
     {
-      "stop_price": 94.2371,
+      "stop_price": 94.0971,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 23.88,
-      "target_pct": 4.122,
+      "stop_distance_pct": 23.907,
+      "target_pct": 4.189,
       "target_origin": "plan_t2",
       "target_why": "cible t2 du plan (écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop))",
-      "rr_vs_spot": 0.155,
+      "rr_vs_spot": 0.157,
       "p_stop_first": 0.0038,
-      "cvar95_pct": 15.091,
-      "cost": -0.8685,
-      "feasible": false,
-      "rejected_because": [
-        "R/R 0.15 < plancher 3.00 (mesure vs SPOT, gap inclus)",
-        "CVaR 95 % 15.09 % > budget 12.00 %"
-      ]
-    },
-    {
-      "stop_price": 96.7007,
-      "stop_origin": "atr_grid",
-      "stop_distance_pct": 21.89,
-      "target_pct": 4.122,
-      "target_origin": "plan_t2",
-      "target_why": "cible t2 du plan (écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop))",
-      "rr_vs_spot": 0.164,
-      "p_stop_first": 0.0048,
-      "cvar95_pct": 15.172,
-      "cost": -0.85673,
+      "cvar95_pct": 15.1,
+      "cost": -0.89774,
       "feasible": false,
       "rejected_because": [
         "R/R 0.16 < plancher 3.00 (mesure vs SPOT, gap inclus)",
-        "CVaR 95 % 15.17 % > budget 12.00 %"
+        "CVaR 95 % 15.10 % > budget 12.00 %"
       ]
     },
     {
-      "stop_price": 99.1643,
+      "stop_price": 96.5607,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 19.9,
-      "target_pct": 4.122,
+      "stop_distance_pct": 21.914,
+      "target_pct": 4.189,
       "target_origin": "plan_t2",
       "target_why": "cible t2 du plan (écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop))",
-      "rr_vs_spot": 0.187,
+      "rr_vs_spot": 0.166,
+      "p_stop_first": 0.0048,
+      "cvar95_pct": 15.179,
+      "cost": -0.88596,
+      "feasible": false,
+      "rejected_because": [
+        "R/R 0.17 < plancher 3.00 (mesure vs SPOT, gap inclus)",
+        "CVaR 95 % 15.18 % > budget 12.00 %"
+      ]
+    },
+    {
+      "stop_price": 99.0243,
+      "stop_origin": "atr_grid",
+      "stop_distance_pct": 19.922,
+      "target_pct": 4.189,
+      "target_origin": "plan_t2",
+      "target_why": "cible t2 du plan (écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop))",
+      "rr_vs_spot": 0.19,
       "p_stop_first": 0.0087,
-      "cvar95_pct": 15.116,
-      "cost": -0.85652,
+      "cvar95_pct": 15.124,
+      "cost": -0.8851,
       "feasible": false,
       "rejected_because": [
         "R/R 0.19 < plancher 3.00 (mesure vs SPOT, gap inclus)",
@@ -16006,16 +16081,16 @@
       ]
     },
     {
-      "stop_price": 84.3829,
+      "stop_price": 84.2429,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 31.839,
-      "target_pct": 8.572,
+      "stop_distance_pct": 31.875,
+      "target_pct": 8.644,
       "target_origin": "plan_t3",
       "target_why": "cible t3 du plan (écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop))",
-      "rr_vs_spot": 0.259,
+      "rr_vs_spot": 0.261,
       "p_stop_first": 0.0009,
       "cvar95_pct": 14.778,
-      "cost": -0.80441,
+      "cost": -0.82145,
       "feasible": false,
       "rejected_because": [
         "R/R 0.26 < plancher 3.00 (mesure vs SPOT, gap inclus)",
@@ -16023,16 +16098,16 @@
       ]
     },
     {
-      "stop_price": 86.8464,
+      "stop_price": 86.7064,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 29.849,
-      "target_pct": 8.572,
+      "stop_distance_pct": 29.883,
+      "target_pct": 8.644,
       "target_origin": "plan_t3",
       "target_why": "cible t3 du plan (écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop))",
-      "rr_vs_spot": 0.278,
+      "rr_vs_spot": 0.28,
       "p_stop_first": 0.0019,
-      "cvar95_pct": 14.998,
-      "cost": -0.79238,
+      "cvar95_pct": 15.0,
+      "cost": -0.80933,
       "feasible": false,
       "rejected_because": [
         "R/R 0.28 < plancher 3.00 (mesure vs SPOT, gap inclus)",
@@ -16040,16 +16115,16 @@
       ]
     },
     {
-      "stop_price": 89.31,
+      "stop_price": 89.17,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 27.859,
-      "target_pct": 8.572,
+      "stop_distance_pct": 27.891,
+      "target_pct": 8.644,
       "target_origin": "plan_t3",
       "target_why": "cible t3 du plan (écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop))",
-      "rr_vs_spot": 0.292,
+      "rr_vs_spot": 0.294,
       "p_stop_first": 0.0024,
-      "cvar95_pct": 15.099,
-      "cost": -0.78701,
+      "cvar95_pct": 15.1,
+      "cost": -0.80399,
       "feasible": false,
       "rejected_because": [
         "R/R 0.29 < plancher 3.00 (mesure vs SPOT, gap inclus)",
@@ -16057,33 +16132,33 @@
       ]
     },
     {
-      "stop_price": 91.7736,
+      "stop_price": 91.6336,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 25.869,
-      "target_pct": 8.572,
+      "stop_distance_pct": 25.899,
+      "target_pct": 8.644,
       "target_origin": "plan_t3",
       "target_why": "cible t3 du plan (écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop))",
-      "rr_vs_spot": 0.304,
+      "rr_vs_spot": 0.306,
       "p_stop_first": 0.0029,
-      "cvar95_pct": 15.208,
-      "cost": -0.77906,
+      "cvar95_pct": 15.209,
+      "cost": -0.79578,
       "feasible": false,
       "rejected_because": [
-        "R/R 0.30 < plancher 3.00 (mesure vs SPOT, gap inclus)",
+        "R/R 0.31 < plancher 3.00 (mesure vs SPOT, gap inclus)",
         "CVaR 95 % 15.21 % > budget 12.00 %"
       ]
     },
     {
-      "stop_price": 94.2371,
+      "stop_price": 94.0971,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 23.88,
-      "target_pct": 8.572,
+      "stop_distance_pct": 23.907,
+      "target_pct": 8.644,
       "target_origin": "plan_t3",
       "target_why": "cible t3 du plan (écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop))",
-      "rr_vs_spot": 0.322,
+      "rr_vs_spot": 0.324,
       "p_stop_first": 0.0038,
-      "cvar95_pct": 15.42,
-      "cost": -0.75555,
+      "cvar95_pct": 15.421,
+      "cost": -0.77229,
       "feasible": false,
       "rejected_because": [
         "R/R 0.32 < plancher 3.00 (mesure vs SPOT, gap inclus)",
@@ -16091,33 +16166,33 @@
       ]
     },
     {
-      "stop_price": 101.6279,
+      "stop_price": 101.4879,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 17.91,
-      "target_pct": 4.122,
+      "stop_distance_pct": 17.93,
+      "target_pct": 4.189,
       "target_origin": "plan_t2",
       "target_why": "cible t2 du plan (écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop))",
-      "rr_vs_spot": 0.223,
+      "rr_vs_spot": 0.226,
       "p_stop_first": 0.0342,
-      "cvar95_pct": 16.742,
-      "cost": -0.7441,
+      "cvar95_pct": 16.756,
+      "cost": -0.77224,
       "feasible": false,
       "rejected_because": [
-        "R/R 0.22 < plancher 3.00 (mesure vs SPOT, gap inclus)",
-        "CVaR 95 % 16.74 % > budget 12.00 %"
+        "R/R 0.23 < plancher 3.00 (mesure vs SPOT, gap inclus)",
+        "CVaR 95 % 16.76 % > budget 12.00 %"
       ]
     },
     {
-      "stop_price": 99.1643,
+      "stop_price": 99.0243,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 19.9,
-      "target_pct": 8.572,
+      "stop_distance_pct": 19.922,
+      "target_pct": 8.644,
       "target_origin": "plan_t3",
       "target_why": "cible t3 du plan (écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop))",
-      "rr_vs_spot": 0.391,
+      "rr_vs_spot": 0.394,
       "p_stop_first": 0.0092,
-      "cvar95_pct": 15.528,
-      "cost": -0.73085,
+      "cvar95_pct": 15.53,
+      "cost": -0.74774,
       "feasible": false,
       "rejected_because": [
         "R/R 0.39 < plancher 3.00 (mesure vs SPOT, gap inclus)",
@@ -16125,102 +16200,102 @@
       ]
     },
     {
-      "stop_price": 96.7007,
+      "stop_price": 96.5607,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 21.89,
-      "target_pct": 8.572,
+      "stop_distance_pct": 21.914,
+      "target_pct": 8.644,
       "target_origin": "plan_t3",
       "target_why": "cible t3 du plan (écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop))",
-      "rr_vs_spot": 0.344,
+      "rr_vs_spot": 0.347,
       "p_stop_first": 0.0053,
-      "cvar95_pct": 15.597,
-      "cost": -0.73068,
+      "cvar95_pct": 15.598,
+      "cost": -0.74769,
       "feasible": false,
       "rejected_because": [
-        "R/R 0.34 < plancher 3.00 (mesure vs SPOT, gap inclus)",
+        "R/R 0.35 < plancher 3.00 (mesure vs SPOT, gap inclus)",
         "CVaR 95 % 15.60 % > budget 12.00 %"
       ]
     },
     {
-      "stop_price": 104.0914,
+      "stop_price": 103.9514,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 15.92,
-      "target_pct": 4.122,
+      "stop_distance_pct": 15.938,
+      "target_pct": 4.189,
       "target_origin": "plan_t2",
       "target_why": "cible t2 du plan (écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop))",
-      "rr_vs_spot": 0.246,
+      "rr_vs_spot": 0.249,
       "p_stop_first": 0.0474,
-      "cvar95_pct": 16.664,
-      "cost": -0.65332,
+      "cvar95_pct": 16.677,
+      "cost": -0.68219,
       "feasible": false,
       "rejected_because": [
         "R/R 0.25 < plancher 3.00 (mesure vs SPOT, gap inclus)",
-        "CVaR 95 % 16.66 % > budget 12.00 %"
+        "CVaR 95 % 16.68 % > budget 12.00 %"
       ]
     },
     {
-      "stop_price": 101.6279,
+      "stop_price": 101.4879,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 17.91,
-      "target_pct": 8.572,
+      "stop_distance_pct": 17.93,
+      "target_pct": 8.644,
       "target_origin": "plan_t3",
       "target_why": "cible t3 du plan (écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop))",
-      "rr_vs_spot": 0.463,
+      "rr_vs_spot": 0.466,
       "p_stop_first": 0.0347,
-      "cvar95_pct": 16.959,
-      "cost": -0.61619,
+      "cvar95_pct": 16.97,
+      "cost": -0.63262,
       "feasible": false,
       "rejected_because": [
-        "R/R 0.46 < plancher 3.00 (mesure vs SPOT, gap inclus)",
-        "CVaR 95 % 16.96 % > budget 12.00 %"
+        "R/R 0.47 < plancher 3.00 (mesure vs SPOT, gap inclus)",
+        "CVaR 95 % 16.97 % > budget 12.00 %"
       ]
     },
     {
-      "stop_price": 104.0914,
+      "stop_price": 103.9514,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 15.92,
-      "target_pct": 8.572,
+      "stop_distance_pct": 15.938,
+      "target_pct": 8.644,
       "target_origin": "plan_t3",
       "target_why": "cible t3 du plan (écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop))",
-      "rr_vs_spot": 0.51,
+      "rr_vs_spot": 0.514,
       "p_stop_first": 0.0483,
-      "cvar95_pct": 16.74,
-      "cost": -0.52173,
+      "cvar95_pct": 16.753,
+      "cost": -0.53717,
       "feasible": false,
       "rejected_because": [
         "R/R 0.51 < plancher 3.00 (mesure vs SPOT, gap inclus)",
-        "CVaR 95 % 16.74 % > budget 12.00 %"
+        "CVaR 95 % 16.75 % > budget 12.00 %"
       ]
     },
     {
-      "stop_price": 84.3829,
+      "stop_price": 84.2429,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 31.839,
-      "target_pct": 51.698,
+      "stop_distance_pct": 31.875,
+      "target_pct": 51.87,
       "target_origin": "resistance",
       "target_why": "resistance a 3 touche(s), force medium (prix 189.2800, visee 187.8019 apres tampon)",
-      "rr_vs_spot": 1.562,
+      "rr_vs_spot": 1.566,
       "p_stop_first": 0.0009,
       "cvar95_pct": 14.778,
-      "cost": -0.36743,
+      "cost": -0.3675,
       "feasible": false,
       "rejected_because": [
-        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 1.56 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
-        "R/R 1.56 < plancher 3.00 (mesure vs SPOT, gap inclus)",
+        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 1.57 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
+        "R/R 1.57 < plancher 3.00 (mesure vs SPOT, gap inclus)",
         "CVaR 95 % 14.78 % > budget 12.00 %"
       ]
     },
     {
-      "stop_price": 86.8464,
+      "stop_price": 86.7064,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 29.849,
-      "target_pct": 51.698,
+      "stop_distance_pct": 29.883,
+      "target_pct": 51.87,
       "target_origin": "resistance",
       "target_why": "resistance a 3 touche(s), force medium (prix 189.2800, visee 187.8019 apres tampon)",
-      "rr_vs_spot": 1.678,
+      "rr_vs_spot": 1.682,
       "p_stop_first": 0.0019,
-      "cvar95_pct": 14.999,
-      "cost": -0.35529,
+      "cvar95_pct": 15.0,
+      "cost": -0.35532,
       "feasible": false,
       "rejected_because": [
         "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 1.68 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
@@ -16229,219 +16304,226 @@
       ]
     },
     {
-      "stop_price": 84.3829,
+      "stop_price": 84.2429,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 31.839,
-      "target_pct": 29.286,
+      "stop_distance_pct": 31.875,
+      "target_pct": 29.432,
       "target_origin": "resistance",
       "target_why": "resistance a 11 touche(s), force strong (prix 161.5337, visee 160.0556 apres tampon)",
-      "rr_vs_spot": 0.885,
+      "rr_vs_spot": 0.888,
       "p_stop_first": 0.0009,
       "cvar95_pct": 14.778,
-      "cost": -0.35471,
+      "cost": -0.35178,
       "feasible": false,
       "rejected_because": [
-        "cible atteinte seulement 0.4 % du temps (< 15 %) meme a 10 seances : le R/R de 0.88 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
-        "R/R 0.88 < plancher 3.00 (mesure vs SPOT, gap inclus)",
+        "cible atteinte seulement 0.3 % du temps (< 15 %) meme a 10 seances : le R/R de 0.89 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
+        "R/R 0.89 < plancher 3.00 (mesure vs SPOT, gap inclus)",
         "CVaR 95 % 14.78 % > budget 12.00 %"
       ]
     },
     {
-      "stop_price": 89.31,
+      "stop_price": 89.17,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 27.859,
-      "target_pct": 51.698,
+      "stop_distance_pct": 27.891,
+      "target_pct": 51.87,
       "target_origin": "resistance",
       "target_why": "resistance a 3 touche(s), force medium (prix 189.2800, visee 187.8019 apres tampon)",
-      "rr_vs_spot": 1.761,
+      "rr_vs_spot": 1.766,
       "p_stop_first": 0.0024,
-      "cvar95_pct": 15.099,
-      "cost": -0.34984,
+      "cvar95_pct": 15.1,
+      "cost": -0.34989,
       "feasible": false,
       "rejected_because": [
-        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 1.76 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
-        "R/R 1.76 < plancher 3.00 (mesure vs SPOT, gap inclus)",
+        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 1.77 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
+        "R/R 1.77 < plancher 3.00 (mesure vs SPOT, gap inclus)",
         "CVaR 95 % 15.10 % > budget 12.00 %"
       ]
     },
     {
-      "stop_price": 86.8464,
+      "stop_price": 91.6336,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 29.849,
-      "target_pct": 29.286,
+      "stop_distance_pct": 25.899,
+      "target_pct": 51.87,
       "target_origin": "resistance",
-      "target_why": "resistance a 11 touche(s), force strong (prix 161.5337, visee 160.0556 apres tampon)",
-      "rr_vs_spot": 0.951,
-      "p_stop_first": 0.0019,
-      "cvar95_pct": 14.999,
-      "cost": -0.34254,
+      "target_why": "resistance a 3 touche(s), force medium (prix 189.2800, visee 187.8019 apres tampon)",
+      "rr_vs_spot": 1.839,
+      "p_stop_first": 0.0029,
+      "cvar95_pct": 15.209,
+      "cost": -0.34196,
       "feasible": false,
       "rejected_because": [
-        "cible atteinte seulement 0.4 % du temps (< 15 %) meme a 10 seances : le R/R de 0.95 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
-        "R/R 0.95 < plancher 3.00 (mesure vs SPOT, gap inclus)",
-        "CVaR 95 % 15.00 % > budget 12.00 %"
+        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 1.84 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
+        "R/R 1.84 < plancher 3.00 (mesure vs SPOT, gap inclus)",
+        "CVaR 95 % 15.21 % > budget 12.00 %"
       ]
     },
     {
-      "stop_price": 91.7736,
+      "stop_price": 86.7064,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 25.869,
-      "target_pct": 51.698,
+      "stop_distance_pct": 29.883,
+      "target_pct": 29.432,
       "target_origin": "resistance",
-      "target_why": "resistance a 3 touche(s), force medium (prix 189.2800, visee 187.8019 apres tampon)",
-      "rr_vs_spot": 1.833,
-      "p_stop_first": 0.0029,
-      "cvar95_pct": 15.208,
-      "cost": -0.34191,
+      "target_why": "resistance a 11 touche(s), force strong (prix 161.5337, visee 160.0556 apres tampon)",
+      "rr_vs_spot": 0.955,
+      "p_stop_first": 0.0019,
+      "cvar95_pct": 15.0,
+      "cost": -0.33957,
       "feasible": false,
       "rejected_because": [
-        "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 1.83 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
-        "R/R 1.83 < plancher 3.00 (mesure vs SPOT, gap inclus)",
-        "CVaR 95 % 15.21 % > budget 12.00 %"
+        "cible atteinte seulement 0.3 % du temps (< 15 %) meme a 10 seances : le R/R de 0.95 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
+        "R/R 0.95 < plancher 3.00 (mesure vs SPOT, gap inclus)",
+        "CVaR 95 % 15.00 % > budget 12.00 %"
       ]
     }
   ],
   "best_pair": null,
   "min_target_for_rr": [
     {
-      "stop_price": 122.5682,
+      "stop_price": 122.4282,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 0.995,
-      "min_target_pct_for_rr": 3.152,
+      "stop_distance_pct": 0.996,
+      "min_target_pct_for_rr": 3.155,
       "note": "avec le surcout de gap inclus, ce stop coute 1.05 % ; il faut donc viser au moins 3.15 % pour tenir le plancher de R/R 3.0"
     },
     {
-      "stop_price": 121.3364,
+      "stop_price": 121.1964,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 1.99,
-      "min_target_pct_for_rr": 6.274,
-      "note": "avec le surcout de gap inclus, ce stop coute 2.09 % ; il faut donc viser au moins 6.27 % pour tenir le plancher de R/R 3.0"
+      "stop_distance_pct": 1.992,
+      "min_target_pct_for_rr": 6.28,
+      "note": "avec le surcout de gap inclus, ce stop coute 2.09 % ; il faut donc viser au moins 6.28 % pour tenir le plancher de R/R 3.0"
     },
     {
-      "stop_price": 120.1046,
+      "stop_price": 119.9646,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 2.985,
-      "min_target_pct_for_rr": 9.399,
-      "note": "avec le surcout de gap inclus, ce stop coute 3.13 % ; il faut donc viser au moins 9.40 % pour tenir le plancher de R/R 3.0"
+      "stop_distance_pct": 2.988,
+      "min_target_pct_for_rr": 9.407,
+      "note": "avec le surcout de gap inclus, ce stop coute 3.14 % ; il faut donc viser au moins 9.41 % pour tenir le plancher de R/R 3.0"
     },
     {
-      "stop_price": 118.8729,
+      "stop_price": 118.7329,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 3.98,
-      "min_target_pct_for_rr": 12.59,
-      "note": "avec le surcout de gap inclus, ce stop coute 4.20 % ; il faut donc viser au moins 12.59 % pour tenir le plancher de R/R 3.0"
+      "stop_distance_pct": 3.984,
+      "min_target_pct_for_rr": 12.6,
+      "note": "avec le surcout de gap inclus, ce stop coute 4.20 % ; il faut donc viser au moins 12.60 % pour tenir le plancher de R/R 3.0"
     },
     {
-      "stop_price": 116.4093,
+      "stop_price": 116.2693,
       "stop_origin": "atr_based",
-      "stop_distance_pct": 5.97,
-      "min_target_pct_for_rr": 18.838,
-      "note": "avec le surcout de gap inclus, ce stop coute 6.28 % ; il faut donc viser au moins 18.84 % pour tenir le plancher de R/R 3.0"
+      "stop_distance_pct": 5.977,
+      "min_target_pct_for_rr": 18.855,
+      "note": "avec le surcout de gap inclus, ce stop coute 6.28 % ; il faut donc viser au moins 18.85 % pour tenir le plancher de R/R 3.0"
     },
     {
       "stop_price": 115.3365,
       "stop_origin": "grid_snapped",
-      "stop_distance_pct": 6.836,
-      "min_target_pct_for_rr": 22.077,
-      "note": "avec le surcout de gap inclus, ce stop coute 7.36 % ; il faut donc viser au moins 22.08 % pour tenir le plancher de R/R 3.0"
+      "stop_distance_pct": 6.731,
+      "min_target_pct_for_rr": 21.599,
+      "note": "avec le surcout de gap inclus, ce stop coute 7.20 % ; il faut donc viser au moins 21.60 % pour tenir le plancher de R/R 3.0"
     },
     {
-      "stop_price": 113.7204,
+      "stop_price": 113.8337,
       "stop_origin": "swing_based",
-      "stop_distance_pct": 8.142,
-      "min_target_pct_for_rr": 26.356,
-      "note": "avec le surcout de gap inclus, ce stop coute 8.79 % ; il faut donc viser au moins 26.36 % pour tenir le plancher de R/R 3.0"
+      "stop_distance_pct": 7.946,
+      "min_target_pct_for_rr": 25.724,
+      "note": "avec le surcout de gap inclus, ce stop coute 8.57 % ; il faut donc viser au moins 25.72 % pour tenir le plancher de R/R 3.0"
     },
     {
       "stop_price": 111.0759,
       "stop_origin": "grid_snapped",
-      "stop_distance_pct": 10.278,
-      "min_target_pct_for_rr": 32.468,
-      "note": "avec le surcout de gap inclus, ce stop coute 10.82 % ; il faut donc viser au moins 32.47 % pour tenir le plancher de R/R 3.0"
+      "stop_distance_pct": 10.176,
+      "min_target_pct_for_rr": 32.106,
+      "note": "avec le surcout de gap inclus, ce stop coute 10.70 % ; il faut donc viser au moins 32.11 % pour tenir le plancher de R/R 3.0"
     },
     {
-      "stop_price": 109.4598,
+      "stop_price": 109.5731,
       "stop_origin": "sr_based",
-      "stop_distance_pct": 11.583,
-      "min_target_pct_for_rr": 36.246,
-      "note": "avec le surcout de gap inclus, ce stop coute 12.08 % ; il faut donc viser au moins 36.25 % pour tenir le plancher de R/R 3.0"
+      "stop_distance_pct": 11.392,
+      "min_target_pct_for_rr": 35.788,
+      "note": "avec le surcout de gap inclus, ce stop coute 11.93 % ; il faut donc viser au moins 35.79 % pour tenir le plancher de R/R 3.0"
     },
     {
-      "stop_price": 107.8258,
+      "stop_price": 108.8786,
+      "stop_origin": "atr_grid",
+      "stop_distance_pct": 11.953,
+      "min_target_pct_for_rr": 37.338,
+      "note": "avec le surcout de gap inclus, ce stop coute 12.45 % ; il faut donc viser au moins 37.34 % pour tenir le plancher de R/R 3.0"
+    },
+    {
+      "stop_price": 107.9391,
       "stop_origin": "support",
-      "stop_distance_pct": 12.903,
-      "min_target_pct_for_rr": 40.112,
-      "note": "avec le surcout de gap inclus, ce stop coute 13.37 % ; il faut donc viser au moins 40.11 % pour tenir le plancher de R/R 3.0"
+      "stop_distance_pct": 12.713,
+      "min_target_pct_for_rr": 39.543,
+      "note": "avec le surcout de gap inclus, ce stop coute 13.18 % ; il faut donc viser au moins 39.54 % pour tenir le plancher de R/R 3.0"
     },
     {
-      "stop_price": 106.555,
+      "stop_price": 106.415,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 13.93,
-      "min_target_pct_for_rr": 43.431,
-      "note": "avec le surcout de gap inclus, ce stop coute 14.48 % ; il faut donc viser au moins 43.43 % pour tenir le plancher de R/R 3.0"
+      "stop_distance_pct": 13.945,
+      "min_target_pct_for_rr": 43.466,
+      "note": "avec le surcout de gap inclus, ce stop coute 14.49 % ; il faut donc viser au moins 43.47 % pour tenir le plancher de R/R 3.0"
     },
     {
-      "stop_price": 104.0914,
+      "stop_price": 103.9514,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 15.92,
-      "min_target_pct_for_rr": 50.447,
-      "note": "avec le surcout de gap inclus, ce stop coute 16.82 % ; il faut donc viser au moins 50.45 % pour tenir le plancher de R/R 3.0"
+      "stop_distance_pct": 15.938,
+      "min_target_pct_for_rr": 50.486,
+      "note": "avec le surcout de gap inclus, ce stop coute 16.83 % ; il faut donc viser au moins 50.49 % pour tenir le plancher de R/R 3.0"
     },
     {
-      "stop_price": 101.6279,
+      "stop_price": 101.4879,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 17.91,
-      "min_target_pct_for_rr": 55.57,
-      "note": "avec le surcout de gap inclus, ce stop coute 18.52 % ; il faut donc viser au moins 55.57 % pour tenir le plancher de R/R 3.0"
+      "stop_distance_pct": 17.93,
+      "min_target_pct_for_rr": 55.615,
+      "note": "avec le surcout de gap inclus, ce stop coute 18.54 % ; il faut donc viser au moins 55.62 % pour tenir le plancher de R/R 3.0"
     },
     {
-      "stop_price": 99.1643,
+      "stop_price": 99.0243,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 19.9,
-      "min_target_pct_for_rr": 65.823,
-      "note": "avec le surcout de gap inclus, ce stop coute 21.94 % ; il faut donc viser au moins 65.82 % pour tenir le plancher de R/R 3.0"
+      "stop_distance_pct": 19.922,
+      "min_target_pct_for_rr": 65.862,
+      "note": "avec le surcout de gap inclus, ce stop coute 21.95 % ; il faut donc viser au moins 65.86 % pour tenir le plancher de R/R 3.0"
     },
     {
-      "stop_price": 96.7007,
+      "stop_price": 96.5607,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 21.89,
-      "min_target_pct_for_rr": 74.653,
-      "note": "avec le surcout de gap inclus, ce stop coute 24.88 % ; il faut donc viser au moins 74.65 % pour tenir le plancher de R/R 3.0"
+      "stop_distance_pct": 21.914,
+      "min_target_pct_for_rr": 74.68,
+      "note": "avec le surcout de gap inclus, ce stop coute 24.89 % ; il faut donc viser au moins 74.68 % pour tenir le plancher de R/R 3.0"
     },
     {
-      "stop_price": 94.2371,
+      "stop_price": 94.0971,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 23.88,
-      "min_target_pct_for_rr": 79.933,
-      "note": "avec le surcout de gap inclus, ce stop coute 26.64 % ; il faut donc viser au moins 79.93 % pour tenir le plancher de R/R 3.0"
+      "stop_distance_pct": 23.907,
+      "min_target_pct_for_rr": 79.967,
+      "note": "avec le surcout de gap inclus, ce stop coute 26.66 % ; il faut donc viser au moins 79.97 % pour tenir le plancher de R/R 3.0"
     },
     {
-      "stop_price": 91.7736,
+      "stop_price": 91.6336,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 25.869,
-      "min_target_pct_for_rr": 84.603,
-      "note": "avec le surcout de gap inclus, ce stop coute 28.20 % ; il faut donc viser au moins 84.60 % pour tenir le plancher de R/R 3.0"
+      "stop_distance_pct": 25.899,
+      "min_target_pct_for_rr": 84.637,
+      "note": "avec le surcout de gap inclus, ce stop coute 28.21 % ; il faut donc viser au moins 84.64 % pour tenir le plancher de R/R 3.0"
     },
     {
-      "stop_price": 89.31,
+      "stop_price": 89.17,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 27.859,
-      "min_target_pct_for_rr": 88.083,
-      "note": "avec le surcout de gap inclus, ce stop coute 29.36 % ; il faut donc viser au moins 88.08 % pour tenir le plancher de R/R 3.0"
+      "stop_distance_pct": 27.891,
+      "min_target_pct_for_rr": 88.127,
+      "note": "avec le surcout de gap inclus, ce stop coute 29.38 % ; il faut donc viser au moins 88.13 % pour tenir le plancher de R/R 3.0"
     },
     {
-      "stop_price": 86.8464,
+      "stop_price": 86.7064,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 29.849,
-      "min_target_pct_for_rr": 92.415,
-      "note": "avec le surcout de gap inclus, ce stop coute 30.81 % ; il faut donc viser au moins 92.42 % pour tenir le plancher de R/R 3.0"
+      "stop_distance_pct": 29.883,
+      "min_target_pct_for_rr": 92.5,
+      "note": "avec le surcout de gap inclus, ce stop coute 30.83 % ; il faut donc viser au moins 92.50 % pour tenir le plancher de R/R 3.0"
     },
     {
-      "stop_price": 84.3829,
+      "stop_price": 84.2429,
       "stop_origin": "atr_grid",
-      "stop_distance_pct": 31.839,
-      "min_target_pct_for_rr": 99.321,
-      "note": "avec le surcout de gap inclus, ce stop coute 33.11 % ; il faut donc viser au moins 99.32 % pour tenir le plancher de R/R 3.0"
+      "stop_distance_pct": 31.875,
+      "min_target_pct_for_rr": 99.391,
+      "note": "avec le surcout de gap inclus, ce stop coute 33.13 % ; il faut donc viser au moins 99.39 % pour tenir le plancher de R/R 3.0"
     }
   ],
   "verdict": "AUCUN couple (stop, cible) ne tient les contraintes. Ce n'est pas un defaut du calcul : la structure est trop loin sous le spot pour qu'un stop structurel soit rentable a ces cibles. Le levier de fond n'est PAS la distance du stop mais la TAILLE de la ligne — voir `min_target_for_rr` pour savoir a partir de quelle cible chaque stop redeviendrait defendable. **MAIS ON POSE QUAND MEME** : `best_effort` porte le moins mauvais couple, non conforme et marque comme tel. Laisser la ligne NUE est pire — rien n'y coupe la baisse avant la perte du notionnel investi ; un stop ne borne pas la perte (un gap l'execute sous son seuil), il la limite en esperance.",
@@ -16453,16 +16535,16 @@
     "touches": null,
     "touch_weight": null,
     "why": "point de grille a 1.25 ATR, ramene SOUS le niveau swing_based a 116.8146 (moins le tampon mesure)",
-    "anchor_distance_atr": 1.42,
-    "distance_pct": 6.836,
+    "anchor_distance_atr": 1.39,
+    "distance_pct": 6.731,
     "anchor_quality": "non mesure",
     "anchor_quality_basis": "la mesure des 51 %% porte sur les supports DETECTES, pas sur ce type d'ancre",
-    "p_stop_first": 0.5289,
+    "p_stop_first": 0.5306,
     "p_target_first": 0.0005,
-    "p_no_touch": 0.4705,
+    "p_no_touch": 0.4689,
     "p_stop_ci95": [
-      0.4762,
-      0.5811
+      0.4779,
+      0.5828
     ],
     "p_stop_ci_width_pt": 10.5,
     "prob_source": "calcul DIRECT sur 1265 seances daily, horizon deep (10 j)",
@@ -16471,38 +16553,38 @@
     "n_windows": 1265,
     "n_eff": 345.8,
     "grid_point": null,
-    "gap_overshoot_pt": 3.057,
+    "gap_overshoot_pt": 2.521,
     "gap_overshoot_note": "depassement moyen QUAND la seance de touche ouvre sous le stop, mesure sur les sorties au stop des fenetres rejouees",
-    "loss_if_stop_pct": 7.359,
-    "p_gap_through_given_stop": 0.1711,
-    "expected_overshoot_given_stop_pt": 0.523,
-    "gain_if_tp_pct": 51.698,
-    "rr_vs_spot": 7.025,
-    "cvar95_pct": 11.937,
-    "var95_pct": 8.116,
+    "loss_if_stop_pct": 7.2,
+    "p_gap_through_given_stop": 0.186,
+    "expected_overshoot_given_stop_pt": 0.4688,
+    "gain_if_tp_pct": 51.87,
+    "rr_vs_spot": 7.204,
+    "cvar95_pct": 11.318,
+    "var95_pct": 7.827,
     "cvar95_horizon_sessions": 10,
     "cvar95_method": "fenetres rejouees (first-passage exact, 10 seances), sortie au stop au prix du stop ou a l'ouverture si gap franchissant ; EV et CVaR lues sur ce meme echantillon pondere",
     "cvar95_budget_pct": 12.0,
-    "cost": 1.56189,
-    "ev_pct": -1.5619,
+    "cost": 1.49908,
+    "ev_pct": -1.4991,
     "ev_terms": {
-      "target": 0.0258,
-      "stop": -3.8922,
-      "no_touch": 2.3044,
-      "pnl_no_touch_pct": 4.8978
+      "target": 0.0259,
+      "stop": -3.8202,
+      "no_touch": 2.2952,
+      "pnl_no_touch_pct": 4.8948
     },
-    "p_stop_upper": 0.5811,
+    "p_stop_upper": 0.5828,
     "flags": [
       {
         "flag": "LIGNE_EV_NEGATIVE",
-        "detail": "le meilleur bracket disponible perd de l'argent en esperance (-1.56 %) : P(cible) 0.1 % x 51.70 % + P(rien) 47.0 % x 4.90 % ne couvrent pas P(stop) 52.9 % x 7.36 %.",
-        "reading": "ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+51.7 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure."
+        "detail": "le meilleur bracket disponible perd de l'argent en esperance (-1.50 %) : P(cible) 0.1 % x 51.87 % + P(rien) 46.9 % x 4.89 % ne couvrent pas P(stop) 53.1 % x 7.20 %.",
+        "reading": "ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+51.9 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure."
       }
     ],
     "feasible": false,
     "rejected_because": [
-      "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 7.03 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
-      "p_stop_first 0.529, borne haute 0.581 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)"
+      "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 7.20 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
+      "p_stop_first 0.531, borne haute 0.583 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)"
     ],
     "violations": [
       {
@@ -16513,12 +16595,12 @@
       },
       {
         "constraint": "p_stop_first_upper",
-        "value": 0.5811,
+        "value": 0.5828,
         "limit": 0.55,
-        "excess_ratio": 0.0565
+        "excess_ratio": 0.0596
       }
     ],
-    "violation_severity": 1.0532,
+    "violation_severity": 1.0563,
     "is_best_effort": true,
     "best_effort_note": "AUCUN couple ne tient les contraintes. Celui-ci est le MOINS MAUVAIS au sens de la SEVERITE des violations (somme des depassements relatifs a chaque seuil), l'esperance ne departageant qu'a severites egales. Compter les violations ne suffisait pas : un depassement de budget de 1,5 point comptait comme un depassement de 13, et le classement retombait sur l'esperance, qui elit toujours le stop le plus large. Il n'est pas conforme et ne doit pas etre presente comme tel — mais laisser la ligne NUE est pire : sans stop, rien ne coupe la baisse avant la perte du notionnel investi (la seule borne d'une action detenue au comptant). Le stop ne BORNE pas la perte : un ordre stop devient un ordre au marche et peut etre execute bien en dessous de son seuil sur un gap. Il la LIMITE en esperance, a la distance plus le depassement moyen observe au stop (P(gap franchissant | stop) x depassement moyen de ce gap), qui est une moyenne et non un maximum. Poser, dire ce qui est viole, et remonter le probleme de fond a l'etage portefeuille."
   },
@@ -16531,16 +16613,16 @@
     "touches": null,
     "touch_weight": null,
     "why": "point de grille a 1.25 ATR, ramene SOUS le niveau swing_based a 116.8146 (moins le tampon mesure)",
-    "anchor_distance_atr": 1.42,
-    "distance_pct": 6.836,
+    "anchor_distance_atr": 1.39,
+    "distance_pct": 6.731,
     "anchor_quality": "non mesure",
     "anchor_quality_basis": "la mesure des 51 %% porte sur les supports DETECTES, pas sur ce type d'ancre",
-    "p_stop_first": 0.5289,
+    "p_stop_first": 0.5306,
     "p_target_first": 0.0005,
-    "p_no_touch": 0.4705,
+    "p_no_touch": 0.4689,
     "p_stop_ci95": [
-      0.4762,
-      0.5811
+      0.4779,
+      0.5828
     ],
     "p_stop_ci_width_pt": 10.5,
     "prob_source": "calcul DIRECT sur 1265 seances daily, horizon deep (10 j)",
@@ -16549,38 +16631,38 @@
     "n_windows": 1265,
     "n_eff": 345.8,
     "grid_point": null,
-    "gap_overshoot_pt": 3.057,
+    "gap_overshoot_pt": 2.521,
     "gap_overshoot_note": "depassement moyen QUAND la seance de touche ouvre sous le stop, mesure sur les sorties au stop des fenetres rejouees",
-    "loss_if_stop_pct": 7.359,
-    "p_gap_through_given_stop": 0.1711,
-    "expected_overshoot_given_stop_pt": 0.523,
-    "gain_if_tp_pct": 51.698,
-    "rr_vs_spot": 7.025,
-    "cvar95_pct": 11.937,
-    "var95_pct": 8.116,
+    "loss_if_stop_pct": 7.2,
+    "p_gap_through_given_stop": 0.186,
+    "expected_overshoot_given_stop_pt": 0.4688,
+    "gain_if_tp_pct": 51.87,
+    "rr_vs_spot": 7.204,
+    "cvar95_pct": 11.318,
+    "var95_pct": 7.827,
     "cvar95_horizon_sessions": 10,
     "cvar95_method": "fenetres rejouees (first-passage exact, 10 seances), sortie au stop au prix du stop ou a l'ouverture si gap franchissant ; EV et CVaR lues sur ce meme echantillon pondere",
     "cvar95_budget_pct": 12.0,
-    "cost": 1.56189,
-    "ev_pct": -1.5619,
+    "cost": 1.49908,
+    "ev_pct": -1.4991,
     "ev_terms": {
-      "target": 0.0258,
-      "stop": -3.8922,
-      "no_touch": 2.3044,
-      "pnl_no_touch_pct": 4.8978
+      "target": 0.0259,
+      "stop": -3.8202,
+      "no_touch": 2.2952,
+      "pnl_no_touch_pct": 4.8948
     },
-    "p_stop_upper": 0.5811,
+    "p_stop_upper": 0.5828,
     "flags": [
       {
         "flag": "LIGNE_EV_NEGATIVE",
-        "detail": "le meilleur bracket disponible perd de l'argent en esperance (-1.56 %) : P(cible) 0.1 % x 51.70 % + P(rien) 47.0 % x 4.90 % ne couvrent pas P(stop) 52.9 % x 7.36 %.",
-        "reading": "ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+51.7 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure."
+        "detail": "le meilleur bracket disponible perd de l'argent en esperance (-1.50 %) : P(cible) 0.1 % x 51.87 % + P(rien) 46.9 % x 4.89 % ne couvrent pas P(stop) 53.1 % x 7.20 %.",
+        "reading": "ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+51.9 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure."
       }
     ],
     "feasible": false,
     "rejected_because": [
-      "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 7.03 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
-      "p_stop_first 0.529, borne haute 0.581 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)"
+      "cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 7.20 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible",
+      "p_stop_first 0.531, borne haute 0.583 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)"
     ],
     "violations": [
       {
@@ -16591,12 +16673,12 @@
       },
       {
         "constraint": "p_stop_first_upper",
-        "value": 0.5811,
+        "value": 0.5828,
         "limit": 0.55,
-        "excess_ratio": 0.0565
+        "excess_ratio": 0.0596
       }
     ],
-    "violation_severity": 1.0532,
+    "violation_severity": 1.0563,
     "is_best_effort": true,
     "best_effort_note": "AUCUN couple ne tient les contraintes. Celui-ci est le MOINS MAUVAIS au sens de la SEVERITE des violations (somme des depassements relatifs a chaque seuil), l'esperance ne departageant qu'a severites egales. Compter les violations ne suffisait pas : un depassement de budget de 1,5 point comptait comme un depassement de 13, et le classement retombait sur l'esperance, qui elit toujours le stop le plus large. Il n'est pas conforme et ne doit pas etre presente comme tel — mais laisser la ligne NUE est pire : sans stop, rien ne coupe la baisse avant la perte du notionnel investi (la seule borne d'une action detenue au comptant). Le stop ne BORNE pas la perte : un ordre stop devient un ordre au marche et peut etre execute bien en dessous de son seuil sur un gap. Il la LIMITE en esperance, a la distance plus le depassement moyen observe au stop (P(gap franchissant | stop) x depassement moyen de ce gap), qui est une moyenne et non un maximum. Poser, dire ce qui est viole, et remonter le probleme de fond a l'etage portefeuille."
   },
