@@ -1,6 +1,6 @@
 {
   "available": true,
-  "generated_at": "2026-12-18T01:06:33.387137+00:00",
+  "generated_at": "2026-12-18T21:42:12.811651+00:00",
   "prediction_id": "SRT3_A_20261218",
   "account": "${IBKR_ACCOUNT_ID}",
   "symbol": "SRT3",
@@ -16,20 +16,20 @@
     "targets_source": "stops_targets_by_horizon.intraday.targets.t1..t3",
     "stop_basis": "plancher anti-bruit 5 s — stop EV-optimal −1.5% (first-passage 5 s réel)",
     "entry_zone_raw": [
-      281.4638,
-      282.5824
+      282.4361,
+      283.4101
     ],
-    "entry_mid_raw": 282.0231,
-    "spot": 296.8999938964844,
-    "entry_vs_spot_pct": -5.02
+    "entry_mid_raw": 282.9231,
+    "spot": 298.1000061035156,
+    "entry_vs_spot_pct": -5.1
   },
   "parent": {
     "action": "BUY",
     "order_type": "LMT",
-    "limit_price": 282.0,
+    "limit_price": 282.9,
     "limit_price_range": [
-      281.45,
-      282.55
+      282.4,
+      283.4
     ],
     "quantity": 1,
     "tif": "DAY"
@@ -38,7 +38,7 @@
     {
       "action": "SELL",
       "order_type": "LMT",
-      "limit_price": 285.7,
+      "limit_price": 286.65,
       "quantity": 1,
       "tif": "GTC",
       "tag": "T1",
@@ -49,7 +49,7 @@
     {
       "action": "SELL",
       "order_type": "STP",
-      "stop_price": 277.75,
+      "stop_price": 278.65,
       "quantity": 1,
       "tif": "GTC",
       "tag": "SL",
@@ -69,8 +69,8 @@
         "oca_group": "SRT3_A_intraday_20261218_T1",
         "tranche": "T1",
         "quantity": 1,
-        "target_price": 285.7,
-        "stop_price": 277.75
+        "target_price": 286.65,
+        "stop_price": 278.65
       }
     ],
     "legacy_oca_group_role": "préfixe des groupes de tranche : NE PAS l'appliquer à tous les enfants (un groupe unique SL(q) + LMT partiels annulerait le stop au premier fill — audit B04)",
@@ -97,17 +97,17 @@
       "offset_sessions": 0,
       "sessions_counted": 1,
       "convention": "N séances DE LA PLACE, séance de référence incluse ; séance de référence = première séance dont la clôture réelle est postérieure à l'ancre (la séance en cours si elle n'est pas close, sinon la suivante) ; expiration à la clôture RÉELLE de la N-ième séance (demi-séances et heure d'été incluses) ; DAY = 1 séance",
-      "anchor_utc": "2026-12-18T01:06:32.008661+00:00",
+      "anchor_utc": "2026-12-18T21:42:10.803327+00:00",
       "anchor_source": "meta.generated_at",
       "calendar": "XETRA",
-      "good_till_date": "2026-12-18T16:30:00+00:00",
-      "good_till_date_ibkr_utc": "20261218-16:30:00",
-      "reference_session": "2026-12-18",
-      "expiry_session": "2026-12-18",
+      "good_till_date": "2026-12-21T16:30:00+00:00",
+      "good_till_date_ibkr_utc": "20261221-16:30:00",
+      "reference_session": "2026-12-21",
+      "expiry_session": "2026-12-21",
       "expiry_is_early_close": false,
       "status": "ok",
       "sessions": [
-        "2026-12-18"
+        "2026-12-21"
       ]
     },
     "venue_calendar": {
@@ -164,11 +164,11 @@
     "plan_id": "A",
     "horizon": "intraday",
     "horizon_label_long": "intraday",
-    "composite_score": 9.0,
+    "composite_score": 7.0,
     "composite_score_source": "horizon_ta_score.plan_a.score",
     "ev_pct_risk": null,
     "ev_pct_risk_source": "absent",
-    "ev_pct_risk_basis_price": 282.0231,
+    "ev_pct_risk_basis_price": 282.9231,
     "ev_pct_risk_threshold": 0.3,
     "ev_status": null,
     "ev_status_basis": "ev_pct_risk d'edge_metrics (ci-dessus) — PAS l'EV du rating (rating_ev_pct_risk)",
@@ -182,8 +182,8 @@
     "rating_note": "ENTRÉE RAREMENT ATTEINTE : l'entrée du plan est touchée dans 5/125 fenêtres (p_fill pondéré 4 %) — plan quasi jamais exécutable tel que construit ; EV conditionnelle non estimable",
     "rating_ev_pct_risk": null,
     "rating_ev_source": "empirical_5s",
-    "notional_eur": 296.9,
-    "hold_tolerance_breach_price": 222.675,
+    "notional_eur": 298.1,
+    "hold_tolerance_breach_price": 223.575,
     "hold_fallback_active": true,
     "prediction_id": "SRT3_A_20261218"
   },
@@ -198,11 +198,11 @@
     "geometry_ok": true,
     "rr_basis": "parent.limit_price (entrée posée, après arrondi)",
     "rr_on_posted_entry": {
-      "T1": 0.87,
-      "T2": 1.72,
-      "T3": 2.58
+      "T1": 0.88,
+      "T2": 1.75,
+      "T3": 2.61
     },
-    "rr_blended_on_posted_entry": 0.87,
+    "rr_blended_on_posted_entry": 0.88,
     "oca_per_tranche": true,
     "stop_qty_equals_total": true,
     "max_joint_sales_le_held": true,

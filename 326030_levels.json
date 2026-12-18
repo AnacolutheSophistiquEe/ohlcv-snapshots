@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "meta": {
     "ticker": "326030",
-    "generated_at": "2026-12-18T01:37:04Z",
+    "generated_at": "2026-12-18T22:05:29Z",
     "generated_by": "vps_precompute@1.2",
     "trust_phase": 1,
     "valid_from": "2026-12-21T08:00:00Z",
@@ -10,7 +10,7 @@
     "source_precomputed": "326030_precomputed.json"
   },
   "context": {
-    "last_price": 86800.0,
+    "last_price": 86100.0,
     "ta_score": {
       "value": 3,
       "max": 10,
@@ -19,8 +19,8 @@
     "alignment_flag": "mixed",
     "hmm_regime": {
       "state": "bear",
-      "probability": 0.7132,
-      "expected_duration_days": 6.29
+      "probability": 0.7128,
+      "expected_duration_days": 6.28
     },
     "volatility_regime": "low",
     "signals_counter": {
@@ -40,16 +40,16 @@
     "narrative_short": "TA score 3/10 (bearish), alignment mixed, HMM bear (0.71), vol low, signals neutral (4b/3s/8n)."
   },
   "notes": {
-    "atr_daily": 3014.2857,
+    "atr_daily": 3035.7143,
     "atr_pct_daily": null,
-    "beta_60d": 0.1034,
+    "beta_60d": 0.0957,
     "beta_benchmark": "KS11",
-    "beta_corr_60d": 0.1141,
+    "beta_corr_60d": 0.1057,
     "btc_corr_high": null,
     "candlestick": {
       "name": "doji",
-      "date": "2026-12-18",
-      "confidence": 0.412
+      "date": "2026-12-17",
+      "confidence": 1.0
     },
     "divergences": [
       {
@@ -61,7 +61,7 @@
       }
     ],
     "drawdown": {
-      "current_dd_pct": -38.31,
+      "current_dd_pct": -38.81,
       "ath_price": 140700.0,
       "ath_date": "2025-11-26",
       "max_dd_1y_pct": -46.2,
@@ -76,32 +76,32 @@
       "priority": 1,
       "side": "long",
       "entry_zone": {
-        "min": 83892.0,
+        "min": 83878.0,
         "max": 84070.0
       },
       "stop": {
-        "price": 79094.2143,
+        "price": 78757.7857,
         "basis": "swing_plan_below_confluence_support",
-        "distance_pct": -5.82
+        "distance_pct": -6.21
       },
       "targets": [
         {
           "level": 1,
-          "price": 85478.5739,
+          "price": 85187.5318,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 37% (sans stop)",
-          "rr": 0.31
+          "rr": 0.23
         },
         {
           "level": 2,
-          "price": 88848.6478,
+          "price": 88581.5635,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 1.0
+          "rr": 0.88
         },
         {
           "level": 3,
-          "price": 92218.7216,
+          "price": 91975.5953,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 1.69
+          "rr": 1.53
         }
       ],
       "preferred_target": 1,
@@ -115,32 +115,32 @@
       "priority": 2,
       "side": "long",
       "entry_zone": {
-        "min": 89614.525,
-        "max": 89972.625
+        "min": 89579.49,
+        "max": 89937.45
       },
       "stop": {
         "price": 87759.0,
         "basis": "below_broken_resistance",
-        "distance_pct": -2.27
+        "distance_pct": -2.23
       },
       "targets": [
         {
           "level": 1,
           "price": 92330.0,
           "basis": "fib_618",
-          "rr": 1.25
+          "rr": 1.29
         },
         {
           "level": 2,
-          "price": 97491.7401,
+          "price": 97513.0982,
           "basis": "next_confluence_resistance",
-          "rr": 3.78
+          "rr": 3.88
         },
         {
           "level": 3,
           "price": 98210.0,
           "basis": "fib_786",
-          "rr": 4.14
+          "rr": 4.23
         }
       ],
       "preferred_target": 1,
@@ -165,21 +165,21 @@
       "targets": [
         {
           "level": 1,
-          "price": 85478.5739,
+          "price": 85187.5318,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 37% (sans stop)",
-          "rr": 1.97
+          "rr": 1.89
         },
         {
           "level": 2,
-          "price": 88848.6478,
+          "price": 88581.5635,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 2.94
+          "rr": 2.87
         },
         {
           "level": 3,
-          "price": 92218.7216,
+          "price": 91975.5953,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 3.91
+          "rr": 3.84
         }
       ],
       "preferred_target": 1,
