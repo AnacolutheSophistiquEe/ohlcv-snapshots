@@ -1,0 +1,394 @@
+{
+  "available": true,
+  "computed_at_generation_price": true,
+  "basis_source": "entry_mid_per_horizon",
+  "basis_used": 47.1279,
+  "s0_used": 57.98,
+  "entry_used": null,
+  "stop_used": 41.7018,
+  "per_horizon_stops": true,
+  "sigma_daily_pct": 6.7997,
+  "sigma_intraday_pct": 3.406,
+  "mu_daily_pct": -0.1,
+  "mu_daily_pct_raw": -2.0742,
+  "mu_cap_pct_daily": 0.1,
+  "mu_was_capped": true,
+  "drift_source": "hmm_mu_effective_capped",
+  "risk_per_share": 5.4261,
+  "cost_per_share": 0.0377,
+  "n_paths": 20000,
+  "method": "empirical_first_passage_primary_gbm_fallback",
+  "empirical_halflife_sessions": 126.0,
+  "empirical_min_n_eff": 25.0,
+  "ev_pct_risk_threshold": 0.3,
+  "note": "drift HMM borné à ±0.1 %/j (§A1, cohérent compute_scenarios) — cf. mu_daily_pct_raw pour la valeur HMM brute ; barrière MC horizon fini, monitoring intra-séance (M sous-pas/j, σ/√M par sous-pas) → touch intrabar, pas clôture ; stops & cibles différenciés par horizon ; base = mid de la plage d'entrée PAR HORIZON (le dip de chaque plan, basis_used) — R/R/EV mesurés depuis l'entrée réelle, PAS le spot",
+  "by_horizon": {
+    "intraday": {
+      "horizon_sessions": 1,
+      "basis_used": 52.5539,
+      "stop_used": 50.9261,
+      "risk_per_share": 1.6278,
+      "targets": {
+        "t1": {
+          "price": 55.267,
+          "p_hit_upper": null,
+          "p_hit_lower_first": null,
+          "p_no_touch": null,
+          "ev_per_share_gross": null,
+          "prob_method": "HORS_DOMAINE",
+          "gbm_reference": {
+            "p_hit_upper": 0.095,
+            "p_hit_lower_first": 0.2964,
+            "ev_per_share_gross": -0.003259
+          },
+          "grid_5s": {
+            "out_of_domain": true,
+            "p_hit_upper": null,
+            "p_hit_lower_first": null,
+            "p_no_touch": null,
+            "ev_pct_entry": null,
+            "query": {
+              "target_pct": 5.1625,
+              "stop_pct": 3.0974
+            },
+            "domain": {
+              "target_pct": [
+                1.0,
+                5.0
+              ],
+              "stop_pct": [
+                1.5,
+                8.0
+              ]
+            },
+            "note": "cible/stop HORS de la grille 5 s mesurée : la probabilité de la borne n'est pas celle de la cible"
+          },
+          "ev_per_share": null,
+          "ev_pct_risk": null,
+          "reward_risk": null,
+          "status": "HORS_DOMAINE",
+          "kelly_fraction": null,
+          "kelly_quarter": null
+        },
+        "t2": {
+          "price": 57.98,
+          "p_hit_upper": null,
+          "p_hit_lower_first": null,
+          "p_no_touch": null,
+          "ev_per_share_gross": null,
+          "prob_method": "HORS_DOMAINE",
+          "gbm_reference": {
+            "p_hit_upper": 0.0022,
+            "p_hit_lower_first": 0.2964,
+            "ev_per_share_gross": 0.023704
+          },
+          "grid_5s": {
+            "out_of_domain": true,
+            "p_hit_upper": null,
+            "p_hit_lower_first": null,
+            "p_no_touch": null,
+            "ev_pct_entry": null,
+            "query": {
+              "target_pct": 10.3248,
+              "stop_pct": 3.0974
+            },
+            "domain": {
+              "target_pct": [
+                1.0,
+                5.0
+              ],
+              "stop_pct": [
+                1.5,
+                8.0
+              ]
+            },
+            "note": "cible/stop HORS de la grille 5 s mesurée : la probabilité de la borne n'est pas celle de la cible"
+          },
+          "ev_per_share": null,
+          "ev_pct_risk": null,
+          "reward_risk": null,
+          "status": "HORS_DOMAINE",
+          "kelly_fraction": null,
+          "kelly_quarter": null
+        },
+        "t3": {
+          "price": 60.693,
+          "p_hit_upper": null,
+          "p_hit_lower_first": null,
+          "p_no_touch": null,
+          "ev_per_share_gross": null,
+          "prob_method": "HORS_DOMAINE",
+          "gbm_reference": {
+            "p_hit_upper": 0.0001,
+            "p_hit_lower_first": 0.2964,
+            "ev_per_share_gross": 0.024505
+          },
+          "grid_5s": {
+            "out_of_domain": true,
+            "p_hit_upper": null,
+            "p_hit_lower_first": null,
+            "p_no_touch": null,
+            "ev_pct_entry": null,
+            "query": {
+              "target_pct": 15.4871,
+              "stop_pct": 3.0974
+            },
+            "domain": {
+              "target_pct": [
+                1.0,
+                5.0
+              ],
+              "stop_pct": [
+                1.5,
+                8.0
+              ]
+            },
+            "note": "cible/stop HORS de la grille 5 s mesurée : la probabilité de la borne n'est pas celle de la cible"
+          },
+          "ev_per_share": null,
+          "ev_pct_risk": null,
+          "reward_risk": null,
+          "status": "HORS_DOMAINE",
+          "kelly_fraction": null,
+          "kelly_quarter": null
+        }
+      },
+      "blended_scale_out": {
+        "weights": {
+          "t1": 0.5,
+          "t2": 0.3,
+          "t3": 0.2
+        },
+        "weights_applied": {},
+        "ev_per_share": null,
+        "ev_pct_risk": null,
+        "kelly_fraction": null,
+        "kelly_quarter": null,
+        "kelly_method": null,
+        "status": "HORS_DOMAINE"
+      }
+    },
+    "swing": {
+      "horizon_sessions": 5,
+      "basis_used": 47.1279,
+      "stop_used": 41.7018,
+      "risk_per_share": 5.4261,
+      "targets": {
+        "t1": {
+          "price": 53.1944,
+          "ev_per_share_gross": -0.95708,
+          "terminal_mean_no_touch": 46.7982,
+          "p_hit_upper": 0.1782,
+          "p_hit_lower_first": 0.3468,
+          "p_no_touch": 0.475,
+          "n": 246,
+          "n_eff": 214.3,
+          "prob_method": "empirical_daily_first_passage",
+          "gbm_reference": {
+            "p_hit_upper": 0.3384,
+            "p_hit_lower_first": 0.4119,
+            "ev_per_share_gross": -0.210844
+          },
+          "ev_per_share": -0.9948,
+          "ev_pct_risk": -0.1833,
+          "status": "negative_ev",
+          "reward_risk": 1.118,
+          "no_touch_pnl_r_implied": -0.0607,
+          "kelly_fraction": 0.0,
+          "kelly_quarter": 0.0,
+          "kelly_method": "log-optimal 3 issues sur la MEME loi que l'EV : cible +b−c, stop −1−c, échéance m−c (m = P&L terminal moyen du no-touch implicite de l'EV publiée), en multiples de R ; f = fraction du capital mise en risque, bornée [0 ; 1] ; 0 si EV nette ≤ 0"
+        },
+        "t2": {
+          "price": 59.2609,
+          "ev_per_share_gross": -0.890364,
+          "terminal_mean_no_touch": 47.8108,
+          "p_hit_upper": 0.0476,
+          "p_hit_lower_first": 0.3468,
+          "p_no_touch": 0.6056,
+          "n": 246,
+          "n_eff": 214.3,
+          "prob_method": "empirical_daily_first_passage",
+          "gbm_reference": {
+            "p_hit_upper": 0.0941,
+            "p_hit_lower_first": 0.4213,
+            "ev_per_share_gross": -0.097304
+          },
+          "ev_per_share": -0.9281,
+          "ev_pct_risk": -0.171,
+          "status": "negative_ev",
+          "reward_risk": 2.236,
+          "no_touch_pnl_r_implied": 0.126,
+          "kelly_fraction": 0.0,
+          "kelly_quarter": 0.0,
+          "kelly_method": "log-optimal 3 issues sur la MEME loi que l'EV : cible +b−c, stop −1−c, échéance m−c (m = P&L terminal moyen du no-touch implicite de l'EV publiée), en multiples de R ; f = fraction du capital mise en risque, bornée [0 ; 1] ; 0 si EV nette ≤ 0"
+        },
+        "t3": {
+          "price": 65.3275,
+          "ev_per_share_gross": -0.868408,
+          "terminal_mean_no_touch": 48.5581,
+          "p_hit_upper": 0.0047,
+          "p_hit_lower_first": 0.3468,
+          "p_no_touch": 0.6485,
+          "n": 246,
+          "n_eff": 214.3,
+          "prob_method": "empirical_daily_first_passage",
+          "gbm_reference": {
+            "p_hit_upper": 0.0199,
+            "p_hit_lower_first": 0.4214,
+            "ev_per_share_gross": -0.069898
+          },
+          "ev_per_share": -0.9061,
+          "ev_pct_risk": -0.167,
+          "status": "negative_ev",
+          "reward_risk": 3.3541,
+          "no_touch_pnl_r_implied": 0.2637,
+          "kelly_fraction": 0.0,
+          "kelly_quarter": 0.0,
+          "kelly_method": "log-optimal 3 issues sur la MEME loi que l'EV : cible +b−c, stop −1−c, échéance m−c (m = P&L terminal moyen du no-touch implicite de l'EV publiée), en multiples de R ; f = fraction du capital mise en risque, bornée [0 ; 1] ; 0 si EV nette ≤ 0"
+        }
+      },
+      "blended_scale_out": {
+        "weights": {
+          "t1": 0.5,
+          "t2": 0.3,
+          "t3": 0.2
+        },
+        "weights_applied": {
+          "t1": 0.5,
+          "t2": 0.3,
+          "t3": 0.2
+        },
+        "ev_per_share": -0.957,
+        "ev_pct_risk": -0.1764,
+        "kelly_fraction": 0.0,
+        "kelly_quarter": 0.0,
+        "kelly_method": "log-optimal sur la loi JOINTE du scale-out (cibles emboîtées sur une même trajectoire, stop commun : issues reconstruites exactement depuis les marginales p/q/n par cible), mêmes probabilités, P&L terminal et coûts que l'EV ; 0 si EV nette agrégée ≤ 0",
+        "ev_pct_risk_interval": {
+          "kind": "ic95_bootstrap_blocs",
+          "interval": [
+            -0.4255,
+            0.0983
+          ],
+          "method": "bootstrap circulaire par blocs de jours d'entrée consécutifs (fenêtres de H séances chevauchantes), percentiles 2,5 / 97,5, poids récence d'origine ; même estimateur que l'EV publiée (premier passage daily, stop si double-touch, no-touch au terminal, coûts)",
+          "conditioning": "fill (entrée supposée au plan)",
+          "block_sessions": 10,
+          "n_days": 246,
+          "n_blocks": 24.6,
+          "n_boot": 1000,
+          "seed": 20260930
+        }
+      }
+    },
+    "deep": {
+      "horizon_sessions": 10,
+      "basis_used": 41.7018,
+      "stop_used": 34.1955,
+      "risk_per_share": 7.5063,
+      "targets": {
+        "t1": {
+          "price": 50.2812,
+          "ev_per_share_gross": -1.413976,
+          "terminal_mean_no_touch": 41.2992,
+          "p_hit_upper": 0.1535,
+          "p_hit_lower_first": 0.3364,
+          "p_no_touch": 0.5101,
+          "n": 241,
+          "n_eff": 211.0,
+          "prob_method": "empirical_daily_first_passage",
+          "gbm_reference": {
+            "p_hit_upper": 0.3015,
+            "p_hit_lower_first": 0.3703,
+            "ev_per_share_gross": -0.294426
+          },
+          "ev_per_share": -1.4473,
+          "ev_pct_risk": -0.1928,
+          "status": "negative_ev",
+          "reward_risk": 1.143,
+          "no_touch_pnl_r_implied": -0.0538,
+          "kelly_fraction": 0.0,
+          "kelly_quarter": 0.0,
+          "kelly_method": "log-optimal 3 issues sur la MEME loi que l'EV : cible +b−c, stop −1−c, échéance m−c (m = P&L terminal moyen du no-touch implicite de l'EV publiée), en multiples de R ; f = fraction du capital mise en risque, bornée [0 ; 1] ; 0 si EV nette ≤ 0"
+        },
+        "t2": {
+          "price": 58.8605,
+          "ev_per_share_gross": -1.146855,
+          "terminal_mean_no_touch": 43.0338,
+          "p_hit_upper": 0.0313,
+          "p_hit_lower_first": 0.3364,
+          "p_no_touch": 0.6323,
+          "n": 241,
+          "n_eff": 211.0,
+          "prob_method": "empirical_daily_first_passage",
+          "gbm_reference": {
+            "p_hit_upper": 0.0721,
+            "p_hit_lower_first": 0.3764,
+            "ev_per_share_gross": -0.272788
+          },
+          "ev_per_share": -1.1802,
+          "ev_pct_risk": -0.1572,
+          "status": "negative_ev",
+          "reward_risk": 2.2859,
+          "no_touch_pnl_r_implied": 0.1772,
+          "kelly_fraction": 0.0,
+          "kelly_quarter": 0.0,
+          "kelly_method": "log-optimal 3 issues sur la MEME loi que l'EV : cible +b−c, stop −1−c, échéance m−c (m = P&L terminal moyen du no-touch implicite de l'EV publiée), en multiples de R ; f = fraction du capital mise en risque, bornée [0 ; 1] ; 0 si EV nette ≤ 0"
+        },
+        "t3": {
+          "price": 67.4399,
+          "ev_per_share_gross": -1.201312,
+          "terminal_mean_no_touch": 43.6973,
+          "p_hit_upper": 0.0,
+          "p_hit_lower_first": 0.3364,
+          "p_no_touch": 0.6636,
+          "n": 241,
+          "n_eff": 211.0,
+          "prob_method": "empirical_daily_first_passage",
+          "gbm_reference": {
+            "p_hit_upper": 0.0146,
+            "p_hit_lower_first": 0.3764,
+            "ev_per_share_gross": -0.261572
+          },
+          "ev_per_share": -1.2347,
+          "ev_pct_risk": -0.1645,
+          "status": "negative_ev",
+          "reward_risk": 3.4289,
+          "no_touch_pnl_r_implied": 0.2658,
+          "kelly_fraction": 0.0,
+          "kelly_quarter": 0.0,
+          "kelly_method": "log-optimal 3 issues sur la MEME loi que l'EV : cible +b−c, stop −1−c, échéance m−c (m = P&L terminal moyen du no-touch implicite de l'EV publiée), en multiples de R ; f = fraction du capital mise en risque, bornée [0 ; 1] ; 0 si EV nette ≤ 0"
+        }
+      },
+      "blended_scale_out": {
+        "weights": {
+          "t1": 0.5,
+          "t2": 0.3,
+          "t3": 0.2
+        },
+        "weights_applied": {
+          "t1": 0.5,
+          "t2": 0.3,
+          "t3": 0.2
+        },
+        "ev_per_share": -1.3247,
+        "ev_pct_risk": -0.1765,
+        "kelly_fraction": 0.0,
+        "kelly_quarter": 0.0,
+        "kelly_method": "log-optimal sur la loi JOINTE du scale-out (cibles emboîtées sur une même trajectoire, stop commun : issues reconstruites exactement depuis les marginales p/q/n par cible), mêmes probabilités, P&L terminal et coûts que l'EV ; 0 si EV nette agrégée ≤ 0",
+        "ev_pct_risk_interval": {
+          "kind": "ic95_bootstrap_blocs",
+          "interval": [
+            -0.5485,
+            0.2268
+          ],
+          "method": "bootstrap circulaire par blocs de jours d'entrée consécutifs (fenêtres de H séances chevauchantes), percentiles 2,5 / 97,5, poids récence d'origine ; même estimateur que l'EV publiée (premier passage daily, stop si double-touch, no-touch au terminal, coûts)",
+          "conditioning": "fill (entrée supposée au plan)",
+          "block_sessions": 20,
+          "n_days": 241,
+          "n_blocks": 12.1,
+          "n_boot": 1000,
+          "seed": 20260930
+        }
+      }
+    }
+  }
+}

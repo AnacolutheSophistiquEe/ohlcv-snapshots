@@ -1,0 +1,238 @@
+{
+  "daily": {
+    "completeness": {
+      "n_bars": 251,
+      "expected_bars_daily": 251,
+      "completeness_pct": 100.0,
+      "missing_dates": [],
+      "missing_dates_count": 0,
+      "holidays_in_range": [
+        {
+          "date": "2025-12-25",
+          "name": "Christmas Day"
+        },
+        {
+          "date": "2026-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2026-01-19",
+          "name": "Martin Luther King Jr. Day"
+        },
+        {
+          "date": "2026-02-16",
+          "name": "Washington's Birthday"
+        },
+        {
+          "date": "2026-04-03",
+          "name": "Good Friday"
+        },
+        {
+          "date": "2026-05-25",
+          "name": "Memorial Day"
+        },
+        {
+          "date": "2026-06-19",
+          "name": "Juneteenth"
+        },
+        {
+          "date": "2026-07-03",
+          "name": "Independence Day"
+        },
+        {
+          "date": "2026-09-07",
+          "name": "Labor Day"
+        },
+        {
+          "date": "2026-11-26",
+          "name": "Thanksgiving Day"
+        }
+      ],
+      "holidays_excluded_count": 10,
+      "probable_non_calendar_closures": [],
+      "bars_on_non_session_days": [],
+      "calendar": {
+        "venue": "NYSE",
+        "known": true,
+        "timezone": "America/New_York",
+        "regular_open": "09:30",
+        "regular_close": "16:00",
+        "holidays_complete": true,
+        "version": "venue_calendar/1.0",
+        "note": null
+      },
+      "method": "séances attendues = séances de la place (venue_calendar, fériés exclus) entre la première et la dernière barre ; missing_dates = séances ouvertes sans barre (10 premières)"
+    },
+    "outliers": {
+      "n_outliers_5sigma": 0,
+      "n_outliers_3sigma": 4,
+      "outliers_recent_30d": []
+    },
+    "gaps": {
+      "n_gaps_up": 21,
+      "n_gaps_down": 19,
+      "last_significant_gap": {
+        "date": "2026-12-16T00:00:00",
+        "type": "down",
+        "magnitude_pct": 2.473938013967103
+      }
+    },
+    "volume": {
+      "n_zero_volume_bars": 0,
+      "mean_volume_60d": 25263456.516666666,
+      "median_volume_60d": 21465900.0,
+      "volume_consistency_score": 0.42600636236888545
+    },
+    "liquidity": {
+      "liquidity_score": 2401252138.9481378,
+      "liquidity_classification": "very_high",
+      "liquidity_note": "moyenne de Close × Volume sur les 30 dernières barres, en devise NATIVE du titre, non convertie : seuils 1e6/1e7/1e8/1e9 non comparables entre devises"
+    },
+    "freshness": {
+      "last_bar_date": "2026-12-21T00:00:00",
+      "days_since_last_bar": 0,
+      "freshness_status": "fresh",
+      "sessions_since_last_bar": 0,
+      "last_bar_synthetic": false,
+      "last_bar_in_progress": false,
+      "freshness_reserve": null,
+      "asof_utc": "2026-12-21T22:05:04.019358+00:00",
+      "venue": "NYSE",
+      "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
+    },
+    "synthetic_bars": {
+      "dates": [],
+      "n": 0,
+      "last_bar_synthetic": false,
+      "nature": "reconstruite depuis le H1 (lag Yahoo) : O/H/L exacts, clôture approchée (~0,3 %, enchère de clôture absente), volume partiel",
+      "detected_from": "en-tête CSV « # Backfilled-from-h1 » (deploy/ohlcv_snapshot.py)",
+      "excluded_from": [],
+      "producer_daily_source": "yfinance",
+      "producer_daily_freshness": "fresh (last-bar 2026-12-21, expected 2026-12-21)",
+      "supplemented_dates": []
+    },
+    "overall": {
+      "overall_quality_score": 88.20284443951735,
+      "overall_label": "excellent",
+      "warnings": []
+    }
+  },
+  "h4": {
+    "completeness": {
+      "n_bars": 162,
+      "expected_bars_daily": null,
+      "expected_bars_h4": 192,
+      "bars_per_day_typical": 3,
+      "completeness_pct": 84.375,
+      "missing_dates": [],
+      "missing_bars_intraday": 30
+    },
+    "outliers": {
+      "n_outliers_5sigma": 0,
+      "n_outliers_3sigma": 4,
+      "outliers_recent_30d": []
+    },
+    "gaps": {
+      "n_gaps_up": 9,
+      "n_gaps_down": 16,
+      "last_significant_gap": {
+        "date": "2026-12-18T12:00:00+00:00",
+        "type": "down",
+        "magnitude_pct": 5.395413513267078
+      }
+    },
+    "volume": {
+      "n_zero_volume_bars": 0,
+      "mean_volume_60d": 10588782.85,
+      "median_volume_60d": 8369145.5,
+      "volume_consistency_score": 0.19915179611746636
+    },
+    "liquidity": {
+      "liquidity_score": 606648709.0370789,
+      "liquidity_classification": "high",
+      "liquidity_note": "moyenne de Close × Volume sur les 30 dernières barres, en devise NATIVE du titre, non convertie : seuils 1e6/1e7/1e8/1e9 non comparables entre devises"
+    },
+    "freshness": {
+      "last_bar_date": "2026-12-21T20:00:00+00:00",
+      "days_since_last_bar": 0,
+      "freshness_status": "fresh",
+      "sessions_since_last_bar": 0,
+      "last_bar_synthetic": false,
+      "last_bar_in_progress": false,
+      "freshness_reserve": null,
+      "asof_utc": "2026-12-21T22:05:04.019358+00:00",
+      "venue": "NYSE",
+      "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
+    },
+    "overall": {
+      "overall_quality_score": 74.54900533682373,
+      "overall_label": "good",
+      "warnings": [
+        "15.6% des bars manquantes (h4)"
+      ]
+    }
+  },
+  "h1": {
+    "completeness": {
+      "n_bars": 136,
+      "expected_bars_daily": null,
+      "expected_bars_h1": 140,
+      "bars_per_day_typical": 7,
+      "completeness_pct": 97.14285714285714,
+      "missing_dates": [],
+      "missing_bars_intraday": 4
+    },
+    "outliers": {
+      "n_outliers_5sigma": 0,
+      "n_outliers_3sigma": 1,
+      "outliers_recent_30d": []
+    },
+    "gaps": {
+      "n_gaps_up": 4,
+      "n_gaps_down": 6,
+      "last_significant_gap": {
+        "date": "2026-12-18T14:30:00+00:00",
+        "type": "down",
+        "magnitude_pct": 5.395413513267078
+      }
+    },
+    "volume": {
+      "n_zero_volume_bars": 0,
+      "mean_volume_60d": 4084873.05,
+      "median_volume_60d": 2949026.0,
+      "volume_consistency_score": 0.2954181470743762
+    },
+    "liquidity": {
+      "liquidity_score": 251087927.13683397,
+      "liquidity_classification": "high",
+      "liquidity_note": "moyenne de Close × Volume sur les 30 dernières barres, en devise NATIVE du titre, non convertie : seuils 1e6/1e7/1e8/1e9 non comparables entre devises"
+    },
+    "freshness": {
+      "last_bar_date": "2026-12-21T20:30:00+00:00",
+      "days_since_last_bar": 0,
+      "freshness_status": "fresh",
+      "sessions_since_last_bar": 0,
+      "last_bar_synthetic": false,
+      "last_bar_in_progress": false,
+      "freshness_reserve": null,
+      "asof_utc": "2026-12-21T22:05:04.019358+00:00",
+      "venue": "NYSE",
+      "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
+    },
+    "overall": {
+      "overall_quality_score": 84.56782682796438,
+      "overall_label": "good",
+      "warnings": []
+    }
+  },
+  "summary": {
+    "worst_tf_quality_score": 74.54900533682373,
+    "worst_tf": "h4",
+    "recommendation": "review_outliers",
+    "daily_freshness_status": "fresh",
+    "daily_sessions_since_last_bar": 0,
+    "last_daily_bar_synthetic": false,
+    "reserves": [],
+    "venue": "NYSE"
+  }
+}

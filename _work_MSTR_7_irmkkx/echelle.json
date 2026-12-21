@@ -1,0 +1,129 @@
+{
+ "available": true,
+ "methode": "echelle v4 — plages continues (09/10/2026)",
+ "date": "2026-12-21",
+ "close": 57.98,
+ "atr_wilder": 6.25,
+ "atr_pct": 10.78,
+ "swing": {
+  "haut": 49.34,
+  "bas": 44.17,
+  "milieu": 46.75,
+  "niveau": 49.34,
+  "haut_pct": -14.9,
+  "bas_pct": -23.82,
+  "decote_pct": -14.9,
+  "largeur_atr": 0.83,
+  "p_haut": 0.5,
+  "p_bas": 0.301,
+  "fenetre_seances": 10,
+  "supports_dans_la_plage": [
+   {
+    "bas": 43.87,
+    "haut": 46.75,
+    "note": "B"
+   }
+  ],
+  "stop_indicatif": 37.92,
+  "stop_base": "1 ATR sous le bas de la plage (aucun support proche)",
+  "stop_pct": -14.15
+ },
+ "deep": {
+  "haut": 44.17,
+  "bas": 28.35,
+  "milieu": 36.26,
+  "niveau": 44.17,
+  "haut_pct": -23.82,
+  "bas_pct": -51.11,
+  "decote_pct": -23.82,
+  "largeur_atr": 2.53,
+  "p_haut": 0.463,
+  "p_bas": 0.152,
+  "fenetre_seances": 20,
+  "supports_dans_la_plage": [
+   {
+    "bas": 43.87,
+    "haut": 46.75,
+    "note": "B"
+   }
+  ],
+  "stop_indicatif": 22.1,
+  "stop_base": "1 ATR sous le bas de la plage (aucun support proche)",
+  "stop_pct": -22.04
+ },
+ "supports": [
+  {
+   "bas": 51.65,
+   "haut": 52.79,
+   "note": "A",
+   "contacts": 2,
+   "gap": false,
+   "congestion": false,
+   "distance_atr": 0.83,
+   "distance_pct": -8.95
+  },
+  {
+   "bas": 43.87,
+   "haut": 46.75,
+   "note": "B",
+   "contacts": 2,
+   "gap": false,
+   "congestion": false,
+   "distance_atr": 1.8,
+   "distance_pct": -19.37
+  }
+ ],
+ "resistances": [
+  {
+   "bas": 70.37,
+   "haut": 72.78,
+   "note": "A",
+   "contacts": 3,
+   "gap": false,
+   "congestion": false,
+   "distance_atr": 1.98,
+   "distance_pct": 21.37
+  },
+  {
+   "bas": 80.68,
+   "haut": 81.81,
+   "note": "A",
+   "contacts": 2,
+   "gap": false,
+   "congestion": false,
+   "distance_atr": 3.63,
+   "distance_pct": 39.15
+  },
+  {
+   "bas": 87.41,
+   "haut": 90.06,
+   "note": "A",
+   "contacts": 4,
+   "gap": false,
+   "congestion": false,
+   "distance_atr": 4.71,
+   "distance_pct": 50.76
+  },
+  {
+   "bas": 100.05,
+   "haut": 102.4,
+   "note": "A",
+   "contacts": 4,
+   "gap": false,
+   "congestion": true,
+   "distance_atr": 6.73,
+   "distance_pct": 72.56
+  }
+ ],
+ "achat_pas_cher": {
+  "actif": true,
+  "type": "DD20",
+  "dd20_atr": 5.35,
+  "rsi2": 44.5,
+  "limite": 54.86,
+  "stop_catastrophe": 29.87,
+  "mm5": 57.26,
+  "regle_sortie": "vente a l'ouverture qui suit la 1re cloture au-dessus de la MM5, au plus tard 21 seances"
+ },
+ "lecture": "Swing et Deep sont des PLAGES d'achat contigues (decote croissante) : il n'y a pas de point optimal, la profondeur fait l'avantage (rejeu 2001-2026), pas l'emplacement exact d'un niveau ; le stop est INDICATIF, le Warden decide ; le signal ACHAT PAS CHER est le seul avantage prouve contre un achat au hasard."
+}

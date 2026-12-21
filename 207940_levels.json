@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "meta": {
     "ticker": "207940",
-    "generated_at": "2026-12-21T01:35:45Z",
+    "generated_at": "2026-12-21T22:05:27Z",
     "generated_by": "vps_precompute@1.2",
     "trust_phase": 1,
     "valid_from": "2026-12-22T08:00:00Z",
@@ -10,7 +10,7 @@
     "source_precomputed": "207940_precomputed.json"
   },
   "context": {
-    "last_price": 1372000.0,
+    "last_price": 1359000.0,
     "ta_score": {
       "value": 4,
       "max": 10,
@@ -20,13 +20,13 @@
     "hmm_regime": {
       "state": "sideways",
       "probability": 0.9,
-      "expected_duration_days": 6.31
+      "expected_duration_days": 5.94
     },
     "volatility_regime": "normal",
     "signals_counter": {
       "buy": 1,
-      "sell": 3,
-      "neutral": 11,
+      "sell": 4,
+      "neutral": 10,
       "total": 15,
       "verdict": "neutral"
     },
@@ -37,14 +37,14 @@
       "median_bounce_pct": 2.86,
       "confidence": "medium"
     },
-    "narrative_short": "TA score 4/10 (neutral), alignment mixed, HMM sideways (0.90), vol normal, signals neutral (1b/3s/11n)."
+    "narrative_short": "TA score 4/10 (neutral), alignment mixed, HMM sideways (0.90), vol normal, signals neutral (1b/4s/10n)."
   },
   "notes": {
-    "atr_daily": 55964.2857,
+    "atr_daily": 57821.4286,
     "atr_pct_daily": null,
-    "beta_60d": -0.0746,
+    "beta_60d": -0.0754,
     "beta_benchmark": "KS11",
-    "beta_corr_60d": -0.0718,
+    "beta_corr_60d": -0.0723,
     "btc_corr_high": null,
     "candlestick": {
       "name": "bearish_engulfing",
@@ -61,7 +61,7 @@
       }
     ],
     "drawdown": {
-      "current_dd_pct": -30.18,
+      "current_dd_pct": -30.84,
       "ath_price": 1965000.0,
       "ath_date": "2026-01-15",
       "max_dd_1y_pct": -39.85,
@@ -76,38 +76,38 @@
       "priority": 1,
       "side": "long",
       "entry_zone": {
-        "min": 1281161.2903,
-        "max": 1284424.0
+        "min": 1284424.0,
+        "max": 1285533.3333
       },
       "stop": {
-        "price": 1193935.7143,
+        "price": 1186228.5714,
         "basis": "swing_plan_below_confluence_support",
-        "distance_pct": -6.93
+        "distance_pct": -7.68
       },
       "targets": [
         {
           "level": 1,
-          "price": 1312469.9736,
+          "price": 1308696.3224,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 37% (sans stop)",
-          "rr": 0.33
+          "rr": 0.24
         },
         {
           "level": 2,
-          "price": 1375039.9472,
+          "price": 1373342.6448,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 1.04
+          "rr": 0.89
         },
         {
           "level": 3,
-          "price": 1437609.9208,
+          "price": 1437988.9673,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 1.74
+          "rr": 1.55
         }
       ],
       "preferred_target": 1,
       "conditions": [],
       "max_budget_pct": 50,
-      "rationale": "Confluence support VPVR_VAL + FIB_236 (strength 6.0). Bounce mecanique."
+      "rationale": "Confluence support FIB_236 + VPVR_VAL (strength 6.0). Bounce mecanique."
     },
     {
       "id": "B",
@@ -115,32 +115,38 @@
       "priority": 2,
       "side": "long",
       "entry_zone": {
-        "min": 1496217.8031,
-        "max": 1502196.6954
+        "min": 1529594.7334,
+        "max": 1535707.0
       },
       "stop": {
-        "price": 1438355.1422,
+        "price": 1438290.4672,
         "basis": "below_broken_resistance",
-        "distance_pct": -4.06
+        "distance_pct": -6.16
       },
       "targets": [
         {
           "level": 1,
-          "price": 1523124.0,
-          "basis": "fib_786",
-          "rr": 0.39
+          "price": 1627011.2662,
+          "basis": "r_multiple_1",
+          "rr": 1.0
         },
         {
           "level": 2,
-          "price": 1523124.0,
-          "basis": "next_confluence_resistance",
-          "rr": 0.39
+          "price": 1721371.6657,
+          "basis": "r_multiple_2",
+          "rr": 2.0
+        },
+        {
+          "level": 3,
+          "price": 1815732.0652,
+          "basis": "r_multiple_3",
+          "rr": 3.0
         }
       ],
       "preferred_target": 1,
       "conditions": [],
       "max_budget_pct": 25,
-      "rationale": "Breakout au-dessus confluence resistance MA200 + FIB_618 + S/R_resistance + BB_UPPER (strength 26.0)."
+      "rationale": "Breakout au-dessus confluence resistance MA200 + FIB_618 + S/R_resistance + BB_UPPER + FIB_786 + VPVR_VAH (strength 57.0)."
     },
     {
       "id": "C",
@@ -152,28 +158,28 @@
         "max": 1155750.0
       },
       "stop": {
-        "price": 1066053.5714,
+        "price": 1063267.8571,
         "basis": "fallback_sr_support",
-        "distance_pct": -6.83
+        "distance_pct": -7.08
       },
       "targets": [
         {
           "level": 1,
-          "price": 1312469.9736,
+          "price": 1308696.3224,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 37% (sans stop)",
-          "rr": 2.15
+          "rr": 2.03
         },
         {
           "level": 2,
-          "price": 1375039.9472,
+          "price": 1373342.6448,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 2.95
+          "rr": 2.83
         },
         {
           "level": 3,
-          "price": 1437609.9208,
+          "price": 1437988.9673,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 3.75
+          "rr": 3.63
         }
       ],
       "preferred_target": 1,
@@ -186,7 +192,7 @@
   "bot_actionable_reason": "ok",
   "global_conditions": [],
   "invalidation": {
-    "price": 1055393.0357,
+    "price": 1052635.1785,
     "rule": "if daily_close <= invalidation.price -> cancel all pending orders + flag ticker invalidated (stop le plus bas, ie le plan le plus profond, casse -> these abandonnee)"
   }
 }
