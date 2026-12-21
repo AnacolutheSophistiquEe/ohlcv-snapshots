@@ -1,11 +1,11 @@
 {
   "available": true,
-  "generated_at": "2026-12-10T01:25:10.485746+00:00",
-  "prediction_id": "PLTR_A_20261210",
+  "generated_at": "2026-12-21T01:12:21.364666+00:00",
+  "prediction_id": "SOI_A_20261221",
   "account": "${IBKR_ACCOUNT_ID}",
-  "symbol": "PLTR",
-  "exchange": "SMART",
-  "currency": "USD",
+  "symbol": "SOI",
+  "exchange": "SBF",
+  "currency": "EUR",
   "selected_execution_plan_id": "A",
   "execution_plan": {
     "plan_id": "A",
@@ -14,22 +14,22 @@
     "entry_source": "stops_targets_by_horizon.intraday.entry_mid (zone entry_low..entry_high)",
     "stop_source": "stops_targets_by_horizon.intraday.stop_price",
     "targets_source": "stops_targets_by_horizon.intraday.targets.t1..t3",
-    "stop_basis": "R/R 2 (resserré, parité Claude)",
+    "stop_basis": "plancher anti-bruit 5 s — stop EV-optimal −2.5% (first-passage 5 s réel)",
     "entry_zone_raw": [
-      187.0897,
-      188.48
+      114.3954,
+      115.7
     ],
-    "entry_mid_raw": 187.7848,
-    "spot": 188.47999572753903,
-    "entry_vs_spot_pct": -0.37
+    "entry_mid_raw": 115.0477,
+    "spot": 115.6999969482422,
+    "entry_vs_spot_pct": -0.61
   },
   "parent": {
     "action": "BUY",
     "order_type": "LMT",
-    "limit_price": 187.78,
+    "limit_price": 115.0,
     "limit_price_range": [
-      187.08,
-      188.48
+      114.35,
+      115.7
     ],
     "quantity": 3,
     "tif": "DAY"
@@ -38,71 +38,71 @@
     {
       "action": "SELL",
       "order_type": "LMT",
-      "limit_price": 197.19,
+      "limit_price": 118.4,
       "quantity": 1,
       "tif": "GTC",
       "tag": "T1",
       "tranche": "T1",
-      "oca_group": "PLTR_A_intraday_20261210_T1",
+      "oca_group": "SOI_A_intraday_20261221_T1",
       "oca_type": 1
     },
     {
       "action": "SELL",
       "order_type": "STP",
-      "stop_price": 183.08,
+      "stop_price": 112.15,
       "quantity": 1,
       "tif": "GTC",
       "tag": "SL",
       "tranche": "T1",
-      "oca_group": "PLTR_A_intraday_20261210_T1",
+      "oca_group": "SOI_A_intraday_20261221_T1",
       "oca_type": 1
     },
     {
       "action": "SELL",
       "order_type": "LMT",
-      "limit_price": 201.87,
+      "limit_price": 121.7,
       "quantity": 1,
       "tif": "GTC",
       "tag": "T2",
       "tranche": "T2",
-      "oca_group": "PLTR_A_intraday_20261210_T2",
+      "oca_group": "SOI_A_intraday_20261221_T2",
       "oca_type": 1
     },
     {
       "action": "SELL",
       "order_type": "STP",
-      "stop_price": 183.08,
+      "stop_price": 112.15,
       "quantity": 1,
       "tif": "GTC",
       "tag": "SL",
       "tranche": "T2",
-      "oca_group": "PLTR_A_intraday_20261210_T2",
+      "oca_group": "SOI_A_intraday_20261221_T2",
       "oca_type": 1
     },
     {
       "action": "SELL",
       "order_type": "LMT",
-      "limit_price": 206.55,
+      "limit_price": 125.05,
       "quantity": 1,
       "tif": "GTC",
       "tag": "T3",
       "tranche": "T3",
-      "oca_group": "PLTR_A_intraday_20261210_T3",
+      "oca_group": "SOI_A_intraday_20261221_T3",
       "oca_type": 1
     },
     {
       "action": "SELL",
       "order_type": "STP",
-      "stop_price": 183.08,
+      "stop_price": 112.15,
       "quantity": 1,
       "tif": "GTC",
       "tag": "SL",
       "tranche": "T3",
-      "oca_group": "PLTR_A_intraday_20261210_T3",
+      "oca_group": "SOI_A_intraday_20261221_T3",
       "oca_type": 1
     }
   ],
-  "oca_group": "PLTR_A_intraday_20261210",
+  "oca_group": "SOI_A_intraday_20261221",
   "oca_type": 1,
   "oca_structure": {
     "mode": "per_tranche",
@@ -110,25 +110,25 @@
     "oca_type_per_group": 1,
     "groups": [
       {
-        "oca_group": "PLTR_A_intraday_20261210_T1",
+        "oca_group": "SOI_A_intraday_20261221_T1",
         "tranche": "T1",
         "quantity": 1,
-        "target_price": 197.19,
-        "stop_price": 183.08
+        "target_price": 118.4,
+        "stop_price": 112.15
       },
       {
-        "oca_group": "PLTR_A_intraday_20261210_T2",
+        "oca_group": "SOI_A_intraday_20261221_T2",
         "tranche": "T2",
         "quantity": 1,
-        "target_price": 201.87,
-        "stop_price": 183.08
+        "target_price": 121.7,
+        "stop_price": 112.15
       },
       {
-        "oca_group": "PLTR_A_intraday_20261210_T3",
+        "oca_group": "SOI_A_intraday_20261221_T3",
         "tranche": "T3",
         "quantity": 1,
-        "target_price": 206.55,
-        "stop_price": 183.08
+        "target_price": 125.05,
+        "stop_price": 112.15
       }
     ],
     "legacy_oca_group_role": "préfixe des groupes de tranche : NE PAS l'appliquer à tous les enfants (un groupe unique SL(q) + LMT partiels annulerait le stop au premier fill — audit B04)",
@@ -155,29 +155,29 @@
       "offset_sessions": 0,
       "sessions_counted": 1,
       "convention": "N séances DE LA PLACE, séance de référence incluse ; séance de référence = première séance dont la clôture réelle est postérieure à l'ancre (la séance en cours si elle n'est pas close, sinon la suivante) ; expiration à la clôture RÉELLE de la N-ième séance (demi-séances et heure d'été incluses) ; DAY = 1 séance",
-      "anchor_utc": "2026-12-10T01:25:09.788366+00:00",
+      "anchor_utc": "2026-12-21T01:12:20.160616+00:00",
       "anchor_source": "meta.generated_at",
-      "calendar": "NYSE",
-      "good_till_date": "2026-12-10T21:00:00+00:00",
-      "good_till_date_ibkr_utc": "20261210-21:00:00",
-      "reference_session": "2026-12-10",
-      "expiry_session": "2026-12-10",
+      "calendar": "EURONEXT",
+      "good_till_date": "2026-12-21T16:30:00+00:00",
+      "good_till_date_ibkr_utc": "20261221-16:30:00",
+      "reference_session": "2026-12-21",
+      "expiry_session": "2026-12-21",
       "expiry_is_early_close": false,
       "status": "ok",
       "sessions": [
-        "2026-12-10"
+        "2026-12-21"
       ]
     },
     "venue_calendar": {
-      "venue": "NYSE",
+      "venue": "EURONEXT",
       "known": true,
-      "timezone": "America/New_York",
-      "regular_open": "09:30",
-      "regular_close": "16:00",
+      "timezone": "Europe/Paris",
+      "regular_open": "09:00",
+      "regular_close": "17:30",
       "holidays_complete": true,
       "version": "venue_calendar/1.0",
       "note": null,
-      "source": "meta.exchange (NASDAQ)"
+      "source": "meta.exchange (Euronext Paris)"
     },
     "scale_out_weights": [
       0.5,
@@ -214,7 +214,7 @@
       "entry": "down",
       "stop": "down",
       "targets": "up",
-      "tick": 0.01,
+      "tick": 0.05,
       "tick_source": "TICKER_VENUE"
     }
   },
@@ -222,45 +222,47 @@
     "plan_id": "A",
     "horizon": "intraday",
     "horizon_label_long": "intraday",
-    "composite_score": 8.0,
+    "composite_score": 6.0,
     "composite_score_source": "horizon_ta_score.plan_a.score",
-    "ev_pct_risk": null,
-    "ev_pct_risk_source": "absent",
-    "ev_pct_risk_basis_price": 187.7848,
+    "ev_pct_risk": -0.0092,
+    "ev_pct_risk_source": "edge_metrics.by_horizon.intraday.blended_scale_out.ev_pct_risk",
+    "ev_pct_risk_basis_price": 115.0477,
     "ev_pct_risk_threshold": 0.3,
-    "ev_status": null,
+    "ev_status": "negative_ev",
     "ev_status_basis": "ev_pct_risk d'edge_metrics (ci-dessus) — PAS l'EV du rating (rating_ev_pct_risk)",
-    "p_hit_upper": null,
-    "p_hit_source": "absent",
+    "p_hit_upper": {
+      "T1": 0.4307
+    },
+    "p_hit_source": "edge_metrics.by_horizon.intraday.targets.{t1,t2,t3}.p_hit_upper",
     "p_fill": null,
     "p_fill_source": "absent",
     "p_fill_note": "conviction_rating.by_horizon.intraday absent : p_fill non disponible (moteur de trajectoires, SPEC_07 Lot 3)",
     "rating": "Unknown",
     "rating_source": "conviction_rating.by_horizon.intraday",
-    "rating_note": "NON_ESTIMABLE : source empirical_5s inéligible — source périmée (32 séance(s) de retard, drapeau lu sur first_passage_by_horizon) (aucun repli sur un autre moteur, R09)",
+    "rating_note": "NON_ESTIMABLE : source empirical_5s inéligible — source périmée (40 séance(s) de retard, drapeau lu sur first_passage_by_horizon) (aucun repli sur un autre moteur, R09)",
     "rating_ev_pct_risk": null,
     "rating_ev_source": "empirical_5s",
-    "notional_eur": 519.18,
-    "hold_tolerance_breach_price": 141.36,
+    "notional_eur": 347.1,
+    "hold_tolerance_breach_price": 86.775,
     "hold_fallback_active": true,
-    "prediction_id": "PLTR_A_20261210"
+    "prediction_id": "SOI_A_20261221"
   },
   "sanity_checks": {
     "all_targets_above_entry": true,
     "stop_below_entry": true,
     "stop_above_zero": true,
     "qty_split_sum_equals_total": true,
-    "tick_size_used": 0.01,
+    "tick_size_used": 0.05,
     "qty_total_positive": true,
     "targets_non_decreasing": true,
     "geometry_ok": true,
     "rr_basis": "parent.limit_price (entrée posée, après arrondi)",
     "rr_on_posted_entry": {
-      "T1": 2.0,
-      "T2": 3.0,
-      "T3": 3.99
+      "T1": 1.19,
+      "T2": 2.35,
+      "T3": 3.53
     },
-    "rr_blended_on_posted_entry": 3.0,
+    "rr_blended_on_posted_entry": 2.36,
     "oca_per_tranche": true,
     "stop_qty_equals_total": true,
     "max_joint_sales_le_held": true,

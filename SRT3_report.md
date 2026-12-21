@@ -1,12 +1,12 @@
 # SRT3
 
-**Generated** : 2026-12-18T21:42:10.803327+00:00  
+**Generated** : 2026-12-21T01:06:19.861114+00:00  
 **Couverture** : bulletin complet  
 **Santé technique** : 7/10 — **Rating** : Pass  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
 **Subtitle** : indeterminate · volatilite low · €298.10  
 
-> ⛔ **STAND-DOWN** — ENTRÉE RAREMENT ATTEINTE : l'entrée du plan est touchée dans 5/125 fenêtres (p_fill pondéré 4 %) — plan quasi jamais exécutable tel que construit ; EV conditionnelle non estimable  
+> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-23 — US PCE Price Index (headline) — Personal Income & Outlays (J-1 sess · macro taux)  
 > ↳ spot €298.10 (+5.4% vs entrée) · entrée €282.92 · stop €278.68 · T1 €286.61 · R/R 0.87  
 > ↳ _probas brutes, non calibrées · n=0_  
 > ↳ stop −1.5% cohérent avec le bruit 5 s (EV-optimal ≈ −1.5%)  
@@ -65,11 +65,11 @@ _Cloture 2026-12-18 : 298.1 · ATR Wilder 7.68 (2.58 %)_
 - Candidats (la structure propose, la statistique elimine) :
    - ⚪ atr_based a 1.5 ATR (stop 3.713 %) — p(stop avant cible) 0.2348 [0.19 ; 0.28], R/R 0.369, perte reelle 3.77 % (gap inclus), EV 0.1764 % — **REFUSE**
       - refuse : R/R 0.37 < plancher 3.00 (mesure vs SPOT, gap inclus)
-   - ⚪ swing_based a 2.15 ATR (stop 6.858 %) — p(stop avant cible) 0.1165 [0.09 ; 0.15], R/R 0.2, perte reelle 6.95 % (gap inclus), EV 0.3546 % — **REFUSE**
+   - ⚪ swing_based a 2.15 ATR (stop 6.89 %) — p(stop avant cible) 0.1165 [0.09 ; 0.15], R/R 0.2, perte reelle 6.977 % (gap inclus), EV 0.3514 % — **REFUSE**
       - refuse : R/R 0.20 < plancher 3.00 (mesure vs SPOT, gap inclus)
-   - ⚪ sr_based a 8.33 ATR (stop 22.144 %) — p(stop avant cible) 0.0018 [0.00 ; 0.01], R/R 0.056, perte reelle 24.683 % (gap inclus), EV 0.572 % — **REFUSE**
+   - ⚪ sr_based a 8.33 ATR (stop 22.177 %) — p(stop avant cible) 0.0018 [0.00 ; 0.01], R/R 0.056, perte reelle 24.698 % (gap inclus), EV 0.572 % — **REFUSE**
       - refuse : R/R 0.06 < plancher 3.00 (mesure vs SPOT, gap inclus)
-   - 🟢 support a 13.59 ATR (stop 35.172 %) — p(stop avant cible) 0.0 [0.00 ; 0.01], R/R 0.04, perte reelle 35.172 % (gap inclus), EV 0.5796 % — **REFUSE**
+   - 🟢 support a 13.59 ATR (stop 35.205 %) — p(stop avant cible) 0.0 [0.00 ; 0.01], R/R 0.04, perte reelle 35.205 % (gap inclus), EV 0.5796 % — **REFUSE**
       - refuse : R/R 0.04 < plancher 3.00 (mesure vs SPOT, gap inclus)
    - ⚪ atr_grid a 0.25 ATR (stop 0.619 %) — p(stop avant cible) 0.588 [0.54 ; 0.64], R/R 2.25, perte reelle 0.619 % (gap inclus), EV 0.2099 % — **REFUSE**
       - refuse : p_stop_first 0.588, borne haute 0.639 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)
@@ -261,9 +261,9 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 ## Event risk & invalidation
 
 **Gate event par horizon** _(gel = ne pas ouvrir un plan qui couvrirait l'event)_ :
-- **intraday** : 🟢 LIVE
-- **swing** : ❄️ GELÉ jusqu'au 2026-12-23 — US PCE Price Index (headline) — Personal Income & Outlays (J-4 sess · macro taux)
-- **deep** : ❄️ GELÉ jusqu'au 2026-12-23 — US PCE Price Index (headline) — Personal Income & Outlays (J-4 sess · macro taux)
+- **intraday** : ❄️ GELÉ jusqu'au 2026-12-23 — US PCE Price Index (headline) — Personal Income & Outlays (J-1 sess · macro taux)
+- **swing** : ❄️ GELÉ jusqu'au 2026-12-23 — US PCE Price Index (headline) — Personal Income & Outlays (J-1 sess · macro taux)
+- **deep** : ❄️ GELÉ jusqu'au 2026-12-23 — US PCE Price Index (headline) — Personal Income & Outlays (J-1 sess · macro taux)
 
 
 ## Indicateurs (résumé)
@@ -282,5 +282,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (878650 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (838160 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._

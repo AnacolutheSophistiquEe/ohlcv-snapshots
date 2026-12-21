@@ -6,7 +6,7 @@
     "exchange": "Euronext Paris",
     "currency": "EUR",
     "isin": "FR0013227113",
-    "generated_at": "2026-12-18T21:50:44.957123+00:00",
+    "generated_at": "2026-12-21T01:12:20.160616+00:00",
     "schema_version": "2.1",
     "pipeline_version": "2.1",
     "source": "yfinance via fetch_local",
@@ -429,7 +429,7 @@
           116.6,
           111.25,
           115.7,
-          370380
+          370405
         ]
       ],
       "h4": [
@@ -1256,8 +1256,8 @@
       "macd_hist": 2.0129397875252044,
       "macd_signal_cross": null,
       "obv_trend": "rising",
-      "mfi_14": 71.77180244766832,
-      "cmf_20": 0.15773082421664195,
+      "mfi_14": 71.77200320337727,
+      "cmf_20": 0.1577327505643211,
       "adl_trend": "rising",
       "adx_14": 14.148655144292043,
       "plus_di_14": 29.02877544010502,
@@ -1265,7 +1265,7 @@
       "di_spread_14": 8.39887146166894,
       "choppiness_14": 61.12828748330551,
       "regime_label": "indeterminate",
-      "volume_ratio_ma20": 1.1284385682985174,
+      "volume_ratio_ma20": 1.128510438123639,
       "distance_ma20_pct": 12.222775050983945,
       "distance_ma50_pct": 4.4353872587344245,
       "distance_ma200_pct": -0.14512446953266522
@@ -1897,7 +1897,7 @@
           "placement": "ecart_minimal",
           "level_price": null,
           "beyond_band95": false,
-          "p_touch": 0.1175,
+          "p_touch": 0.1174,
           "p_touch_ref": "entry_mid",
           "distance_pct": 17.94
         },
@@ -1910,7 +1910,7 @@
           "placement": "ecart_minimal",
           "level_price": null,
           "beyond_band95": true,
-          "p_touch": 0.0165,
+          "p_touch": 0.0166,
           "p_touch_ref": "entry_mid",
           "distance_pct": 24.44
         }
@@ -1948,7 +1948,7 @@
           "placement": "sous_niveau",
           "level_price": 128.0,
           "beyond_band95": false,
-          "p_touch": 0.25,
+          "p_touch": 0.2501,
           "p_touch_ref": "entry_mid",
           "distance_pct": 12.17
         },
@@ -1961,7 +1961,7 @@
           "placement": "ecart_minimal",
           "level_price": null,
           "beyond_band95": false,
-          "p_touch": 0.25,
+          "p_touch": 0.2501,
           "p_touch_ref": "entry_mid",
           "distance_pct": 21.41
         },
@@ -2565,7 +2565,7 @@
   },
   "intraday_5s": {
     "available": true,
-    "generated_at": "2026-12-18T21:50:06.120380+00:00",
+    "generated_at": "2026-12-21T01:11:53.964994+00:00",
     "n_sessions": 125,
     "sessions_distinct": 125,
     "regime_window": "recent",
@@ -8829,7 +8829,7 @@
   },
   "empirical_fp_daily": {
     "available": true,
-    "generated_at": "2026-12-18T21:49:43.592529+00:00",
+    "generated_at": "2026-12-21T01:11:39.096262+00:00",
     "method": "premier passage empirique sur barres journalieres, echelle de sortie 1/3-1/3-1/3, ambiguite intra-barre resolue au STOP (conservateur)",
     "min_neff": 30.0,
     "halflife_sessions": 500.0,
@@ -9110,7 +9110,7 @@
   },
   "upcoming_events": {
     "available": true,
-    "generated_at": "2026-12-18T21:50:18.512466+00:00",
+    "generated_at": "2026-12-21T01:12:02.581993+00:00",
     "ticker": "SOI",
     "horizons_days": {
       "intraday": 2,
@@ -9120,12 +9120,12 @@
     "n_events": 10,
     "events": [
       {
-        "date": "2026-12-18",
+        "date": "2026-12-22",
         "type": "macro",
-        "label": "US University of Michigan Consumer Sentiment (prelim + final)",
+        "label": "US Conference Board Consumer Confidence",
         "importance": "medium",
-        "sessions_to_event": 0,
-        "calendar_days": 0,
+        "sessions_to_event": 1,
+        "calendar_days": 1,
         "in_plan_horizon": [
           "intraday",
           "swing",
@@ -9140,9 +9140,10 @@
         "type": "macro",
         "label": "US PCE Price Index (headline) — Personal Income & Outlays",
         "importance": "high",
-        "sessions_to_event": 4,
-        "calendar_days": 5,
+        "sessions_to_event": 1,
+        "calendar_days": 2,
         "in_plan_horizon": [
+          "intraday",
           "swing",
           "deep"
         ],
@@ -9155,9 +9156,10 @@
         "type": "macro",
         "label": "US Core PCE Price Index (ex food & energy)",
         "importance": "high",
-        "sessions_to_event": 4,
-        "calendar_days": 5,
+        "sessions_to_event": 1,
+        "calendar_days": 2,
         "in_plan_horizon": [
+          "intraday",
           "swing",
           "deep"
         ],
@@ -9170,9 +9172,10 @@
         "type": "macro",
         "label": "US Personal Income & Spending",
         "importance": "medium",
-        "sessions_to_event": 4,
-        "calendar_days": 5,
+        "sessions_to_event": 1,
+        "calendar_days": 2,
         "in_plan_horizon": [
+          "intraday",
           "swing",
           "deep"
         ],
@@ -9185,9 +9188,10 @@
         "type": "macro",
         "label": "US GDP (advance / second / third estimate)",
         "importance": "high",
-        "sessions_to_event": 4,
-        "calendar_days": 5,
+        "sessions_to_event": 1,
+        "calendar_days": 2,
         "in_plan_horizon": [
+          "intraday",
           "swing",
           "deep"
         ],
@@ -9200,9 +9204,10 @@
         "type": "macro",
         "label": "US Durable Goods Orders",
         "importance": "low",
-        "sessions_to_event": 4,
-        "calendar_days": 5,
+        "sessions_to_event": 1,
+        "calendar_days": 2,
         "in_plan_horizon": [
+          "intraday",
           "swing",
           "deep"
         ],
@@ -9215,9 +9220,10 @@
         "type": "macro",
         "label": "US New Home Sales",
         "importance": "low",
-        "sessions_to_event": 4,
-        "calendar_days": 5,
+        "sessions_to_event": 1,
+        "calendar_days": 2,
         "in_plan_horizon": [
+          "intraday",
           "swing",
           "deep"
         ],
@@ -9230,8 +9236,8 @@
         "type": "macro",
         "label": "US Initial Jobless Claims (weekly)",
         "importance": "medium",
-        "sessions_to_event": 4,
-        "calendar_days": 6,
+        "sessions_to_event": 2,
+        "calendar_days": 3,
         "in_plan_horizon": [
           "swing",
           "deep"
@@ -9245,8 +9251,8 @@
         "type": "macro",
         "label": "US Continuing Jobless Claims (weekly, insured unemployment)",
         "importance": "low",
-        "sessions_to_event": 4,
-        "calendar_days": 6,
+        "sessions_to_event": 2,
+        "calendar_days": 3,
         "in_plan_horizon": [
           "swing",
           "deep"
@@ -9260,8 +9266,8 @@
         "type": "macro",
         "label": "US FOMC Meeting Minutes",
         "importance": "medium",
-        "sessions_to_event": 9,
-        "calendar_days": 12,
+        "sessions_to_event": 6,
+        "calendar_days": 9,
         "in_plan_horizon": [
           "deep"
         ],
@@ -9687,7 +9693,7 @@
   },
   "factor_attribution": {
     "available": true,
-    "generated_at": "2026-12-18T21:50:16.784318+00:00",
+    "generated_at": "2026-12-21T01:12:01.228629+00:00",
     "ticker": "SOI",
     "window_sessions": 60,
     "n_observations_aligned": 59,
@@ -9880,7 +9886,7 @@
   },
   "fundamentals": {
     "available": true,
-    "generated_at": "2026-12-18T21:50:13.235396+00:00",
+    "generated_at": "2026-12-21T01:11:58.840879+00:00",
     "ticker": "SOI",
     "yahoo": "SOI.PA",
     "source": "yfinance.Ticker.info",
@@ -9904,13 +9910,13 @@
       "market_cap": 4141123584.0,
       "market_cap_musd": 4141.12,
       "market_cap_str": "4.14 Md EUR",
-      "enterprise_value": 3968665344.0,
+      "enterprise_value": 3984772608.0,
       "shares_outstanding": 35791907.0,
       "float_shares": 27208114.0,
       "free_float_pct": 76.0,
-      "avg_volume_3m": 337322.0,
-      "adv_str": "337.3 k titres",
-      "avg_volume_10d": 258974.0,
+      "avg_volume_3m": 337831.0,
+      "adv_str": "337.8 k titres",
+      "avg_volume_10d": 266478.0,
       "archetype_suggested": "croissance non rentable",
       "archetype_basis": "marge nette -29.2 % < 0 et croissance 37 % > 30 %",
       "business_summary_raw": "Soitec SA develops and manufactures semiconductor materials in Asia, Europe, and the United States. The company offers CONNECT Radio Frequency Silicon-on-Insulator for smartphone front-end modules; CONNECT FD SOI for AI applications; CONNECT Piezoelectric-on-Insulator RF filters for smartphones; photonics and optical sensing solution for the integration of silicon optical components in data centers; and CONNECT RF gallium nitride which increases the frequency system efficiency and power density of next generation sub 6GHz and mmWave-band cellular 5G infrastructures and mobile devices. It also provides Power-SOI products for the automotive and industrial power electronic devices; Auto Smartsic for cost optimization of electric vehicles and industrial applications; and Photonics SOI that integrates photonic components on a silicon-on-insulator (SOI) substrate to enhance optical communication capabilities, as well as AUTO FD-SOI for automotive radar and processors. In addition, the company offers Imager-SOI, a compact solution for high-resolution 3D images and small form factor; PD -SOI offers complex computation capabilities and functionalities in cloud computing and network equipment; FD-SOI technology which provides the optimal balance between digital performance, mixed signal/RF compatibility, and power consumption and cost; and MEMS-SOI, an insulating oxide layer, and a supporting handle layer. It serves mobile communication, automotive, industry, edge AI and Internet of Things, and cloud AI and network infrastructure market. Soitec SA was incorporated in 1992 and is headquartered in Bernin, France."
@@ -9934,12 +9940,12 @@
       "net_debt": -156541952.0,
       "net_debt_str": "-156.54 M EUR",
       "net_debt_ebitda": -1.49,
-      "ebitda_implied": 104971707.46158119,
+      "ebitda_implied": 104972934.87881981,
       "debt_to_equity": 84.2,
       "current_ratio": 4.77,
       "quick_ratio": 4.04,
-      "eps_trailing": -5.61,
-      "eps_str": "-5.61 EUR",
+      "eps_trailing": -5.63,
+      "eps_str": "-5.63 EUR",
       "eps_forward": 4.21,
       "eps_growth_pct": null,
       "dividend_yield_pct": 0.0,
@@ -9960,11 +9966,11 @@
       "statements_note": "3 champs repris des etats financiers (exercice clos 2026-03-31), `.info` ne les publiant pas pour cette place"
     },
     "valuation": {
-      "ev_ebitda_ttm": 37.81,
+      "ev_ebitda_ttm": 37.96,
       "ev_definition": "enterpriseValue du fournisseur : capitalisation + dette totale Y COMPRIS obligations locatives - tresorerie et placements court terme",
       "earnings_metric": "EBITDA TTM du fournisseur (apres loyers)",
       "leases_treatment": "loyers dans l'EV mais PAS reintegres a l'EBITDA : le multiple est sureleve pour un gros locataire ; apparier EV ajuste <-> EBITDAR, ou EV hors loyers <-> EBITDA",
-      "ev_revenue_ttm": 5.85,
+      "ev_revenue_ttm": 5.88,
       "ps_ttm": 6.11,
       "pe_trailing": null,
       "pe_fwd": 27.48,
@@ -9994,7 +10000,7 @@
     "market": {
       "beta": 1.81,
       "beta_note": "beta statique de la source — `beta_dynamic` du precompute est mesure et prime",
-      "change_52w_pct": 394.64,
+      "change_52w_pct": 401.3,
       "low_52w": 22.64,
       "high_52w": 200.5
     },
@@ -10251,7 +10257,7 @@
       },
       {
         "field": "identity.adv_str",
-        "value": "337.3 k titres",
+        "value": "337.8 k titres",
         "from": "fundamentals.identity.adv_str"
       },
       {
@@ -10316,7 +10322,7 @@
       },
       {
         "field": "financials.eps_str",
-        "value": "-5.61 EUR",
+        "value": "-5.63 EUR",
         "from": "fundamentals.financials.eps_str"
       },
       {
@@ -10336,7 +10342,7 @@
       },
       {
         "field": "valuation.ev_ebitda_ttm",
-        "value": 37.81,
+        "value": 37.96,
         "from": "fundamentals.valuation.ev_ebitda_ttm"
       },
       {
@@ -10530,7 +10536,7 @@
       "scope": "univers suivi par le pipeline",
       "not_market_median": "mediane des titres SUIVIS par ce pipeline dans le meme secteur Yahoo — PAS une mediane de marche, de secteur GICS complet ni d'indice",
       "sector": "Technology",
-      "aggregate_generated_at": "2026-12-18T21:38:58.958577+00:00",
+      "aggregate_generated_at": "2026-12-21T01:04:05.282459+00:00",
       "aggregate_file": "sector_multiples.json",
       "aggregate_age_days": 0.0,
       "n_titles": 143,
@@ -10538,86 +10544,86 @@
       "metrics": {
         "pe_trailing": {
           "n": 101,
-          "q1": 21.6,
+          "q1": 22.29,
           "median": 37.92,
-          "q3": 63.9,
-          "min": 2.8,
-          "max": 2009.17,
+          "q3": 63.85,
+          "min": 2.81,
+          "max": 1962.62,
           "self": null,
           "self_vs_median_pct": null,
           "thin": false
         },
         "pe_fwd": {
           "n": 126,
-          "q1": 11.1,
-          "median": 17.29,
-          "q3": 27.3,
-          "min": 2.37,
-          "max": 1187.35,
+          "q1": 11.14,
+          "median": 17.35,
+          "q3": 27.34,
+          "min": 2.3,
+          "max": 1193.19,
           "self": 27.48,
-          "self_vs_median_pct": 58.9,
+          "self_vs_median_pct": 58.4,
           "thin": false
         },
         "ev_ebitda_ttm": {
           "n": 121,
-          "q1": 13.33,
-          "median": 22.42,
-          "q3": 32.93,
-          "min": 1.18,
-          "max": 1271.66,
-          "self": 37.81,
-          "self_vs_median_pct": 68.6,
+          "q1": 13.51,
+          "median": 21.56,
+          "q3": 33.69,
+          "min": 1.14,
+          "max": 1347.08,
+          "self": 37.96,
+          "self_vs_median_pct": 76.1,
           "thin": false
         },
         "ev_revenue_ttm": {
           "n": 141,
-          "q1": 2.96,
-          "median": 5.73,
-          "q3": 12.1,
+          "q1": 3.0,
+          "median": 5.76,
+          "q3": 12.59,
           "min": 0.41,
-          "max": 271.53,
-          "self": 5.85,
+          "max": 462.67,
+          "self": 5.88,
           "self_vs_median_pct": 2.1,
           "thin": false
         },
         "ps_ttm": {
           "n": 143,
-          "q1": 3.1,
-          "median": 6.18,
-          "q3": 12.88,
+          "q1": 3.15,
+          "median": 6.27,
+          "q3": 13.16,
           "min": 0.3,
-          "max": 301.23,
+          "max": 512.18,
           "self": 6.11,
-          "self_vs_median_pct": -1.1,
+          "self_vs_median_pct": -2.6,
           "thin": false
         },
         "price_to_book": {
           "n": 129,
-          "q1": 2.6,
-          "median": 5.21,
-          "q3": 10.81,
-          "min": 0.3,
-          "max": 1198.85,
+          "q1": 2.59,
+          "median": 5.26,
+          "q3": 10.82,
+          "min": 0.31,
+          "max": 1231.67,
           "self": 3.18,
-          "self_vs_median_pct": -39.0,
+          "self_vs_median_pct": -39.5,
           "thin": false
         },
         "fcf_yield_pct": {
           "n": 143,
           "q1": 0.04,
-          "median": 1.64,
-          "q3": 2.96,
-          "min": -100.95,
-          "max": 65.8,
+          "median": 1.62,
+          "q3": 2.92,
+          "min": -95.8,
+          "max": 66.39,
           "self": 5.1,
-          "self_vs_median_pts": 3.46,
+          "self_vs_median_pts": 3.48,
           "thin": false
         },
         "dividend_yield_pct": {
           "n": 143,
           "q1": 0.0,
           "median": 0.0,
-          "q3": 0.85,
+          "q3": 0.84,
           "min": 0.0,
           "max": 13.74,
           "self": 0.0,
@@ -10797,7 +10803,7 @@
   },
   "gap_risk": {
     "available": true,
-    "generated_at": "2026-12-18T21:49:41.336824+00:00",
+    "generated_at": "2026-12-21T01:11:37.340367+00:00",
     "source_csv": "/home/ibkr/ohlcv-snapshots/SOI_daily_long.csv",
     "input_window": "daily_long (5 ans)",
     "n_sessions": 1280,
@@ -11205,7 +11211,7 @@
   },
   "first_passage_daily": {
     "available": true,
-    "generated_at": "2026-12-18T21:49:43.246508+00:00",
+    "generated_at": "2026-12-21T01:11:38.861534+00:00",
     "ticker": "SOI",
     "source_csv": "SOI_daily_long.csv",
     "n_sessions": 1281,
@@ -15371,7 +15377,7 @@
         "anchor_date": "2026-11-25",
         "anchor_event": "swing_low",
         "anchor_price": 84.6,
-        "vwap_today": 102.5477,
+        "vwap_today": 102.5478,
         "distance_from_close_pct": 12.83,
         "bars_since_anchor": 17
       },
@@ -20360,8 +20366,8 @@
         "signal": "neutral"
       },
       "klinger": {
-        "value": 891776.6084434821,
-        "signal_line": 373743.7330169761,
+        "value": 891808.2763822007,
+        "signal_line": 373748.2570082216,
         "signal": "neutral"
       }
     },
@@ -21912,7 +21918,7 @@
         244981.55604878417,
         312553.7120342099,
         456858.0057939292,
-        891776.6084434821
+        891808.2763822007
       ],
       "klinger_signal": [
         0.0,
@@ -22170,7 +22176,7 @@
         250264.24414127585,
         259162.73955455216,
         287404.92044589174,
-        373743.7330169761
+        373748.2570082216
       ]
     }
   },
@@ -22178,22 +22184,22 @@
     "available": true,
     "latest": {
       "close": 115.6999969482422,
-      "vwap": 101.61008028221714,
+      "vwap": 101.61012943522442,
       "vwap_meta": {
         "window": 20,
-        "distance_from_close_pct": 13.866652429454826,
+        "distance_from_close_pct": 13.866597347462239,
         "position": "above_vwap"
       },
-      "force_index": 612115.5007460515,
+      "force_index": 612117.1078780096,
       "force_index_meta": {
         "signal": "neutral"
       },
-      "chaikin_oscillator": 226397.59457145492,
+      "chaikin_oscillator": 226402.87281594146,
       "chaikin_oscillator_meta": {
         "cross_recent": null,
         "signal": "neutral"
       },
-      "vroc_14": -0.008639028973143418,
+      "vroc_14": -0.001889787587875123,
       "vroc_14_meta": {
         "signal": "normal"
       }
@@ -22713,7 +22719,7 @@
         100.5715862384939,
         100.87753595197104,
         100.58219367715456,
-        101.61008028221714
+        101.61012943522442
       ],
       "force_index": [
         null,
@@ -22971,7 +22977,7 @@
         -211991.962563383,
         -80961.76968563236,
         686356.4392554024,
-        612115.5007460515
+        612117.1078780096
       ],
       "chaikin_oscillator": [
         0.0,
@@ -23229,7 +23235,7 @@
         163322.5631729802,
         62659.548595004715,
         131873.15751918824,
-        226397.59457145492
+        226402.87281594146
       ],
       "vroc_14": [
         null,
@@ -23487,7 +23493,7 @@
         -34.46496795292006,
         -0.8526543590773147,
         49.20714196528905,
-        -0.008639028973143418
+        -0.001889787587875123
       ]
     }
   },
@@ -23519,7 +23525,7 @@
       "classification": "normal"
     },
     "volume_zscore": {
-      "value": -0.1019,
+      "value": -0.1018,
       "classification": "normal"
     },
     "rsi_zscore": {
@@ -23810,24 +23816,24 @@
       },
       "volume": {
         "n_zero_volume_bars": 0,
-        "mean_volume_60d": 343667.15,
+        "mean_volume_60d": 343667.56666666665,
         "median_volume_60d": 305083.0,
-        "volume_consistency_score": 0.5274532914543898
+        "volume_consistency_score": 0.5274536614735381
       },
       "liquidity": {
-        "liquidity_score": 36292318.641046144,
+        "liquidity_score": 36292415.05771027,
         "liquidity_classification": "medium",
         "liquidity_note": "moyenne de Close × Volume sur les 30 dernières barres, en devise NATIVE du titre, non convertie : seuils 1e6/1e7/1e8/1e9 non comparables entre devises"
       },
       "freshness": {
         "last_bar_date": "2026-12-18T00:00:00",
-        "days_since_last_bar": 0,
+        "days_since_last_bar": 3,
         "freshness_status": "fresh",
         "sessions_since_last_bar": 0,
         "last_bar_synthetic": false,
         "last_bar_in_progress": false,
         "freshness_reserve": null,
-        "asof_utc": "2026-12-18T21:50:41.274147+00:00",
+        "asof_utc": "2026-12-21T01:12:17.579792+00:00",
         "venue": "EURONEXT",
         "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
       },
@@ -23843,7 +23849,7 @@
         "supplemented_dates": []
       },
       "overall": {
-        "overall_quality_score": 82.97429937181585,
+        "overall_quality_score": 82.97430492210307,
         "overall_label": "good",
         "warnings": []
       }
@@ -23885,13 +23891,13 @@
       },
       "freshness": {
         "last_bar_date": "2026-12-18T16:00:00+00:00",
-        "days_since_last_bar": 0,
+        "days_since_last_bar": 3,
         "freshness_status": "fresh",
         "sessions_since_last_bar": 0,
         "last_bar_synthetic": false,
         "last_bar_in_progress": false,
         "freshness_reserve": null,
-        "asof_utc": "2026-12-18T21:50:41.274147+00:00",
+        "asof_utc": "2026-12-21T01:12:17.579792+00:00",
         "venue": "EURONEXT",
         "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
       },
@@ -23947,13 +23953,13 @@
       },
       "freshness": {
         "last_bar_date": "2026-12-18T16:00:00+00:00",
-        "days_since_last_bar": 0,
+        "days_since_last_bar": 3,
         "freshness_status": "fresh",
         "sessions_since_last_bar": 0,
         "last_bar_synthetic": false,
         "last_bar_in_progress": false,
         "freshness_reserve": null,
-        "asof_utc": "2026-12-18T21:50:41.274147+00:00",
+        "asof_utc": "2026-12-21T01:12:17.579792+00:00",
         "venue": "EURONEXT",
         "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
       },
@@ -24125,7 +24131,7 @@
         }
       }
     ],
-    "generated_at": "2026-12-18T21:50:46.567150+00:00",
+    "generated_at": "2026-12-21T01:12:21.126952+00:00",
     "history_file": "data/v3/episodes/SOI_episodes.json"
   },
   "setup": {
@@ -24161,38 +24167,38 @@
       }
     ],
     "counts_by_class": {
-      "252": {
-        "NOISE": 4,
-        "PULLBACK": 7,
-        "CORRECTION": 0,
-        "CAPITULATION": 3
-      },
       "126": {
         "NOISE": 13,
         "PULLBACK": 12,
         "CORRECTION": 0,
         "CAPITULATION": 9
       },
-      "63": {
-        "NOISE": 25,
-        "PULLBACK": 23,
-        "CORRECTION": 3,
-        "CAPITULATION": 15
+      "252": {
+        "NOISE": 4,
+        "PULLBACK": 7,
+        "CORRECTION": 0,
+        "CAPITULATION": 3
       },
       "20": {
         "NOISE": 76,
         "PULLBACK": 68,
         "CORRECTION": 15,
         "CAPITULATION": 18
+      },
+      "63": {
+        "NOISE": 25,
+        "PULLBACK": 23,
+        "CORRECTION": 3,
+        "CAPITULATION": 15
       }
     },
-    "generated_at": "2026-12-18T21:50:46.709821+00:00"
+    "generated_at": "2026-12-21T01:12:21.217424+00:00"
   },
   "profiles": {
     "version": "profiles/1.0",
     "provenance": "v3",
     "status": "UNVALIDATED",
-    "generated_at": "2026-12-18T21:38:18.154604+00:00",
+    "generated_at": "2026-12-21T01:03:36.158538+00:00",
     "n_occasions": 2599,
     "zones_open_episodes": [],
     "cells_retained": {

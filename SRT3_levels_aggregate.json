@@ -13,8 +13,8 @@
       "A",
       "B"
     ],
-    "generated_at": "2026-12-18T21:42:32.789765+00:00",
-    "source_precomputed_at": "2026-12-18T21:42:10.803327+00:00",
+    "generated_at": "2026-12-21T01:06:35.108756+00:00",
+    "source_precomputed_at": "2026-12-21T01:06:19.861114+00:00",
     "calibration_lookup": "v2.0_directional_2closes_0.5atr_band0.25atr",
     "calibration_method": "rolling_daily_long_directional_break",
     "calibration_label_version": "2.0",
@@ -528,14 +528,14 @@
       "type": "bracket_plan",
       "subtype": "PLAN_A_SL",
       "side": "support",
-      "source": "bracket_orders.SRT3_A_20261218_ibkr_bracket.json",
+      "source": "bracket_orders.SRT3_A_20261221_ibkr_bracket.json",
       "source_weight": 0.95,
       "touches": null,
       "age_days": 0,
       "raw_meta": {
         "plan_letter": "A",
         "role": "sl",
-        "prediction_id": "SRT3_A_20261218",
+        "prediction_id": "SRT3_A_20261221",
         "horizon_sessions": 1
       },
       "plan_roles": [
@@ -778,14 +778,14 @@
       "type": "bracket_plan",
       "subtype": "PLAN_A_T1",
       "side": "resistance",
-      "source": "bracket_orders.SRT3_A_20261218_ibkr_bracket.json",
+      "source": "bracket_orders.SRT3_A_20261221_ibkr_bracket.json",
       "source_weight": 0.95,
       "touches": null,
       "age_days": 0,
       "raw_meta": {
         "plan_letter": "A",
         "role": "t1",
-        "prediction_id": "SRT3_A_20261218",
+        "prediction_id": "SRT3_A_20261221",
         "horizon_sessions": 1
       },
       "plan_roles": [
@@ -1282,7 +1282,7 @@
       "source": "anchored_vwap.anchors[2026-12-15]",
       "source_weight": 0.75,
       "touches": null,
-      "age_days": 3,
+      "age_days": 6,
       "raw_meta": {
         "anchor_date": "2026-12-15",
         "anchor_event": "swing_low",
@@ -1306,7 +1306,7 @@
         "AVWAP_swing_high",
         "AVWAP_swing_low"
       ],
-      "robustness_score": 100.0,
+      "robustness_score": 99.9,
       "robustness_components": {
         "base_from_source": 75.0,
         "touches_boost": 0,
@@ -1671,7 +1671,7 @@
       "source": "anchored_vwap.anchors[2026-12-09]",
       "source_weight": 0.75,
       "touches": null,
-      "age_days": 9,
+      "age_days": 12,
       "raw_meta": {
         "anchor_date": "2026-12-09",
         "anchor_event": "swing_high",
@@ -1696,7 +1696,7 @@
         "base_from_source": 75.0,
         "touches_boost": 0,
         "confluence_boost": 25,
-        "age_decay": -0.1
+        "age_decay": -0.2
       },
       "probabilities": {
         "available": true,
@@ -1771,7 +1771,7 @@
       "source": "anchored_vwap.anchors[2026-11-25]",
       "source_weight": 0.75,
       "touches": null,
-      "age_days": 23,
+      "age_days": 26,
       "raw_meta": {
         "anchor_date": "2026-11-25",
         "anchor_event": "swing_low",

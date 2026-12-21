@@ -1,6 +1,6 @@
 # NEX
 
-**Generated** : 2026-12-18T21:49:00.193876+00:00  
+**Generated** : 2026-12-21T01:11:08.943530+00:00  
 **Couverture** : bulletin complet  
 > ⚠️ **Données suspectes** : volatilité réalisée 5.9 %/j très élevée — vérifier la qualité des barres avant de se fier au bulletin.  
 
@@ -8,7 +8,7 @@
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
 **Subtitle** : indeterminate · volatilite extreme · €103.30  
 
-> ⛔ **STAND-DOWN** — NON ESTIMABLE — la source du rating est inéligible (source périmée (40 séance(s) de retard, drapeau lu sur first_passage_by_horizon)) ; aucun repli sur un autre moteur (R09)  
+> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-23 — US PCE Price Index (headline) — Personal Income & Outlays (J-1 sess · macro taux)  
 > ↳ spot €103.30 (+2.4% vs entrée) · entrée €100.85 · stop €92.78 · T1 €103.69 · R/R 0.35  
 > ↳ ¼-Kelly 0.0 · _first-passage 5 s RÉEL intra-séance (vrai ordre intrabar, n=125 séances) · non recalibrée track-record (n=0)_  
 > ↳ stop −8.0% cohérent avec le bruit 5 s (EV-optimal ≈ −8.0%)  
@@ -200,7 +200,7 @@ _Cloture 2026-12-18 : 103.3 · ATR Wilder 5.35 (5.18 %)_
 | 0.5 ATR | 2.745 % | 100.4643 | 34.22 % | 52.01 % | 60.71 % | 70.87 % | 80.51 % | 87.61 % |
 | 0.75 ATR | 4.118 % | 99.0464 | 20.69 % | 36.11 % | 47.25 % | 59.06 % | 70.92 % | 81.32 % |
 | 1.0 ATR | 5.49 % | 97.6286 | 10.98 % | 24.53 % | 34.87 % | 48.52 % | 62.31 % | 74.43 % |
-| 1.25 ATR | 6.863 % | 96.2107 | 4.8 % | 16.58 % | 25.54 % | 39.96 % | 55.59 % | 67.83 % |
+| 1.25 ATR | 6.863 % | 96.2107 | 4.8 % | 16.58 % | 25.54 % | 39.96 % | 55.59 % | 67.93 % |
 | 1.5 ATR | 8.235 % | 94.7929 | 2.45 % | 11.58 % | 19.35 % | 31.5 % | 48.57 % | 60.74 % |
 | 2.0 ATR | 10.981 % | 91.9571 | 0.88 % | 5.69 % | 10.41 % | 19.98 % | 36.5 % | 51.15 % |
 | 2.5 ATR | 13.726 % | 89.1214 | 0.59 % | 2.55 % | 5.5 % | 11.61 % | 25.52 % | 39.66 % |
@@ -335,9 +335,9 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 ## Event risk & invalidation
 
 **Gate event par horizon** _(gel = ne pas ouvrir un plan qui couvrirait l'event)_ :
-- **intraday** : 🟢 LIVE
-- **swing** : ❄️ GELÉ jusqu'au 2026-12-23 — US PCE Price Index (headline) — Personal Income & Outlays (J-4 sess · macro taux)
-- **deep** : ❄️ GELÉ jusqu'au 2026-12-23 — US PCE Price Index (headline) — Personal Income & Outlays (J-4 sess · macro taux)
+- **intraday** : ❄️ GELÉ jusqu'au 2026-12-23 — US PCE Price Index (headline) — Personal Income & Outlays (J-1 sess · macro taux)
+- **swing** : ❄️ GELÉ jusqu'au 2026-12-23 — US PCE Price Index (headline) — Personal Income & Outlays (J-1 sess · macro taux)
+- **deep** : ❄️ GELÉ jusqu'au 2026-12-23 — US PCE Price Index (headline) — Personal Income & Outlays (J-1 sess · macro taux)
 
 
 ## Indicateurs (résumé)
@@ -356,5 +356,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (855407 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (855587 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._
