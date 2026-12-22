@@ -1,0 +1,804 @@
+{
+  "available": true,
+  "generated_at": "2026-12-22T01:33:01.216268+00:00",
+  "window_sessions": 59,
+  "tickers": [
+    "RHM",
+    "SRT3",
+    "EVT",
+    "ENR",
+    "MSTR",
+    "SMCI",
+    "PLTR",
+    "IONQ",
+    "RGTI",
+    "CEG",
+    "SMR",
+    "HOOD",
+    "SOFI"
+  ],
+  "correlation_matrix_60d": {
+    "RHM": {
+      "RHM": 1.0,
+      "SRT3": 0.0485,
+      "EVT": -0.2029,
+      "ENR": 0.0652,
+      "MSTR": 0.1237,
+      "SMCI": -0.0291,
+      "PLTR": 0.2457,
+      "IONQ": 0.1347,
+      "RGTI": 0.2214,
+      "CEG": 0.0191,
+      "SMR": 0.1967,
+      "HOOD": 0.19,
+      "SOFI": 0.2303
+    },
+    "SRT3": {
+      "RHM": 0.0485,
+      "SRT3": 1.0,
+      "EVT": 0.2546,
+      "ENR": 0.2584,
+      "MSTR": 0.1421,
+      "SMCI": 0.2397,
+      "PLTR": 0.2571,
+      "IONQ": 0.2264,
+      "RGTI": 0.2376,
+      "CEG": 0.2775,
+      "SMR": 0.3094,
+      "HOOD": 0.2543,
+      "SOFI": 0.2265
+    },
+    "EVT": {
+      "RHM": -0.2029,
+      "SRT3": 0.2546,
+      "EVT": 1.0,
+      "ENR": 0.232,
+      "MSTR": 0.254,
+      "SMCI": 0.3274,
+      "PLTR": 0.1765,
+      "IONQ": 0.3062,
+      "RGTI": 0.3227,
+      "CEG": 0.2585,
+      "SMR": 0.2184,
+      "HOOD": 0.2288,
+      "SOFI": 0.2179
+    },
+    "ENR": {
+      "RHM": 0.0652,
+      "SRT3": 0.2584,
+      "EVT": 0.232,
+      "ENR": 1.0,
+      "MSTR": 0.344,
+      "SMCI": 0.6088,
+      "PLTR": 0.5297,
+      "IONQ": 0.4465,
+      "RGTI": 0.4491,
+      "CEG": 0.6854,
+      "SMR": 0.5193,
+      "HOOD": 0.6137,
+      "SOFI": 0.4394
+    },
+    "MSTR": {
+      "RHM": 0.1237,
+      "SRT3": 0.1421,
+      "EVT": 0.254,
+      "ENR": 0.344,
+      "MSTR": 1.0,
+      "SMCI": 0.5944,
+      "PLTR": 0.6127,
+      "IONQ": 0.4395,
+      "RGTI": 0.4668,
+      "CEG": 0.3744,
+      "SMR": 0.4327,
+      "HOOD": 0.778,
+      "SOFI": 0.6865
+    },
+    "SMCI": {
+      "RHM": -0.0291,
+      "SRT3": 0.2397,
+      "EVT": 0.3274,
+      "ENR": 0.6088,
+      "MSTR": 0.5944,
+      "SMCI": 1.0,
+      "PLTR": 0.6973,
+      "IONQ": 0.6749,
+      "RGTI": 0.6073,
+      "CEG": 0.551,
+      "SMR": 0.6011,
+      "HOOD": 0.7415,
+      "SOFI": 0.6105
+    },
+    "PLTR": {
+      "RHM": 0.2457,
+      "SRT3": 0.2571,
+      "EVT": 0.1765,
+      "ENR": 0.5297,
+      "MSTR": 0.6127,
+      "SMCI": 0.6973,
+      "PLTR": 1.0,
+      "IONQ": 0.6173,
+      "RGTI": 0.6492,
+      "CEG": 0.5567,
+      "SMR": 0.5928,
+      "HOOD": 0.7705,
+      "SOFI": 0.6068
+    },
+    "IONQ": {
+      "RHM": 0.1347,
+      "SRT3": 0.2264,
+      "EVT": 0.3062,
+      "ENR": 0.4465,
+      "MSTR": 0.4395,
+      "SMCI": 0.6749,
+      "PLTR": 0.6173,
+      "IONQ": 1.0,
+      "RGTI": 0.945,
+      "CEG": 0.5177,
+      "SMR": 0.8055,
+      "HOOD": 0.6524,
+      "SOFI": 0.6285
+    },
+    "RGTI": {
+      "RHM": 0.2214,
+      "SRT3": 0.2376,
+      "EVT": 0.3227,
+      "ENR": 0.4491,
+      "MSTR": 0.4668,
+      "SMCI": 0.6073,
+      "PLTR": 0.6492,
+      "IONQ": 0.945,
+      "RGTI": 1.0,
+      "CEG": 0.5169,
+      "SMR": 0.8125,
+      "HOOD": 0.6454,
+      "SOFI": 0.6657
+    },
+    "CEG": {
+      "RHM": 0.0191,
+      "SRT3": 0.2775,
+      "EVT": 0.2585,
+      "ENR": 0.6854,
+      "MSTR": 0.3744,
+      "SMCI": 0.551,
+      "PLTR": 0.5567,
+      "IONQ": 0.5177,
+      "RGTI": 0.5169,
+      "CEG": 1.0,
+      "SMR": 0.5599,
+      "HOOD": 0.5619,
+      "SOFI": 0.4051
+    },
+    "SMR": {
+      "RHM": 0.1967,
+      "SRT3": 0.3094,
+      "EVT": 0.2184,
+      "ENR": 0.5193,
+      "MSTR": 0.4327,
+      "SMCI": 0.6011,
+      "PLTR": 0.5928,
+      "IONQ": 0.8055,
+      "RGTI": 0.8125,
+      "CEG": 0.5599,
+      "SMR": 1.0,
+      "HOOD": 0.6078,
+      "SOFI": 0.7104
+    },
+    "HOOD": {
+      "RHM": 0.19,
+      "SRT3": 0.2543,
+      "EVT": 0.2288,
+      "ENR": 0.6137,
+      "MSTR": 0.778,
+      "SMCI": 0.7415,
+      "PLTR": 0.7705,
+      "IONQ": 0.6524,
+      "RGTI": 0.6454,
+      "CEG": 0.5619,
+      "SMR": 0.6078,
+      "HOOD": 1.0,
+      "SOFI": 0.7353
+    },
+    "SOFI": {
+      "RHM": 0.2303,
+      "SRT3": 0.2265,
+      "EVT": 0.2179,
+      "ENR": 0.4394,
+      "MSTR": 0.6865,
+      "SMCI": 0.6105,
+      "PLTR": 0.6068,
+      "IONQ": 0.6285,
+      "RGTI": 0.6657,
+      "CEG": 0.4051,
+      "SMR": 0.7104,
+      "HOOD": 0.7353,
+      "SOFI": 1.0
+    }
+  },
+  "pairs_sorted": [
+    {
+      "pair": "IONQ_RGTI",
+      "rho": 0.945,
+      "flag": "red"
+    },
+    {
+      "pair": "RGTI_SMR",
+      "rho": 0.8125,
+      "flag": "red"
+    },
+    {
+      "pair": "IONQ_SMR",
+      "rho": 0.8055,
+      "flag": "red"
+    },
+    {
+      "pair": "MSTR_HOOD",
+      "rho": 0.778,
+      "flag": "red"
+    },
+    {
+      "pair": "PLTR_HOOD",
+      "rho": 0.7705,
+      "flag": "red"
+    },
+    {
+      "pair": "SMCI_HOOD",
+      "rho": 0.7415,
+      "flag": "red"
+    },
+    {
+      "pair": "HOOD_SOFI",
+      "rho": 0.7353,
+      "flag": "red"
+    },
+    {
+      "pair": "SMR_SOFI",
+      "rho": 0.7104,
+      "flag": "red"
+    },
+    {
+      "pair": "SMCI_PLTR",
+      "rho": 0.6973,
+      "flag": "red"
+    },
+    {
+      "pair": "MSTR_SOFI",
+      "rho": 0.6865,
+      "flag": "red"
+    },
+    {
+      "pair": "ENR_CEG",
+      "rho": 0.6854,
+      "flag": "red"
+    },
+    {
+      "pair": "SMCI_IONQ",
+      "rho": 0.6749,
+      "flag": "red"
+    },
+    {
+      "pair": "RGTI_SOFI",
+      "rho": 0.6657,
+      "flag": "red"
+    },
+    {
+      "pair": "IONQ_HOOD",
+      "rho": 0.6524,
+      "flag": "red"
+    },
+    {
+      "pair": "PLTR_RGTI",
+      "rho": 0.6492,
+      "flag": "red"
+    },
+    {
+      "pair": "RGTI_HOOD",
+      "rho": 0.6454,
+      "flag": "red"
+    },
+    {
+      "pair": "IONQ_SOFI",
+      "rho": 0.6285,
+      "flag": "red"
+    },
+    {
+      "pair": "PLTR_IONQ",
+      "rho": 0.6173,
+      "flag": "red"
+    },
+    {
+      "pair": "ENR_HOOD",
+      "rho": 0.6137,
+      "flag": "red"
+    },
+    {
+      "pair": "MSTR_PLTR",
+      "rho": 0.6127,
+      "flag": "red"
+    },
+    {
+      "pair": "SMCI_SOFI",
+      "rho": 0.6105,
+      "flag": "red"
+    },
+    {
+      "pair": "ENR_SMCI",
+      "rho": 0.6088,
+      "flag": "red"
+    },
+    {
+      "pair": "SMR_HOOD",
+      "rho": 0.6078,
+      "flag": "red"
+    },
+    {
+      "pair": "SMCI_RGTI",
+      "rho": 0.6073,
+      "flag": "red"
+    },
+    {
+      "pair": "PLTR_SOFI",
+      "rho": 0.6068,
+      "flag": "red"
+    },
+    {
+      "pair": "SMCI_SMR",
+      "rho": 0.6011,
+      "flag": "red"
+    },
+    {
+      "pair": "MSTR_SMCI",
+      "rho": 0.5944,
+      "flag": "amber"
+    },
+    {
+      "pair": "PLTR_SMR",
+      "rho": 0.5928,
+      "flag": "amber"
+    },
+    {
+      "pair": "CEG_HOOD",
+      "rho": 0.5619,
+      "flag": "amber"
+    },
+    {
+      "pair": "CEG_SMR",
+      "rho": 0.5599,
+      "flag": "amber"
+    },
+    {
+      "pair": "PLTR_CEG",
+      "rho": 0.5567,
+      "flag": "amber"
+    },
+    {
+      "pair": "SMCI_CEG",
+      "rho": 0.551,
+      "flag": "amber"
+    },
+    {
+      "pair": "ENR_PLTR",
+      "rho": 0.5297,
+      "flag": "amber"
+    },
+    {
+      "pair": "ENR_SMR",
+      "rho": 0.5193,
+      "flag": "amber"
+    },
+    {
+      "pair": "IONQ_CEG",
+      "rho": 0.5177,
+      "flag": "amber"
+    },
+    {
+      "pair": "RGTI_CEG",
+      "rho": 0.5169,
+      "flag": "amber"
+    },
+    {
+      "pair": "MSTR_RGTI",
+      "rho": 0.4668,
+      "flag": "amber"
+    },
+    {
+      "pair": "ENR_RGTI",
+      "rho": 0.4491,
+      "flag": "amber"
+    },
+    {
+      "pair": "ENR_IONQ",
+      "rho": 0.4465,
+      "flag": "amber"
+    },
+    {
+      "pair": "MSTR_IONQ",
+      "rho": 0.4395,
+      "flag": "amber"
+    },
+    {
+      "pair": "ENR_SOFI",
+      "rho": 0.4394,
+      "flag": "amber"
+    },
+    {
+      "pair": "MSTR_SMR",
+      "rho": 0.4327,
+      "flag": "amber"
+    },
+    {
+      "pair": "CEG_SOFI",
+      "rho": 0.4051,
+      "flag": "amber"
+    },
+    {
+      "pair": "MSTR_CEG",
+      "rho": 0.3744,
+      "flag": "amber"
+    },
+    {
+      "pair": "ENR_MSTR",
+      "rho": 0.344,
+      "flag": "amber"
+    },
+    {
+      "pair": "EVT_SMCI",
+      "rho": 0.3274,
+      "flag": "amber"
+    },
+    {
+      "pair": "EVT_RGTI",
+      "rho": 0.3227,
+      "flag": "amber"
+    },
+    {
+      "pair": "SRT3_SMR",
+      "rho": 0.3094,
+      "flag": "amber"
+    },
+    {
+      "pair": "EVT_IONQ",
+      "rho": 0.3062,
+      "flag": "amber"
+    },
+    {
+      "pair": "SRT3_CEG",
+      "rho": 0.2775,
+      "flag": "green"
+    },
+    {
+      "pair": "EVT_CEG",
+      "rho": 0.2585,
+      "flag": "green"
+    },
+    {
+      "pair": "SRT3_ENR",
+      "rho": 0.2584,
+      "flag": "green"
+    },
+    {
+      "pair": "SRT3_PLTR",
+      "rho": 0.2571,
+      "flag": "green"
+    },
+    {
+      "pair": "SRT3_EVT",
+      "rho": 0.2546,
+      "flag": "green"
+    },
+    {
+      "pair": "SRT3_HOOD",
+      "rho": 0.2543,
+      "flag": "green"
+    },
+    {
+      "pair": "EVT_MSTR",
+      "rho": 0.254,
+      "flag": "green"
+    },
+    {
+      "pair": "RHM_PLTR",
+      "rho": 0.2457,
+      "flag": "green"
+    },
+    {
+      "pair": "SRT3_SMCI",
+      "rho": 0.2397,
+      "flag": "green"
+    },
+    {
+      "pair": "SRT3_RGTI",
+      "rho": 0.2376,
+      "flag": "green"
+    },
+    {
+      "pair": "EVT_ENR",
+      "rho": 0.232,
+      "flag": "green"
+    },
+    {
+      "pair": "RHM_SOFI",
+      "rho": 0.2303,
+      "flag": "green"
+    },
+    {
+      "pair": "EVT_HOOD",
+      "rho": 0.2288,
+      "flag": "green"
+    },
+    {
+      "pair": "SRT3_SOFI",
+      "rho": 0.2265,
+      "flag": "green"
+    },
+    {
+      "pair": "SRT3_IONQ",
+      "rho": 0.2264,
+      "flag": "green"
+    },
+    {
+      "pair": "RHM_RGTI",
+      "rho": 0.2214,
+      "flag": "green"
+    },
+    {
+      "pair": "EVT_SMR",
+      "rho": 0.2184,
+      "flag": "green"
+    },
+    {
+      "pair": "EVT_SOFI",
+      "rho": 0.2179,
+      "flag": "green"
+    },
+    {
+      "pair": "RHM_EVT",
+      "rho": -0.2029,
+      "flag": "green"
+    },
+    {
+      "pair": "RHM_SMR",
+      "rho": 0.1967,
+      "flag": "green"
+    },
+    {
+      "pair": "RHM_HOOD",
+      "rho": 0.19,
+      "flag": "green"
+    },
+    {
+      "pair": "EVT_PLTR",
+      "rho": 0.1765,
+      "flag": "green"
+    },
+    {
+      "pair": "SRT3_MSTR",
+      "rho": 0.1421,
+      "flag": "green"
+    },
+    {
+      "pair": "RHM_IONQ",
+      "rho": 0.1347,
+      "flag": "green"
+    },
+    {
+      "pair": "RHM_MSTR",
+      "rho": 0.1237,
+      "flag": "green"
+    },
+    {
+      "pair": "RHM_ENR",
+      "rho": 0.0652,
+      "flag": "green"
+    },
+    {
+      "pair": "RHM_SRT3",
+      "rho": 0.0485,
+      "flag": "green"
+    },
+    {
+      "pair": "RHM_SMCI",
+      "rho": -0.0291,
+      "flag": "green"
+    },
+    {
+      "pair": "RHM_CEG",
+      "rho": 0.0191,
+      "flag": "green"
+    }
+  ],
+  "high_corr_flags": [
+    {
+      "pair": "IONQ_RGTI",
+      "rho": 0.945,
+      "flag": "red"
+    },
+    {
+      "pair": "RGTI_SMR",
+      "rho": 0.8125,
+      "flag": "red"
+    },
+    {
+      "pair": "IONQ_SMR",
+      "rho": 0.8055,
+      "flag": "red"
+    },
+    {
+      "pair": "MSTR_HOOD",
+      "rho": 0.778,
+      "flag": "red"
+    },
+    {
+      "pair": "PLTR_HOOD",
+      "rho": 0.7705,
+      "flag": "red"
+    },
+    {
+      "pair": "SMCI_HOOD",
+      "rho": 0.7415,
+      "flag": "red"
+    },
+    {
+      "pair": "HOOD_SOFI",
+      "rho": 0.7353,
+      "flag": "red"
+    },
+    {
+      "pair": "SMR_SOFI",
+      "rho": 0.7104,
+      "flag": "red"
+    },
+    {
+      "pair": "SMCI_PLTR",
+      "rho": 0.6973,
+      "flag": "red"
+    },
+    {
+      "pair": "MSTR_SOFI",
+      "rho": 0.6865,
+      "flag": "red"
+    },
+    {
+      "pair": "ENR_CEG",
+      "rho": 0.6854,
+      "flag": "red"
+    },
+    {
+      "pair": "SMCI_IONQ",
+      "rho": 0.6749,
+      "flag": "red"
+    },
+    {
+      "pair": "RGTI_SOFI",
+      "rho": 0.6657,
+      "flag": "red"
+    },
+    {
+      "pair": "IONQ_HOOD",
+      "rho": 0.6524,
+      "flag": "red"
+    },
+    {
+      "pair": "PLTR_RGTI",
+      "rho": 0.6492,
+      "flag": "red"
+    },
+    {
+      "pair": "RGTI_HOOD",
+      "rho": 0.6454,
+      "flag": "red"
+    },
+    {
+      "pair": "IONQ_SOFI",
+      "rho": 0.6285,
+      "flag": "red"
+    },
+    {
+      "pair": "PLTR_IONQ",
+      "rho": 0.6173,
+      "flag": "red"
+    },
+    {
+      "pair": "ENR_HOOD",
+      "rho": 0.6137,
+      "flag": "red"
+    },
+    {
+      "pair": "MSTR_PLTR",
+      "rho": 0.6127,
+      "flag": "red"
+    },
+    {
+      "pair": "SMCI_SOFI",
+      "rho": 0.6105,
+      "flag": "red"
+    },
+    {
+      "pair": "ENR_SMCI",
+      "rho": 0.6088,
+      "flag": "red"
+    },
+    {
+      "pair": "SMR_HOOD",
+      "rho": 0.6078,
+      "flag": "red"
+    },
+    {
+      "pair": "SMCI_RGTI",
+      "rho": 0.6073,
+      "flag": "red"
+    },
+    {
+      "pair": "PLTR_SOFI",
+      "rho": 0.6068,
+      "flag": "red"
+    },
+    {
+      "pair": "SMCI_SMR",
+      "rho": 0.6011,
+      "flag": "red"
+    }
+  ],
+  "sigma_60d_pct": {
+    "RHM": 3.4871,
+    "SRT3": 1.8527,
+    "EVT": 3.5641,
+    "ENR": 3.7541,
+    "MSTR": 5.406,
+    "SMCI": 5.4679,
+    "PLTR": 3.6288,
+    "IONQ": 6.831,
+    "RGTI": 6.8866,
+    "CEG": 3.8691,
+    "SMR": 5.7881,
+    "HOOD": 4.2885,
+    "SOFI": 3.5487
+  },
+  "panel_beta_equal_weight": {
+    "vs_SPY": 1.876,
+    "vs_QQQ": 1.2899,
+    "vs_IWM": 1.8392,
+    "vs_EWG": 1.248
+  },
+  "universe_source": "UNIVERSE code en dur (analyse TA)",
+  "universe_meta": {
+    "source": "none"
+  },
+  "coverage": {
+    "n_requested": 13,
+    "n_covered": 13,
+    "n_excluded": 0,
+    "excluded": [],
+    "notional_covered_eur": null,
+    "notional_total_eur": null,
+    "note": "Une ligne DETENUE hors matrice n'est pas neutre : elle retire du risque a l'agregat sans retirer d'exposition au portefeuille. Toute exclusion est listee ci-dessus."
+  },
+  "recommended_actions": [
+    "ρ(IONQ/RGTI)=0.945 ≥0.6 — exposition facteur commun ; ne valider que le meilleur ev_pct_risk des deux (skill).",
+    "ρ(RGTI/SMR)=0.8125 ≥0.6 — exposition facteur commun ; ne valider que le meilleur ev_pct_risk des deux (skill).",
+    "ρ(IONQ/SMR)=0.8055 ≥0.6 — exposition facteur commun ; ne valider que le meilleur ev_pct_risk des deux (skill).",
+    "ρ(MSTR/HOOD)=0.778 ≥0.6 — exposition facteur commun ; ne valider que le meilleur ev_pct_risk des deux (skill).",
+    "ρ(PLTR/HOOD)=0.7705 ≥0.6 — exposition facteur commun ; ne valider que le meilleur ev_pct_risk des deux (skill).",
+    "ρ(SMCI/HOOD)=0.7415 ≥0.6 — exposition facteur commun ; ne valider que le meilleur ev_pct_risk des deux (skill).",
+    "ρ(HOOD/SOFI)=0.7353 ≥0.6 — exposition facteur commun ; ne valider que le meilleur ev_pct_risk des deux (skill).",
+    "ρ(SMR/SOFI)=0.7104 ≥0.6 — exposition facteur commun ; ne valider que le meilleur ev_pct_risk des deux (skill).",
+    "ρ(SMCI/PLTR)=0.6973 ≥0.6 — exposition facteur commun ; ne valider que le meilleur ev_pct_risk des deux (skill).",
+    "ρ(MSTR/SOFI)=0.6865 ≥0.6 — exposition facteur commun ; ne valider que le meilleur ev_pct_risk des deux (skill).",
+    "ρ(ENR/CEG)=0.6854 ≥0.6 — exposition facteur commun ; ne valider que le meilleur ev_pct_risk des deux (skill).",
+    "ρ(SMCI/IONQ)=0.6749 ≥0.6 — exposition facteur commun ; ne valider que le meilleur ev_pct_risk des deux (skill).",
+    "ρ(RGTI/SOFI)=0.6657 ≥0.6 — exposition facteur commun ; ne valider que le meilleur ev_pct_risk des deux (skill).",
+    "ρ(IONQ/HOOD)=0.6524 ≥0.6 — exposition facteur commun ; ne valider que le meilleur ev_pct_risk des deux (skill).",
+    "ρ(PLTR/RGTI)=0.6492 ≥0.6 — exposition facteur commun ; ne valider que le meilleur ev_pct_risk des deux (skill).",
+    "ρ(RGTI/HOOD)=0.6454 ≥0.6 — exposition facteur commun ; ne valider que le meilleur ev_pct_risk des deux (skill).",
+    "ρ(IONQ/SOFI)=0.6285 ≥0.6 — exposition facteur commun ; ne valider que le meilleur ev_pct_risk des deux (skill).",
+    "ρ(PLTR/IONQ)=0.6173 ≥0.6 — exposition facteur commun ; ne valider que le meilleur ev_pct_risk des deux (skill).",
+    "ρ(ENR/HOOD)=0.6137 ≥0.6 — exposition facteur commun ; ne valider que le meilleur ev_pct_risk des deux (skill).",
+    "ρ(MSTR/PLTR)=0.6127 ≥0.6 — exposition facteur commun ; ne valider que le meilleur ev_pct_risk des deux (skill).",
+    "ρ(SMCI/SOFI)=0.6105 ≥0.6 — exposition facteur commun ; ne valider que le meilleur ev_pct_risk des deux (skill).",
+    "ρ(ENR/SMCI)=0.6088 ≥0.6 — exposition facteur commun ; ne valider que le meilleur ev_pct_risk des deux (skill).",
+    "ρ(SMR/HOOD)=0.6078 ≥0.6 — exposition facteur commun ; ne valider que le meilleur ev_pct_risk des deux (skill).",
+    "ρ(SMCI/RGTI)=0.6073 ≥0.6 — exposition facteur commun ; ne valider que le meilleur ev_pct_risk des deux (skill).",
+    "ρ(PLTR/SOFI)=0.6068 ≥0.6 — exposition facteur commun ; ne valider que le meilleur ev_pct_risk des deux (skill).",
+    "ρ(SMCI/SMR)=0.6011 ≥0.6 — exposition facteur commun ; ne valider que le meilleur ev_pct_risk des deux (skill)."
+  ],
+  "note": "PANEL observe-only. VaR agrégée NON émise (poids = sizing/positions, skill-side). Matrice + σ fournis ; agrégation sqrt(wᵀΣw) & VaR hist. panier = skill (§3.b). Beta = panier équipondéré (référence)."
+}
