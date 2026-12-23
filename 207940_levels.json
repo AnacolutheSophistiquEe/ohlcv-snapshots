@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "meta": {
     "ticker": "207940",
-    "generated_at": "2026-12-23T01:33:19Z",
+    "generated_at": "2026-12-23T22:05:25Z",
     "generated_by": "vps_precompute@1.2",
     "trust_phase": 1,
     "valid_from": "2026-12-24T08:00:00Z",
@@ -10,17 +10,17 @@
     "source_precomputed": "207940_precomputed.json"
   },
   "context": {
-    "last_price": 1432000.0,
+    "last_price": 1445000.0,
     "ta_score": {
-      "value": 5,
+      "value": 6,
       "max": 10,
-      "label": "neutral"
+      "label": "bullish"
     },
     "alignment_flag": "mixed",
     "hmm_regime": {
       "state": "sideways",
       "probability": 0.9,
-      "expected_duration_days": 7.13
+      "expected_duration_days": 6.61
     },
     "volatility_regime": "normal",
     "signals_counter": {
@@ -37,14 +37,14 @@
       "median_bounce_pct": 0.88,
       "confidence": "low"
     },
-    "narrative_short": "TA score 5/10 (neutral), alignment mixed, HMM sideways (0.90), vol normal, signals neutral (4b/1s/10n)."
+    "narrative_short": "TA score 6/10 (bullish), alignment mixed, HMM sideways (0.90), vol normal, signals neutral (4b/1s/10n)."
   },
   "notes": {
-    "atr_daily": 59178.5714,
+    "atr_daily": 59750.0,
     "atr_pct_daily": null,
-    "beta_60d": -0.0691,
+    "beta_60d": -0.0775,
     "beta_benchmark": "KS11",
-    "beta_corr_60d": -0.0658,
+    "beta_corr_60d": -0.0748,
     "btc_corr_high": null,
     "candlestick": {
       "name": "bearish_engulfing",
@@ -61,7 +61,7 @@
       }
     ],
     "drawdown": {
-      "current_dd_pct": -27.12,
+      "current_dd_pct": -26.46,
       "ath_price": 1965000.0,
       "ath_date": "2026-01-15",
       "max_dd_1y_pct": -39.85,
@@ -80,22 +80,22 @@
         "max": 1405500.0
       },
       "stop": {
-        "price": 1217721.4286,
+        "price": 1223000.0,
         "basis": "swing_plan_below_confluence_support",
-        "distance_pct": -11.88
+        "distance_pct": -11.5
       },
       "targets": [
         {
           "level": 2,
-          "price": 1409227.3085,
+          "price": 1416355.0617,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 0.17
+          "rr": 0.22
         },
         {
           "level": 3,
-          "price": 1475390.9628,
+          "price": 1483157.5925,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 0.57
+          "rr": 0.64
         }
       ],
       "preferred_target": 1,
@@ -148,32 +148,32 @@
       "priority": 3,
       "side": "long",
       "entry_zone": {
-        "min": 1261985.7613,
+        "min": 1261333.1887,
         "max": 1300164.0
       },
       "stop": {
-        "price": 1211506.3308,
+        "price": 1210879.8612,
         "basis": "deep_below_confluence_support_4pct",
-        "distance_pct": -5.43
+        "distance_pct": -5.46
       },
       "targets": [
         {
           "level": 1,
-          "price": 1343063.6543,
+          "price": 1349552.5308,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 37% (sans stop)",
-          "rr": 0.89
+          "rr": 0.98
         },
         {
           "level": 2,
-          "price": 1409227.3085,
+          "price": 1416355.0617,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 1.84
+          "rr": 1.94
         },
         {
           "level": 3,
-          "price": 1475390.9628,
+          "price": 1483157.5925,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 2.79
+          "rr": 2.9
         }
       ],
       "preferred_target": 1,
@@ -186,7 +186,7 @@
   "bot_actionable_reason": "ok",
   "global_conditions": [],
   "invalidation": {
-    "price": 1199391.2675,
+    "price": 1198771.0626,
     "rule": "if daily_close <= invalidation.price -> cancel all pending orders + flag ticker invalidated (stop le plus bas, ie le plan le plus profond, casse -> these abandonnee)"
   }
 }

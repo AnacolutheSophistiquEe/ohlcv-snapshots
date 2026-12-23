@@ -1,6 +1,6 @@
 {
   "available": true,
-  "generated_at": "2026-12-23T01:23:58.714822+00:00",
+  "generated_at": "2026-12-23T22:04:34.990034+00:00",
   "prediction_id": "SMCI_A_20261223",
   "account": "${IBKR_ACCOUNT_ID}",
   "symbol": "SMCI",
@@ -16,20 +16,20 @@
     "targets_source": "stops_targets_by_horizon.intraday.targets.t1..t3",
     "stop_basis": "plancher anti-bruit 5 s — stop EV-optimal −7% (first-passage 5 s réel)",
     "entry_zone_raw": [
-      25.1791,
-      25.4659
+      26.2449,
+      26.5451
     ],
-    "entry_mid_raw": 25.3225,
-    "spot": 25.96999931335449,
-    "entry_vs_spot_pct": -2.5
+    "entry_mid_raw": 26.395,
+    "spot": 27.399999618530277,
+    "entry_vs_spot_pct": -3.69
   },
   "parent": {
     "action": "BUY",
     "order_type": "LMT",
-    "limit_price": 25.32,
+    "limit_price": 26.39,
     "limit_price_range": [
-      25.17,
-      25.46
+      26.24,
+      26.54
     ],
     "quantity": 11,
     "tif": "DAY"
@@ -38,7 +38,7 @@
     {
       "action": "SELL",
       "order_type": "LMT",
-      "limit_price": 26.14,
+      "limit_price": 27.23,
       "quantity": 6,
       "tif": "GTC",
       "tag": "T1",
@@ -49,7 +49,7 @@
     {
       "action": "SELL",
       "order_type": "STP",
-      "stop_price": 23.54,
+      "stop_price": 24.54,
       "quantity": 6,
       "tif": "GTC",
       "tag": "SL",
@@ -60,7 +60,7 @@
     {
       "action": "SELL",
       "order_type": "LMT",
-      "limit_price": 26.95,
+      "limit_price": 28.06,
       "quantity": 3,
       "tif": "GTC",
       "tag": "T2",
@@ -71,7 +71,7 @@
     {
       "action": "SELL",
       "order_type": "STP",
-      "stop_price": 23.54,
+      "stop_price": 24.54,
       "quantity": 3,
       "tif": "GTC",
       "tag": "SL",
@@ -82,7 +82,7 @@
     {
       "action": "SELL",
       "order_type": "LMT",
-      "limit_price": 27.76,
+      "limit_price": 28.89,
       "quantity": 2,
       "tif": "GTC",
       "tag": "T3",
@@ -93,7 +93,7 @@
     {
       "action": "SELL",
       "order_type": "STP",
-      "stop_price": 23.54,
+      "stop_price": 24.54,
       "quantity": 2,
       "tif": "GTC",
       "tag": "SL",
@@ -113,22 +113,22 @@
         "oca_group": "SMCI_A_intraday_20261223_T1",
         "tranche": "T1",
         "quantity": 6,
-        "target_price": 26.14,
-        "stop_price": 23.54
+        "target_price": 27.23,
+        "stop_price": 24.54
       },
       {
         "oca_group": "SMCI_A_intraday_20261223_T2",
         "tranche": "T2",
         "quantity": 3,
-        "target_price": 26.95,
-        "stop_price": 23.54
+        "target_price": 28.06,
+        "stop_price": 24.54
       },
       {
         "oca_group": "SMCI_A_intraday_20261223_T3",
         "tranche": "T3",
         "quantity": 2,
-        "target_price": 27.76,
-        "stop_price": 23.54
+        "target_price": 28.89,
+        "stop_price": 24.54
       }
     ],
     "legacy_oca_group_role": "préfixe des groupes de tranche : NE PAS l'appliquer à tous les enfants (un groupe unique SL(q) + LMT partiels annulerait le stop au premier fill — audit B04)",
@@ -155,17 +155,17 @@
       "offset_sessions": 0,
       "sessions_counted": 1,
       "convention": "N séances DE LA PLACE, séance de référence incluse ; séance de référence = première séance dont la clôture réelle est postérieure à l'ancre (la séance en cours si elle n'est pas close, sinon la suivante) ; expiration à la clôture RÉELLE de la N-ième séance (demi-séances et heure d'été incluses) ; DAY = 1 séance",
-      "anchor_utc": "2026-12-23T01:23:57.691937+00:00",
+      "anchor_utc": "2026-12-23T22:04:33.716291+00:00",
       "anchor_source": "meta.generated_at",
       "calendar": "NYSE",
-      "good_till_date": "2026-12-23T21:00:00+00:00",
-      "good_till_date_ibkr_utc": "20261223-21:00:00",
-      "reference_session": "2026-12-23",
-      "expiry_session": "2026-12-23",
-      "expiry_is_early_close": false,
+      "good_till_date": "2026-12-24T18:00:00+00:00",
+      "good_till_date_ibkr_utc": "20261224-18:00:00",
+      "reference_session": "2026-12-24",
+      "expiry_session": "2026-12-24",
+      "expiry_is_early_close": true,
       "status": "ok",
       "sessions": [
-        "2026-12-23"
+        "2026-12-24"
       ]
     },
     "venue_calendar": {
@@ -222,28 +222,28 @@
     "plan_id": "A",
     "horizon": "intraday",
     "horizon_label_long": "intraday",
-    "composite_score": 5.0,
+    "composite_score": 7.0,
     "composite_score_source": "horizon_ta_score.plan_a.score",
-    "ev_pct_risk": -0.0112,
+    "ev_pct_risk": -0.0116,
     "ev_pct_risk_source": "edge_metrics.by_horizon.intraday.blended_scale_out.ev_pct_risk",
-    "ev_pct_risk_basis_price": 25.3225,
+    "ev_pct_risk_basis_price": 26.395,
     "ev_pct_risk_threshold": 0.3,
     "ev_status": "negative_ev",
     "ev_status_basis": "ev_pct_risk d'edge_metrics (ci-dessus) — PAS l'EV du rating (rating_ev_pct_risk)",
     "p_hit_upper": {
-      "T1": 0.3801
+      "T1": 0.3861
     },
     "p_hit_source": "edge_metrics.by_horizon.intraday.targets.{t1,t2,t3}.p_hit_upper",
-    "p_fill": null,
-    "p_fill_source": "absent",
-    "p_fill_note": "conviction_rating.by_horizon.intraday absent : p_fill non disponible (moteur de trajectoires, SPEC_07 Lot 3)",
-    "rating": "Unknown",
+    "p_fill": 0.3367,
+    "p_fill_source": "conviction_rating.by_horizon.intraday.inputs.p_fill (empirical_5s)",
+    "p_fill_note": "p_fill telle qu'utilisée par le rating, reprise sans recalcul",
+    "rating": "Pass",
     "rating_source": "conviction_rating.by_horizon.intraday",
-    "rating_note": "NON_ESTIMABLE : source empirical_5s inéligible — source périmée (41 séance(s) de retard, drapeau lu sur first_passage_by_horizon) (aucun repli sur un autre moteur, R09)",
+    "rating_note": "ENTRÉE RAREMENT ATTEINTE : l'entrée du plan est touchée dans 42/125 fenêtres (p_fill pondéré 34 %) — plan quasi jamais exécutable tel que construit ; EV conditionnelle non estimable",
     "rating_ev_pct_risk": null,
     "rating_ev_source": "empirical_5s",
-    "notional_eur": 266.96,
-    "hold_tolerance_breach_price": 19.4775,
+    "notional_eur": 282.3,
+    "hold_tolerance_breach_price": 20.55,
     "hold_fallback_active": true,
     "prediction_id": "SMCI_A_20261223"
   },
@@ -258,11 +258,11 @@
     "geometry_ok": true,
     "rr_basis": "parent.limit_price (entrée posée, après arrondi)",
     "rr_on_posted_entry": {
-      "T1": 0.46,
-      "T2": 0.92,
-      "T3": 1.37
+      "T1": 0.45,
+      "T2": 0.9,
+      "T3": 1.35
     },
-    "rr_blended_on_posted_entry": 0.75,
+    "rr_blended_on_posted_entry": 0.74,
     "oca_per_tranche": true,
     "stop_qty_equals_total": true,
     "max_joint_sales_le_held": true,

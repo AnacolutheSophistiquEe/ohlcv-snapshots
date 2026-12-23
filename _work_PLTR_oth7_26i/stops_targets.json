@@ -1,0 +1,249 @@
+{
+  "entry_used": null,
+  "entry_basis": "spot",
+  "spot_price": 207.83,
+  "stop_above_entry_warning": false,
+  "stop_recommendation": {
+    "atr_based": {
+      "price": 195.7282,
+      "distance_pct": -5.82
+    },
+    "swing_based": {
+      "price": 171.4964,
+      "swing_low_date": "2026-12-11",
+      "distance_pct": -17.48
+    },
+    "sr_based": {
+      "price": 187.8882,
+      "support_strength": "strong",
+      "distance_pct": -9.6
+    },
+    "recommended": "swing_plan",
+    "recommended_price": 189.2379,
+    "recommended_distance_pct": -8.95
+  },
+  "target_multi": {
+    "source": "plan_swing_weekly_band95",
+    "t1": {
+      "price": 212.1332,
+      "basis": "sous résistance (weak) à 212.9 (−0,1 ATR) · atteinte hist. 37% (sans stop)",
+      "rr": 1.84,
+      "rr_basis": "entry_mid",
+      "distance_pct": 2.07
+    },
+    "t2": {
+      "price": 221.1534,
+      "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
+      "rr": 2.96,
+      "rr_basis": "entry_mid",
+      "distance_pct": 6.41
+    },
+    "t3": {
+      "price": 230.1735,
+      "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 2% (sans stop)",
+      "rr": 4.07,
+      "rr_basis": "entry_mid",
+      "distance_pct": 10.75
+    }
+  },
+  "by_horizon": {
+    "intraday": {
+      "horizon_sessions": 1,
+      "entry_low": 202.3766,
+      "entry_high": 203.7159,
+      "entry_mid": 203.0463,
+      "stop_price": 197.9701,
+      "stop_basis": "plancher anti-bruit 5 s — stop EV-optimal −2.5% (first-passage 5 s réel)",
+      "stop_capped": false,
+      "noise_stop_5s": {
+        "status": "measured",
+        "ev_optimal_stop_pct": 2.5,
+        "ev_optimal_ev_pct_risk": 0.1026,
+        "prev_stop_pct": 2.24,
+        "applied": true
+      },
+      "rr_min_target": 2.0,
+      "rr_enforced": false,
+      "t1_ge_1r": true,
+      "stop_distance_pct": -2.5,
+      "stop_distance_pct_from_spot": -4.74,
+      "target_ceiling_band95_pct": 4.93,
+      "target_rule": {
+        "gap_atr_sqrt_h": 0.5,
+        "level_buffer_atr": 0.1,
+        "t1_min_r": 1.0,
+        "gap_price": 4.0339
+      },
+      "target_ceiling_definition": "quantile UNILATERAL 95 % de la hausse, 1.645·σ_daily·√H (loi normale) — pas une bande centrale",
+      "targets": {
+        "t1": {
+          "price": 212.1332,
+          "basis": "sous résistance (weak) à 212.9 (−0,1 ATR) · atteinte hist. 7% (sans stop)",
+          "rr": 1.79,
+          "rr_basis": "entry_mid",
+          "capped": false,
+          "placement": "sous_niveau",
+          "level_price": 212.94,
+          "beyond_band95": false,
+          "p_touch": 0.0744,
+          "p_touch_ref": "entry_mid",
+          "distance_pct": 4.48
+        },
+        "t2": {
+          "price": 216.1671,
+          "basis": "écart minimal 0.5·ATR·√1 (aucun niveau réel à portée) · atteinte hist. 7% (sans stop)",
+          "rr": 2.58,
+          "rr_basis": "entry_mid",
+          "capped": true,
+          "placement": "ecart_minimal",
+          "level_price": null,
+          "beyond_band95": true,
+          "p_touch": 0.0744,
+          "p_touch_ref": "entry_mid",
+          "distance_pct": 6.46
+        },
+        "t3": {
+          "price": 220.2011,
+          "basis": "écart minimal 0.5·ATR·√1 (aucun niveau réel à portée) · atteinte hist. 1% (sans stop)",
+          "rr": 3.38,
+          "rr_basis": "entry_mid",
+          "capped": true,
+          "placement": "ecart_minimal",
+          "level_price": null,
+          "beyond_band95": true,
+          "p_touch": 0.01,
+          "p_touch_ref": "entry_mid",
+          "distance_pct": 8.45
+        }
+      }
+    },
+    "swing": {
+      "horizon_sessions": 5,
+      "entry_low": 195.8508,
+      "entry_high": 198.7607,
+      "entry_mid": 197.3058,
+      "stop_price": 189.2379,
+      "stop_basis": "plancher anti-bruit (R/R<2)",
+      "stop_capped": false,
+      "noise_stop_5s": null,
+      "rr_min_target": 2.0,
+      "rr_enforced": false,
+      "t1_ge_1r": true,
+      "stop_distance_pct": -4.09,
+      "stop_distance_pct_from_spot": -8.95,
+      "target_ceiling_band95_pct": 11.03,
+      "target_rule": {
+        "gap_atr_sqrt_h": 0.5,
+        "level_buffer_atr": 0.1,
+        "t1_min_r": 1.0,
+        "gap_price": 9.0201
+      },
+      "target_ceiling_definition": "quantile UNILATERAL 95 % de la hausse, 1.645·σ_daily·√H (loi normale) — pas une bande centrale",
+      "targets": {
+        "t1": {
+          "price": 212.1332,
+          "basis": "sous résistance (weak) à 212.9 (−0,1 ATR) · atteinte hist. 37% (sans stop)",
+          "rr": 1.84,
+          "rr_basis": "entry_mid",
+          "capped": false,
+          "placement": "sous_niveau",
+          "level_price": 212.94,
+          "beyond_band95": false,
+          "p_touch": 0.3691,
+          "p_touch_ref": "entry_mid",
+          "distance_pct": 7.51
+        },
+        "t2": {
+          "price": 221.1534,
+          "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
+          "rr": 2.96,
+          "rr_basis": "entry_mid",
+          "capped": true,
+          "placement": "ecart_minimal",
+          "level_price": null,
+          "beyond_band95": true,
+          "p_touch": 0.1176,
+          "p_touch_ref": "entry_mid",
+          "distance_pct": 12.09
+        },
+        "t3": {
+          "price": 230.1735,
+          "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 2% (sans stop)",
+          "rr": 4.07,
+          "rr_basis": "entry_mid",
+          "capped": true,
+          "placement": "ecart_minimal",
+          "level_price": null,
+          "beyond_band95": true,
+          "p_touch": 0.019,
+          "p_touch_ref": "entry_mid",
+          "distance_pct": 16.66
+        }
+      }
+    },
+    "deep": {
+      "horizon_sessions": 10,
+      "entry_low": 189.5675,
+      "entry_high": 193.563,
+      "entry_mid": 191.5653,
+      "stop_price": 179.4635,
+      "stop_basis": "plancher anti-bruit (R/R<2)",
+      "stop_capped": false,
+      "noise_stop_5s": null,
+      "rr_min_target": 2.0,
+      "rr_enforced": false,
+      "t1_ge_1r": true,
+      "stop_distance_pct": -6.32,
+      "stop_distance_pct_from_spot": -13.65,
+      "target_ceiling_band95_pct": 15.6,
+      "target_rule": {
+        "gap_atr_sqrt_h": 0.5,
+        "level_buffer_atr": 0.1,
+        "t1_min_r": 1.0,
+        "gap_price": 12.7564
+      },
+      "target_ceiling_definition": "quantile UNILATERAL 95 % de la hausse, 1.645·σ_daily·√H (loi normale) — pas une bande centrale",
+      "targets": {
+        "t1": {
+          "price": 212.1332,
+          "basis": "sous résistance (weak) à 212.9 (−0,1 ATR) · atteinte hist. 24% (sans stop)",
+          "rr": 1.7,
+          "rr_basis": "entry_mid",
+          "capped": false,
+          "placement": "sous_niveau",
+          "level_price": 212.94,
+          "beyond_band95": false,
+          "p_touch": 0.2447,
+          "p_touch_ref": "entry_mid",
+          "distance_pct": 10.74
+        },
+        "t2": {
+          "price": 224.8896,
+          "basis": "écart minimal 0.5·ATR·√10 (aucun niveau réel à portée) · atteinte hist. 6% (sans stop)",
+          "rr": 2.75,
+          "rr_basis": "entry_mid",
+          "capped": true,
+          "placement": "ecart_minimal",
+          "level_price": null,
+          "beyond_band95": true,
+          "p_touch": 0.0621,
+          "p_touch_ref": "entry_mid",
+          "distance_pct": 17.4
+        },
+        "t3": {
+          "price": 237.646,
+          "basis": "écart minimal 0.5·ATR·√10 (aucun niveau réel à portée) · atteinte hist. 6% (sans stop)",
+          "rr": 3.81,
+          "rr_basis": "entry_mid",
+          "capped": true,
+          "placement": "ecart_minimal",
+          "level_price": null,
+          "beyond_band95": true,
+          "p_touch": 0.0621,
+          "p_touch_ref": "entry_mid",
+          "distance_pct": 24.05
+        }
+      }
+    }
+  }
+}
