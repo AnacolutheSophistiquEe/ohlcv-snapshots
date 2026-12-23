@@ -1,17 +1,17 @@
 # SAF
 
-**Generated** : 2026-12-22T21:46:37.144824+00:00  
+**Generated** : 2026-12-23T01:09:19.486481+00:00  
 **Couverture** : bulletin complet  
 **Santé technique** : 7/10 — **Rating** : Pass  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
-**Subtitle** : indeterminate · volatilite low · €323.60  
+**Subtitle** : indeterminate · volatilite low · €324.10  
 
-> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-23 — US PCE Price Index (headline) — Personal Income & Outlays (J-1 sess · macro taux)  
-> ↳ spot €323.60 (+2.3% vs entrée) · entrée €316.28 · stop €308.50 · T1 €329.40 · R/R 1.69  
-> ↳ ¼-Kelly 0.006 · _first-passage empirique daily (historique réel, n≈217) · non recalibrée track-record (n=0)_  
+> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2026-12-23 — US Core PCE Price Index (ex food & energy) (J-0 sess · macro taux)  
+> ↳ spot €324.10 (+2.4% vs entrée) · entrée €316.50 · stop €308.72 · T1 €329.40 · R/R 1.66  
+> ↳ ¼-Kelly 0.005 · _first-passage empirique daily (historique réel, n≈217) · non recalibrée track-record (n=0)_  
 
 > ⚠ **QA flags (1, dont 0 high)** — champs SUSPECTS (la section data fraîche prime) :
->   - **[MEDIUM]** §04 Pitchfork — Position dans le canal 191 % hors [0,100] (R² max 0.68). Canal dégénéré (bornes possiblement sous le prix) — à ne pas interpréter.
+>   - **[MEDIUM]** §04 Pitchfork — Position dans le canal 195 % hors [0,100] (R² max 0.68). Canal dégénéré (bornes possiblement sous le prix) — à ne pas interpréter.
 
 
 ## Régime & alignement multi-TF
@@ -23,7 +23,7 @@ _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entr�
 
 ## ⚠ Contradictions techniques
 
-- 🟠 **Divergence volume (OBV / CMF)** — OBV rising (accumulation) mais CMF -0.050 < 0 (distribution) — flux acheteur/vendeur en désaccord ; prudence avec une lecture purement haussière.
+- 🟠 **Divergence volume (OBV / CMF)** — OBV rising (accumulation) mais CMF -0.040 < 0 (distribution) — flux acheteur/vendeur en désaccord ; prudence avec une lecture purement haussière.
   - _Le plus parlant — DISTRIBUTION dans la hausse : clôtures en hausse jour après jour (OBV) mais dans le BAS du range intraday (CMF<0) → on achète la force mais il y a vente en séance ; signal baissier de fond._
   - _Gaps d'ouverture : le titre ouvre en gap puis dérive — l'OBV (close-to-close) monte tandis que le CMF (position dans le range) capte la pression vendeuse intra-séance._
   - _Effet de fenêtre : l'OBV est cumulatif (mémoire longue), le CMF sur 20 séances ; un OBV « rising » hérité d'une vieille accumulation peut coexister avec un CMF récemment négatif (divergence temporelle, pas forcément distribution active)._
@@ -37,144 +37,143 @@ Plan privilegie B (swing), composite 7/10, conviction 'Pass'.
 
 ## Plans d'achat — Swing / Deep (methode v4)
 
-_Cloture 2026-12-22 : 323.6 · ATR Wilder 8.2 (2.53 %)_
-- **Swing** : plage **313.72 → 307.55** (-3.05 % a -4.96 % sous la cloture, 0.75 ATR) — touchee 50 % → 30 % du temps en 10 seances ; supports reels dans la plage : 310.61-312.29 (B) ; 306.4-308.83 (A). stop INDICATIF 296.82 (-3.49 % sous le bas ; sous le support 300.92-303.89 (- 0,5 ATR)).
-- **Deep** : plage **307.55 → 288.82** (-4.96 % a -10.75 % sous la cloture, 2.28 ATR) — touchee 42 % → 15 % du temps en 20 seances ; supports reels dans la plage : 306.4-308.83 (A) ; 300.92-303.89 (B) ; 295.38-297.85 (B) ; 289.55-291.92 (A). stop INDICATIF 278.92 (-3.43 % sous le bas ; sous le support 283.02-287.1 (- 0,5 ATR)).
-- ACHAT PAS CHER : inactif (0.45 ATR sous le plus haut 20 s., RSI(2) 91.7 ; seuils 4,7 ATR, ou RSI(2) < 10 et 3 ATR).
-- Supports reels sous le cours (pour le Warden) : 316.9-320.7 (B, -0.9 %) ; 310.61-312.29 (B, -3.49 %) ; 306.4-308.83 (A, -4.56 %) ; 300.92-303.89 (B, -6.09 %) ; 295.38-297.85 (B, -7.96 %) ; 289.55-291.92 (A, -9.79 %)
-- Resistances reelles au-dessus : 326.8-329.2 (A, 0.99 %) ; 337.5-340.7 (A, 4.3 %) ; 344.03-346.9 (B, 6.31 %) ; 353.5-354.5 (A, 9.24 %)
+_Cloture 2026-12-22 : 324.1 · ATR Wilder 8.2 (2.53 %)_
+- **Swing** : plage **314.22 → 308.05** (-3.05 % a -4.95 % sous la cloture, 0.75 ATR) — touchee 50 % → 30 % du temps en 10 seances ; supports reels dans la plage : 310.61-312.29 (B) ; 306.4-308.83 (A). stop INDICATIF 296.82 (-3.64 % sous le bas ; sous le support 300.92-303.89 (- 0,5 ATR)).
+- **Deep** : plage **308.05 → 289.32** (-4.95 % a -10.73 % sous la cloture, 2.28 ATR) — touchee 42 % → 15 % du temps en 20 seances ; supports reels dans la plage : 306.4-308.83 (A) ; 300.92-303.89 (B) ; 295.38-297.85 (B) ; 289.55-291.92 (A). stop INDICATIF 278.92 (-3.59 % sous le bas ; sous le support 283.02-287.1 (- 0,5 ATR)).
+- ACHAT PAS CHER : inactif (0.39 ATR sous le plus haut 20 s., RSI(2) 92.2 ; seuils 4,7 ATR, ou RSI(2) < 10 et 3 ATR).
+- Supports reels sous le cours (pour le Warden) : 316.9-320.7 (B, -1.05 %) ; 310.61-312.29 (B, -3.64 %) ; 306.4-308.83 (A, -4.71 %) ; 300.92-303.89 (B, -6.24 %) ; 295.38-297.85 (B, -8.1 %) ; 289.55-291.92 (A, -9.93 %)
+- Resistances reelles au-dessus : 326.8-329.2 (A, 0.83 %) ; 337.5-340.7 (A, 4.13 %) ; 344.03-346.9 (B, 6.15 %) ; 353.5-354.5 (A, 9.07 %)
 - _Swing et Deep sont des PLAGES d'achat contigues (decote croissante) : il n'y a pas de point optimal, la profondeur fait l'avantage (rejeu 2001-2026), pas l'emplacement exact d'un niveau ; le stop est INDICATIF, le Warden decide ; le signal ACHAT PAS CHER est le seul avantage prouve contre un achat au hasard._
 
 
 ## Risque mesuré — ce qui borne (et ce qui ne borne pas) la perte
 
 - 🟢 **Régime de gap : gap_calme** — p_breach(-3 %)=0.62 % < 1 % et 100 % des franchissements viennent des 4 pires jours/an — la queue est TOUT, l'ordinaire est sans risque de gap
-- **Au stop du plan (4.67 %)** : le gap seul le franchit 0.156 % des séances (2 fois sur 1280).
-   - exécution **2.838 pt plus bas** dans le cas TYPIQUE (médiane), 4.821 au p90, **5.316 au pire**
-   - perte réelle **7.508 %** en moyenne _(tirée par la queue)_, jusqu'à **9.986 %** — au lieu des 4.67 % annoncés par la distance
-   - coût AMORTI sur toutes les séances : 0.0044 % _(ce que le gap coûte en moyenne, pas ce qu'il coûte le jour où il frappe)_
+- **Au stop du plan (4.75 %)** : le gap seul le franchit 0.156 % des séances (2 fois sur 1280).
+   - exécution **2.758 pt plus bas** dans le cas TYPIQUE (médiane), 4.741 au p90, **5.236 au pire**
+   - perte réelle **7.508 %** en moyenne _(tirée par la queue)_, jusqu'à **9.986 %** — au lieu des 4.75 % annoncés par la distance
+   - coût AMORTI sur toutes les séances : 0.0043 % _(ce que le gap coûte en moyenne, pas ce qu'il coûte le jour où il frappe)_
    - ⚠ seulement 2 franchissement(s) observé(s) : montants indicatifs, pas des espérances fiables. La médiane résiste mieux que la moyenne à un si petit nombre.
 - Chocs d'ouverture : p05 -1.388 % | p01 -2.356 % | pire -9.986 % _(sur 1280 séances)_
 - **P(stop avant cible)** _(source : daily, 1281 séances — à préférer au 5 s sur swing et deep, où celui-ci ne dispose que d'une trentaine d'observations effectives)_ :
    - intraday : **0.0** [0.0 ; 0.0144] _(largeur 1.4 pt, n_eff 173.1)_
    - swing : **0.4747** [0.4225 ; 0.5274] _(largeur 10.5 pt, n_eff 345.8)_
    - deep : **0.4267** [0.3754 ; 0.4793] _(largeur 10.4 pt, n_eff 345.8)_
-- ⚠ 5 s / intraday : probabilite(s) EXACTEMENT nulle(s) : p_stop_first. Ce n'est PAS « jamais » — c'est « aucune occurrence sur 48.5 observations effectives », dont la borne haute a 95 % vaut environ 6.2 %.
-- ⚠ **5 s — échantillon insuffisant sur : swing (29.8 pt), deep (34.0 pt).** Ces chiffres peuvent être CITÉS, jamais servir à dimensionner ni à arbitrer entre deux plans.
+- ⚠ 5 s / intraday : probabilite(s) EXACTEMENT nulle(s) : p_stop_first. Ce n'est PAS « jamais » — c'est « aucune occurrence sur 46.9 observations effectives », dont la borne haute a 95 % vaut environ 6.4 %.
+- ⚠ **5 s — échantillon insuffisant sur : swing (30.3 pt), deep (34.3 pt).** Ces chiffres peuvent être CITÉS, jamais servir à dimensionner ni à arbitrer entre deux plans.
 - **VaR/CVaR à 1 j (fenêtre adaptative, 540 séances)** : VaR **-3.06 %** | CVaR **-4.55 %** | vol 1.97 %/j
    - _fenêtre arrêtée : rupture de regime a 600 seances en arriere (volatilite 1.19 % contre 1.95 % aujourd'hui, rapport 0.61)_
    - _C'est CETTE fenêtre qu'il faut utiliser pour dimensionner : ni l'année civile (arbitraire) ni l'historique complet (qui mélange des régimes sans rapport)._
 - 5 jours **mesuré** : VaR -5.53 % vs -6.06 % si l'on extrapolait par √5 _(rapport 0.913 ; < 1 = le √5 surestime)_
-- **β de baisse : 1.3346** (β de hausse 1.3414, asymétrie 0.995) vs FCHI — 622 séances de repli, historique complet
+- **β de baisse : 1.3346** (β de hausse 1.3413, asymétrie 0.995) vs FCHI — 622 séances de repli, historique complet
 
 
 ## Echelle Warden — OU poser le stop
 
 - **Verdict : AUCUN couple (stop, cible) ne tient les contraintes. Ce n'est pas un defaut du calcul : la structure est trop loin sous le spot pour qu'un stop structurel soit rentable a ces cibles. Le levier de fond n'est PAS la distance du stop mais la TAILLE de la ligne — voir `min_target_for_rr` pour savoir a partir de quelle cible chaque stop redeviendrait defendable. **MAIS ON POSE QUAND MEME** : `best_effort` porte le moins mauvais couple, non conforme et marque comme tel. Laisser la ligne NUE est pire — rien n'y coupe la baisse avant la perte du notionnel investi ; un stop ne borne pas la perte (un gap l'execute sous son seuil), il la limite en esperance.**
-- **Couple retenu** : stop 311.9268 sur atr_based (1.5 ATR, 3.607 %) — p(stop avant cible) 0.4415 [0.39 ; 0.49], R/R 3.06, perte reelle 3.809 % (gap inclus), CVaR 5.32 %, EV 0.7506 % — **NON CONFORME (best_effort — proposition de derniere main)**
-   - severite des violations : 0.3553 (somme des depassements RELATIFS a chaque seuil ; c'est elle qui a departage, l'esperance ne tranchant qu'a severites egales)
-   - viole : cible atteinte seulement 9.7 % du temps (< 15 %) meme a 10 seances : le R/R de 3.06 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+- **Couple retenu** : stop 312.4268 sur atr_based (1.5 ATR, 3.602 %) — p(stop avant cible) 0.4419 [0.39 ; 0.49], R/R 3.018, perte reelle 3.805 % (gap inclus), CVaR 5.32 %, EV 0.7489 % — **NON CONFORME (best_effort — proposition de derniere main)**
+   - severite des violations : 0.3193 (somme des depassements RELATIFS a chaque seuil ; c'est elle qui a departage, l'esperance ne tranchant qu'a severites egales)
+   - viole : cible atteinte seulement 10.2 % du temps (< 15 %) meme a 10 seances : le R/R de 3.02 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
 - Budget de queue : **12.0 %** du notionnel — ⚠ VALEUR FIGEE (valeur de repli (ligne absente de l'allocation)), PAS une mesure. L'allocation derivee de la contrainte du compte n'etait pas disponible.
 - Candidats (la structure propose, la statistique elimine) :
-   - ⚪ atr_based a 1.5 ATR (stop 3.607 %) — p(stop avant cible) 0.4415 [0.39 ; 0.49], R/R 3.06, perte reelle 3.809 % (gap inclus), EV 0.7506 % — **REFUSE**
-      - refuse : cible atteinte seulement 9.7 % du temps (< 15 %) meme a 10 seances : le R/R de 3.06 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
-   - ⚪ sr_based a 1.81 ATR (stop 5.901 %) — p(stop avant cible) 0.2816 [0.24 ; 0.33], R/R 1.909, perte reelle 6.107 % (gap inclus), EV 0.7208 % — **REFUSE**
-      - refuse : cible atteinte seulement 9.7 % du temps (< 15 %) meme a 10 seances : le R/R de 1.91 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
-      - refuse : R/R 1.91 < plancher 3.00 (mesure vs SPOT, gap inclus)
-   - ⚪ swing_based a 2.41 ATR (stop 7.342 %) — p(stop avant cible) 0.1798 [0.14 ; 0.22], R/R 1.563, perte reelle 7.456 % (gap inclus), EV 0.6785 % — **REFUSE**
-      - refuse : cible atteinte seulement 9.7 % du temps (< 15 %) meme a 10 seances : le R/R de 1.56 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
-      - refuse : R/R 1.56 < plancher 3.00 (mesure vs SPOT, gap inclus)
-   - 🟢 support a 4.69 ATR (stop 12.826 %) — p(stop avant cible) 0.0647 [0.04 ; 0.09], R/R 0.887, perte reelle 13.14 % (gap inclus), EV 0.4512 % — **REFUSE**
-      - refuse : cible atteinte seulement 9.7 % du temps (< 15 %) meme a 10 seances : le R/R de 0.89 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
-      - refuse : R/R 0.89 < plancher 3.00 (mesure vs SPOT, gap inclus)
-      - refuse : CVaR 95 % 13.23 % > budget 12.00 %
-   - 🟢 support a 8.21 ATR (stop 21.298 %) — p(stop avant cible) 0.0024 [0.00 ; 0.01], R/R 0.539, perte reelle 21.609 % (gap inclus), EV 0.5037 % — **REFUSE**
-      - refuse : cible atteinte seulement 9.7 % du temps (< 15 %) meme a 10 seances : le R/R de 0.54 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
-      - refuse : R/R 0.54 < plancher 3.00 (mesure vs SPOT, gap inclus)
+   - ⚪ atr_based a 1.5 ATR (stop 3.602 %) — p(stop avant cible) 0.4419 [0.39 ; 0.49], R/R 3.018, perte reelle 3.805 % (gap inclus), EV 0.7489 % — **REFUSE**
+      - refuse : cible atteinte seulement 10.2 % du temps (< 15 %) meme a 10 seances : le R/R de 3.02 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+   - ⚪ sr_based a 1.88 ATR (stop 6.046 %) — p(stop avant cible) 0.261 [0.22 ; 0.31], R/R 1.841, perte reelle 6.237 % (gap inclus), EV 0.7739 % — **REFUSE**
+      - refuse : cible atteinte seulement 10.4 % du temps (< 15 %) meme a 10 seances : le R/R de 1.84 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+      - refuse : R/R 1.84 < plancher 3.00 (mesure vs SPOT, gap inclus)
+   - ⚪ swing_based a 2.47 ATR (stop 7.485 %) — p(stop avant cible) 0.1768 [0.14 ; 0.22], R/R 1.512, perte reelle 7.596 % (gap inclus), EV 0.675 % — **REFUSE**
+      - refuse : cible atteinte seulement 10.4 % du temps (< 15 %) meme a 10 seances : le R/R de 1.51 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+      - refuse : R/R 1.51 < plancher 3.00 (mesure vs SPOT, gap inclus)
+   - 🟢 support a 4.75 ATR (stop 12.96 %) — p(stop avant cible) 0.0647 [0.04 ; 0.09], R/R 0.866, perte reelle 13.263 % (gap inclus), EV 0.457 % — **REFUSE**
+      - refuse : cible atteinte seulement 10.4 % du temps (< 15 %) meme a 10 seances : le R/R de 0.87 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+      - refuse : R/R 0.87 < plancher 3.00 (mesure vs SPOT, gap inclus)
+      - refuse : CVaR 95 % 13.35 % > budget 12.00 %
+   - 🟢 support a 8.28 ATR (stop 21.42 %) — p(stop avant cible) 0.0024 [0.00 ; 0.01], R/R 0.53, perte reelle 21.683 % (gap inclus), EV 0.5173 % — **REFUSE**
+      - refuse : cible atteinte seulement 10.4 % du temps (< 15 %) meme a 10 seances : le R/R de 0.53 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+      - refuse : R/R 0.53 < plancher 3.00 (mesure vs SPOT, gap inclus)
       - refuse : CVaR 95 % 13.26 % > budget 12.00 %
-   - ⚪ atr_grid a 0.25 ATR (stop 0.601 %) — p(stop avant cible) 0.8884 [0.85 ; 0.92], R/R 18.83, perte reelle 0.619 % (gap inclus), EV 0.2833 % — **REFUSE**
-      - refuse : cible atteinte seulement 4.6 % du temps (< 15 %) meme a 10 seances : le R/R de 18.83 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+   - ⚪ atr_grid a 0.25 ATR (stop 0.6 %) — p(stop avant cible) 0.8884 [0.85 ; 0.92], R/R 18.605, perte reelle 0.617 % (gap inclus), EV 0.277 % — **REFUSE**
+      - refuse : cible atteinte seulement 4.6 % du temps (< 15 %) meme a 10 seances : le R/R de 18.61 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
       - refuse : p_stop_first 0.888, borne haute 0.918 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)
-   - ⚪ atr_grid a 0.5 ATR (stop 1.202 %) — p(stop avant cible) 0.7773 [0.73 ; 0.82], R/R 9.321, perte reelle 1.25 % (gap inclus), EV 0.3874 % — **REFUSE**
-      - refuse : cible atteinte seulement 5.7 % du temps (< 15 %) meme a 10 seances : le R/R de 9.32 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
-      - refuse : p_stop_first 0.777, borne haute 0.819 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)
-   - ⚪ atr_grid a 0.75 ATR (stop 1.804 %) — p(stop avant cible) 0.6889 [0.64 ; 0.74], R/R 6.176, perte reelle 1.887 % (gap inclus), EV 0.4651 % — **REFUSE**
-      - refuse : cible atteinte seulement 7.4 % du temps (< 15 %) meme a 10 seances : le R/R de 6.18 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+   - ⚪ atr_grid a 0.5 ATR (stop 1.201 %) — p(stop avant cible) 0.7798 [0.73 ; 0.82], R/R 9.192, perte reelle 1.249 % (gap inclus), EV 0.3778 % — **REFUSE**
+      - refuse : cible atteinte seulement 6.2 % du temps (< 15 %) meme a 10 seances : le R/R de 9.19 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+      - refuse : p_stop_first 0.780, borne haute 0.821 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)
+   - ⚪ atr_grid a 0.75 ATR (stop 1.801 %) — p(stop avant cible) 0.6889 [0.64 ; 0.74], R/R 6.099, perte reelle 1.883 % (gap inclus), EV 0.4704 % — **REFUSE**
+      - refuse : cible atteinte seulement 8.0 % du temps (< 15 %) meme a 10 seances : le R/R de 6.10 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
       - refuse : p_stop_first 0.689, borne haute 0.736 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)
-   - ⚪ atr_grid a 1.0 ATR (stop 2.405 %) — p(stop avant cible) 0.5993 [0.55 ; 0.65], R/R 4.639, perte reelle 2.512 % (gap inclus), EV 0.6229 % — **REFUSE**
-      - refuse : cible atteinte seulement 8.7 % du temps (< 15 %) meme a 10 seances : le R/R de 4.64 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+   - ⚪ atr_grid a 1.0 ATR (stop 2.401 %) — p(stop avant cible) 0.5993 [0.55 ; 0.65], R/R 4.577, perte reelle 2.509 % (gap inclus), EV 0.6251 % — **REFUSE**
+      - refuse : cible atteinte seulement 9.2 % du temps (< 15 %) meme a 10 seances : le R/R de 4.58 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
       - refuse : p_stop_first 0.599, borne haute 0.650 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)
-   - ⚪ atr_grid a 1.25 ATR (stop 3.006 %) — p(stop avant cible) 0.5111 [0.46 ; 0.56], R/R 3.751, perte reelle 3.107 % (gap inclus), EV 0.7784 % — **REFUSE**
-      - refuse : cible atteinte seulement 9.2 % du temps (< 15 %) meme a 10 seances : le R/R de 3.75 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
-      - refuse : p_stop_first 0.511, borne haute 0.564 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)
-   - ⚪ grid_snapped a 1.81 ATR (stop 5.076 %) — p(stop avant cible) 0.3291 [0.28 ; 0.38], R/R 2.199, perte reelle 5.299 % (gap inclus), EV 0.7263 % — **REFUSE**
-      - refuse : cible atteinte seulement 9.7 % du temps (< 15 %) meme a 10 seances : le R/R de 2.20 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
-      - refuse : R/R 2.20 < plancher 3.00 (mesure vs SPOT, gap inclus)
-   - ⚪ grid_snapped a 2.41 ATR (stop 6.518 %) — p(stop avant cible) 0.2305 [0.19 ; 0.28], R/R 1.753, perte reelle 6.649 % (gap inclus), EV 0.7186 % — **REFUSE**
-      - refuse : cible atteinte seulement 9.7 % du temps (< 15 %) meme a 10 seances : le R/R de 1.75 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
-      - refuse : R/R 1.75 < plancher 3.00 (mesure vs SPOT, gap inclus)
-   - ⚪ atr_grid a 3.5 ATR (stop 8.417 %) — p(stop avant cible) 0.1283 [0.10 ; 0.17], R/R 1.366, perte reelle 8.532 % (gap inclus), EV 0.6594 % — **REFUSE**
-      - refuse : cible atteinte seulement 9.7 % du temps (< 15 %) meme a 10 seances : le R/R de 1.37 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
-      - refuse : R/R 1.37 < plancher 3.00 (mesure vs SPOT, gap inclus)
-   - ⚪ atr_grid a 4.0 ATR (stop 9.619 %) — p(stop avant cible) 0.097 [0.07 ; 0.13], R/R 1.19, perte reelle 9.79 % (gap inclus), EV 0.5853 % — **REFUSE**
-      - refuse : cible atteinte seulement 9.7 % du temps (< 15 %) meme a 10 seances : le R/R de 1.19 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
-      - refuse : R/R 1.19 < plancher 3.00 (mesure vs SPOT, gap inclus)
-   - 🟢 grid_snapped a 4.69 ATR (stop 12.001 %) — p(stop avant cible) 0.0757 [0.05 ; 0.11], R/R 0.956, perte reelle 12.196 % (gap inclus), EV 0.4555 % — **REFUSE**
-      - refuse : cible atteinte seulement 9.7 % du temps (< 15 %) meme a 10 seances : le R/R de 0.96 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
-      - refuse : R/R 0.96 < plancher 3.00 (mesure vs SPOT, gap inclus)
-      - refuse : CVaR 95 % 12.30 % > budget 12.00 %
-   - ⚪ atr_grid a 5.5 ATR (stop 13.227 %) — p(stop avant cible) 0.0586 [0.04 ; 0.09], R/R 0.861, perte reelle 13.537 % (gap inclus), EV 0.4327 % — **REFUSE**
-      - refuse : cible atteinte seulement 9.7 % du temps (< 15 %) meme a 10 seances : le R/R de 0.86 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
-      - refuse : R/R 0.86 < plancher 3.00 (mesure vs SPOT, gap inclus)
-      - refuse : CVaR 95 % 13.59 % > budget 12.00 %
-   - ⚪ atr_grid a 6.0 ATR (stop 14.429 %) — p(stop avant cible) 0.0263 [0.01 ; 0.05], R/R 0.763, perte reelle 15.271 % (gap inclus), EV 0.4652 % — **REFUSE**
-      - refuse : cible atteinte seulement 9.7 % du temps (< 15 %) meme a 10 seances : le R/R de 0.76 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
-      - refuse : R/R 0.76 < plancher 3.00 (mesure vs SPOT, gap inclus)
-      - refuse : CVaR 95 % 13.94 % > budget 12.00 %
-   - ⚪ atr_grid a 6.5 ATR (stop 15.632 %) — p(stop avant cible) 0.0062 [0.00 ; 0.02], R/R 0.64, perte reelle 18.214 % (gap inclus), EV 0.4861 % — **REFUSE**
-      - refuse : cible atteinte seulement 9.7 % du temps (< 15 %) meme a 10 seances : le R/R de 0.64 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
-      - refuse : R/R 0.64 < plancher 3.00 (mesure vs SPOT, gap inclus)
-      - refuse : CVaR 95 % 13.58 % > budget 12.00 %
-   - ⚪ atr_grid a 7.0 ATR (stop 16.834 %) — p(stop avant cible) 0.0043 [0.00 ; 0.02], R/R 0.595, perte reelle 19.601 % (gap inclus), EV 0.4931 % — **REFUSE**
-      - refuse : cible atteinte seulement 9.7 % du temps (< 15 %) meme a 10 seances : le R/R de 0.59 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+   - ⚪ atr_grid a 1.25 ATR (stop 3.001 %) — p(stop avant cible) 0.512 [0.46 ; 0.56], R/R 3.701, perte reelle 3.103 % (gap inclus), EV 0.7792 % — **REFUSE**
+      - refuse : cible atteinte seulement 9.8 % du temps (< 15 %) meme a 10 seances : le R/R de 3.70 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+      - refuse : p_stop_first 0.512, borne haute 0.564 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)
+   - ⚪ grid_snapped a 1.88 ATR (stop 5.223 %) — p(stop avant cible) 0.3164 [0.27 ; 0.37], R/R 2.115, perte reelle 5.43 % (gap inclus), EV 0.736 % — **REFUSE**
+      - refuse : cible atteinte seulement 10.4 % du temps (< 15 %) meme a 10 seances : le R/R de 2.11 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+      - refuse : R/R 2.11 < plancher 3.00 (mesure vs SPOT, gap inclus)
+   - ⚪ grid_snapped a 2.47 ATR (stop 6.662 %) — p(stop avant cible) 0.2272 [0.19 ; 0.27], R/R 1.694, perte reelle 6.778 % (gap inclus), EV 0.7061 % — **REFUSE**
+      - refuse : cible atteinte seulement 10.4 % du temps (< 15 %) meme a 10 seances : le R/R de 1.69 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+      - refuse : R/R 1.69 < plancher 3.00 (mesure vs SPOT, gap inclus)
+   - ⚪ atr_grid a 3.5 ATR (stop 8.404 %) — p(stop avant cible) 0.1287 [0.10 ; 0.17], R/R 1.348, perte reelle 8.52 % (gap inclus), EV 0.6744 % — **REFUSE**
+      - refuse : cible atteinte seulement 10.4 % du temps (< 15 %) meme a 10 seances : le R/R de 1.35 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+      - refuse : R/R 1.35 < plancher 3.00 (mesure vs SPOT, gap inclus)
+   - ⚪ atr_grid a 4.0 ATR (stop 9.605 %) — p(stop avant cible) 0.097 [0.07 ; 0.13], R/R 1.174, perte reelle 9.778 % (gap inclus), EV 0.6002 % — **REFUSE**
+      - refuse : cible atteinte seulement 10.4 % du temps (< 15 %) meme a 10 seances : le R/R de 1.17 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+      - refuse : R/R 1.17 < plancher 3.00 (mesure vs SPOT, gap inclus)
+   - ⚪ atr_grid a 4.5 ATR (stop 10.805 %) — p(stop avant cible) 0.0853 [0.06 ; 0.12], R/R 1.045, perte reelle 10.985 % (gap inclus), EV 0.5325 % — **REFUSE**
+      - refuse : cible atteinte seulement 10.4 % du temps (< 15 %) meme a 10 seances : le R/R de 1.05 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+      - refuse : R/R 1.05 < plancher 3.00 (mesure vs SPOT, gap inclus)
+   - 🟢 grid_snapped a 4.75 ATR (stop 12.137 %) — p(stop avant cible) 0.0717 [0.05 ; 0.10], R/R 0.931, perte reelle 12.335 % (gap inclus), EV 0.4738 % — **REFUSE**
+      - refuse : cible atteinte seulement 10.4 % du temps (< 15 %) meme a 10 seances : le R/R de 0.93 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+      - refuse : R/R 0.93 < plancher 3.00 (mesure vs SPOT, gap inclus)
+      - refuse : CVaR 95 % 12.42 % > budget 12.00 %
+   - ⚪ atr_grid a 6.0 ATR (stop 14.407 %) — p(stop avant cible) 0.0263 [0.01 ; 0.05], R/R 0.753, perte reelle 15.256 % (gap inclus), EV 0.4793 % — **REFUSE**
+      - refuse : cible atteinte seulement 10.4 % du temps (< 15 %) meme a 10 seances : le R/R de 0.75 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+      - refuse : R/R 0.75 < plancher 3.00 (mesure vs SPOT, gap inclus)
+      - refuse : CVaR 95 % 13.93 % > budget 12.00 %
+   - ⚪ atr_grid a 6.5 ATR (stop 15.607 %) — p(stop avant cible) 0.0109 [0.00 ; 0.03], R/R 0.672, perte reelle 17.092 % (gap inclus), EV 0.4859 % — **REFUSE**
+      - refuse : cible atteinte seulement 10.4 % du temps (< 15 %) meme a 10 seances : le R/R de 0.67 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+      - refuse : R/R 0.67 < plancher 3.00 (mesure vs SPOT, gap inclus)
+      - refuse : CVaR 95 % 13.84 % > budget 12.00 %
+   - ⚪ atr_grid a 7.0 ATR (stop 16.808 %) — p(stop avant cible) 0.0043 [0.00 ; 0.02], R/R 0.586, perte reelle 19.595 % (gap inclus), EV 0.5068 % — **REFUSE**
+      - refuse : cible atteinte seulement 10.4 % du temps (< 15 %) meme a 10 seances : le R/R de 0.59 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
       - refuse : R/R 0.59 < plancher 3.00 (mesure vs SPOT, gap inclus)
       - refuse : CVaR 95 % 13.43 % > budget 12.00 %
-   - ⚪ atr_grid a 7.5 ATR (stop 18.036 %) — p(stop avant cible) 0.0038 [0.00 ; 0.02], R/R 0.58, perte reelle 20.11 % (gap inclus), EV 0.4969 % — **REFUSE**
-      - refuse : cible atteinte seulement 9.7 % du temps (< 15 %) meme a 10 seances : le R/R de 0.58 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
-      - refuse : R/R 0.58 < plancher 3.00 (mesure vs SPOT, gap inclus)
+   - ⚪ atr_grid a 7.5 ATR (stop 18.009 %) — p(stop avant cible) 0.0038 [0.00 ; 0.02], R/R 0.571, perte reelle 20.106 % (gap inclus), EV 0.5106 % — **REFUSE**
+      - refuse : cible atteinte seulement 10.4 % du temps (< 15 %) meme a 10 seances : le R/R de 0.57 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+      - refuse : R/R 0.57 < plancher 3.00 (mesure vs SPOT, gap inclus)
       - refuse : CVaR 95 % 13.39 % > budget 12.00 %
-   - 🟢 grid_snapped a 8.21 ATR (stop 20.474 %) — p(stop avant cible) 0.0033 [0.00 ; 0.01], R/R 0.555, perte reelle 20.984 % (gap inclus), EV 0.4999 % — **REFUSE**
-      - refuse : cible atteinte seulement 9.7 % du temps (< 15 %) meme a 10 seances : le R/R de 0.56 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+   - ⚪ atr_grid a 8.0 ATR (stop 19.209 %) — p(stop avant cible) 0.0033 [0.00 ; 0.01], R/R 0.559, perte reelle 20.533 % (gap inclus), EV 0.515 % — **REFUSE**
+      - refuse : cible atteinte seulement 10.4 % du temps (< 15 %) meme a 10 seances : le R/R de 0.56 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
       - refuse : R/R 0.56 < plancher 3.00 (mesure vs SPOT, gap inclus)
-      - refuse : CVaR 95 % 13.36 % > budget 12.00 %
+      - refuse : CVaR 95 % 13.33 % > budget 12.00 %
 - ⚠ **Un ancrage marque `faible` est un support DETECTE a moins de 1 ATR du spot : mesure a 51 % de casse (pile ou face, IC clusterise [0,474 ; 0,545]) contre ~35 % au-dela. Il est GARDE comme candidat, jamais refuse en silence — mais si c est le seul disponible, la ligne n est pas ancrable et le levier redevient la TAILLE.**
 - ⚠ `anchor_quality: non mesure` ne veut PAS dire mauvais : la mesure porte sur les supports DETECTES, pas sur un multiple d ATR ni sur un bas de canal.
 
 
 ## Distances ATR x horizon — p(touche) a 1 / 5 / 20 seances
 
-- Reference : spot 323.6, ATR14 7.7821 (2.405 % du cours). **Les prix ci-dessous sont ancres sur ce spot de cloture : les REANCRER sur le prix vivant avant de poser.**
+- Reference : spot 324.1, ATR14 7.7821 (2.401 % du cours). **Les prix ci-dessous sont ancres sur ce spot de cloture : les REANCRER sur le prix vivant avant de poser.**
 - **Horizon = consigne operateur.** intraday -> 1 seance ; SANS PRECISION -> swing, 5 seances ; positionnel/long -> 20.
-- **Bornes appliquees d'office par le calculateur** : aucune tranche touchee plus de **45.0 %** du temps a l'horizon retenu ; aucune sous le **bruit journalier** du titre (0.347 ATR = 0.834 % du cours, soit l'excursion adverse mediane d'une seance) ; deux tranches jamais separees par moins que ce bruit. Ce sont des DEFAUTS DU MODULE : ils cedent avant toute consigne, et le rapport le dit.
+- **Bornes appliquees d'office par le calculateur** : aucune tranche touchee plus de **45.0 %** du temps a l'horizon retenu ; aucune sous le **bruit journalier** du titre (0.347 ATR = 0.833 % du cours, soit l'excursion adverse mediane d'une seance) ; deux tranches jamais separees par moins que ce bruit. Ce sont des DEFAUTS DU MODULE : ils cedent avant toute consigne, et le rapport le dit.
 
 | distance | % du cours | prix (spot ref) | p(touche) 1s | p(touche) 2s | p(touche) 3s | p(touche) 5s | p(touche) 10s | p(touche) 20s |
 |---|---|---|---|---|---|---|---|---|
-| 0.05 ATR | 0.12 % | 323.2109 | 89.22 % | 92.64 % | 93.61 % | 95.37 % | 96.14 % | 97.0 % |
-| 0.1 ATR | 0.24 % | 322.8218 | 81.57 % | 87.24 % | 89.19 % | 91.24 % | 93.37 % | 94.91 % |
-| 0.15 ATR | 0.361 % | 322.4327 | 75.2 % | 83.42 % | 86.35 % | 88.88 % | 91.49 % | 93.21 % |
-| 0.2 ATR | 0.481 % | 322.0436 | 68.14 % | 78.21 % | 82.81 % | 85.53 % | 88.92 % | 91.31 % |
-| 0.25 ATR | 0.601 % | 321.6545 | 61.18 % | 73.5 % | 78.98 % | 83.37 % | 87.54 % | 90.31 % |
-| 0.35 ATR | 0.842 % | 320.8763 | 49.61 % | 63.69 % | 70.14 % | 77.46 % | 82.89 % | 87.31 % |
-| 0.5 ATR | 1.202 % | 319.7089 | 35.39 % | 52.5 % | 59.82 % | 69.39 % | 76.46 % | 82.02 % |
-| 0.75 ATR | 1.804 % | 317.7634 | 20.59 % | 35.62 % | 43.22 % | 54.13 % | 64.19 % | 72.53 % |
-| 1.0 ATR | 2.405 % | 315.8179 | 10.1 % | 24.14 % | 32.91 % | 43.11 % | 55.19 % | 64.34 % |
-| 1.25 ATR | 3.006 % | 313.8723 | 4.41 % | 15.6 % | 24.26 % | 33.76 % | 47.68 % | 57.64 % |
-| 1.5 ATR | 3.607 % | 311.9268 | 2.25 % | 10.3 % | 16.8 % | 25.49 % | 39.66 % | 50.15 % |
-| 2.0 ATR | 4.81 % | 308.0357 | 1.08 % | 4.71 % | 7.96 % | 16.24 % | 28.78 % | 40.66 % |
-| 2.5 ATR | 6.012 % | 304.1447 | 0.2 % | 1.57 % | 3.93 % | 9.25 % | 19.88 % | 31.27 % |
-| 3.0 ATR | 7.215 % | 300.2536 | 0.0 % | 0.98 % | 2.36 % | 6.2 % | 13.55 % | 24.78 % |
-| 4.0 ATR | 9.619 % | 292.4715 | 0.0 % | 0.29 % | 0.79 % | 1.48 % | 5.44 % | 12.89 % |
-| 6.0 ATR | 14.429 % | 276.9072 | 0.0 % | 0.1 % | 0.2 % | 0.39 % | 1.19 % | 3.9 % |
+| 0.05 ATR | 0.12 % | 323.7109 | 89.22 % | 92.64 % | 93.61 % | 95.37 % | 96.14 % | 97.0 % |
+| 0.1 ATR | 0.24 % | 323.3218 | 81.57 % | 87.24 % | 89.19 % | 91.24 % | 93.37 % | 94.91 % |
+| 0.15 ATR | 0.36 % | 322.9327 | 75.2 % | 83.42 % | 86.35 % | 88.88 % | 91.49 % | 93.21 % |
+| 0.2 ATR | 0.48 % | 322.5436 | 68.14 % | 78.21 % | 82.81 % | 85.53 % | 88.92 % | 91.31 % |
+| 0.25 ATR | 0.6 % | 322.1545 | 61.18 % | 73.5 % | 78.98 % | 83.37 % | 87.54 % | 90.31 % |
+| 0.35 ATR | 0.84 % | 321.3763 | 49.61 % | 63.69 % | 70.14 % | 77.46 % | 82.89 % | 87.31 % |
+| 0.5 ATR | 1.201 % | 320.2089 | 35.39 % | 52.5 % | 59.82 % | 69.39 % | 76.46 % | 82.02 % |
+| 0.75 ATR | 1.801 % | 318.2634 | 20.59 % | 35.62 % | 43.22 % | 54.13 % | 64.19 % | 72.53 % |
+| 1.0 ATR | 2.401 % | 316.3179 | 10.1 % | 24.14 % | 32.91 % | 43.11 % | 55.19 % | 64.34 % |
+| 1.25 ATR | 3.001 % | 314.3723 | 4.41 % | 15.6 % | 24.26 % | 33.76 % | 47.68 % | 57.64 % |
+| 1.5 ATR | 3.602 % | 312.4268 | 2.25 % | 10.3 % | 16.8 % | 25.49 % | 39.66 % | 50.15 % |
+| 2.0 ATR | 4.802 % | 308.5357 | 1.08 % | 4.71 % | 7.96 % | 16.24 % | 28.78 % | 40.66 % |
+| 2.5 ATR | 6.003 % | 304.6447 | 0.2 % | 1.57 % | 3.93 % | 9.25 % | 19.88 % | 31.27 % |
+| 3.0 ATR | 7.203 % | 300.7536 | 0.0 % | 0.98 % | 2.36 % | 6.2 % | 13.55 % | 24.78 % |
+| 4.0 ATR | 9.605 % | 292.9715 | 0.0 % | 0.29 % | 0.79 % | 1.48 % | 5.44 % | 12.89 % |
+| 6.0 ATR | 14.407 % | 277.4072 | 0.0 % | 0.1 % | 0.2 % | 0.39 % | 1.19 % | 3.9 % |
 
 **A quelle distance poser pour n'etre sorti que p % du temps** (lecture INVERSE — c'est elle qui sert a arbitrer) :
 
@@ -189,11 +188,11 @@ _Cloture 2026-12-22 : 323.6 · ATR Wilder 8.2 (2.53 %)_
 
 **Distance optimale par horizon** (plage utile mesuree, puis meilleur point unique de cette plage) :
 - **1 seance(s)** : plage utile VIDE (borne basse 0.399 ATR au-dessus du haut de la grille, 0.35 ATR) _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum — ATR (— %, prix —), p(touche) — % (en stress — %)  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 38.0 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
-- **2 seance(s)** : plage utile 0.611–0.75 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 0.75 ATR (1.804 %, prix 317.7623), p(touche) 35.62 % (en stress 85.29 %)  ⚠ **SOLUTION DE COIN** — l'optimum est sur une borne, l'objectif est monotone : ce n'est PAS un arbitrage. Trancher avec la lecture inverse ci-dessus.  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 24.6 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
-- **3 seance(s)** : plage utile 0.723–1.25 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 0.75 ATR (1.804 %, prix 317.7623), p(touche) 43.22 % (en stress 98.04 %)  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 47.9 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
-- **5 seance(s)** : plage utile 0.957–1.5 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 1.0 ATR (2.405 %, prix 315.8174), p(touche) 43.11 % (en stress 98.04 %)  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 30.8 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
-- **10 seance(s)** : plage utile 1.334–2.5 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 1.5 ATR (3.607 %, prix 311.9278), p(touche) 39.66 % (en stress 99.02 %)  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 42.6 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
-- **20 seance(s)** : plage utile 1.771–3.0 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 2.0 ATR (4.81 %, prix 308.0348), p(touche) 40.66 % (en stress 100.0 %)  ✅ optimum identifie (61.0 % des re-echantillons)
+- **2 seance(s)** : plage utile 0.611–0.75 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 0.75 ATR (1.801 %, prix 318.263), p(touche) 35.62 % (en stress 85.29 %)  ⚠ **SOLUTION DE COIN** — l'optimum est sur une borne, l'objectif est monotone : ce n'est PAS un arbitrage. Trancher avec la lecture inverse ci-dessus.  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 24.6 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
+- **3 seance(s)** : plage utile 0.723–1.25 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 0.75 ATR (1.801 %, prix 318.263), p(touche) 43.22 % (en stress 98.04 %)  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 47.9 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
+- **5 seance(s)** : plage utile 0.957–1.5 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 1.0 ATR (2.401 %, prix 316.3184), p(touche) 43.11 % (en stress 98.04 %)  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 30.8 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
+- **10 seance(s)** : plage utile 1.334–2.5 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 1.5 ATR (3.602 %, prix 312.4259), p(touche) 39.66 % (en stress 99.02 %)  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 42.6 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
+- **20 seance(s)** : plage utile 1.771–3.0 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 2.0 ATR (4.802 %, prix 308.5367), p(touche) 40.66 % (en stress 100.0 %)  ✅ optimum identifie (61.0 % des re-echantillons)
 
 - p(touche) = part des fenetres de N seances ou le prix est venu chercher un stop pose a cette distance SOUS le prix d'entree de la fenetre. Mesure sur les barres reelles du titre, pas modelisee.
 
@@ -203,20 +202,20 @@ _Cloture 2026-12-22 : 323.6 · ATR Wilder 8.2 (2.53 %)_
 
 ## Edge, scénarios & sizing
 
-- EV/risk : 0.036 | EV/share : €0.284 | p_fill : —
+- EV/risk : 0.031 | EV/share : €0.239 | p_fill : —
 - P(cible avant stop) _(first-passage MC, la proba OCO)_ : T1 29 % | T2 14 % | T3 7 %
-- Kelly (position) : f* 0.023 | ¼-Kelly 0.006 _(fraction du capital ; ¼-Kelly recommandé ; Kelly ≤ 0 ⇒ mise optimale nulle ⇒ Pass, même si l'EV blended scale-out reste marginalement positive)_
+- Kelly (position) : f* 0.019 | ¼-Kelly 0.005 _(fraction du capital ; ¼-Kelly recommandé ; Kelly ≤ 0 ⇒ mise optimale nulle ⇒ Pass, même si l'EV blended scale-out reste marginalement positive)_
 - Calibration des probas : _first-passage empirique daily (historique réel, n≈217) · non recalibrée track-record (n=0)_
-- Régime probabiliste (posterior HMM, swing) : bull 54.6 | bear 32.7 | side 12.7  _(probas d'ÉTAT de régime, bornées [5,85]% ; ≠ Monte-Carlo de l'EV ci-dessus)_
+- Régime probabiliste (posterior HMM, swing) : bull 54.4 | bear 32.9 | side 12.7  _(probas d'ÉTAT de régime, bornées [5,85]% ; ≠ Monte-Carlo de l'EV ci-dessus)_
 - Sizing : notional réel 324.0 (= 1 part(s) × prix) · cible 512.0
 
 
 ## Microstructure intraday (5 s réel · 125 séances)
 
 - **First-passage & EV RÉELS par horizon** _(vérité terrain 5 s, **pondérés par récence** demi-vie ≈120.0 séances → régime des ~2-3 dernières semaines dominant ; entrée au DIP ; n_eff = échantillon effectif ; à comparer à l'EV GBM — le GBM tend à sur-estimer)_ :
-  - **intraday** (entrée dip −1.033% → cible +1.215% / stop −8.0%, p_fill 46%, n_eff≈48.5) : P(cible|rempli) **27%** · **EV/risk -0.026** (×p_fill ; si rempli -0.46% du capital)
-  - **swing** (entrée dip −2.265% → cible +4.148% / stop −2.461%, p_fill 34%, n_eff≈39.5) : P(cible|rempli) **26%** · **EV/risk +0.017** (×p_fill ; si rempli +0.12% du capital)
-  - **deep** (entrée dip −3.493% → cible +5.48% / stop −3.738%, p_fill 27%, n_eff≈29.9) : P(cible|rempli) **19%** · **EV/risk -0.029** (×p_fill ; si rempli -0.41% du capital)
+  - **intraday** (entrée dip −1.065% → cible +2.729% / stop −8.0%, p_fill 45%, n_eff≈46.9) : P(cible|rempli) **2%** · **EV/risk -0.027** (×p_fill ; si rempli -0.49% du capital)
+  - **swing** (entrée dip −2.349% → cible +4.074% / stop −2.459%, p_fill 33%, n_eff≈38.5) : P(cible|rempli) **27%** · **EV/risk +0.015** (×p_fill ; si rempli +0.11% du capital)
+  - **deep** (entrée dip −3.618% → cible +5.455% / stop −3.737%, p_fill 26%, n_eff≈29.0) : P(cible|rempli) **20%** · **EV/risk -0.031** (×p_fill ; si rempli -0.45% du capital)
 - Courbe de touche réelle (high atteint, en séance) : +0.5%→73% · +1.0%→50% · +2.0%→21% · +3.0%→6% · +5.0%→1% · +8.0%→1%
 - Range intraday médian 2.44% (p90 3.66%) · excursion haute méd. +1.01% / basse méd. −0.95%
 - Profil de vol intra : ouverture 1.464% vs midi 0.52% vs clôture 0.69% _(ouverture ~2.8× plus volatile → privilégier/éviter selon le setup)_
@@ -303,26 +302,26 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 ## Event risk & invalidation
 
 **Gate event par horizon** _(gel = ne pas ouvrir un plan qui couvrirait l'event)_ :
-- **intraday** : ❄️ GELÉ jusqu'au 2026-12-23 — US PCE Price Index (headline) — Personal Income & Outlays (J-1 sess · macro taux)
-- **swing** : ❄️ GELÉ jusqu'au 2026-12-23 — US PCE Price Index (headline) — Personal Income & Outlays (J-1 sess · macro taux)
-- **deep** : ❄️ GELÉ jusqu'au 2026-12-23 — US PCE Price Index (headline) — Personal Income & Outlays (J-1 sess · macro taux)
+- **intraday** : ❄️ GELÉ jusqu'au 2026-12-23 — US Core PCE Price Index (ex food & energy) (J-0 sess · macro taux)
+- **swing** : ❄️ GELÉ jusqu'au 2026-12-23 — US Core PCE Price Index (ex food & energy) (J-0 sess · macro taux)
+- **deep** : ❄️ GELÉ jusqu'au 2026-12-23 — US Core PCE Price Index (ex food & energy) (J-0 sess · macro taux)
 
 
 ## Indicateurs (résumé)
 
-- **RSI** : 61.3  _(momentum haussier)_
+- **RSI** : 61.6  _(momentum haussier)_
 - **ADX** : 12.0  _(pas de tendance nette)_
-- **MACD** : hist 0.855  _(pas de croisement recent)_
-- **BB** : %B 0.88 · largeur 10.9%
+- **MACD** : hist 0.887  _(pas de croisement recent)_
+- **BB** : %B 0.89 · largeur 10.9%
 - **ATR** : 7.78 (22.0e pct 1a)  _(volatilite basse)_
-- **OBV/CMF** : OBV rising · CMF -0.047  _(neutre)_
-- **Vol ratio** : 0.65  _(volume normal)_
+- **OBV/CMF** : OBV rising · CMF -0.037  _(neutre)_
+- **Vol ratio** : 0.22  _(volume atone)_
 - **Choppiness** : 60.3  _(transition)_
-- **MA** : MA20 310.84 · MA50 303.63 · MA200 313.03  _(prix > MA20)_
-- **Dist MA** : MA20 +4.1% · MA50 +6.6% · MA200 +3.4%
+- **MA** : MA20 310.87 · MA50 303.64 · MA200 313.03  _(prix > MA20)_
+- **Dist MA** : MA20 +4.3% · MA50 +6.7% · MA200 +3.5%
 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (860641 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (860498 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._
