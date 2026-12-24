@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "meta": {
     "ticker": "267260",
-    "generated_at": "2026-12-24T01:34:20Z",
+    "generated_at": "2026-12-24T22:05:13Z",
     "generated_by": "vps_precompute@1.2",
     "trust_phase": 1,
     "valid_from": "2026-12-25T08:00:00Z",
@@ -10,7 +10,7 @@
     "source_precomputed": "267260_precomputed.json"
   },
   "context": {
-    "last_price": 553000.0,
+    "last_price": 552000.0,
     "ta_score": {
       "value": 7,
       "max": 10,
@@ -19,7 +19,7 @@
     "alignment_flag": "divergent_short_long",
     "hmm_regime": {
       "state": "sideways",
-      "probability": 0.5584,
+      "probability": 0.5578,
       "expected_duration_days": 7.05
     },
     "volatility_regime": "low",
@@ -40,11 +40,11 @@
     "narrative_short": "TA score 7/10 (bullish), alignment divergent_short_long, HMM sideways (0.56), vol low, signals neutral (6b/1s/8n)."
   },
   "notes": {
-    "atr_daily": 33089.2857,
+    "atr_daily": 33517.8571,
     "atr_pct_daily": null,
-    "beta_60d": 1.323,
+    "beta_60d": 1.3286,
     "beta_benchmark": "KS11",
-    "beta_corr_60d": 0.7741,
+    "beta_corr_60d": 0.7754,
     "btc_corr_high": null,
     "candlestick": {
       "name": "",
@@ -53,7 +53,7 @@
     },
     "divergences": [],
     "drawdown": {
-      "current_dd_pct": -60.81,
+      "current_dd_pct": -60.88,
       "ath_price": 1411059.125,
       "ath_date": "2026-05-07",
       "max_dd_1y_pct": -74.86,
@@ -72,28 +72,28 @@
         "max": 535123.2837
       },
       "stop": {
-        "price": 506906.1734,
+        "price": 506252.6019,
         "basis": "swing_plan_below_confluence_support",
-        "distance_pct": -3.31
+        "distance_pct": -3.43
       },
       "targets": [
         {
           "level": 1,
-          "price": 615691.0714,
+          "price": 615648.2143,
           "basis": "sous résistance (weak) à 6.19e+05 (−0,1 ATR) · atteinte hist. 12% (sans stop)",
-          "rr": 5.27
+          "rr": 5.08
         },
         {
           "level": 2,
-          "price": 652686.0175,
+          "price": 653122.3178,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 7.41
+          "rr": 7.16
         },
         {
           "level": 3,
-          "price": 689680.9636,
+          "price": 690596.4213,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 2% (sans stop)",
-          "rr": 9.54
+          "rr": 9.25
         }
       ],
       "preferred_target": 1,
@@ -146,32 +146,32 @@
       "priority": 3,
       "side": "long",
       "entry_zone": {
-        "min": 465430.5631,
+        "min": 465410.5631,
         "max": 481135.4614
       },
       "stop": {
-        "price": 446813.3406,
+        "price": 446794.1406,
         "basis": "deep_below_confluence_support_4pct",
         "distance_pct": -5.59
       },
       "targets": [
         {
           "level": 1,
-          "price": 615691.0714,
+          "price": 615648.2143,
           "basis": "sous résistance (weak) à 6.19e+05 (−0,1 ATR) · atteinte hist. 12% (sans stop)",
           "rr": 5.38
         },
         {
           "level": 2,
-          "price": 652686.0175,
+          "price": 653122.3178,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 6.78
+          "rr": 6.79
         },
         {
           "level": 3,
-          "price": 689680.9636,
+          "price": 690596.4213,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 2% (sans stop)",
-          "rr": 8.18
+          "rr": 8.21
         }
       ],
       "preferred_target": 1,
@@ -184,7 +184,7 @@
   "bot_actionable_reason": "ok",
   "global_conditions": [],
   "invalidation": {
-    "price": 442345.2072,
+    "price": 442326.1992,
     "rule": "if daily_close <= invalidation.price -> cancel all pending orders + flag ticker invalidated (stop le plus bas, ie le plan le plus profond, casse -> these abandonnee)"
   }
 }
