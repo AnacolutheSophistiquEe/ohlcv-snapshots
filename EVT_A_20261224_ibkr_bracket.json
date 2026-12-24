@@ -1,10 +1,10 @@
 {
   "available": true,
-  "generated_at": "2026-12-15T01:13:14.263015+00:00",
-  "prediction_id": "AL2SI_A_20261215",
+  "generated_at": "2026-12-24T01:07:52.127258+00:00",
+  "prediction_id": "EVT_A_20261224",
   "account": "${IBKR_ACCOUNT_ID}",
-  "symbol": "AL2SI",
-  "exchange": "SBF",
+  "symbol": "EVT",
+  "exchange": "IBIS",
   "currency": "EUR",
   "selected_execution_plan_id": "A",
   "execution_plan": {
@@ -14,95 +14,95 @@
     "entry_source": "stops_targets_by_horizon.intraday.entry_mid (zone entry_low..entry_high)",
     "stop_source": "stops_targets_by_horizon.intraday.stop_price",
     "targets_source": "stops_targets_by_horizon.intraday.targets.t1..t3",
-    "stop_basis": "plancher anti-bruit (R/R<2)",
+    "stop_basis": "plancher anti-bruit 5 s — stop EV-optimal −8% (first-passage 5 s réel)",
     "entry_zone_raw": [
-      18.8069,
-      19.1131
+      2.9205,
+      2.9402
     ],
-    "entry_mid_raw": 18.96,
-    "spot": 19.31999969482422,
-    "entry_vs_spot_pct": -1.86
+    "entry_mid_raw": 2.9304,
+    "spot": 3.002000093460083,
+    "entry_vs_spot_pct": -2.4
   },
   "parent": {
     "action": "BUY",
     "order_type": "LMT",
-    "limit_price": 18.96,
+    "limit_price": 2.93,
     "limit_price_range": [
-      18.8,
-      19.11
+      2.92,
+      2.94
     ],
-    "quantity": 8,
+    "quantity": 133,
     "tif": "DAY"
   },
   "children": [
     {
       "action": "SELL",
       "order_type": "LMT",
-      "limit_price": 19.77,
-      "quantity": 4,
+      "limit_price": 3.06,
+      "quantity": 66,
       "tif": "GTC",
       "tag": "T1",
       "tranche": "T1",
-      "oca_group": "AL2SI_A_intraday_20261215_T1",
+      "oca_group": "EVT_A_intraday_20261224_T1",
       "oca_type": 1
     },
     {
       "action": "SELL",
       "order_type": "STP",
-      "stop_price": 18.47,
-      "quantity": 4,
+      "stop_price": 2.69,
+      "quantity": 66,
       "tif": "GTC",
       "tag": "SL",
       "tranche": "T1",
-      "oca_group": "AL2SI_A_intraday_20261215_T1",
+      "oca_group": "EVT_A_intraday_20261224_T1",
       "oca_type": 1
     },
     {
       "action": "SELL",
       "order_type": "LMT",
-      "limit_price": 20.58,
-      "quantity": 2,
+      "limit_price": 3.11,
+      "quantity": 40,
       "tif": "GTC",
       "tag": "T2",
       "tranche": "T2",
-      "oca_group": "AL2SI_A_intraday_20261215_T2",
+      "oca_group": "EVT_A_intraday_20261224_T2",
       "oca_type": 1
     },
     {
       "action": "SELL",
       "order_type": "STP",
-      "stop_price": 18.47,
-      "quantity": 2,
+      "stop_price": 2.69,
+      "quantity": 40,
       "tif": "GTC",
       "tag": "SL",
       "tranche": "T2",
-      "oca_group": "AL2SI_A_intraday_20261215_T2",
+      "oca_group": "EVT_A_intraday_20261224_T2",
       "oca_type": 1
     },
     {
       "action": "SELL",
       "order_type": "LMT",
-      "limit_price": 21.39,
-      "quantity": 2,
+      "limit_price": 3.17,
+      "quantity": 27,
       "tif": "GTC",
       "tag": "T3",
       "tranche": "T3",
-      "oca_group": "AL2SI_A_intraday_20261215_T3",
+      "oca_group": "EVT_A_intraday_20261224_T3",
       "oca_type": 1
     },
     {
       "action": "SELL",
       "order_type": "STP",
-      "stop_price": 18.47,
-      "quantity": 2,
+      "stop_price": 2.69,
+      "quantity": 27,
       "tif": "GTC",
       "tag": "SL",
       "tranche": "T3",
-      "oca_group": "AL2SI_A_intraday_20261215_T3",
+      "oca_group": "EVT_A_intraday_20261224_T3",
       "oca_type": 1
     }
   ],
-  "oca_group": "AL2SI_A_intraday_20261215",
+  "oca_group": "EVT_A_intraday_20261224",
   "oca_type": 1,
   "oca_structure": {
     "mode": "per_tranche",
@@ -110,32 +110,32 @@
     "oca_type_per_group": 1,
     "groups": [
       {
-        "oca_group": "AL2SI_A_intraday_20261215_T1",
+        "oca_group": "EVT_A_intraday_20261224_T1",
         "tranche": "T1",
-        "quantity": 4,
-        "target_price": 19.77,
-        "stop_price": 18.47
+        "quantity": 66,
+        "target_price": 3.06,
+        "stop_price": 2.69
       },
       {
-        "oca_group": "AL2SI_A_intraday_20261215_T2",
+        "oca_group": "EVT_A_intraday_20261224_T2",
         "tranche": "T2",
-        "quantity": 2,
-        "target_price": 20.58,
-        "stop_price": 18.47
+        "quantity": 40,
+        "target_price": 3.11,
+        "stop_price": 2.69
       },
       {
-        "oca_group": "AL2SI_A_intraday_20261215_T3",
+        "oca_group": "EVT_A_intraday_20261224_T3",
         "tranche": "T3",
-        "quantity": 2,
-        "target_price": 21.39,
-        "stop_price": 18.47
+        "quantity": 27,
+        "target_price": 3.17,
+        "stop_price": 2.69
       }
     ],
     "legacy_oca_group_role": "préfixe des groupes de tranche : NE PAS l'appliquer à tous les enfants (un groupe unique SL(q) + LMT partiels annulerait le stop au premier fill — audit B04)",
     "quantity_invariants": {
-      "protection_qty": 8,
-      "held_qty_after_entry_fill": 8,
-      "max_joint_sales": 8,
+      "protection_qty": 133,
+      "held_qty_after_entry_fill": 133,
+      "max_joint_sales": 133,
       "rule": "Σ_j q_j(protection) = quantité détenue ; ventes maximales conjointement possibles = Σ_j q_j ≤ quantité détenue ; TP_j et SL_j d'une même paire ne sont JAMAIS sommés"
     },
     "partial_fill_policy": "fill partiel d'un membre d'une paire : l'autre membre est annulé (ocaType 1) ; le reliquat de la tranche doit être re-protégé par le robot R (nouvelle paire de quantité q_j − exécuté) et l'invariant Σ protection = détenu re-vérifié après chaque fill",
@@ -155,29 +155,29 @@
       "offset_sessions": 0,
       "sessions_counted": 1,
       "convention": "N séances DE LA PLACE, séance de référence incluse ; séance de référence = première séance dont la clôture réelle est postérieure à l'ancre (la séance en cours si elle n'est pas close, sinon la suivante) ; expiration à la clôture RÉELLE de la N-ième séance (demi-séances et heure d'été incluses) ; DAY = 1 séance",
-      "anchor_utc": "2026-12-15T01:13:13.444517+00:00",
+      "anchor_utc": "2026-12-24T01:07:50.826330+00:00",
       "anchor_source": "meta.generated_at",
-      "calendar": "EURONEXT",
-      "good_till_date": "2026-12-15T16:30:00+00:00",
-      "good_till_date_ibkr_utc": "20261215-16:30:00",
-      "reference_session": "2026-12-15",
-      "expiry_session": "2026-12-15",
+      "calendar": "XETRA",
+      "good_till_date": "2026-12-28T16:30:00+00:00",
+      "good_till_date_ibkr_utc": "20261228-16:30:00",
+      "reference_session": "2026-12-28",
+      "expiry_session": "2026-12-28",
       "expiry_is_early_close": false,
       "status": "ok",
       "sessions": [
-        "2026-12-15"
+        "2026-12-28"
       ]
     },
     "venue_calendar": {
-      "venue": "EURONEXT",
+      "venue": "XETRA",
       "known": true,
-      "timezone": "Europe/Paris",
+      "timezone": "Europe/Berlin",
       "regular_open": "09:00",
       "regular_close": "17:30",
       "holidays_complete": true,
       "version": "venue_calendar/1.0",
       "note": null,
-      "source": "meta.exchange (Euronext Growth Paris)"
+      "source": "meta.exchange (XETRA)"
     },
     "scale_out_weights": [
       0.5,
@@ -192,23 +192,23 @@
     "qty_split": [
       {
         "tag": "T1",
-        "qty": 4
+        "qty": 66
       },
       {
         "tag": "T2",
-        "qty": 2
+        "qty": 40
       },
       {
         "tag": "T3",
-        "qty": 2
+        "qty": 27
       }
     ],
     "allocation_method": "plus forts restes (§9.5), égalité T1 > T2 > T3, arithmétique exacte",
     "allocation_exact": false,
     "weights_effective": [
-      0.5,
-      0.25,
-      0.25
+      0.4962,
+      0.3008,
+      0.203
     ],
     "tick_rounding": {
       "entry": "down",
@@ -222,30 +222,28 @@
     "plan_id": "A",
     "horizon": "intraday",
     "horizon_label_long": "intraday",
-    "composite_score": 6.0,
+    "composite_score": 7.0,
     "composite_score_source": "horizon_ta_score.plan_a.score",
-    "ev_pct_risk": 0.0095,
-    "ev_pct_risk_source": "edge_metrics.by_horizon.intraday.blended_scale_out.ev_pct_risk",
-    "ev_pct_risk_basis_price": 18.96,
+    "ev_pct_risk": null,
+    "ev_pct_risk_source": "absent",
+    "ev_pct_risk_basis_price": 2.9304,
     "ev_pct_risk_threshold": 0.3,
-    "ev_status": "below_threshold",
+    "ev_status": null,
     "ev_status_basis": "ev_pct_risk d'edge_metrics (ci-dessus) — PAS l'EV du rating (rating_ev_pct_risk)",
-    "p_hit_upper": {
-      "T1": 0.3353
-    },
-    "p_hit_source": "edge_metrics.by_horizon.intraday.targets.{t1,t2,t3}.p_hit_upper",
+    "p_hit_upper": null,
+    "p_hit_source": "absent",
     "p_fill": null,
     "p_fill_source": "absent",
     "p_fill_note": "conviction_rating.by_horizon.intraday absent : p_fill non disponible (moteur de trajectoires, SPEC_07 Lot 3)",
     "rating": "Unknown",
     "rating_source": "conviction_rating.by_horizon.intraday",
-    "rating_note": "NON_ESTIMABLE : source empirical_5s inéligible — source périmée (36 séance(s) de retard, drapeau lu sur first_passage_by_horizon) (aucun repli sur un autre moteur, R09)",
+    "rating_note": "NON_ESTIMABLE : source empirical_5s inéligible — source périmée (43 séance(s) de retard, drapeau lu sur first_passage_by_horizon) (aucun repli sur un autre moteur, R09)",
     "rating_ev_pct_risk": null,
     "rating_ev_source": "empirical_5s",
-    "notional_eur": 154.56,
-    "hold_tolerance_breach_price": 14.49,
+    "notional_eur": 399.27,
+    "hold_tolerance_breach_price": 2.2515,
     "hold_fallback_active": true,
-    "prediction_id": "AL2SI_A_20261215"
+    "prediction_id": "EVT_A_20261224"
   },
   "sanity_checks": {
     "all_targets_above_entry": true,
@@ -258,11 +256,11 @@
     "geometry_ok": true,
     "rr_basis": "parent.limit_price (entrée posée, après arrondi)",
     "rr_on_posted_entry": {
-      "T1": 1.65,
-      "T2": 3.31,
-      "T3": 4.96
+      "T1": 0.54,
+      "T2": 0.75,
+      "T3": 1.0
     },
-    "rr_blended_on_posted_entry": 2.89,
+    "rr_blended_on_posted_entry": 0.7,
     "oca_per_tranche": true,
     "stop_qty_equals_total": true,
     "max_joint_sales_le_held": true,
