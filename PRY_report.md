@@ -1,6 +1,6 @@
 # PRY
 
-**Generated** : 2026-12-24T21:52:27.673058+00:00  
+**Generated** : 2026-12-25T01:14:58.104222+00:00  
 **Couverture** : bulletin complet  
 **Santé technique** : 7/10 — **Rating** : Unknown  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
@@ -337,5 +337,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (864977 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (864631 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._

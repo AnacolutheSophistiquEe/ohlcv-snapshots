@@ -1,6 +1,6 @@
 # 267260
 
-**Generated** : 2026-12-24T21:56:53.043384+00:00  
+**Generated** : 2026-12-25T01:18:29.132499+00:00  
 **Couverture** : bulletin complet  
 > ⚠️ **Données suspectes** : volatilité réalisée 6.3 %/j très élevée — vérifier la qualité des barres avant de se fier au bulletin.  
 
@@ -31,11 +31,11 @@ Plan privilegie B (swing), composite 7/10, conviction 'Unknown'.
 ## Plans d'achat — Swing / Deep (methode v4)
 
 _Cloture 2026-12-24 : 552000.0 · ATR Wilder 36017.85 (6.52 %)_
-- **Swing** : plage **510179.96 → 487060.6** (-7.58 % a -11.76 % sous la cloture, 0.64 ATR) — touchee 50 % → 30 % du temps en 10 seances ; supports reels dans la plage : 490500.0-499370.15 (A). stop INDICATIF 453178.92 (-6.96 % sous le bas ; sous le support 471187.84-478604.23 (- 0,5 ATR)).
-- **Deep** : plage **487060.6 → 421248.95** (-11.76 % a -23.69 % sous la cloture, 1.83 ATR) — touchee 43 % → 15 % du temps en 20 seances ; supports reels dans la plage : 471187.84-478604.23 (B) ; 445972.11-457822.07 (B) ; 425033.97-438179.35 (B). stop INDICATIF 388524.14 (-7.77 % sous le bas ; sous le support 406533.06-413340.01 (- 0,5 ATR)).
+- **Swing** : plage **510179.85 → 487060.6** (-7.58 % a -11.76 % sous la cloture, 0.64 ATR) — touchee 50 % → 30 % du temps en 10 seances ; supports reels dans la plage : 490500.0-501347.8 (A). stop INDICATIF 453178.89 (-6.96 % sous le bas ; sous le support 471187.81-478604.2 (- 0,5 ATR)).
+- **Deep** : plage **487060.6 → 421248.95** (-11.76 % a -23.69 % sous la cloture, 1.83 ATR) — touchee 43 % → 15 % du temps en 20 seances ; supports reels dans la plage : 471187.81-478604.2 (B) ; 445972.11-457822.07 (B) ; 425034.01-438179.35 (B). stop INDICATIF 388524.17 (-7.77 % sous le bas ; sous le support 406533.09-413340.01 (- 0,5 ATR)).
 - ACHAT PAS CHER : inactif (1.86 ATR sous le plus haut 20 s., RSI(2) 47.3 ; seuils 4,7 ATR, ou RSI(2) < 10 et 3 ATR).
-- Supports reels sous le cours (pour le Warden) : 535123.28-535123.28 (C, -3.06 %) ; 511236.37-514202.91 (C, -6.85 %) ; 490500.0-499370.15 (A, -9.53 %) ; 471187.84-478604.23 (B, -13.3 %) ; 445972.11-457822.07 (B, -17.06 %) ; 425033.97-438179.35 (B, -20.62 %)
-- Resistances reelles au-dessus : 617043.49-619000.0 (B, 11.78 %) ; 670542.42-688476.71 (B, 21.48 %) ; 695451.12-713166.17 (A, 25.99 %) ; 727794.92-745594.23 (A, 31.85 %)
+- Supports reels sous le cours (pour le Warden) : 535123.28-535123.28 (C, -3.06 %) ; 511236.34-514202.91 (C, -6.85 %) ; 490500.0-501347.8 (A, -9.18 %) ; 471187.81-478604.2 (B, -13.3 %) ; 445972.11-457822.07 (B, -17.06 %) ; 425034.01-438179.35 (B, -20.62 %)
+- Resistances reelles au-dessus : 617043.49-619000.0 (B, 11.78 %) ; 670542.42-688476.71 (B, 21.48 %) ; 695451.12-713166.17 (A, 25.99 %) ; 727794.86-745594.17 (A, 31.85 %)
 - _Swing et Deep sont des PLAGES d'achat contigues (decote croissante) : il n'y a pas de point optimal, la profondeur fait l'avantage (rejeu 2001-2026), pas l'emplacement exact d'un niveau ; le stop est INDICATIF, le Warden decide ; le signal ACHAT PAS CHER est le seul avantage prouve contre un achat au hasard._
 
 
@@ -62,7 +62,7 @@ _Cloture 2026-12-24 : 552000.0 · ATR Wilder 36017.85 (6.52 %)_
 
 ## Edge, scénarios & sizing
 
-- EV/risk : -0.057 | EV/share : ₩-2079.149 | p_fill : —
+- EV/risk : -0.057 | EV/share : ₩-2079.150 | p_fill : —
 - P(cible avant stop) _(first-passage MC, la proba OCO)_ : T1 18 % | T2 9 % | T3 5 %
 - Kelly (position) : f* 0.0 | ¼-Kelly 0.0 _(fraction du capital ; ¼-Kelly recommandé ; Kelly ≤ 0 ⇒ mise optimale nulle ⇒ Pass, même si l'EV blended scale-out reste marginalement positive)_
 - Calibration des probas : _first-passage empirique daily (historique réel, n≈210) · non recalibrée track-record (n=0)_
@@ -154,7 +154,7 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ## Positioning & factor
 
-**Factor** : R² 0.17 · part idiosyncratique 0.82
+**Factor** : R² 0.18 · part idiosyncratique 0.82
 **Short/Insider** : SI —% | insider — | verdict neutral
 **Options** : indisponible
 
@@ -174,8 +174,8 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 - **MACD** : hist 2886.969  _(pas de croisement recent)_
 - **BB** : %B 0.67 · largeur 31.3%
 - **ATR** : 33517.86 (12.0e pct 1a)  _(volatilite basse)_
-- **OBV/CMF** : OBV rising · CMF 0.11  _(accumulation)_
-- **Vol ratio** : 0.26  _(volume atone)_
+- **OBV/CMF** : OBV rising · CMF 0.109  _(accumulation)_
+- **Vol ratio** : 0.31  _(volume atone)_
 - **Choppiness** : 61.1  _(transition)_
 - **MA** : MA20 524525.0 · MA50 465410.56 · MA200 792881.61  _(prix > MA20)_
 - **Dist MA** : MA20 +5.2% · MA50 +18.6% · MA200 -30.4%
@@ -183,5 +183,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (575135 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (574790 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._

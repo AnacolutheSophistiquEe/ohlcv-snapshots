@@ -6,7 +6,7 @@
     "exchange": "XETRA",
     "currency": "EUR",
     "isin": "DE000ENER6Y0",
-    "generated_at": "2026-12-24T21:44:35.511547+00:00",
+    "generated_at": "2026-12-25T01:08:57.644704+00:00",
     "schema_version": "2.1",
     "pipeline_version": "2.1",
     "source": "yfinance via fetch_local",
@@ -1821,7 +1821,7 @@
           "placement": "ecart_minimal",
           "level_price": null,
           "beyond_band95": false,
-          "p_touch": 0.2857,
+          "p_touch": 0.2856,
           "p_touch_ref": "entry_mid",
           "distance_pct": 1.73
         },
@@ -1834,7 +1834,7 @@
           "placement": "ecart_minimal",
           "level_price": null,
           "beyond_band95": false,
-          "p_touch": 0.0744,
+          "p_touch": 0.0743,
           "p_touch_ref": "entry_mid",
           "distance_pct": 3.46
         },
@@ -1847,7 +1847,7 @@
           "placement": "ecart_minimal",
           "level_price": null,
           "beyond_band95": true,
-          "p_touch": 0.0744,
+          "p_touch": 0.0743,
           "p_touch_ref": "entry_mid",
           "distance_pct": 5.19
         }
@@ -1885,7 +1885,7 @@
           "placement": "ecart_minimal",
           "level_price": null,
           "beyond_band95": false,
-          "p_touch": 0.3689,
+          "p_touch": 0.3688,
           "p_touch_ref": "entry_mid",
           "distance_pct": 3.87
         },
@@ -1949,7 +1949,7 @@
           "placement": "ecart_minimal",
           "level_price": null,
           "beyond_band95": false,
-          "p_touch": 0.527,
+          "p_touch": 0.5269,
           "p_touch_ref": "entry_mid",
           "distance_pct": 5.49
         },
@@ -2560,7 +2560,7 @@
   },
   "intraday_5s": {
     "available": true,
-    "generated_at": "2026-12-24T21:43:59.779499+00:00",
+    "generated_at": "2026-12-25T01:08:30.946974+00:00",
     "n_sessions": 125,
     "sessions_distinct": 125,
     "regime_window": "recent",
@@ -8531,7 +8531,7 @@
   },
   "empirical_fp_daily": {
     "available": true,
-    "generated_at": "2026-12-24T21:43:41.018831+00:00",
+    "generated_at": "2026-12-25T01:08:16.007577+00:00",
     "method": "premier passage empirique sur barres journalieres, echelle de sortie 1/3-1/3-1/3, ambiguite intra-barre resolue au STOP (conservateur)",
     "min_neff": 30.0,
     "halflife_sessions": 500.0,
@@ -8813,51 +8813,34 @@
   },
   "upcoming_events": {
     "available": true,
-    "generated_at": "2026-12-24T21:44:11.377965+00:00",
+    "generated_at": "2026-12-25T01:08:39.917419+00:00",
     "ticker": "ENR",
     "horizons_days": {
       "intraday": 2,
       "swing": 7,
       "deep": 14
     },
-    "n_events": 12,
+    "n_events": 10,
     "events": [
-      {
-        "date": "2026-12-24",
-        "type": "macro",
-        "label": "US Initial Jobless Claims (weekly)",
-        "importance": "medium",
-        "sessions_to_event": 0,
-        "calendar_days": 0,
-        "in_plan_horizon": [
-          "intraday",
-          "swing",
-          "deep"
-        ],
-        "impact": "rates_sensitive",
-        "ticker_specific": false,
-        "recommendation": null
-      },
-      {
-        "date": "2026-12-24",
-        "type": "macro",
-        "label": "US Continuing Jobless Claims (weekly, insured unemployment)",
-        "importance": "low",
-        "sessions_to_event": 0,
-        "calendar_days": 0,
-        "in_plan_horizon": [
-          "intraday",
-          "swing",
-          "deep"
-        ],
-        "impact": "rates_sensitive",
-        "ticker_specific": false,
-        "recommendation": null
-      },
       {
         "date": "2026-12-30",
         "type": "macro",
         "label": "US FOMC Meeting Minutes",
+        "importance": "medium",
+        "sessions_to_event": 4,
+        "calendar_days": 5,
+        "in_plan_horizon": [
+          "swing",
+          "deep"
+        ],
+        "impact": "rates_sensitive",
+        "ticker_specific": false,
+        "recommendation": null
+      },
+      {
+        "date": "2026-12-31",
+        "type": "macro",
+        "label": "US Initial Jobless Claims (weekly)",
         "importance": "medium",
         "sessions_to_event": 4,
         "calendar_days": 6,
@@ -8872,25 +8855,10 @@
       {
         "date": "2026-12-31",
         "type": "macro",
-        "label": "US Initial Jobless Claims (weekly)",
-        "importance": "medium",
-        "sessions_to_event": 5,
-        "calendar_days": 7,
-        "in_plan_horizon": [
-          "swing",
-          "deep"
-        ],
-        "impact": "rates_sensitive",
-        "ticker_specific": false,
-        "recommendation": null
-      },
-      {
-        "date": "2026-12-31",
-        "type": "macro",
         "label": "US Continuing Jobless Claims (weekly, insured unemployment)",
         "importance": "low",
-        "sessions_to_event": 5,
-        "calendar_days": 7,
+        "sessions_to_event": 4,
+        "calendar_days": 6,
         "in_plan_horizon": [
           "swing",
           "deep"
@@ -8904,8 +8872,8 @@
         "type": "macro",
         "label": "US ISM Manufacturing PMI",
         "importance": "medium",
-        "sessions_to_event": 9,
-        "calendar_days": 12,
+        "sessions_to_event": 8,
+        "calendar_days": 11,
         "in_plan_horizon": [
           "deep"
         ],
@@ -8918,8 +8886,8 @@
         "type": "macro",
         "label": "US JOLTS (Job Openings and Labor Turnover)",
         "importance": "medium",
-        "sessions_to_event": 9,
-        "calendar_days": 12,
+        "sessions_to_event": 8,
+        "calendar_days": 11,
         "in_plan_horizon": [
           "deep"
         ],
@@ -8933,7 +8901,7 @@
         "label": "US ADP National Employment Report",
         "importance": "medium",
         "sessions_to_event": 9,
-        "calendar_days": 13,
+        "calendar_days": 12,
         "in_plan_horizon": [
           "deep"
         ],
@@ -8946,8 +8914,8 @@
         "type": "macro",
         "label": "US Initial Jobless Claims (weekly)",
         "importance": "medium",
-        "sessions_to_event": 10,
-        "calendar_days": 14,
+        "sessions_to_event": 9,
+        "calendar_days": 13,
         "in_plan_horizon": [
           "deep"
         ],
@@ -8960,8 +8928,8 @@
         "type": "macro",
         "label": "US Continuing Jobless Claims (weekly, insured unemployment)",
         "importance": "low",
-        "sessions_to_event": 10,
-        "calendar_days": 14,
+        "sessions_to_event": 9,
+        "calendar_days": 13,
         "in_plan_horizon": [
           "deep"
         ],
@@ -8974,8 +8942,8 @@
         "type": "macro",
         "label": "US ISM Services PMI",
         "importance": "medium",
-        "sessions_to_event": 10,
-        "calendar_days": 14,
+        "sessions_to_event": 9,
+        "calendar_days": 13,
         "in_plan_horizon": [
           "deep"
         ],
@@ -8988,8 +8956,8 @@
         "type": "macro",
         "label": "US International Trade Balance (goods & services)",
         "importance": "low",
-        "sessions_to_event": 10,
-        "calendar_days": 14,
+        "sessions_to_event": 9,
+        "calendar_days": 13,
         "in_plan_horizon": [
           "deep"
         ],
@@ -9408,7 +9376,7 @@
   },
   "factor_attribution": {
     "available": true,
-    "generated_at": "2026-12-24T21:44:09.902239+00:00",
+    "generated_at": "2026-12-25T01:08:38.555970+00:00",
     "ticker": "ENR",
     "window_sessions": 60,
     "n_observations_aligned": 59,
@@ -9614,7 +9582,7 @@
   },
   "fundamentals": {
     "available": true,
-    "generated_at": "2026-12-24T21:44:05.760677+00:00",
+    "generated_at": "2026-12-25T01:08:35.432412+00:00",
     "ticker": "ENR",
     "yahoo": "ENR.DE",
     "source": "yfinance.Ticker.info",
@@ -10228,7 +10196,7 @@
       "scope": "univers suivi par le pipeline",
       "not_market_median": "mediane des titres SUIVIS par ce pipeline dans le meme secteur Yahoo — PAS une mediane de marche, de secteur GICS complet ni d'indice",
       "sector": "Industrials",
-      "aggregate_generated_at": "2026-12-24T21:38:29.864595+00:00",
+      "aggregate_generated_at": "2026-12-25T01:04:21.689691+00:00",
       "aggregate_file": "sector_multiples.json",
       "aggregate_age_days": 0.0,
       "n_titles": 58,
@@ -10238,7 +10206,7 @@
           "n": 33,
           "q1": 21.79,
           "median": 28.57,
-          "q3": 35.1,
+          "q3": 35.57,
           "min": 8.61,
           "max": 673.52,
           "self": 31.31,
@@ -10249,7 +10217,7 @@
           "n": 47,
           "q1": 14.09,
           "median": 18.63,
-          "q3": 26.07,
+          "q3": 26.16,
           "min": 6.8,
           "max": 801.83,
           "self": 15.16,
@@ -10260,7 +10228,7 @@
           "n": 45,
           "q1": 12.66,
           "median": 17.89,
-          "q3": 21.69,
+          "q3": 21.55,
           "min": 0.79,
           "max": 174.95,
           "self": 16.56,
@@ -10282,7 +10250,7 @@
           "n": 58,
           "q1": 1.67,
           "median": 3.13,
-          "q3": 4.78,
+          "q3": 4.77,
           "min": 0.52,
           "max": 430.28,
           "self": 2.6,
@@ -10504,7 +10472,7 @@
   },
   "gap_risk": {
     "available": true,
-    "generated_at": "2026-12-24T21:43:38.531885+00:00",
+    "generated_at": "2026-12-25T01:08:14.312981+00:00",
     "source_csv": "/home/ibkr/ohlcv-snapshots/ENR_daily_long.csv",
     "input_window": "daily_long (5 ans)",
     "n_sessions": 1274,
@@ -10912,7 +10880,7 @@
   },
   "first_passage_daily": {
     "available": true,
-    "generated_at": "2026-12-24T21:43:40.657686+00:00",
+    "generated_at": "2026-12-25T01:08:15.777211+00:00",
     "ticker": "ENR",
     "source_csv": "ENR_daily_long.csv",
     "n_sessions": 1275,
@@ -23427,13 +23395,13 @@
       },
       "freshness": {
         "last_bar_date": "2026-12-23T00:00:00",
-        "days_since_last_bar": 1,
+        "days_since_last_bar": 2,
         "freshness_status": "fresh",
         "sessions_since_last_bar": 0,
         "last_bar_synthetic": false,
         "last_bar_in_progress": false,
         "freshness_reserve": null,
-        "asof_utc": "2026-12-24T21:44:32.061920+00:00",
+        "asof_utc": "2026-12-25T01:08:54.788834+00:00",
         "venue": "XETRA",
         "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
       },
@@ -23491,13 +23459,13 @@
       },
       "freshness": {
         "last_bar_date": "2026-12-23T16:00:00+00:00",
-        "days_since_last_bar": 1,
+        "days_since_last_bar": 2,
         "freshness_status": "fresh",
         "sessions_since_last_bar": 0,
         "last_bar_synthetic": false,
         "last_bar_in_progress": false,
         "freshness_reserve": null,
-        "asof_utc": "2026-12-24T21:44:32.061920+00:00",
+        "asof_utc": "2026-12-25T01:08:54.788834+00:00",
         "venue": "XETRA",
         "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
       },
@@ -23546,13 +23514,13 @@
       },
       "freshness": {
         "last_bar_date": "2026-12-23T16:00:00+00:00",
-        "days_since_last_bar": 1,
+        "days_since_last_bar": 2,
         "freshness_status": "fresh",
         "sessions_since_last_bar": 0,
         "last_bar_synthetic": false,
         "last_bar_in_progress": false,
         "freshness_reserve": null,
-        "asof_utc": "2026-12-24T21:44:32.061920+00:00",
+        "asof_utc": "2026-12-25T01:08:54.788834+00:00",
         "venue": "XETRA",
         "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
       },
@@ -23778,7 +23746,7 @@
         }
       }
     ],
-    "generated_at": "2026-12-24T21:44:36.155664+00:00",
+    "generated_at": "2026-12-25T01:08:58.215108+00:00",
     "history_file": "data/v3/episodes/ENR_episodes.json"
   },
   "setup": {
@@ -23832,12 +23800,6 @@
       }
     ],
     "counts_by_class": {
-      "20": {
-        "NOISE": 15,
-        "PULLBACK": 14,
-        "CORRECTION": 1,
-        "CAPITULATION": 4
-      },
       "63": {
         "NOISE": 4,
         "PULLBACK": 2,
@@ -23850,6 +23812,12 @@
         "CORRECTION": 0,
         "CAPITULATION": 1
       },
+      "20": {
+        "NOISE": 15,
+        "PULLBACK": 14,
+        "CORRECTION": 1,
+        "CAPITULATION": 4
+      },
       "252": {
         "NOISE": 0,
         "PULLBACK": 1,
@@ -23857,13 +23825,13 @@
         "CAPITULATION": 1
       }
     },
-    "generated_at": "2026-12-24T21:44:36.271220+00:00"
+    "generated_at": "2026-12-25T01:08:58.271273+00:00"
   },
   "profiles": {
     "version": "profiles/1.0",
     "provenance": "v3",
     "status": "UNVALIDATED",
-    "generated_at": "2026-12-24T21:37:52.447012+00:00",
+    "generated_at": "2026-12-25T01:03:51.750930+00:00",
     "n_occasions": 429,
     "zones_open_episodes": [],
     "cells_retained": {

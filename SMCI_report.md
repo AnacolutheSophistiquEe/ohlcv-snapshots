@@ -1,8 +1,8 @@
 # SMCI
 
-**Generated** : 2026-12-24T01:24:44.135604+00:00  
+**Generated** : 2026-12-25T01:25:37.424490+00:00  
 **Couverture** : bulletin complet  
-**Santé technique** : 7/10 — **Rating** : Pass  
+**Santé technique** : 8/10 — **Rating** : Pass  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
 **Subtitle** : indeterminate · volatilite low · $27.40  
 
@@ -11,8 +11,7 @@ _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entr�
 > ↳ ¼-Kelly 0.0 · _first-passage 5 s RÉEL intra-séance (vrai ordre intrabar, n=125 séances) · non recalibrée track-record (n=0)_  
 > ↳ stop −7.0% cohérent avec le bruit 5 s (EV-optimal ≈ −7.0%)  
 
-> ⚠ **QA flags (2, dont 0 high)** — champs SUSPECTS (la section data fraîche prime) :
->   - **[MEDIUM]** §12 Options — Max-pain gap affiché -13.4 % ≠ (strike 22.5 − spot 27.40)/spot = -17.9 %. Probable spot d'options périmé vs spot courant.
+> ⚠ **QA flags (1, dont 0 high)** — champs SUSPECTS (la section data fraîche prime) :
 >   - **[MEDIUM]** §04 Pitchfork — Position dans le canal 148 % hors [0,100] (R² max 0.96). Canal dégénéré (bornes possiblement sous le prix) — à ne pas interpréter.
 
 
@@ -25,7 +24,7 @@ _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entr�
 
 ## Lecture chartiste
 
-Plan privilegie A (intraday), composite 7/10, conviction 'Pass'.
+Plan privilegie A (intraday), composite 8/10, conviction 'Pass'.
 
 
 ## Plans d'achat — Swing / Deep (methode v4)
@@ -58,8 +57,8 @@ _Cloture 2026-12-23 : 27.4 · ATR Wilder 1.8 (6.57 %)_
    - _fenêtre arrêtée : rupture de regime a 540 seances en arriere (volatilite 10.00 % contre 5.57 % aujourd'hui, rapport 1.80)_
    - _C'est CETTE fenêtre qu'il faut utiliser pour dimensionner : ni l'année civile (arbitraire) ni l'historique complet (qui mélange des régimes sans rapport)._
 - 5 jours **mesuré** : VaR -17.95 % vs -17.18 % si l'on extrapolait par √5 _(rapport 1.044 ; < 1 = le √5 surestime)_
-- **β de baisse : 1.5761** (β de hausse 1.2282, asymétrie 1.2832) vs IWM — 603 séances de repli, historique complet
-   - ⚠ le β de baisse récent vaut 1.553× celui de l'historique complet : la sensibilité du titre au marché a changé.
+- **β de baisse : 1.5761** (β de hausse 1.2282, asymétrie 1.2833) vs IWM — 603 séances de repli, historique complet
+   - ⚠ le β de baisse récent vaut 1.545× celui de l'historique complet : la sensibilité du titre au marché a changé.
 
 
 ## Echelle Warden — OU poser le stop
@@ -69,8 +68,8 @@ _Cloture 2026-12-23 : 27.4 · ATR Wilder 1.8 (6.57 %)_
    - severite des violations : 1.3727 (somme des depassements RELATIFS a chaque seuil ; c'est elle qui a departage, l'esperance ne tranchant qu'a severites egales)
    - viole : cible atteinte seulement 1.6 % du temps (< 15 %) meme a 10 seances : le R/R de 10.13 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
    - viole : p_stop_first 0.773, borne haute 0.814 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)
-- Budget de queue : **12.0 %** du notionnel (temoin fige) — ⚠ le budget DERIVE a bien ete calcule, et **il ne differencie plus rien** : 22 des 22 lignes protegeables butent sur une borne. Il est donc CITE mais ne dimensionne pas — une mesure inutilisable ne dimensionne jamais.
-   - le noyau permanent preleve 22.0 % de la queue et il ne reste que -311.79 EUR a partager. Prix du risque -0.072 : chaque ligne devrait ramener sa perte de queue a ce multiple — autant dire que c'est hors d'atteinte.
+- Budget de queue : **12.0 %** du notionnel (temoin fige) — ⚠ le budget DERIVE a bien ete calcule, et **il ne differencie plus rien** : 23 des 23 lignes protegeables butent sur une borne. Il est donc CITE mais ne dimensionne pas — une mesure inutilisable ne dimensionne jamais.
+   - le noyau permanent preleve 19.3 % de la queue et il ne reste que -118.86 EUR a partager. Prix du risque -0.025 : chaque ligne devrait ramener sa perte de queue a ce multiple — autant dire que c'est hors d'atteinte.
    - **Le geste n'est pas de resserrer les stops, c'est de reduire la TAILLE.** Proposer des stops tres serres ici reviendrait a s'appuyer sur un chiffre qui dit precisement que le probleme est ailleurs.
 - Candidats (la structure propose, la statistique elimine) :
    - ⚪ atr_based a 1.5 ATR (stop 9.041 %) — p(stop avant cible) 0.5402 [0.49 ; 0.59], R/R 5.114, perte reelle 10.009 % (gap inclus), EV -0.4995 % — **REFUSE**
@@ -79,22 +78,22 @@ _Cloture 2026-12-23 : 27.4 · ATR Wilder 1.8 (6.57 %)_
       - refuse : CVaR 95 % 19.05 % > budget 12.00 %
       - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-0.50 %) : P(cible) 2.3 % x 51.19 % + P(rien) 43.7 % x 8.56 % ne couvrent pas P(stop) 54.0 % x 10.01 %.
         -> ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon.
-   - 🟢 support a 2.43 ATR (stop 17.335 %) — p(stop avant cible) 0.266 [0.22 ; 0.31], R/R 2.734, perte reelle 18.72 % (gap inclus), EV -0.5861 % — **REFUSE**
+   - 🟢 support a 2.43 ATR (stop 17.342 %) — p(stop avant cible) 0.266 [0.22 ; 0.31], R/R 2.734, perte reelle 18.724 % (gap inclus), EV -0.5874 % — **REFUSE**
       - refuse : cible atteinte seulement 2.5 % du temps (< 15 %) meme a 10 seances : le R/R de 2.73 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
       - refuse : R/R 2.73 < plancher 3.00 (mesure vs SPOT, gap inclus)
       - refuse : CVaR 95 % 23.77 % > budget 12.00 %
       - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-0.59 %) : P(cible) 2.5 % x 51.19 % + P(rien) 70.9 % x 4.41 % ne couvrent pas P(stop) 26.6 % x 18.72 %.
         -> ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon.
-   - ⚪ swing_based a 4.04 ATR (stop 27.008 %) — p(stop avant cible) 0.0926 [0.07 ; 0.13], R/R 1.864, perte reelle 27.454 % (gap inclus), EV -0.5622 % — **REFUSE**
+   - ⚪ swing_based a 4.04 ATR (stop 27.014 %) — p(stop avant cible) 0.0926 [0.07 ; 0.13], R/R 1.864, perte reelle 27.459 % (gap inclus), EV -0.5627 % — **REFUSE**
       - refuse : cible atteinte seulement 2.6 % du temps (< 15 %) meme a 10 seances : le R/R de 1.86 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
       - refuse : R/R 1.86 < plancher 3.00 (mesure vs SPOT, gap inclus)
-      - refuse : CVaR 95 % 27.83 % > budget 12.00 %
-      - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-0.56 %) : P(cible) 2.6 % x 51.19 % + P(rien) 88.2 % x 0.76 % ne couvrent pas P(stop) 9.3 % x 27.45 %.
+      - refuse : CVaR 95 % 27.84 % > budget 12.00 %
+      - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-0.56 %) : P(cible) 2.6 % x 51.19 % + P(rien) 88.2 % x 0.76 % ne couvrent pas P(stop) 9.3 % x 27.46 %.
         -> ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon.
-   - 🟢 support a 4.8 ATR (stop 31.569 %) — p(stop avant cible) 0.0519 [0.03 ; 0.08], R/R 1.614, perte reelle 31.718 % (gap inclus), EV -0.6379 % — **REFUSE**
+   - 🟢 support a 4.8 ATR (stop 31.575 %) — p(stop avant cible) 0.0519 [0.03 ; 0.08], R/R 1.613, perte reelle 31.723 % (gap inclus), EV -0.6382 % — **REFUSE**
       - refuse : cible atteinte seulement 2.6 % du temps (< 15 %) meme a 10 seances : le R/R de 1.61 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
       - refuse : R/R 1.61 < plancher 3.00 (mesure vs SPOT, gap inclus)
-      - refuse : CVaR 95 % 31.72 % > budget 12.00 %
+      - refuse : CVaR 95 % 31.73 % > budget 12.00 %
       - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-0.64 %) : P(cible) 2.6 % x 51.19 % + P(rien) 92.2 % x -0.33 % ne couvrent pas P(stop) 5.2 % x 31.72 %.
         -> ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon.
    - ⚪ atr_grid a 0.25 ATR (stop 1.507 %) — p(stop avant cible) 0.9351 [0.91 ; 0.96], R/R 30.268, perte reelle 1.691 % (gap inclus), EV -0.204 % — **REFUSE**
@@ -344,7 +343,7 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 **Factor** : R² 0.63 · part idiosyncratique 0.37
 **Short/Insider** : SI —% | insider — | verdict sell_bias_strong
-**Options** : neutral
+**Options** : favorable
 
 
 ## Event risk & invalidation
@@ -361,9 +360,9 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 - **ADX** : 20.7  _(pas de tendance nette)_
 - **MACD** : hist 0.83  _(pas de croisement recent)_
 - **BB** : %B 0.94 · largeur 31.0%
-- **ATR** : 1.65 (13.0e pct 1a)  _(volatilite basse)_
-- **OBV/CMF** : OBV rising · CMF 0.234  _(accumulation)_
-- **Vol ratio** : 0.64  _(volume normal)_
+- **ATR** : 1.65 (12.0e pct 1a)  _(volatilite basse)_
+- **OBV/CMF** : OBV rising · CMF 0.237  _(accumulation)_
+- **Vol ratio** : 0.73  _(volume normal)_
 - **Choppiness** : 46.7  _(transition)_
 - **MA** : MA20 24.12 · MA50 27.54 · MA200 31.51  _(prix > MA20)_
 - **Dist MA** : MA20 +13.6% · MA50 -0.5% · MA200 -13.1%
@@ -371,5 +370,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (870680 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (876991 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._
