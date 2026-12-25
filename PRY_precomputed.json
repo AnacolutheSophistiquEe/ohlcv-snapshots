@@ -6,7 +6,7 @@
     "exchange": "Borsa Italiana (Milan)",
     "currency": "EUR",
     "isin": "IT0004176001",
-    "generated_at": "2026-12-25T01:14:58.104222+00:00",
+    "generated_at": "2026-12-25T21:54:43.194805+00:00",
     "schema_version": "2.1",
     "pipeline_version": "2.1",
     "source": "yfinance via fetch_local",
@@ -1480,7 +1480,7 @@
           "available": true,
           "n_samples": 51,
           "completion_rate": 0.902,
-          "avg_post_completion_return_pct": -3.89,
+          "avg_post_completion_return_pct": -3.87,
           "horizon_bars": 20,
           "low_sample": false,
           "confidence_is_fit_not_probability": true,
@@ -2537,7 +2537,7 @@
   },
   "intraday_5s": {
     "available": true,
-    "generated_at": "2026-12-25T01:14:29.654962+00:00",
+    "generated_at": "2026-12-25T21:54:04.787448+00:00",
     "n_sessions": 125,
     "sessions_distinct": 125,
     "regime_window": "recent",
@@ -8460,7 +8460,7 @@
   },
   "empirical_fp_daily": {
     "available": true,
-    "generated_at": "2026-12-25T01:14:15.179920+00:00",
+    "generated_at": "2026-12-25T21:53:41.447068+00:00",
     "method": "premier passage empirique sur barres journalieres, echelle de sortie 1/3-1/3-1/3, ambiguite intra-barre resolue au STOP (conservateur)",
     "min_neff": 30.0,
     "halflife_sessions": 500.0,
@@ -8729,14 +8729,14 @@
   },
   "upcoming_events": {
     "available": true,
-    "generated_at": "2026-12-25T01:14:40.454713+00:00",
+    "generated_at": "2026-12-25T21:54:17.893349+00:00",
     "ticker": "PRY",
     "horizons_days": {
       "intraday": 2,
       "swing": 7,
       "deep": 14
     },
-    "n_events": 10,
+    "n_events": 11,
     "events": [
       {
         "date": "2026-12-30",
@@ -8878,6 +8878,20 @@
           "deep"
         ],
         "impact": "macro_broad",
+        "ticker_specific": false,
+        "recommendation": null
+      },
+      {
+        "date": "2027-01-08",
+        "type": "macro",
+        "label": "US Employment Situation (NFP / unemployment / earnings)",
+        "importance": "high",
+        "sessions_to_event": 10,
+        "calendar_days": 14,
+        "in_plan_horizon": [
+          "deep"
+        ],
+        "impact": "rates_sensitive",
         "ticker_specific": false,
         "recommendation": null
       }
@@ -9296,7 +9310,7 @@
   },
   "factor_attribution": {
     "available": true,
-    "generated_at": "2026-12-25T01:14:38.866268+00:00",
+    "generated_at": "2026-12-25T21:54:15.959584+00:00",
     "ticker": "PRY",
     "window_sessions": 60,
     "n_observations_aligned": 59,
@@ -9500,7 +9514,7 @@
   },
   "fundamentals": {
     "available": true,
-    "generated_at": "2026-12-25T01:14:35.523893+00:00",
+    "generated_at": "2026-12-25T21:54:11.813378+00:00",
     "ticker": "PRY",
     "yahoo": "PRY.MI",
     "source": "yfinance.Ticker.info",
@@ -9528,7 +9542,7 @@
       "shares_outstanding": 299334715.0,
       "float_shares": 299262097.0,
       "free_float_pct": 100.0,
-      "avg_volume_3m": 1241877.0,
+      "avg_volume_3m": 1249203.0,
       "adv_str": "1.2 M titres",
       "avg_volume_10d": 1101954.0,
       "archetype_suggested": null,
@@ -9607,7 +9621,7 @@
     },
     "ownership": {
       "insiders_pct": 0.0,
-      "institutions_pct": 62.64,
+      "institutions_pct": 62.66,
       "short_pct_float": null,
       "short_ratio_days": null
     },
@@ -10117,7 +10131,7 @@
       },
       {
         "field": "ownership.institutions_pct",
-        "value": 62.64,
+        "value": 62.66,
         "from": "fundamentals.ownership.institutions_pct"
       },
       {
@@ -10181,7 +10195,7 @@
       "scope": "univers suivi par le pipeline",
       "not_market_median": "mediane des titres SUIVIS par ce pipeline dans le meme secteur Yahoo — PAS une mediane de marche, de secteur GICS complet ni d'indice",
       "sector": "Industrials",
-      "aggregate_generated_at": "2026-12-25T01:04:21.689691+00:00",
+      "aggregate_generated_at": "2026-12-25T21:39:03.847934+00:00",
       "aggregate_file": "sector_multiples.json",
       "aggregate_age_days": 0.0,
       "n_titles": 58,
@@ -10189,77 +10203,77 @@
       "metrics": {
         "pe_trailing": {
           "n": 33,
-          "q1": 21.79,
-          "median": 28.87,
+          "q1": 22.01,
+          "median": 28.35,
           "q3": 35.57,
-          "min": 8.61,
-          "max": 673.52,
+          "min": 8.82,
+          "max": 674.57,
           "self": 26.13,
-          "self_vs_median_pct": -9.5,
+          "self_vs_median_pct": -7.8,
           "thin": false
         },
         "pe_fwd": {
           "n": 47,
-          "q1": 14.09,
-          "median": 18.63,
-          "q3": 26.16,
-          "min": 6.8,
-          "max": 801.83,
+          "q1": 14.16,
+          "median": 18.71,
+          "q3": 26.27,
+          "min": 6.65,
+          "max": 788.49,
           "self": 16.12,
-          "self_vs_median_pct": -13.5,
+          "self_vs_median_pct": -13.8,
           "thin": false
         },
         "ev_ebitda_ttm": {
           "n": 45,
-          "q1": 12.66,
-          "median": 17.89,
+          "q1": 12.8,
+          "median": 17.91,
           "q3": 21.55,
-          "min": 0.79,
-          "max": 174.95,
+          "min": 1.07,
+          "max": 175.23,
           "self": 16.86,
-          "self_vs_median_pct": -5.8,
+          "self_vs_median_pct": -5.9,
           "thin": false
         },
         "ev_revenue_ttm": {
           "n": 56,
           "q1": 1.98,
           "median": 3.45,
-          "q3": 4.66,
-          "min": 0.47,
-          "max": 95.27,
+          "q3": 4.65,
+          "min": 0.48,
+          "max": 99.18,
           "self": 1.55,
           "self_vs_median_pct": -55.1,
           "thin": false
         },
         "ps_ttm": {
           "n": 58,
-          "q1": 1.85,
+          "q1": 1.86,
           "median": 3.13,
-          "q3": 4.77,
+          "q3": 4.72,
           "min": 0.52,
-          "max": 430.28,
+          "max": 455.85,
           "self": 1.41,
           "self_vs_median_pct": -55.0,
           "thin": false
         },
         "price_to_book": {
           "n": 47,
-          "q1": 2.8,
-          "median": 6.03,
-          "q3": 8.89,
-          "min": 0.58,
-          "max": 33.26,
+          "q1": 2.83,
+          "median": 5.94,
+          "q3": 8.94,
+          "min": 0.61,
+          "max": 32.48,
           "self": 3.72,
-          "self_vs_median_pct": -38.3,
+          "self_vs_median_pct": -37.4,
           "thin": false
         },
         "fcf_yield_pct": {
           "n": 58,
           "q1": -2.15,
           "median": 1.04,
-          "q3": 2.96,
-          "min": -68.81,
-          "max": 11.35,
+          "q3": 2.99,
+          "min": -58.81,
+          "max": 11.31,
           "self": 0.4,
           "self_vs_median_pts": -0.64,
           "thin": false
@@ -10267,12 +10281,12 @@
         "dividend_yield_pct": {
           "n": 58,
           "q1": 0.0,
-          "median": 0.42,
+          "median": 0.4,
           "q3": 1.35,
           "min": 0.0,
           "max": 6.01,
           "self": 0.86,
-          "self_vs_median_pts": 0.44,
+          "self_vs_median_pts": 0.46,
           "thin": false
         }
       },
@@ -10457,7 +10471,7 @@
   },
   "gap_risk": {
     "available": true,
-    "generated_at": "2026-12-25T01:14:13.453076+00:00",
+    "generated_at": "2026-12-25T21:53:38.624536+00:00",
     "source_csv": "/home/ibkr/ohlcv-snapshots/PRY_daily_long.csv",
     "input_window": "daily_long (5 ans)",
     "n_sessions": 1270,
@@ -10844,10 +10858,10 @@
       "gap_best": 18.081
     },
     "asymmetry": {
-      "n_down": 577,
-      "n_up": 683,
-      "mean_down_pct": -0.894,
-      "mean_up_pct": 0.879,
+      "n_down": 578,
+      "n_up": 682,
+      "mean_down_pct": -0.893,
+      "mean_up_pct": 0.88,
       "worst_down_pct": -9.998,
       "best_up_pct": 18.081,
       "downside_heavier": false
@@ -10865,7 +10879,7 @@
   },
   "first_passage_daily": {
     "available": true,
-    "generated_at": "2026-12-25T01:14:14.973017+00:00",
+    "generated_at": "2026-12-25T21:53:41.082507+00:00",
     "ticker": "PRY",
     "source_csv": "PRY_daily_long.csv",
     "n_sessions": 1271,
@@ -11739,7 +11753,7 @@
         "p_stop_first": 0.3671,
         "p_target_first": 0.6327,
         "pnl_no_touch_pct": -1.1412,
-        "pnl_no_touch_median_pct": -2.2513,
+        "pnl_no_touch_median_pct": -2.2512,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 4.0,
@@ -12264,7 +12278,7 @@
         "p_stop_first": 0.6225,
         "p_target_first": 0.3774,
         "pnl_no_touch_pct": 2.1136,
-        "pnl_no_touch_median_pct": 2.0922,
+        "pnl_no_touch_median_pct": 2.0921,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 2.0,
@@ -12414,7 +12428,7 @@
         "p_stop_first": 0.3244,
         "p_target_first": 0.6522,
         "pnl_no_touch_pct": -1.2513,
-        "pnl_no_touch_median_pct": -1.1042,
+        "pnl_no_touch_median_pct": -1.1041,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 8.0,
@@ -13339,7 +13353,7 @@
         "p_stop_first": 0.3889,
         "p_target_first": 0.3831,
         "pnl_no_touch_pct": -0.4339,
-        "pnl_no_touch_median_pct": 0.2199,
+        "pnl_no_touch_median_pct": 0.2198,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 10.0,
@@ -13539,7 +13553,7 @@
         "p_stop_first": 0.7167,
         "p_target_first": 0.2095,
         "pnl_no_touch_pct": 3.4751,
-        "pnl_no_touch_median_pct": 3.364,
+        "pnl_no_touch_median_pct": 3.3641,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 4.0,
@@ -13689,7 +13703,7 @@
         "p_stop_first": 0.2136,
         "p_target_first": 0.2985,
         "pnl_no_touch_pct": -1.1897,
-        "pnl_no_touch_median_pct": 0.1573,
+        "pnl_no_touch_median_pct": 0.1574,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 15.0,
@@ -14514,7 +14528,7 @@
         "p_stop_first": 0.4897,
         "p_target_first": 0.09,
         "pnl_no_touch_pct": 4.3777,
-        "pnl_no_touch_median_pct": 3.364,
+        "pnl_no_touch_median_pct": 3.3641,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 8.0,
@@ -14864,7 +14878,7 @@
         "p_stop_first": 0.2956,
         "p_target_first": 0.0713,
         "pnl_no_touch_pct": 2.974,
-        "pnl_no_touch_median_pct": 2.6013,
+        "pnl_no_touch_median_pct": 2.6012,
         "horizon": "extended",
         "horizon_sessions": 20,
         "stop_pct": 12.0,
@@ -23379,7 +23393,7 @@
         "last_bar_synthetic": false,
         "last_bar_in_progress": false,
         "freshness_reserve": null,
-        "asof_utc": "2026-12-25T01:14:55.306060+00:00",
+        "asof_utc": "2026-12-25T21:54:39.658576+00:00",
         "venue": "MILAN",
         "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
       },
@@ -23391,7 +23405,7 @@
         "detected_from": "en-tête CSV « # Backfilled-from-h1 » (deploy/ohlcv_snapshot.py)",
         "excluded_from": [],
         "producer_daily_source": "yfinance",
-        "producer_daily_freshness": "stale_1d (last-bar 2026-12-23, expected 2026-12-24)",
+        "producer_daily_freshness": "stale_2d (last-bar 2026-12-23, expected 2026-12-25)",
         "supplemented_dates": []
       },
       "overall": {
@@ -23443,7 +23457,7 @@
         "last_bar_synthetic": false,
         "last_bar_in_progress": false,
         "freshness_reserve": null,
-        "asof_utc": "2026-12-25T01:14:55.306060+00:00",
+        "asof_utc": "2026-12-25T21:54:39.658576+00:00",
         "venue": "MILAN",
         "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
       },
@@ -23498,7 +23512,7 @@
         "last_bar_synthetic": false,
         "last_bar_in_progress": false,
         "freshness_reserve": null,
-        "asof_utc": "2026-12-25T01:14:55.306060+00:00",
+        "asof_utc": "2026-12-25T21:54:39.658576+00:00",
         "venue": "MILAN",
         "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
       },
@@ -23725,7 +23739,7 @@
         }
       }
     ],
-    "generated_at": "2026-12-25T01:14:59.032862+00:00",
+    "generated_at": "2026-12-25T21:54:44.447124+00:00",
     "history_file": "data/v3/episodes/PRY_episodes.json"
   },
   "setup": {
@@ -23785,11 +23799,11 @@
         "CORRECTION": 7,
         "CAPITULATION": 5
       },
-      "126": {
-        "NOISE": 10,
-        "PULLBACK": 7,
-        "CORRECTION": 0,
-        "CAPITULATION": 1
+      "63": {
+        "NOISE": 21,
+        "PULLBACK": 12,
+        "CORRECTION": 1,
+        "CAPITULATION": 5
       },
       "252": {
         "NOISE": 4,
@@ -23797,20 +23811,20 @@
         "CORRECTION": 0,
         "CAPITULATION": 0
       },
-      "63": {
-        "NOISE": 21,
-        "PULLBACK": 12,
-        "CORRECTION": 1,
-        "CAPITULATION": 5
+      "126": {
+        "NOISE": 10,
+        "PULLBACK": 7,
+        "CORRECTION": 0,
+        "CAPITULATION": 1
       }
     },
-    "generated_at": "2026-12-25T01:14:59.110929+00:00"
+    "generated_at": "2026-12-25T21:54:44.571021+00:00"
   },
   "profiles": {
     "version": "profiles/1.0",
     "provenance": "v3",
     "status": "UNVALIDATED",
-    "generated_at": "2026-12-25T01:03:51.750930+00:00",
+    "generated_at": "2026-12-25T21:38:23.109325+00:00",
     "n_occasions": 1513,
     "zones_open_episodes": [],
     "cells_retained": {

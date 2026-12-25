@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "meta": {
     "ticker": "000660",
-    "generated_at": "2026-12-25T01:35:36Z",
+    "generated_at": "2026-12-25T22:05:26Z",
     "generated_by": "vps_precompute@1.2",
     "trust_phase": 1,
     "valid_from": "2026-12-28T08:00:00Z",
@@ -12,7 +12,7 @@
   "context": {
     "last_price": 1178000.0,
     "ta_score": {
-      "value": 3,
+      "value": 4,
       "max": 10,
       "label": "bearish"
     },
@@ -37,14 +37,14 @@
       "median_bounce_pct": 6.65,
       "confidence": "low"
     },
-    "narrative_short": "TA score 3/10 (bearish), alignment mixed, HMM bull (0.77), vol normal, signals neutral (1b/4s/10n)."
+    "narrative_short": "TA score 4/10 (bearish), alignment mixed, HMM bull (0.77), vol normal, signals neutral (1b/4s/10n)."
   },
   "notes": {
     "atr_daily": 70214.2857,
     "atr_pct_daily": null,
-    "beta_60d": 1.5258,
+    "beta_60d": 1.5248,
     "beta_benchmark": "KS11",
-    "beta_corr_60d": 0.9531,
+    "beta_corr_60d": 0.9529,
     "btc_corr_high": null,
     "candlestick": {
       "name": "shooting_star",
@@ -77,7 +77,7 @@
       "side": "long",
       "entry_zone": {
         "min": 1050699.8326,
-        "max": 1074514.6173
+        "max": 1074514.6409
       },
       "stop": {
         "price": 1040192.8343,
@@ -126,7 +126,7 @@
       "targets": [
         {
           "level": 1,
-          "price": 1277790.2933,
+          "price": 1277790.2455,
           "basis": "fib_236",
           "rr": 3.94
         },
@@ -188,8 +188,8 @@
       "rationale": "Fallback (aucune confluence qualifiante) — niveau reel sr_support. Prix d'entree/sortie indicatifs pour analyse ; setup mecanique degrade (cf. bot_actionable)."
     }
   ],
-  "bot_actionable": false,
-  "bot_actionable_reason": "ta_score=3<4",
+  "bot_actionable": true,
+  "bot_actionable_reason": "ok",
   "global_conditions": [],
   "invalidation": {
     "price": 665031.7998,

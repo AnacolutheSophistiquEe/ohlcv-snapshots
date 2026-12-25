@@ -1,0 +1,178 @@
+{
+  "available": true,
+  "generated_at": "2026-12-25T22:05:18.420424+00:00",
+  "ticker": "326030",
+  "horizons_days": {
+    "intraday": 2,
+    "swing": 7,
+    "deep": 14
+  },
+  "n_events": 11,
+  "events": [
+    {
+      "date": "2026-12-30",
+      "type": "macro",
+      "label": "US FOMC Meeting Minutes",
+      "importance": "medium",
+      "sessions_to_event": 4,
+      "calendar_days": 5,
+      "in_plan_horizon": [
+        "swing",
+        "deep"
+      ],
+      "impact": "rates_sensitive",
+      "ticker_specific": false,
+      "recommendation": null
+    },
+    {
+      "date": "2026-12-31",
+      "type": "macro",
+      "label": "US Initial Jobless Claims (weekly)",
+      "importance": "medium",
+      "sessions_to_event": 4,
+      "calendar_days": 6,
+      "in_plan_horizon": [
+        "swing",
+        "deep"
+      ],
+      "impact": "rates_sensitive",
+      "ticker_specific": false,
+      "recommendation": null
+    },
+    {
+      "date": "2026-12-31",
+      "type": "macro",
+      "label": "US Continuing Jobless Claims (weekly, insured unemployment)",
+      "importance": "low",
+      "sessions_to_event": 4,
+      "calendar_days": 6,
+      "in_plan_horizon": [
+        "swing",
+        "deep"
+      ],
+      "impact": "rates_sensitive",
+      "ticker_specific": false,
+      "recommendation": null
+    },
+    {
+      "date": "2027-01-05",
+      "type": "macro",
+      "label": "US ISM Manufacturing PMI",
+      "importance": "medium",
+      "sessions_to_event": 8,
+      "calendar_days": 11,
+      "in_plan_horizon": [
+        "deep"
+      ],
+      "impact": "macro_broad",
+      "ticker_specific": false,
+      "recommendation": null
+    },
+    {
+      "date": "2027-01-05",
+      "type": "macro",
+      "label": "US JOLTS (Job Openings and Labor Turnover)",
+      "importance": "medium",
+      "sessions_to_event": 8,
+      "calendar_days": 11,
+      "in_plan_horizon": [
+        "deep"
+      ],
+      "impact": "macro_broad",
+      "ticker_specific": false,
+      "recommendation": null
+    },
+    {
+      "date": "2027-01-06",
+      "type": "macro",
+      "label": "US ADP National Employment Report",
+      "importance": "medium",
+      "sessions_to_event": 9,
+      "calendar_days": 12,
+      "in_plan_horizon": [
+        "deep"
+      ],
+      "impact": "macro_broad",
+      "ticker_specific": false,
+      "recommendation": null
+    },
+    {
+      "date": "2027-01-07",
+      "type": "macro",
+      "label": "US Initial Jobless Claims (weekly)",
+      "importance": "medium",
+      "sessions_to_event": 9,
+      "calendar_days": 13,
+      "in_plan_horizon": [
+        "deep"
+      ],
+      "impact": "rates_sensitive",
+      "ticker_specific": false,
+      "recommendation": null
+    },
+    {
+      "date": "2027-01-07",
+      "type": "macro",
+      "label": "US Continuing Jobless Claims (weekly, insured unemployment)",
+      "importance": "low",
+      "sessions_to_event": 9,
+      "calendar_days": 13,
+      "in_plan_horizon": [
+        "deep"
+      ],
+      "impact": "rates_sensitive",
+      "ticker_specific": false,
+      "recommendation": null
+    },
+    {
+      "date": "2027-01-07",
+      "type": "macro",
+      "label": "US ISM Services PMI",
+      "importance": "medium",
+      "sessions_to_event": 9,
+      "calendar_days": 13,
+      "in_plan_horizon": [
+        "deep"
+      ],
+      "impact": "macro_broad",
+      "ticker_specific": false,
+      "recommendation": null
+    },
+    {
+      "date": "2027-01-07",
+      "type": "macro",
+      "label": "US International Trade Balance (goods & services)",
+      "importance": "low",
+      "sessions_to_event": 9,
+      "calendar_days": 13,
+      "in_plan_horizon": [
+        "deep"
+      ],
+      "impact": "macro_broad",
+      "ticker_specific": false,
+      "recommendation": null
+    },
+    {
+      "date": "2027-01-08",
+      "type": "macro",
+      "label": "US Employment Situation (NFP / unemployment / earnings)",
+      "importance": "high",
+      "sessions_to_event": 10,
+      "calendar_days": 14,
+      "in_plan_horizon": [
+        "deep"
+      ],
+      "impact": "rates_sensitive",
+      "ticker_specific": false,
+      "recommendation": null
+    }
+  ],
+  "earnings_in_swing": false,
+  "warnings": {
+    "macro": null,
+    "corporate": null,
+    "override": "events_override: aucune entrée servable"
+  },
+  "n_overrides": 0,
+  "note": "réutilise data/macro_calendar.json (collecte = Claude/VPS, PAS reconstruite ici) + earnings/ex-div yfinance best-effort, PLUS les surcharges de data/events_override.json (qui ÉVINCENT le fournisseur type par type, et portent `source=override` avec leur provenance). Impact/reco mécaniques, observe-only."
+}

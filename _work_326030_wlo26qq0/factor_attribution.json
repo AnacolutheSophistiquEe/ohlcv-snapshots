@@ -1,0 +1,183 @@
+{
+  "available": true,
+  "generated_at": "2026-12-25T22:05:16.650316+00:00",
+  "ticker": "326030",
+  "window_sessions": 60,
+  "n_observations_aligned": 58,
+  "model": "OLS avec intercept sur log-returns daily (stepwise VIF<=10)",
+  "factor_sources_used": [
+    "market=EWY",
+    "sector=XBI",
+    "momentum=MTUM",
+    "quality=QUAL",
+    "value=IWD",
+    "growth=IWF",
+    "low_vol=USMV"
+  ],
+  "factor_sources_skipped": [],
+  "benchmarks": {
+    "market": "EWY",
+    "sector": "XBI",
+    "factor_etfs": {
+      "momentum": "MTUM",
+      "quality": "QUAL",
+      "value": "IWD",
+      "growth": "IWF",
+      "low_vol": "USMV"
+    },
+    "yields_included": false
+  },
+  "multicollinearity_diagnostics": {
+    "vif_initial": {
+      "market": 8.15,
+      "sector": 1.84,
+      "momentum": 12.96,
+      "quality": 29.27,
+      "value": 22.55,
+      "growth": 22.22,
+      "low_vol": 12.25
+    },
+    "vif_threshold": 10.0,
+    "dropped_factors": [
+      "quality (VIF 29.3)",
+      "value (VIF 12.9)",
+      "momentum (VIF 11.3)"
+    ],
+    "dropped_factors_detail": [
+      {
+        "factor": "quality",
+        "vif": 29.27
+      },
+      {
+        "factor": "value",
+        "vif": 12.92
+      },
+      {
+        "factor": "momentum",
+        "vif": 11.27
+      }
+    ],
+    "vif_after_stepwise": {
+      "market": 5.66,
+      "sector": 1.79,
+      "growth": 7.19,
+      "low_vol": 2.26
+    },
+    "condition_number": 9.0,
+    "ridge_fallback_used": false,
+    "factors_kept_in_model": [
+      "market",
+      "sector",
+      "growth",
+      "low_vol"
+    ]
+  },
+  "regression": {
+    "betas": {
+      "market": 0.2107,
+      "sector": -0.2435,
+      "growth": -0.8528,
+      "low_vol": 0.4336
+    },
+    "t_stats": {
+      "market": 0.985,
+      "sector": -1.137,
+      "growth": -1.939,
+      "low_vol": 0.719
+    },
+    "p_values": {
+      "market": 0.32887,
+      "sector": 0.2607,
+      "growth": 0.05788,
+      "low_vol": 0.47501
+    },
+    "significance": {
+      "market": "ns",
+      "sector": "ns",
+      "growth": "ns",
+      "low_vol": "ns"
+    },
+    "is_significant": {
+      "market": false,
+      "sector": false,
+      "growth": false,
+      "low_vol": false
+    },
+    "n_significant_factors": 0,
+    "significance_threshold": 0.05,
+    "r_squared": 0.193,
+    "adj_r_squared": 0.132,
+    "alpha_daily_pct": 0.0913,
+    "alpha_t_stat": 0.246,
+    "alpha_p_value": 0.80663,
+    "alpha_significant": false
+  },
+  "return_attribution_30d": {
+    "window_sessions": 30,
+    "total_return_pct": -2.856,
+    "contribution_by_factor": {
+      "market": -0.667,
+      "sector": -0.129,
+      "growth": 1.674,
+      "low_vol": -0.268
+    },
+    "contribution_by_factor_significant": {
+      "market": 0.0,
+      "sector": 0.0,
+      "growth": 0.0,
+      "low_vol": 0.0
+    },
+    "alpha_contribution_pct": 2.74,
+    "idiosyncratic_pct": -6.206,
+    "idiosyncratic_share": 0.807
+  },
+  "stacked_bar_segments": [
+    {
+      "name": "market",
+      "contribution_pct": -0.667,
+      "significant": false,
+      "p_value": 0.32887,
+      "share": 0.0571
+    },
+    {
+      "name": "sector",
+      "contribution_pct": -0.129,
+      "significant": false,
+      "p_value": 0.2607,
+      "share": 0.011
+    },
+    {
+      "name": "growth",
+      "contribution_pct": 1.674,
+      "significant": false,
+      "p_value": 0.05788,
+      "share": 0.1433
+    },
+    {
+      "name": "low_vol",
+      "contribution_pct": -0.268,
+      "significant": false,
+      "p_value": 0.47501,
+      "share": 0.0229
+    },
+    {
+      "name": "idiosyncratic",
+      "contribution_pct": -6.206,
+      "share": 0.5311
+    }
+  ],
+  "flags": {
+    "is_largely_idiosyncratic": true,
+    "is_pure_factor_play": false,
+    "high_market_beta": false,
+    "duration_play": false,
+    "low_explanatory_power": true,
+    "no_significant_factor": true,
+    "n_significant_factors": 0,
+    "multicollinearity_detected_initial": true,
+    "multicollinearity_resolved": true,
+    "fallback_ridge_used": false,
+    "high_condition_number": false
+  },
+  "note": "Pipeline anti-multicolinéarité : (1) calcul VIF par facteur, (2) drop itératif des facteurs avec VIF>10 (stepwise, garde >=2 régresseurs), (3) refit OLS, (4) fallback Ridge α=1.0 si VIF reste >10. Les facteurs droppés sont listés dans multicollinearity_diagnostics. Si low_explanatory_power, soit ticker idiosyncratique soit benchmarks mal choisis. Si fallback_ridge_used, t-stats/p-values ne sont pas fiables (Ridge biaisé, mais betas stables)."
+}

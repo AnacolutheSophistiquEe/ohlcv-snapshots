@@ -6,7 +6,7 @@
     "exchange": "XETRA",
     "currency": "EUR",
     "isin": "DE000ENER6Y0",
-    "generated_at": "2026-12-25T01:08:57.644704+00:00",
+    "generated_at": "2026-12-25T21:45:52.455078+00:00",
     "schema_version": "2.1",
     "pipeline_version": "2.1",
     "source": "yfinance via fetch_local",
@@ -2560,7 +2560,7 @@
   },
   "intraday_5s": {
     "available": true,
-    "generated_at": "2026-12-25T01:08:30.946974+00:00",
+    "generated_at": "2026-12-25T21:45:14.273259+00:00",
     "n_sessions": 125,
     "sessions_distinct": 125,
     "regime_window": "recent",
@@ -8531,7 +8531,7 @@
   },
   "empirical_fp_daily": {
     "available": true,
-    "generated_at": "2026-12-25T01:08:16.007577+00:00",
+    "generated_at": "2026-12-25T21:44:52.338669+00:00",
     "method": "premier passage empirique sur barres journalieres, echelle de sortie 1/3-1/3-1/3, ambiguite intra-barre resolue au STOP (conservateur)",
     "min_neff": 30.0,
     "halflife_sessions": 500.0,
@@ -8813,14 +8813,14 @@
   },
   "upcoming_events": {
     "available": true,
-    "generated_at": "2026-12-25T01:08:39.917419+00:00",
+    "generated_at": "2026-12-25T21:45:26.767665+00:00",
     "ticker": "ENR",
     "horizons_days": {
       "intraday": 2,
       "swing": 7,
       "deep": 14
     },
-    "n_events": 10,
+    "n_events": 11,
     "events": [
       {
         "date": "2026-12-30",
@@ -8962,6 +8962,20 @@
           "deep"
         ],
         "impact": "macro_broad",
+        "ticker_specific": false,
+        "recommendation": null
+      },
+      {
+        "date": "2027-01-08",
+        "type": "macro",
+        "label": "US Employment Situation (NFP / unemployment / earnings)",
+        "importance": "high",
+        "sessions_to_event": 10,
+        "calendar_days": 14,
+        "in_plan_horizon": [
+          "deep"
+        ],
+        "impact": "rates_sensitive",
         "ticker_specific": false,
         "recommendation": null
       }
@@ -9376,7 +9390,7 @@
   },
   "factor_attribution": {
     "available": true,
-    "generated_at": "2026-12-25T01:08:38.555970+00:00",
+    "generated_at": "2026-12-25T21:45:24.969228+00:00",
     "ticker": "ENR",
     "window_sessions": 60,
     "n_observations_aligned": 59,
@@ -9582,7 +9596,7 @@
   },
   "fundamentals": {
     "available": true,
-    "generated_at": "2026-12-25T01:08:35.432412+00:00",
+    "generated_at": "2026-12-25T21:45:20.296636+00:00",
     "ticker": "ENR",
     "yahoo": "ENR.DE",
     "source": "yfinance.Ticker.info",
@@ -9610,9 +9624,9 @@
       "shares_outstanding": 840133470.0,
       "float_shares": 768411276.0,
       "free_float_pct": 91.5,
-      "avg_volume_3m": 2537838.0,
-      "adv_str": "2.5 M titres",
-      "avg_volume_10d": 2465943.0,
+      "avg_volume_3m": 2550307.0,
+      "adv_str": "2.6 M titres",
+      "avg_volume_10d": 2447205.0,
       "archetype_suggested": null,
       "archetype_basis": "aucune regle ne tranche — a l'appreciation du /full_brief",
       "business_summary_raw": "Siemens Energy AG operates as an energy technology company worldwide. It operates through Gas Services, Grid Technologies, Transformation of Industry, and Siemens Gamesa segments. The company provides gas and steam turbines, generators, and heat pumps, as well as performance enhancement, maintenance, digitalization, and consulting services for central and distributed power generation; and high voltage direct current transmission systems, offshore wind farm grid connections, transformers, flexible alternating current transmission systems, high voltage substations, air and gas-insulated switchgears, circuit breakers, capacitor, digital grid solutions and components, components and cyber security, and transformers and storage solutions. It also offers electrolyzers, industrial steam turbines, industrial generators, turbo and reciprocating compressors, drive systems and solutions, batteries and fuel cells, and other systems and solutions, as well as service and digital offerings; onshore and onshore wind turbines; design, engineering, manufacturing, and installation solutions for onshore markets; offshore wind turbine equipment design, manufacturing, and installation solutions; and management, operation and maintenance services for wind farms. The company serves utilities, independent power producers, project developers, municipal energy producers, engineering, procurement, and construction companies, oil and gas, transmission and distribution system operators, and industrial and infrastructure customers. Siemens Energy AG was founded in 1866 and is based in Munich, Germany."
@@ -9645,7 +9659,7 @@
       "eps_forward": 9.03,
       "eps_growth_pct": 673.4,
       "dividend_yield_pct": 1.733,
-      "dividend_yield_note": "dividendYield=0.53 incoherent avec trailingAnnualDividendYield=0.017332328 — valeur derivee du controle",
+      "dividend_yield_note": "dividendYield=0.51 incoherent avec trailingAnnualDividendYield=0.017332328 — valeur derivee du controle",
       "dividend_rate": 0.7,
       "payout_ratio_pct": 16.02,
       "return_on_equity_pct": 36.88,
@@ -9689,7 +9703,7 @@
     },
     "ownership": {
       "insiders_pct": 8.1,
-      "institutions_pct": 57.72,
+      "institutions_pct": 57.76,
       "short_pct_float": null,
       "short_ratio_days": null
     },
@@ -9972,7 +9986,7 @@
       },
       {
         "field": "identity.adv_str",
-        "value": "2.5 M titres",
+        "value": "2.6 M titres",
         "from": "fundamentals.identity.adv_str"
       },
       {
@@ -10132,7 +10146,7 @@
       },
       {
         "field": "ownership.institutions_pct",
-        "value": 57.72,
+        "value": 57.76,
         "from": "fundamentals.ownership.institutions_pct"
       },
       {
@@ -10196,7 +10210,7 @@
       "scope": "univers suivi par le pipeline",
       "not_market_median": "mediane des titres SUIVIS par ce pipeline dans le meme secteur Yahoo — PAS une mediane de marche, de secteur GICS complet ni d'indice",
       "sector": "Industrials",
-      "aggregate_generated_at": "2026-12-25T01:04:21.689691+00:00",
+      "aggregate_generated_at": "2026-12-25T21:39:03.847934+00:00",
       "aggregate_file": "sector_multiples.json",
       "aggregate_age_days": 0.0,
       "n_titles": 58,
@@ -10204,77 +10218,77 @@
       "metrics": {
         "pe_trailing": {
           "n": 33,
-          "q1": 21.79,
-          "median": 28.57,
+          "q1": 22.01,
+          "median": 27.63,
           "q3": 35.57,
-          "min": 8.61,
-          "max": 673.52,
+          "min": 8.82,
+          "max": 674.57,
           "self": 31.31,
-          "self_vs_median_pct": 9.6,
+          "self_vs_median_pct": 13.3,
           "thin": false
         },
         "pe_fwd": {
           "n": 47,
-          "q1": 14.09,
-          "median": 18.63,
-          "q3": 26.16,
-          "min": 6.8,
-          "max": 801.83,
+          "q1": 14.16,
+          "median": 18.71,
+          "q3": 26.27,
+          "min": 6.65,
+          "max": 788.49,
           "self": 15.16,
-          "self_vs_median_pct": -18.6,
+          "self_vs_median_pct": -19.0,
           "thin": false
         },
         "ev_ebitda_ttm": {
           "n": 45,
-          "q1": 12.66,
-          "median": 17.89,
+          "q1": 12.8,
+          "median": 17.91,
           "q3": 21.55,
-          "min": 0.79,
-          "max": 174.95,
+          "min": 1.07,
+          "max": 175.23,
           "self": 16.56,
-          "self_vs_median_pct": -7.4,
+          "self_vs_median_pct": -7.5,
           "thin": false
         },
         "ev_revenue_ttm": {
           "n": 56,
           "q1": 1.84,
           "median": 3.45,
-          "q3": 4.66,
-          "min": 0.47,
-          "max": 95.27,
+          "q3": 4.65,
+          "min": 0.48,
+          "max": 99.18,
           "self": 2.42,
           "self_vs_median_pct": -29.9,
           "thin": false
         },
         "ps_ttm": {
           "n": 58,
-          "q1": 1.67,
+          "q1": 1.65,
           "median": 3.13,
-          "q3": 4.77,
+          "q3": 4.72,
           "min": 0.52,
-          "max": 430.28,
+          "max": 455.85,
           "self": 2.6,
           "self_vs_median_pct": -16.9,
           "thin": false
         },
         "price_to_book": {
           "n": 47,
-          "q1": 2.8,
-          "median": 5.69,
-          "q3": 8.37,
-          "min": 0.58,
-          "max": 33.26,
+          "q1": 2.83,
+          "median": 5.62,
+          "q3": 8.34,
+          "min": 0.61,
+          "max": 32.48,
           "self": 10.26,
-          "self_vs_median_pct": 80.3,
+          "self_vs_median_pct": 82.6,
           "thin": false
         },
         "fcf_yield_pct": {
           "n": 58,
           "q1": -2.15,
           "median": 0.92,
-          "q3": 2.93,
-          "min": -68.81,
-          "max": 11.35,
+          "q3": 2.91,
+          "min": -58.81,
+          "max": 11.31,
           "self": 5.66,
           "self_vs_median_pts": 4.74,
           "thin": false
@@ -10282,12 +10296,12 @@
         "dividend_yield_pct": {
           "n": 58,
           "q1": 0.0,
-          "median": 0.42,
+          "median": 0.4,
           "q3": 1.33,
           "min": 0.0,
           "max": 6.01,
           "self": 1.733,
-          "self_vs_median_pts": 1.31,
+          "self_vs_median_pts": 1.33,
           "thin": false
         }
       },
@@ -10472,7 +10486,7 @@
   },
   "gap_risk": {
     "available": true,
-    "generated_at": "2026-12-25T01:08:14.312981+00:00",
+    "generated_at": "2026-12-25T21:44:50.021770+00:00",
     "source_csv": "/home/ibkr/ohlcv-snapshots/ENR_daily_long.csv",
     "input_window": "daily_long (5 ans)",
     "n_sessions": 1274,
@@ -10880,7 +10894,7 @@
   },
   "first_passage_daily": {
     "available": true,
-    "generated_at": "2026-12-25T01:08:15.777211+00:00",
+    "generated_at": "2026-12-25T21:44:52.006554+00:00",
     "ticker": "ENR",
     "source_csv": "ENR_daily_long.csv",
     "n_sessions": 1275,
@@ -23401,7 +23415,7 @@
         "last_bar_synthetic": false,
         "last_bar_in_progress": false,
         "freshness_reserve": null,
-        "asof_utc": "2026-12-25T01:08:54.788834+00:00",
+        "asof_utc": "2026-12-25T21:45:48.925981+00:00",
         "venue": "XETRA",
         "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
       },
@@ -23413,7 +23427,7 @@
         "detected_from": "en-tête CSV « # Backfilled-from-h1 » (deploy/ohlcv_snapshot.py)",
         "excluded_from": [],
         "producer_daily_source": "yfinance",
-        "producer_daily_freshness": "stale_1d (last-bar 2026-12-23, expected 2026-12-24)",
+        "producer_daily_freshness": "stale_2d (last-bar 2026-12-23, expected 2026-12-25)",
         "supplemented_dates": []
       },
       "overall": {
@@ -23465,7 +23479,7 @@
         "last_bar_synthetic": false,
         "last_bar_in_progress": false,
         "freshness_reserve": null,
-        "asof_utc": "2026-12-25T01:08:54.788834+00:00",
+        "asof_utc": "2026-12-25T21:45:48.925981+00:00",
         "venue": "XETRA",
         "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
       },
@@ -23520,7 +23534,7 @@
         "last_bar_synthetic": false,
         "last_bar_in_progress": false,
         "freshness_reserve": null,
-        "asof_utc": "2026-12-25T01:08:54.788834+00:00",
+        "asof_utc": "2026-12-25T21:45:48.925981+00:00",
         "venue": "XETRA",
         "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
       },
@@ -23746,7 +23760,7 @@
         }
       }
     ],
-    "generated_at": "2026-12-25T01:08:58.215108+00:00",
+    "generated_at": "2026-12-25T21:45:53.147748+00:00",
     "history_file": "data/v3/episodes/ENR_episodes.json"
   },
   "setup": {
@@ -23800,11 +23814,11 @@
       }
     ],
     "counts_by_class": {
-      "63": {
-        "NOISE": 4,
-        "PULLBACK": 2,
+      "20": {
+        "NOISE": 15,
+        "PULLBACK": 14,
         "CORRECTION": 1,
-        "CAPITULATION": 2
+        "CAPITULATION": 4
       },
       "126": {
         "NOISE": 0,
@@ -23812,11 +23826,11 @@
         "CORRECTION": 0,
         "CAPITULATION": 1
       },
-      "20": {
-        "NOISE": 15,
-        "PULLBACK": 14,
+      "63": {
+        "NOISE": 4,
+        "PULLBACK": 2,
         "CORRECTION": 1,
-        "CAPITULATION": 4
+        "CAPITULATION": 2
       },
       "252": {
         "NOISE": 0,
@@ -23825,13 +23839,13 @@
         "CAPITULATION": 1
       }
     },
-    "generated_at": "2026-12-25T01:08:58.271273+00:00"
+    "generated_at": "2026-12-25T21:45:53.245659+00:00"
   },
   "profiles": {
     "version": "profiles/1.0",
     "provenance": "v3",
     "status": "UNVALIDATED",
-    "generated_at": "2026-12-25T01:03:51.750930+00:00",
+    "generated_at": "2026-12-25T21:38:23.109325+00:00",
     "n_occasions": 429,
     "zones_open_episodes": [],
     "cells_retained": {

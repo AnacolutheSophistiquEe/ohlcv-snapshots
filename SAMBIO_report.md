@@ -1,6 +1,6 @@
 # 207940
 
-**Generated** : 2026-12-25T01:21:55.040368+00:00  
+**Generated** : 2026-12-25T22:04:11.413250+00:00  
 **Couverture** : bulletin complet  
 **Santé technique** : 8/10 — **Rating** : Pass  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
@@ -51,7 +51,7 @@ _Cloture 2026-12-24 : 1426000.0 · ATR Wilder 55713.22 (3.91 %)_
    - _fenêtre arrêtée : rupture de regime a 360 seances en arriere (volatilite 1.54 % contre 3.01 % aujourd'hui, rapport 0.51)_
    - _C'est CETTE fenêtre qu'il faut utiliser pour dimensionner : ni l'année civile (arbitraire) ni l'historique complet (qui mélange des régimes sans rapport)._
 - 5 jours **mesuré** : VaR -5.77 % vs -6.42 % si l'on extrapolait par √5 _(rapport 0.899 ; < 1 = le √5 surestime)_
-- **β de baisse : 0.2088** (β de hausse 0.1743, asymétrie 1.1981) vs KS11 — 555 séances de repli, historique complet
+- **β de baisse : 0.2088** (β de hausse 0.1751, asymétrie 1.1929) vs KS11 — 555 séances de repli, historique complet
    - ⚠ le β de baisse récent vaut 0.783× celui de l'historique complet : la sensibilité du titre au marché a changé.
 
 
@@ -62,7 +62,7 @@ _Cloture 2026-12-24 : 1426000.0 · ATR Wilder 55713.22 (3.91 %)_
 - Kelly (position) : f* 0.0 | ¼-Kelly 0.0 _(fraction du capital ; ¼-Kelly recommandé ; Kelly ≤ 0 ⇒ mise optimale nulle ⇒ Pass, même si l'EV blended scale-out reste marginalement positive)_
 - Calibration des probas : _first-passage 5 s RÉEL intra-séance (vrai ordre intrabar, n=125 séances) · non recalibrée track-record (n=0)_
 - Régime probabiliste (posterior HMM, intraday) : bull 9.5 | bear 13.5 | side 76.9  _(probas d'ÉTAT de régime, bornées [5,85]% ; ≠ Monte-Carlo de l'EV ci-dessus)_
-- Sizing : notional réel 0.0 (= 0 part(s) × prix) · cible 400.0
+- Sizing : notional réel 0.0 (= 0 part(s) × prix) · cible 288.0
 
 
 ## Microstructure intraday (5 s réel · 125 séances)
@@ -178,5 +178,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (562713 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (562520 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._

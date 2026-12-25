@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "meta": {
     "ticker": "005930",
-    "generated_at": "2026-12-25T01:35:36Z",
+    "generated_at": "2026-12-25T22:05:26Z",
     "generated_by": "vps_precompute@1.2",
     "trust_phase": 1,
     "valid_from": "2026-12-28T08:00:00Z",
@@ -42,9 +42,9 @@
   "notes": {
     "atr_daily": 7485.7143,
     "atr_pct_daily": null,
-    "beta_60d": 1.2005,
+    "beta_60d": 1.2014,
     "beta_benchmark": "KS11",
-    "beta_corr_60d": 0.967,
+    "beta_corr_60d": 0.9712,
     "btc_corr_high": null,
     "candlestick": {
       "name": "doji",
@@ -68,11 +68,11 @@
       "priority": 1,
       "side": "long",
       "entry_zone": {
-        "min": 166241.4561,
+        "min": 166241.4572,
         "max": 168354.8636
       },
       "stop": {
-        "price": 165492.8847,
+        "price": 165492.8858,
         "basis": "sr_below_confluence_support",
         "distance_pct": -1.08
       },
@@ -124,7 +124,7 @@
         },
         {
           "level": 2,
-          "price": 211631.1012,
+          "price": 211631.1011,
           "basis": "next_confluence_resistance",
           "rr": 4.03
         },
@@ -146,11 +146,11 @@
       "priority": 3,
       "side": "long",
       "entry_zone": {
-        "min": 139464.2514,
-        "max": 142296.0129
+        "min": 139464.2675,
+        "max": 142296.0292
       },
       "stop": {
-        "price": 130359.5011,
+        "price": 130359.5174,
         "basis": "fallback_sr_support",
         "distance_pct": -7.47
       },
@@ -184,7 +184,7 @@
   "bot_actionable_reason": "ta_score=3<4",
   "global_conditions": [],
   "invalidation": {
-    "price": 129055.9061,
+    "price": 129055.9222,
     "rule": "if daily_close <= invalidation.price -> cancel all pending orders + flag ticker invalidated (stop le plus bas, ie le plan le plus profond, casse -> these abandonnee)"
   }
 }
