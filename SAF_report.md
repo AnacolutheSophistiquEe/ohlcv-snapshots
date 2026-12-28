@@ -1,6 +1,6 @@
 # SAF
 
-**Generated** : 2026-12-25T21:47:40.371460+00:00  
+**Generated** : 2026-12-28T01:10:16.710012+00:00  
 **Couverture** : bulletin complet  
 **Santé technique** : 7/10 — **Rating** : Pass  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
@@ -319,5 +319,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (869319 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (869471 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._

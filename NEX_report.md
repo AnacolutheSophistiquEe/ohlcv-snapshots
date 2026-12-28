@@ -1,6 +1,6 @@
 # NEX
 
-**Generated** : 2026-12-25T21:49:28.303255+00:00  
+**Generated** : 2026-12-28T01:11:30.446021+00:00  
 **Couverture** : bulletin complet  
 > ⚠️ **Données suspectes** : volatilité réalisée 5.6 %/j très élevée — vérifier la qualité des barres avant de se fier au bulletin.  
 
@@ -199,13 +199,13 @@ _Cloture 2026-12-24 : 103.0 · ATR Wilder 4.62 (4.48 %)_
 | 0.5 ATR | 2.588 % | 100.3339 | 34.12 % | 51.91 % | 60.61 % | 70.67 % | 80.42 % | 87.61 % |
 | 0.75 ATR | 3.883 % | 99.0009 | 20.59 % | 36.02 % | 47.25 % | 58.86 % | 70.82 % | 81.32 % |
 | 1.0 ATR | 5.177 % | 97.6679 | 10.88 % | 24.44 % | 34.68 % | 48.33 % | 62.22 % | 74.43 % |
-| 1.25 ATR | 6.471 % | 96.3348 | 4.8 % | 16.58 % | 25.54 % | 39.86 % | 55.49 % | 67.83 % |
+| 1.25 ATR | 6.471 % | 96.3348 | 4.8 % | 16.58 % | 25.54 % | 39.86 % | 55.49 % | 67.93 % |
 | 1.5 ATR | 7.765 % | 95.0018 | 2.45 % | 11.58 % | 19.35 % | 31.4 % | 48.47 % | 60.74 % |
 | 2.0 ATR | 10.354 % | 92.3357 | 0.88 % | 5.69 % | 10.41 % | 19.98 % | 36.5 % | 51.15 % |
 | 2.5 ATR | 12.942 % | 89.6696 | 0.59 % | 2.55 % | 5.5 % | 11.61 % | 25.62 % | 39.76 % |
 | 3.0 ATR | 15.531 % | 87.0036 | 0.2 % | 1.67 % | 3.24 % | 7.58 % | 18.5 % | 31.67 % |
 | 4.0 ATR | 20.707 % | 81.6714 | 0.1 % | 0.59 % | 1.08 % | 2.36 % | 8.41 % | 19.88 % |
-| 6.0 ATR | 31.061 % | 71.0071 | 0.0 % | 0.1 % | 0.2 % | 0.59 % | 1.98 % | 5.39 % |
+| 6.0 ATR | 31.061 % | 71.0071 | 0.0 % | 0.1 % | 0.2 % | 0.59 % | 1.88 % | 5.29 % |
 
 **A quelle distance poser pour n'etre sorti que p % du temps** (lecture INVERSE — c'est elle qui sert a arbitrer) :
 
@@ -215,16 +215,16 @@ _Cloture 2026-12-24 : 103.0 · ATR Wilder 4.62 (4.48 %)_
 | **2 s.** | 0.23 ATR | 0.53 ATR | 0.61 ATR | 0.81 ATR | 0.99 ATR | 1.14 ATR | 1.63 ATR | 2.11 ATR |
 | **3 s.** | 0.30 ATR | 0.70 ATR | 0.80 ATR | 1.05 ATR | 1.27 ATR | 1.47 ATR | 2.04 ATR | 2.61 ATR |
 | **5 s.** | 0.42 ATR | 0.96 ATR | 1.10 ATR | 1.45 ATR | 1.78 ATR | 2.00 ATR | 2.70 ATR | 3.49 ATR |
-| **10 s.** | 0.64 ATR | 1.45 ATR | 1.65 ATR | 2.16 ATR | 2.54 ATR | 2.90 ATR | 3.84 ATR | 5.06 ATR |
-| **20 s.** | 0.98 ATR | 2.05 ATR | 2.27 ATR | 2.92 ATR | 3.57 ATR | 3.99 ATR | 5.36 ATR | hors grille |
+| **10 s.** | 0.64 ATR | 1.45 ATR | 1.65 ATR | 2.16 ATR | 2.54 ATR | 2.90 ATR | 3.84 ATR | 5.04 ATR |
+| **20 s.** | 0.98 ATR | 2.05 ATR | 2.27 ATR | 2.92 ATR | 3.57 ATR | 3.99 ATR | 5.35 ATR | hors grille |
 
 **Distance optimale par horizon** (plage utile mesuree, puis meilleur point unique de cette plage) :
 - **1 seance(s)** : plage utile VIDE (borne basse 0.394 ATR au-dessus du haut de la grille, 0.35 ATR) _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum — ATR (— %, prix —), p(touche) — % (en stress — %)  ✅ optimum identifie (82.8 % des re-echantillons)
 - **2 seance(s)** : plage utile 0.609–0.75 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 0.75 ATR (3.883 %, prix 99.0005), p(touche) 36.02 % (en stress 88.24 %)  ⚠ **SOLUTION DE COIN** — l'optimum est sur une borne, l'objectif est monotone : ce n'est PAS un arbitrage. Trancher avec la lecture inverse ci-dessus.  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 53.5 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
 - **3 seance(s)** : plage utile 0.795–1.0 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 1.0 ATR (5.177 %, prix 97.6677), p(touche) 34.68 % (en stress 85.29 %)  ⚠ **SOLUTION DE COIN** — l'optimum est sur une borne, l'objectif est monotone : ce n'est PAS un arbitrage. Trancher avec la lecture inverse ci-dessus.  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 49.1 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
 - **5 seance(s)** : plage utile 1.098–1.5 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 1.25 ATR (6.471 %, prix 96.3349), p(touche) 39.86 % (en stress 94.12 %)  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 44.4 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
-- **10 seance(s)** : plage utile 1.645–2.5 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 2.0 ATR (10.354 %, prix 92.3354), p(touche) 36.5 % (en stress 97.06 %)  ✅ optimum identifie (61.6 % des re-echantillons)
-- **20 seance(s)** : plage utile 2.27–3.0 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 2.5 ATR (12.942 %, prix 89.6697), p(touche) 39.76 % (en stress 99.01 %)  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 58.2 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
+- **10 seance(s)** : plage utile 1.645–2.5 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 2.0 ATR (10.354 %, prix 92.3354), p(touche) 36.5 % (en stress 97.06 %)  ✅ optimum identifie (62.1 % des re-echantillons)
+- **20 seance(s)** : plage utile 2.27–3.0 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 2.5 ATR (12.942 %, prix 89.6697), p(touche) 39.76 % (en stress 99.01 %)  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 58.4 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
 
 - p(touche) = part des fenetres de N seances ou le prix est venu chercher un stop pose a cette distance SOUS le prix d'entree de la fenetre. Mesure sur les barres reelles du titre, pas modelisee.
 
@@ -355,5 +355,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (868813 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (868997 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._

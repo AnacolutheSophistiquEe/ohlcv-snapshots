@@ -6,7 +6,7 @@
     "exchange": "XETRA",
     "currency": "EUR",
     "isin": "DE000ENER6Y0",
-    "generated_at": "2026-12-25T21:45:52.455078+00:00",
+    "generated_at": "2026-12-28T01:09:05.308849+00:00",
     "schema_version": "2.1",
     "pipeline_version": "2.1",
     "source": "yfinance via fetch_local",
@@ -1885,7 +1885,7 @@
           "placement": "ecart_minimal",
           "level_price": null,
           "beyond_band95": false,
-          "p_touch": 0.3688,
+          "p_touch": 0.3689,
           "p_touch_ref": "entry_mid",
           "distance_pct": 3.87
         },
@@ -2560,7 +2560,7 @@
   },
   "intraday_5s": {
     "available": true,
-    "generated_at": "2026-12-25T21:45:14.273259+00:00",
+    "generated_at": "2026-12-28T01:08:37.653538+00:00",
     "n_sessions": 125,
     "sessions_distinct": 125,
     "regime_window": "recent",
@@ -8531,7 +8531,7 @@
   },
   "empirical_fp_daily": {
     "available": true,
-    "generated_at": "2026-12-25T21:44:52.338669+00:00",
+    "generated_at": "2026-12-28T01:08:22.303893+00:00",
     "method": "premier passage empirique sur barres journalieres, echelle de sortie 1/3-1/3-1/3, ambiguite intra-barre resolue au STOP (conservateur)",
     "min_neff": 30.0,
     "halflife_sessions": 500.0,
@@ -8813,23 +8813,24 @@
   },
   "upcoming_events": {
     "available": true,
-    "generated_at": "2026-12-25T21:45:26.767665+00:00",
+    "generated_at": "2026-12-28T01:08:46.794718+00:00",
     "ticker": "ENR",
     "horizons_days": {
       "intraday": 2,
       "swing": 7,
       "deep": 14
     },
-    "n_events": 11,
+    "n_events": 13,
     "events": [
       {
         "date": "2026-12-30",
         "type": "macro",
         "label": "US FOMC Meeting Minutes",
         "importance": "medium",
-        "sessions_to_event": 4,
-        "calendar_days": 5,
+        "sessions_to_event": 1,
+        "calendar_days": 2,
         "in_plan_horizon": [
+          "intraday",
           "swing",
           "deep"
         ],
@@ -8842,8 +8843,8 @@
         "type": "macro",
         "label": "US Initial Jobless Claims (weekly)",
         "importance": "medium",
-        "sessions_to_event": 4,
-        "calendar_days": 6,
+        "sessions_to_event": 2,
+        "calendar_days": 3,
         "in_plan_horizon": [
           "swing",
           "deep"
@@ -8857,8 +8858,8 @@
         "type": "macro",
         "label": "US Continuing Jobless Claims (weekly, insured unemployment)",
         "importance": "low",
-        "sessions_to_event": 4,
-        "calendar_days": 6,
+        "sessions_to_event": 2,
+        "calendar_days": 3,
         "in_plan_horizon": [
           "swing",
           "deep"
@@ -8872,8 +8873,8 @@
         "type": "macro",
         "label": "US ISM Manufacturing PMI",
         "importance": "medium",
-        "sessions_to_event": 8,
-        "calendar_days": 11,
+        "sessions_to_event": 6,
+        "calendar_days": 8,
         "in_plan_horizon": [
           "deep"
         ],
@@ -8886,8 +8887,22 @@
         "type": "macro",
         "label": "US JOLTS (Job Openings and Labor Turnover)",
         "importance": "medium",
-        "sessions_to_event": 8,
-        "calendar_days": 11,
+        "sessions_to_event": 6,
+        "calendar_days": 8,
+        "in_plan_horizon": [
+          "deep"
+        ],
+        "impact": "macro_broad",
+        "ticker_specific": false,
+        "recommendation": null
+      },
+      {
+        "date": "2027-01-05",
+        "type": "macro",
+        "label": "German HICP Flash (inflation estimate)",
+        "importance": "high",
+        "sessions_to_event": 6,
+        "calendar_days": 8,
         "in_plan_horizon": [
           "deep"
         ],
@@ -8900,8 +8915,8 @@
         "type": "macro",
         "label": "US ADP National Employment Report",
         "importance": "medium",
-        "sessions_to_event": 9,
-        "calendar_days": 12,
+        "sessions_to_event": 6,
+        "calendar_days": 9,
         "in_plan_horizon": [
           "deep"
         ],
@@ -8914,8 +8929,8 @@
         "type": "macro",
         "label": "US Initial Jobless Claims (weekly)",
         "importance": "medium",
-        "sessions_to_event": 9,
-        "calendar_days": 13,
+        "sessions_to_event": 7,
+        "calendar_days": 10,
         "in_plan_horizon": [
           "deep"
         ],
@@ -8928,8 +8943,8 @@
         "type": "macro",
         "label": "US Continuing Jobless Claims (weekly, insured unemployment)",
         "importance": "low",
-        "sessions_to_event": 9,
-        "calendar_days": 13,
+        "sessions_to_event": 7,
+        "calendar_days": 10,
         "in_plan_horizon": [
           "deep"
         ],
@@ -8942,8 +8957,8 @@
         "type": "macro",
         "label": "US ISM Services PMI",
         "importance": "medium",
-        "sessions_to_event": 9,
-        "calendar_days": 13,
+        "sessions_to_event": 7,
+        "calendar_days": 10,
         "in_plan_horizon": [
           "deep"
         ],
@@ -8956,8 +8971,8 @@
         "type": "macro",
         "label": "US International Trade Balance (goods & services)",
         "importance": "low",
-        "sessions_to_event": 9,
-        "calendar_days": 13,
+        "sessions_to_event": 7,
+        "calendar_days": 10,
         "in_plan_horizon": [
           "deep"
         ],
@@ -8970,12 +8985,26 @@
         "type": "macro",
         "label": "US Employment Situation (NFP / unemployment / earnings)",
         "importance": "high",
-        "sessions_to_event": 10,
-        "calendar_days": 14,
+        "sessions_to_event": 8,
+        "calendar_days": 11,
         "in_plan_horizon": [
           "deep"
         ],
         "impact": "rates_sensitive",
+        "ticker_specific": false,
+        "recommendation": null
+      },
+      {
+        "date": "2027-01-08",
+        "type": "macro",
+        "label": "US University of Michigan Consumer Sentiment (prelim + final)",
+        "importance": "medium",
+        "sessions_to_event": 8,
+        "calendar_days": 11,
+        "in_plan_horizon": [
+          "deep"
+        ],
+        "impact": "macro_broad",
         "ticker_specific": false,
         "recommendation": null
       }
@@ -9390,7 +9419,7 @@
   },
   "factor_attribution": {
     "available": true,
-    "generated_at": "2026-12-25T21:45:24.969228+00:00",
+    "generated_at": "2026-12-28T01:08:45.472765+00:00",
     "ticker": "ENR",
     "window_sessions": 60,
     "n_observations_aligned": 59,
@@ -9596,7 +9625,7 @@
   },
   "fundamentals": {
     "available": true,
-    "generated_at": "2026-12-25T21:45:20.296636+00:00",
+    "generated_at": "2026-12-28T01:08:42.212660+00:00",
     "ticker": "ENR",
     "yahoo": "ENR.DE",
     "source": "yfinance.Ticker.info",
@@ -9626,10 +9655,10 @@
       "free_float_pct": 91.5,
       "avg_volume_3m": 2550307.0,
       "adv_str": "2.6 M titres",
-      "avg_volume_10d": 2447205.0,
+      "avg_volume_10d": 2434049.0,
       "archetype_suggested": null,
       "archetype_basis": "aucune regle ne tranche — a l'appreciation du /full_brief",
-      "business_summary_raw": "Siemens Energy AG operates as an energy technology company worldwide. It operates through Gas Services, Grid Technologies, Transformation of Industry, and Siemens Gamesa segments. The company provides gas and steam turbines, generators, and heat pumps, as well as performance enhancement, maintenance, digitalization, and consulting services for central and distributed power generation; and high voltage direct current transmission systems, offshore wind farm grid connections, transformers, flexible alternating current transmission systems, high voltage substations, air and gas-insulated switchgears, circuit breakers, capacitor, digital grid solutions and components, components and cyber security, and transformers and storage solutions. It also offers electrolyzers, industrial steam turbines, industrial generators, turbo and reciprocating compressors, drive systems and solutions, batteries and fuel cells, and other systems and solutions, as well as service and digital offerings; onshore and onshore wind turbines; design, engineering, manufacturing, and installation solutions for onshore markets; offshore wind turbine equipment design, manufacturing, and installation solutions; and management, operation and maintenance services for wind farms. The company serves utilities, independent power producers, project developers, municipal energy producers, engineering, procurement, and construction companies, oil and gas, transmission and distribution system operators, and industrial and infrastructure customers. Siemens Energy AG was founded in 1866 and is based in Munich, Germany."
+      "business_summary_raw": "Siemens Energy AG operates as an energy technology company worldwide. It operates through four segments: Gas Services, Grid Technologies, Transformation of Industry, and Siemens Gamesa. The company provides gas and steam turbines, generators, and heat pumps, as well as performance enhancement, maintenance, digitalization, and consulting services for central and distributed power generation; and high voltage direct current transmission systems, offshore wind farm grid connections, transformers, flexible alternating current transmission systems, high voltage substations, air and gas-insulated switchgears, circuit breakers, capacitor, digital grid solutions and components, components and cyber security, and transformers and storage solutions. It also offers electrolyzers, industrial steam turbines, industrial generators, turbo and reciprocating compressors, drive systems and solutions, batteries and fuel cells, and other systems and solutions, as well as service and digital offerings; onshore and onshore wind turbines; design, engineering, manufacturing, and installation solutions for onshore markets; offshore wind turbine equipment design, manufacturing, and installation solutions; management, operation and maintenance services for wind farms; and training and education services for power systems and energy industry professionals. The company serves utilities, independent power producers, project developers, municipal energy producers, engineering, procurement, and construction companies, oil and gas, transmission and distribution system operators, and industrial and infrastructure customers. Siemens Energy AG was founded in 1847 and is based in Munich, Germany."
     },
     "financials": {
       "as_of": "2026-09-30",
@@ -9703,14 +9732,14 @@
     },
     "ownership": {
       "insiders_pct": 8.1,
-      "institutions_pct": 57.76,
+      "institutions_pct": 57.73,
       "short_pct_float": null,
       "short_ratio_days": null
     },
     "market": {
       "beta": 1.868,
       "beta_note": "beta statique de la source — `beta_dynamic` du precompute est mesure et prime",
-      "change_52w_pct": 13.33,
+      "change_52w_pct": 13.47,
       "low_52w": 110.92,
       "high_52w": 191.66
     },
@@ -10146,7 +10175,7 @@
       },
       {
         "field": "ownership.institutions_pct",
-        "value": 57.76,
+        "value": 57.73,
         "from": "fundamentals.ownership.institutions_pct"
       },
       {
@@ -10210,7 +10239,7 @@
       "scope": "univers suivi par le pipeline",
       "not_market_median": "mediane des titres SUIVIS par ce pipeline dans le meme secteur Yahoo — PAS une mediane de marche, de secteur GICS complet ni d'indice",
       "sector": "Industrials",
-      "aggregate_generated_at": "2026-12-25T21:39:03.847934+00:00",
+      "aggregate_generated_at": "2026-12-28T01:04:32.057623+00:00",
       "aggregate_file": "sector_multiples.json",
       "aggregate_age_days": 0.0,
       "n_titles": 58,
@@ -10218,7 +10247,7 @@
       "metrics": {
         "pe_trailing": {
           "n": 33,
-          "q1": 22.01,
+          "q1": 22.18,
           "median": 27.63,
           "q3": 35.57,
           "min": 8.82,
@@ -10231,7 +10260,7 @@
           "n": 47,
           "q1": 14.16,
           "median": 18.71,
-          "q3": 26.27,
+          "q3": 26.29,
           "min": 6.65,
           "max": 788.49,
           "self": 15.16,
@@ -10274,12 +10303,12 @@
         "price_to_book": {
           "n": 47,
           "q1": 2.83,
-          "median": 5.62,
+          "median": 5.6,
           "q3": 8.34,
           "min": 0.61,
           "max": 32.48,
           "self": 10.26,
-          "self_vs_median_pct": 82.6,
+          "self_vs_median_pct": 83.2,
           "thin": false
         },
         "fcf_yield_pct": {
@@ -10297,9 +10326,9 @@
           "n": 58,
           "q1": 0.0,
           "median": 0.4,
-          "q3": 1.33,
+          "q3": 1.32,
           "min": 0.0,
-          "max": 6.01,
+          "max": 5.7,
           "self": 1.733,
           "self_vs_median_pts": 1.33,
           "thin": false
@@ -10486,7 +10515,7 @@
   },
   "gap_risk": {
     "available": true,
-    "generated_at": "2026-12-25T21:44:50.021770+00:00",
+    "generated_at": "2026-12-28T01:08:20.534798+00:00",
     "source_csv": "/home/ibkr/ohlcv-snapshots/ENR_daily_long.csv",
     "input_window": "daily_long (5 ans)",
     "n_sessions": 1274,
@@ -10894,7 +10923,7 @@
   },
   "first_passage_daily": {
     "available": true,
-    "generated_at": "2026-12-25T21:44:52.006554+00:00",
+    "generated_at": "2026-12-28T01:08:22.080105+00:00",
     "ticker": "ENR",
     "source_csv": "ENR_daily_long.csv",
     "n_sessions": 1275,
@@ -23409,13 +23438,13 @@
       },
       "freshness": {
         "last_bar_date": "2026-12-23T00:00:00",
-        "days_since_last_bar": 2,
+        "days_since_last_bar": 5,
         "freshness_status": "fresh",
         "sessions_since_last_bar": 0,
         "last_bar_synthetic": false,
         "last_bar_in_progress": false,
         "freshness_reserve": null,
-        "asof_utc": "2026-12-25T21:45:48.925981+00:00",
+        "asof_utc": "2026-12-28T01:09:02.453170+00:00",
         "venue": "XETRA",
         "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
       },
@@ -23473,13 +23502,13 @@
       },
       "freshness": {
         "last_bar_date": "2026-12-23T16:00:00+00:00",
-        "days_since_last_bar": 2,
+        "days_since_last_bar": 5,
         "freshness_status": "fresh",
         "sessions_since_last_bar": 0,
         "last_bar_synthetic": false,
         "last_bar_in_progress": false,
         "freshness_reserve": null,
-        "asof_utc": "2026-12-25T21:45:48.925981+00:00",
+        "asof_utc": "2026-12-28T01:09:02.453170+00:00",
         "venue": "XETRA",
         "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
       },
@@ -23528,13 +23557,13 @@
       },
       "freshness": {
         "last_bar_date": "2026-12-23T16:00:00+00:00",
-        "days_since_last_bar": 2,
+        "days_since_last_bar": 5,
         "freshness_status": "fresh",
         "sessions_since_last_bar": 0,
         "last_bar_synthetic": false,
         "last_bar_in_progress": false,
         "freshness_reserve": null,
-        "asof_utc": "2026-12-25T21:45:48.925981+00:00",
+        "asof_utc": "2026-12-28T01:09:02.453170+00:00",
         "venue": "XETRA",
         "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
       },
@@ -23760,7 +23789,7 @@
         }
       }
     ],
-    "generated_at": "2026-12-25T21:45:53.147748+00:00",
+    "generated_at": "2026-12-28T01:09:05.848379+00:00",
     "history_file": "data/v3/episodes/ENR_episodes.json"
   },
   "setup": {
@@ -23814,11 +23843,11 @@
       }
     ],
     "counts_by_class": {
-      "20": {
-        "NOISE": 15,
-        "PULLBACK": 14,
-        "CORRECTION": 1,
-        "CAPITULATION": 4
+      "252": {
+        "NOISE": 0,
+        "PULLBACK": 1,
+        "CORRECTION": 0,
+        "CAPITULATION": 1
       },
       "126": {
         "NOISE": 0,
@@ -23826,26 +23855,26 @@
         "CORRECTION": 0,
         "CAPITULATION": 1
       },
+      "20": {
+        "NOISE": 15,
+        "PULLBACK": 14,
+        "CORRECTION": 1,
+        "CAPITULATION": 4
+      },
       "63": {
         "NOISE": 4,
         "PULLBACK": 2,
         "CORRECTION": 1,
         "CAPITULATION": 2
-      },
-      "252": {
-        "NOISE": 0,
-        "PULLBACK": 1,
-        "CORRECTION": 0,
-        "CAPITULATION": 1
       }
     },
-    "generated_at": "2026-12-25T21:45:53.245659+00:00"
+    "generated_at": "2026-12-28T01:09:05.907172+00:00"
   },
   "profiles": {
     "version": "profiles/1.0",
     "provenance": "v3",
     "status": "UNVALIDATED",
-    "generated_at": "2026-12-25T21:38:23.109325+00:00",
+    "generated_at": "2026-12-28T01:04:02.637412+00:00",
     "n_occasions": 429,
     "zones_open_episodes": [],
     "cells_retained": {
