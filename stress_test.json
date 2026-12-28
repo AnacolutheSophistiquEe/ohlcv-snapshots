@@ -1,6 +1,6 @@
 {
   "available": true,
-  "generated_at": "2026-12-28T01:39:36.496613+00:00",
+  "generated_at": "2026-12-28T21:46:59.298701+00:00",
   "weights_eur": {
     "267260": 385.8,
     "326030": 247.15,
@@ -9,7 +9,7 @@
     "CEG": 524.38,
     "COIN": 372.98,
     "ENR": 273.68,
-    "EVT": 399.27,
+    "EVT": 510.69,
     "FIG": 596.2,
     "HOOD": 357.99,
     "IONQ": 260.78,
@@ -25,9 +25,9 @@
     "SMCI": 388.0,
     "SOFI": 149.75,
     "SOI": 220.2,
-    "SRT3": 303.5
+    "SRT3": 607.8
   },
-  "total_notional_eur": 8733.51,
+  "total_notional_eur": 9149.23,
   "capital_total_eur": 2000.0,
   "periods_tested": [
     "Lehman_2008",
@@ -45,16 +45,16 @@
       "end_recovery_date": "2009-09-30",
       "context": "Lehman bankruptcy → S&P -57%, recovery ~12 mois",
       "severity": "extreme",
-      "coverage_pct": 92.8,
-      "coverage_note": "panier RECONSTITUE a 93 % du notionnel a l'ouverture de la periode : les lignes dont la serie DEBUTE plus tard rejoignent le panier en cours de route. Leur arrivee gonfle la valeur du portefeuille sans qu'aucun gain n'ait ete realise, ce qui DEFORME le drawdown (mesure contre la valeur initiale). Le chiffre ci-dessous n'est donc pas le drawdown qu'aurait subi le portefeuille ACTUEL. Remplacement prevu : `portfolio_stress()` (chantier B2), qui propage un choc par les betas au lieu de rejouer les prix ligne a ligne.",
-      "portfolio_initial_eur": 8100.56,
+      "coverage_pct": 82.3,
+      "coverage_note": "panier RECONSTITUE a 82 % du notionnel a l'ouverture de la periode : les lignes dont la serie DEBUTE plus tard rejoignent le panier en cours de route. Leur arrivee gonfle la valeur du portefeuille sans qu'aucun gain n'ait ete realise, ce qui DEFORME le drawdown (mesure contre la valeur initiale). Le chiffre ci-dessous n'est donc pas le drawdown qu'aurait subi le portefeuille ACTUEL. Remplacement prevu : `portfolio_stress()` (chantier B2), qui propage un choc par les betas au lieu de rejouer les prix ligne a ligne.",
+      "portfolio_initial_eur": 7531.08,
       "portfolio_min_eur": 609.37,
-      "portfolio_final_eur": 8537.7,
-      "max_dd_panel_pct": -92.48,
-      "final_pnl_pct": 5.4,
-      "recovery_sessions": 233,
+      "portfolio_final_eur": 8033.32,
+      "max_dd_panel_pct": -91.91,
+      "final_pnl_pct": 6.67,
+      "recovery_sessions": 229,
       "recovered_within_window": true,
-      "pct_time_in_drawdown": 88.5,
+      "pct_time_in_drawdown": 86.3,
       "best_ticker": "267260",
       "worst_ticker": "SOFI",
       "proxies_used": [
@@ -79,19 +79,9 @@
           "reason": "IPO posterieure au debut de la periode"
         },
         {
-          "original": "COIN",
-          "proxy": "^GSPC",
-          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
-        },
-        {
           "original": "ENR",
           "proxy": "^GDAXI",
           "reason": "IPO posterieure au debut de la periode"
-        },
-        {
-          "original": "FIG",
-          "proxy": "^GSPC",
-          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
         },
         {
           "original": "HOOD",
@@ -99,14 +89,14 @@
           "reason": "IPO posterieure au debut de la periode"
         },
         {
-          "original": "IONQ",
-          "proxy": "ARKQ",
-          "reason": "IPO posterieure au debut de la periode"
+          "original": "HOOD",
+          "proxy": "^GSPC",
+          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
         },
         {
           "original": "IONQ",
-          "proxy": "^GSPC",
-          "reason": "aucun historique sur la periode — remplace par l'indice de sa place (approximation assumee)"
+          "proxy": "ARKQ",
+          "reason": "IPO posterieure au debut de la periode"
         },
         {
           "original": "IS0E",
@@ -149,7 +139,14 @@
           "reason": "IPO posterieure au debut de la periode"
         }
       ],
-      "fetch_errors": [],
+      "fetch_errors": [
+        {
+          "ticker": "COIN",
+          "error": "empty data",
+          "fallback_tried": "^GSPC",
+          "fallback_error": "empty data"
+        }
+      ],
       "tickers_perf": {
         "267260": {
           "proxy_used": "^KS11",
@@ -191,61 +188,53 @@
           "max_dd_pct": -34.02,
           "final_pnl_pct": -11.54
         },
-        "COIN": {
-          "proxy_used": "^GSPC",
-          "initial_value_eur": 372.98,
-          "min_value_eur": 211.56,
-          "final_value_eur": 331.67,
-          "max_dd_pct": -43.28,
-          "final_pnl_pct": -11.07
-        },
         "ENR": {
           "proxy_used": "^GDAXI",
           "initial_value_eur": 273.68,
-          "min_value_eur": 165.47,
-          "final_value_eur": 257.86,
-          "max_dd_pct": -39.54,
-          "final_pnl_pct": -5.78
+          "min_value_eur": 155.24,
+          "final_value_eur": 243.37,
+          "max_dd_pct": -43.28,
+          "final_pnl_pct": -11.07
         },
         "EVT": {
           "proxy_used": null,
-          "initial_value_eur": 399.27,
-          "min_value_eur": 171.56,
-          "final_value_eur": 492.85,
+          "initial_value_eur": 510.69,
+          "min_value_eur": 308.76,
+          "final_value_eur": 481.16,
+          "max_dd_pct": -39.54,
+          "final_pnl_pct": -5.78
+        },
+        "FIG": {
+          "proxy_used": null,
+          "initial_value_eur": 596.2,
+          "min_value_eur": 256.18,
+          "final_value_eur": 735.93,
           "max_dd_pct": -57.03,
           "final_pnl_pct": 23.44
         },
-        "FIG": {
+        "HOOD": {
           "proxy_used": "^GSPC",
-          "initial_value_eur": 596.2,
-          "min_value_eur": 338.18,
-          "final_value_eur": 530.17,
+          "initial_value_eur": 357.99,
+          "min_value_eur": 203.06,
+          "final_value_eur": 318.34,
           "max_dd_pct": -43.28,
           "final_pnl_pct": -11.07
         },
-        "HOOD": {
-          "proxy_used": "IAI",
-          "initial_value_eur": 357.99,
-          "min_value_eur": 181.4,
-          "final_value_eur": 385.55,
+        "IONQ": {
+          "proxy_used": "ARKQ",
+          "initial_value_eur": 260.78,
+          "min_value_eur": 132.14,
+          "final_value_eur": 280.85,
           "max_dd_pct": -49.33,
           "final_pnl_pct": 7.7
         },
-        "IONQ": {
-          "proxy_used": "^GSPC",
-          "initial_value_eur": 260.78,
-          "min_value_eur": 147.92,
-          "final_value_eur": 231.9,
-          "max_dd_pct": -43.28,
-          "final_pnl_pct": -11.07
-        },
         "IS0E": {
           "proxy_used": "^GDAXI",
-          "initial_value_eur": 612.22,
-          "min_value_eur": 370.15,
-          "final_value_eur": 576.82,
-          "max_dd_pct": -39.54,
-          "final_pnl_pct": -5.78
+          "initial_value_eur": NaN,
+          "min_value_eur": NaN,
+          "final_value_eur": NaN,
+          "max_dd_pct": NaN,
+          "final_pnl_pct": NaN
         },
         "LRCX": {
           "proxy_used": null,
@@ -337,9 +326,9 @@
         },
         "SRT3": {
           "proxy_used": null,
-          "initial_value_eur": 303.5,
-          "min_value_eur": 115.71,
-          "final_value_eur": 242.13,
+          "initial_value_eur": 607.8,
+          "min_value_eur": 231.72,
+          "final_value_eur": 484.9,
           "max_dd_pct": -61.88,
           "final_pnl_pct": -20.22
         }
@@ -355,11 +344,11 @@
       "severity": "severe_fast",
       "coverage_pct": 100.0,
       "coverage_note": null,
-      "portfolio_initial_eur": 8733.51,
+      "portfolio_initial_eur": 9149.23,
       "portfolio_min_eur": 476.59,
-      "portfolio_final_eur": 10221.5,
-      "max_dd_panel_pct": -94.54,
-      "final_pnl_pct": 17.04,
+      "portfolio_final_eur": 10759.35,
+      "max_dd_panel_pct": -94.79,
+      "final_pnl_pct": 17.6,
       "recovery_sessions": 94,
       "recovered_within_window": true,
       "pct_time_in_drawdown": 73.6,
@@ -492,9 +481,9 @@
         },
         "EVT": {
           "proxy_used": null,
-          "initial_value_eur": 399.27,
-          "min_value_eur": 284.28,
-          "final_value_eur": 331.58,
+          "initial_value_eur": 510.69,
+          "min_value_eur": 363.61,
+          "final_value_eur": 424.12,
           "max_dd_pct": -28.8,
           "final_pnl_pct": -16.95
         },
@@ -620,9 +609,9 @@
         },
         "SRT3": {
           "proxy_used": null,
-          "initial_value_eur": 303.5,
-          "min_value_eur": 220.29,
-          "final_value_eur": 444.15,
+          "initial_value_eur": 607.8,
+          "min_value_eur": 441.16,
+          "final_value_eur": 889.48,
           "max_dd_pct": -27.42,
           "final_pnl_pct": 46.34
         }
@@ -636,16 +625,16 @@
       "end_recovery_date": "2024-01-19",
       "context": "Fed hikes + inflation → S&P -25% sur 10 mois, recovery 15 mois",
       "severity": "long",
-      "coverage_pct": 92.8,
+      "coverage_pct": 93.1,
       "coverage_note": "panier RECONSTITUE a 93 % du notionnel a l'ouverture de la periode : les lignes dont la serie DEBUTE plus tard rejoignent le panier en cours de route. Leur arrivee gonfle la valeur du portefeuille sans qu'aucun gain n'ait ete realise, ce qui DEFORME le drawdown (mesure contre la valeur initiale). Le chiffre ci-dessous n'est donc pas le drawdown qu'aurait subi le portefeuille ACTUEL. Remplacement prevu : `portfolio_stress()` (chantier B2), qui propage un choc par les betas au lieu de rejouer les prix ligne a ligne.",
-      "portfolio_initial_eur": 8100.56,
+      "portfolio_initial_eur": 8516.28,
       "portfolio_min_eur": 633.5,
-      "portfolio_final_eur": 10408.27,
-      "max_dd_panel_pct": -92.18,
-      "final_pnl_pct": 28.49,
+      "portfolio_final_eur": 10601.43,
+      "max_dd_panel_pct": -92.56,
+      "final_pnl_pct": 24.48,
       "recovery_sessions": 1,
       "recovered_within_window": true,
-      "pct_time_in_drawdown": 69.4,
+      "pct_time_in_drawdown": 69.7,
       "best_ticker": "CEG",
       "worst_ticker": "ALCPB",
       "proxies_used": [
@@ -735,9 +724,9 @@
         },
         "EVT": {
           "proxy_used": null,
-          "initial_value_eur": 399.27,
-          "min_value_eur": 139.69,
-          "final_value_eur": 139.69,
+          "initial_value_eur": 510.69,
+          "min_value_eur": 178.67,
+          "final_value_eur": 178.67,
           "max_dd_pct": -65.01,
           "final_pnl_pct": -65.01
         },
@@ -863,9 +852,9 @@
         },
         "SRT3": {
           "proxy_used": null,
-          "initial_value_eur": 303.5,
-          "min_value_eur": 112.65,
-          "final_value_eur": 153.77,
+          "initial_value_eur": 607.8,
+          "min_value_eur": 225.6,
+          "final_value_eur": 307.94,
           "max_dd_pct": -62.88,
           "final_pnl_pct": -49.33
         }
@@ -879,13 +868,13 @@
       "end_recovery_date": "2019-04-12",
       "context": "Powell pivot tardif → S&P -20% en 12 semaines, recovery 4 mois",
       "severity": "moderate",
-      "coverage_pct": 72.9,
-      "coverage_note": "panier RECONSTITUE a 73 % du notionnel a l'ouverture de la periode : les lignes dont la serie DEBUTE plus tard rejoignent le panier en cours de route. Leur arrivee gonfle la valeur du portefeuille sans qu'aucun gain n'ait ete realise, ce qui DEFORME le drawdown (mesure contre la valeur initiale). Le chiffre ci-dessous n'est donc pas le drawdown qu'aurait subi le portefeuille ACTUEL. Remplacement prevu : `portfolio_stress()` (chantier B2), qui propage un choc par les betas au lieu de rejouer les prix ligne a ligne.",
+      "coverage_pct": 69.6,
+      "coverage_note": "panier RECONSTITUE a 70 % du notionnel a l'ouverture de la periode : les lignes dont la serie DEBUTE plus tard rejoignent le panier en cours de route. Leur arrivee gonfle la valeur du portefeuille sans qu'aucun gain n'ait ete realise, ce qui DEFORME le drawdown (mesure contre la valeur initiale). Le chiffre ci-dessous n'est donc pas le drawdown qu'aurait subi le portefeuille ACTUEL. Remplacement prevu : `portfolio_stress()` (chantier B2), qui propage un choc par les betas au lieu de rejouer les prix ligne a ligne.",
       "portfolio_initial_eur": 6368.45,
-      "portfolio_min_eur": 3093.33,
-      "portfolio_final_eur": 8915.05,
-      "max_dd_panel_pct": -51.43,
-      "final_pnl_pct": 39.99,
+      "portfolio_min_eur": 3457.61,
+      "portfolio_final_eur": 9416.09,
+      "max_dd_panel_pct": -45.71,
+      "final_pnl_pct": 47.86,
       "recovery_sessions": 1,
       "recovered_within_window": true,
       "pct_time_in_drawdown": 5.2,
@@ -1018,9 +1007,9 @@
         },
         "EVT": {
           "proxy_used": null,
-          "initial_value_eur": 399.27,
-          "min_value_eur": 344.66,
-          "final_value_eur": 522.06,
+          "initial_value_eur": 510.69,
+          "min_value_eur": 440.84,
+          "final_value_eur": 667.75,
           "max_dd_pct": -13.68,
           "final_pnl_pct": 30.75
         },
@@ -1146,9 +1135,9 @@
         },
         "SRT3": {
           "proxy_used": null,
-          "initial_value_eur": 303.5,
-          "min_value_eur": 229.72,
-          "final_value_eur": 354.42,
+          "initial_value_eur": 607.8,
+          "min_value_eur": 460.05,
+          "final_value_eur": 709.78,
           "max_dd_pct": -24.31,
           "final_pnl_pct": 16.78
         }
@@ -1164,11 +1153,11 @@
       "severity": "mild",
       "coverage_pct": 100.0,
       "coverage_note": null,
-      "portfolio_initial_eur": 8733.51,
-      "portfolio_min_eur": 7696.76,
-      "portfolio_final_eur": 8902.79,
-      "max_dd_panel_pct": -11.87,
-      "final_pnl_pct": 1.94,
+      "portfolio_initial_eur": 9149.23,
+      "portfolio_min_eur": 8080.3,
+      "portfolio_final_eur": 9256.78,
+      "max_dd_panel_pct": -11.68,
+      "final_pnl_pct": 1.18,
       "recovery_sessions": 14,
       "recovered_within_window": true,
       "pct_time_in_drawdown": 83.3,
@@ -1241,9 +1230,9 @@
         },
         "EVT": {
           "proxy_used": null,
-          "initial_value_eur": 399.27,
-          "min_value_eur": 241.3,
-          "final_value_eur": 268.55,
+          "initial_value_eur": 510.69,
+          "min_value_eur": 308.64,
+          "final_value_eur": 343.49,
           "max_dd_pct": -39.56,
           "final_pnl_pct": -32.74
         },
@@ -1369,9 +1358,9 @@
         },
         "SRT3": {
           "proxy_used": null,
-          "initial_value_eur": 303.5,
-          "min_value_eur": 271.96,
-          "final_value_eur": 278.31,
+          "initial_value_eur": 607.8,
+          "min_value_eur": 544.64,
+          "final_value_eur": 557.36,
           "max_dd_pct": -10.39,
           "final_pnl_pct": -8.3
         }
@@ -1381,22 +1370,22 @@
   "panel_summary": {
     "n_periods_ok": 5,
     "n_periods_total": 5,
-    "coverage_min_pct": 72.9,
+    "coverage_min_pct": 69.6,
     "periods_low_coverage": [
       "Lehman_2008",
       "2022_selloff",
       "Q4_2018_Powell_pivot"
     ],
     "coverage_caveat": "certaines periodes n'ouvrent qu'avec une partie du notionnel : les lignes dont la serie debute plus tard rejoignent le panier en cours de periode, ce qui DEFORME le drawdown (mesure contre la valeur initiale). Ces periodes ne decrivent pas le portefeuille actuel et la moyenne en herite. A remplacer par `portfolio_stress()` (chantier B2) : propager un choc par les betas plutot que rejouer les prix ligne a ligne rend le probleme sans objet.",
-    "max_dd_avg_pct": -68.5,
-    "max_dd_median_pct": -92.18,
-    "max_dd_worst_pct": -94.54,
-    "recovery_sessions_avg": 69,
+    "max_dd_avg_pct": -67.33,
+    "max_dd_median_pct": -91.91,
+    "max_dd_worst_pct": -94.79,
+    "recovery_sessions_avg": 68,
     "recovery_sessions_median": 14,
-    "recovery_sessions_worst": 233,
+    "recovery_sessions_worst": 229,
     "n_recovered_within_window": 5,
     "prob_severe_event_5y_base_rate": 0.35,
-    "resilience_score": 2.9
+    "resilience_score": 2.92
   },
   "proxies_legend": {
     "IONQ": "ARKQ (used for periods before 2021-10-01)",
