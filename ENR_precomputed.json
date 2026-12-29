@@ -6,11 +6,11 @@
     "exchange": "XETRA",
     "currency": "EUR",
     "isin": "DE000ENER6Y0",
-    "generated_at": "2026-12-28T21:46:41.821878+00:00",
+    "generated_at": "2026-12-29T01:07:56.637026+00:00",
     "schema_version": "2.1",
     "pipeline_version": "2.1",
     "commit": "e2bb87d8601e+",
-    "run_id": "20261228T214507Z-620685",
+    "run_id": "20261229T010659Z-709348",
     "source": "yfinance via fetch_local",
     "timeframes": [
       "daily",
@@ -1525,34 +1525,34 @@
   "relative_strength": {
     "ticker": "ENR",
     "benchmark": "GDAXI",
-    "n_common_dates": 254,
+    "n_common_dates": 253,
     "relative_perf_pct": {
-      "1M": 15.44,
-      "3M": -6.44,
-      "6M": -21.28,
-      "1Y": 6.92
+      "1M": 10.94,
+      "3M": -7.57,
+      "6M": -22.71,
+      "1Y": 5.92
     },
     "perf_breakdown": {
       "1M": {
-        "asset": 22.53,
-        "benchmark": 7.09
+        "asset": 16.08,
+        "benchmark": 5.15
       },
       "3M": {
-        "asset": -2.19,
-        "benchmark": 4.26
+        "asset": -4.04,
+        "benchmark": 3.53
       },
       "6M": {
-        "asset": -15.64,
-        "benchmark": 5.65
+        "asset": -17.47,
+        "benchmark": 5.24
       },
       "1Y": {
-        "asset": 14.94,
-        "benchmark": 8.02
+        "asset": 13.95,
+        "benchmark": 8.03
       }
     },
-    "z_score_1y_daily_relative": 0.02,
+    "z_score_1y_daily_relative": 0.59,
     "price_ratio_trend_60d": "falling",
-    "interpretation": "outperform fort 1M (+15.4%); ratio actif/benchmark en baisse 60d"
+    "interpretation": "outperform fort 1M (+10.9%); ratio actif/benchmark en baisse 60d"
   },
   "ta_score": {
     "score": 6,
@@ -1823,7 +1823,7 @@
           "placement": "ecart_minimal",
           "level_price": null,
           "beyond_band95": false,
-          "p_touch": 0.2854,
+          "p_touch": 0.2853,
           "p_touch_ref": "entry_mid",
           "distance_pct": 1.64
         },
@@ -1900,7 +1900,7 @@
           "placement": "ecart_minimal",
           "level_price": null,
           "beyond_band95": false,
-          "p_touch": 0.1173,
+          "p_touch": 0.1174,
           "p_touch_ref": "entry_mid",
           "distance_pct": 7.37
         },
@@ -1913,7 +1913,7 @@
           "placement": "ecart_minimal",
           "level_price": null,
           "beyond_band95": true,
-          "p_touch": 0.1173,
+          "p_touch": 0.1174,
           "p_touch_ref": "entry_mid",
           "distance_pct": 11.06
         }
@@ -1951,7 +1951,7 @@
           "placement": "ecart_minimal",
           "level_price": null,
           "beyond_band95": false,
-          "p_touch": 0.5269,
+          "p_touch": 0.527,
           "p_touch_ref": "entry_mid",
           "distance_pct": 5.23
         },
@@ -1977,7 +1977,7 @@
           "placement": "ecart_minimal",
           "level_price": null,
           "beyond_band95": true,
-          "p_touch": 0.0619,
+          "p_touch": 0.062,
           "p_touch_ref": "entry_mid",
           "distance_pct": 15.69
         }
@@ -2524,7 +2524,7 @@
   },
   "intraday_5s": {
     "available": true,
-    "generated_at": "2026-12-28T21:45:58.669170+00:00",
+    "generated_at": "2026-12-29T01:07:30.174957+00:00",
     "n_sessions": 125,
     "sessions_distinct": 125,
     "regime_window": "recent",
@@ -8495,7 +8495,7 @@
   },
   "empirical_fp_daily": {
     "available": true,
-    "generated_at": "2026-12-28T21:45:33.702031+00:00",
+    "generated_at": "2026-12-29T01:07:14.822138+00:00",
     "method": "premier passage empirique sur barres journalieres, echelle de sortie 1/3-1/3-1/3, ambiguite intra-barre resolue au STOP (conservateur)",
     "min_neff": 30.0,
     "halflife_sessions": 500.0,
@@ -8777,7 +8777,7 @@
   },
   "upcoming_events": {
     "available": true,
-    "generated_at": "2026-12-28T21:46:11.892328+00:00",
+    "generated_at": "2026-12-29T01:07:38.027225+00:00",
     "ticker": "ENR",
     "horizons_days": {
       "intraday": 2,
@@ -8790,6 +8790,22 @@
         "date": "2026-12-30",
         "type": "macro",
         "label": "US FOMC Meeting Minutes",
+        "importance": "medium",
+        "sessions_to_event": 1,
+        "calendar_days": 1,
+        "in_plan_horizon": [
+          "intraday",
+          "swing",
+          "deep"
+        ],
+        "impact": "rates_sensitive",
+        "ticker_specific": false,
+        "recommendation": null
+      },
+      {
+        "date": "2026-12-31",
+        "type": "macro",
+        "label": "US Initial Jobless Claims (weekly)",
         "importance": "medium",
         "sessions_to_event": 1,
         "calendar_days": 2,
@@ -8805,26 +8821,12 @@
       {
         "date": "2026-12-31",
         "type": "macro",
-        "label": "US Initial Jobless Claims (weekly)",
-        "importance": "medium",
-        "sessions_to_event": 2,
-        "calendar_days": 3,
-        "in_plan_horizon": [
-          "swing",
-          "deep"
-        ],
-        "impact": "rates_sensitive",
-        "ticker_specific": false,
-        "recommendation": null
-      },
-      {
-        "date": "2026-12-31",
-        "type": "macro",
         "label": "US Continuing Jobless Claims (weekly, insured unemployment)",
         "importance": "low",
-        "sessions_to_event": 2,
-        "calendar_days": 3,
+        "sessions_to_event": 1,
+        "calendar_days": 2,
         "in_plan_horizon": [
+          "intraday",
           "swing",
           "deep"
         ],
@@ -8837,9 +8839,10 @@
         "type": "macro",
         "label": "US ISM Manufacturing PMI",
         "importance": "medium",
-        "sessions_to_event": 6,
-        "calendar_days": 8,
+        "sessions_to_event": 5,
+        "calendar_days": 7,
         "in_plan_horizon": [
+          "swing",
           "deep"
         ],
         "impact": "macro_broad",
@@ -8851,9 +8854,10 @@
         "type": "macro",
         "label": "US JOLTS (Job Openings and Labor Turnover)",
         "importance": "medium",
-        "sessions_to_event": 6,
-        "calendar_days": 8,
+        "sessions_to_event": 5,
+        "calendar_days": 7,
         "in_plan_horizon": [
+          "swing",
           "deep"
         ],
         "impact": "macro_broad",
@@ -8865,9 +8869,10 @@
         "type": "macro",
         "label": "German HICP Flash (inflation estimate)",
         "importance": "high",
-        "sessions_to_event": 6,
-        "calendar_days": 8,
+        "sessions_to_event": 5,
+        "calendar_days": 7,
         "in_plan_horizon": [
+          "swing",
           "deep"
         ],
         "impact": "macro_broad",
@@ -8878,6 +8883,48 @@
         "date": "2027-01-06",
         "type": "macro",
         "label": "US ADP National Employment Report",
+        "importance": "medium",
+        "sessions_to_event": 6,
+        "calendar_days": 8,
+        "in_plan_horizon": [
+          "deep"
+        ],
+        "impact": "macro_broad",
+        "ticker_specific": false,
+        "recommendation": null
+      },
+      {
+        "date": "2027-01-07",
+        "type": "macro",
+        "label": "US Initial Jobless Claims (weekly)",
+        "importance": "medium",
+        "sessions_to_event": 6,
+        "calendar_days": 9,
+        "in_plan_horizon": [
+          "deep"
+        ],
+        "impact": "rates_sensitive",
+        "ticker_specific": false,
+        "recommendation": null
+      },
+      {
+        "date": "2027-01-07",
+        "type": "macro",
+        "label": "US Continuing Jobless Claims (weekly, insured unemployment)",
+        "importance": "low",
+        "sessions_to_event": 6,
+        "calendar_days": 9,
+        "in_plan_horizon": [
+          "deep"
+        ],
+        "impact": "rates_sensitive",
+        "ticker_specific": false,
+        "recommendation": null
+      },
+      {
+        "date": "2027-01-07",
+        "type": "macro",
+        "label": "US ISM Services PMI",
         "importance": "medium",
         "sessions_to_event": 6,
         "calendar_days": 9,
@@ -8891,52 +8938,10 @@
       {
         "date": "2027-01-07",
         "type": "macro",
-        "label": "US Initial Jobless Claims (weekly)",
-        "importance": "medium",
-        "sessions_to_event": 7,
-        "calendar_days": 10,
-        "in_plan_horizon": [
-          "deep"
-        ],
-        "impact": "rates_sensitive",
-        "ticker_specific": false,
-        "recommendation": null
-      },
-      {
-        "date": "2027-01-07",
-        "type": "macro",
-        "label": "US Continuing Jobless Claims (weekly, insured unemployment)",
-        "importance": "low",
-        "sessions_to_event": 7,
-        "calendar_days": 10,
-        "in_plan_horizon": [
-          "deep"
-        ],
-        "impact": "rates_sensitive",
-        "ticker_specific": false,
-        "recommendation": null
-      },
-      {
-        "date": "2027-01-07",
-        "type": "macro",
-        "label": "US ISM Services PMI",
-        "importance": "medium",
-        "sessions_to_event": 7,
-        "calendar_days": 10,
-        "in_plan_horizon": [
-          "deep"
-        ],
-        "impact": "macro_broad",
-        "ticker_specific": false,
-        "recommendation": null
-      },
-      {
-        "date": "2027-01-07",
-        "type": "macro",
         "label": "US International Trade Balance (goods & services)",
         "importance": "low",
-        "sessions_to_event": 7,
-        "calendar_days": 10,
+        "sessions_to_event": 6,
+        "calendar_days": 9,
         "in_plan_horizon": [
           "deep"
         ],
@@ -8949,8 +8954,8 @@
         "type": "macro",
         "label": "US Employment Situation (NFP / unemployment / earnings)",
         "importance": "high",
-        "sessions_to_event": 8,
-        "calendar_days": 11,
+        "sessions_to_event": 7,
+        "calendar_days": 10,
         "in_plan_horizon": [
           "deep"
         ],
@@ -8963,8 +8968,8 @@
         "type": "macro",
         "label": "US University of Michigan Consumer Sentiment (prelim + final)",
         "importance": "medium",
-        "sessions_to_event": 8,
-        "calendar_days": 11,
+        "sessions_to_event": 7,
+        "calendar_days": 10,
         "in_plan_horizon": [
           "deep"
         ],
@@ -9390,10 +9395,10 @@
   },
   "factor_attribution": {
     "available": true,
-    "generated_at": "2026-12-28T21:46:09.686022+00:00",
+    "generated_at": "2026-12-29T01:07:36.811821+00:00",
     "ticker": "ENR",
     "window_sessions": 60,
-    "n_observations_aligned": 59,
+    "n_observations_aligned": 58,
     "model": "OLS avec intercept sur log-returns daily (stepwise VIF<=10)",
     "factor_sources_used": [
       "market=EWG",
@@ -9420,33 +9425,33 @@
     "multicollinearity_diagnostics": {
       "vif_initial": {
         "market": 4.52,
-        "sector": 2.33,
-        "momentum": 9.74,
-        "quality": 34.02,
-        "value": 43.3,
-        "growth": 26.81,
+        "sector": 2.35,
+        "momentum": 9.92,
+        "quality": 34.84,
+        "value": 43.5,
+        "growth": 27.61,
         "low_vol": 14.26
       },
       "vif_threshold": 10.0,
       "dropped_factors": [
-        "value (VIF 43.3)",
-        "growth (VIF 21.4)"
+        "value (VIF 43.5)",
+        "growth (VIF 22.0)"
       ],
       "dropped_factors_detail": [
         {
           "factor": "value",
-          "vif": 43.3
+          "vif": 43.5
         },
         {
           "factor": "growth",
-          "vif": 21.43
+          "vif": 21.96
         }
       ],
       "vif_after_stepwise": {
-        "market": 2.68,
+        "market": 2.71,
         "sector": 1.96,
         "momentum": 2.52,
-        "quality": 9.44,
+        "quality": 9.46,
         "low_vol": 5.83
       },
       "condition_number": 12.0,
@@ -9461,25 +9466,25 @@
     },
     "regression": {
       "betas": {
-        "market": 0.6181,
-        "sector": 0.1902,
-        "momentum": 1.2631,
-        "quality": -0.4277,
-        "low_vol": -1.3502
+        "market": 0.6356,
+        "sector": 0.1896,
+        "momentum": 1.2641,
+        "quality": -0.4426,
+        "low_vol": -1.3505
       },
       "t_stats": {
-        "market": 1.535,
-        "sector": 1.157,
-        "momentum": 6.301,
-        "quality": -0.541,
-        "low_vol": -1.583
+        "market": 1.554,
+        "sector": 1.144,
+        "momentum": 6.253,
+        "quality": -0.555,
+        "low_vol": -1.57
       },
       "p_values": {
-        "market": 0.13061,
-        "sector": 0.25241,
+        "market": 0.12632,
+        "sector": 0.25806,
         "momentum": 0.0,
-        "quality": 0.59052,
-        "low_vol": 0.11941
+        "quality": 0.58146,
+        "low_vol": 0.12248
       },
       "significance": {
         "market": "ns",
@@ -9497,74 +9502,74 @@
       },
       "n_significant_factors": 1,
       "significance_threshold": 0.05,
-      "r_squared": 0.614,
+      "r_squared": 0.615,
       "adj_r_squared": 0.578,
-      "alpha_daily_pct": 0.3829,
-      "alpha_t_stat": 1.162,
-      "alpha_p_value": 0.25035,
+      "alpha_daily_pct": 0.3682,
+      "alpha_t_stat": 1.099,
+      "alpha_p_value": 0.27684,
       "alpha_significant": false
     },
     "return_attribution_30d": {
       "window_sessions": 30,
-      "total_return_pct": -0.232,
+      "total_return_pct": 9.308,
       "contribution_by_factor": {
-        "market": -3.923,
-        "sector": -2.692,
-        "momentum": -3.193,
-        "quality": 1.589,
-        "low_vol": 1.964
+        "market": -3.436,
+        "sector": -2.458,
+        "momentum": 1.452,
+        "quality": 1.234,
+        "low_vol": 0.611
       },
       "contribution_by_factor_significant": {
         "market": 0.0,
         "sector": 0.0,
-        "momentum": -3.193,
+        "momentum": 1.452,
         "quality": 0.0,
         "low_vol": 0.0
       },
-      "alpha_contribution_pct": 11.488,
-      "idiosyncratic_pct": -5.465,
-      "idiosyncratic_share": 0.386
+      "alpha_contribution_pct": 11.045,
+      "idiosyncratic_pct": 0.86,
+      "idiosyncratic_share": 0.385
     },
     "stacked_bar_segments": [
       {
         "name": "market",
-        "contribution_pct": -3.923,
+        "contribution_pct": -3.436,
         "significant": false,
-        "p_value": 0.13061,
-        "share": 0.1294
+        "p_value": 0.12632,
+        "share": 0.1629
       },
       {
         "name": "sector",
-        "contribution_pct": -2.692,
+        "contribution_pct": -2.458,
         "significant": false,
-        "p_value": 0.25241,
-        "share": 0.0888
+        "p_value": 0.25806,
+        "share": 0.1165
       },
       {
         "name": "momentum",
-        "contribution_pct": -3.193,
+        "contribution_pct": 1.452,
         "significant": true,
         "p_value": 0.0,
-        "share": 0.1053
+        "share": 0.0688
       },
       {
         "name": "quality",
-        "contribution_pct": 1.589,
+        "contribution_pct": 1.234,
         "significant": false,
-        "p_value": 0.59052,
-        "share": 0.0524
+        "p_value": 0.58146,
+        "share": 0.0585
       },
       {
         "name": "low_vol",
-        "contribution_pct": 1.964,
+        "contribution_pct": 0.611,
         "significant": false,
-        "p_value": 0.11941,
-        "share": 0.0648
+        "p_value": 0.12248,
+        "share": 0.029
       },
       {
         "name": "idiosyncratic",
-        "contribution_pct": -5.465,
-        "share": 0.1803
+        "contribution_pct": 0.86,
+        "share": 0.0408
       }
     ],
     "flags": {
@@ -9596,7 +9601,7 @@
   },
   "fundamentals": {
     "available": true,
-    "generated_at": "2026-12-28T21:46:05.407506+00:00",
+    "generated_at": "2026-12-29T01:07:34.308416+00:00",
     "ticker": "ENR",
     "yahoo": "ENR.DE",
     "source": "yfinance.Ticker.info",
@@ -9620,7 +9625,7 @@
       "market_cap": 115770392576.0,
       "market_cap_musd": 115770.39,
       "market_cap_str": "115.77 Md EUR",
-      "enterprise_value": 107292860416.0,
+      "enterprise_value": 108099395584.0,
       "shares_outstanding": 840133470.0,
       "float_shares": 768411276.0,
       "free_float_pct": 91.5,
@@ -9650,7 +9655,7 @@
       "net_debt": -8180999680.0,
       "net_debt_str": "-8.18 Md EUR",
       "net_debt_ebitda": -1.26,
-      "ebitda_implied": 6479820051.697065,
+      "ebitda_implied": 6480002133.077569,
       "debt_to_equity": 25.4,
       "current_ratio": 0.89,
       "quick_ratio": 0.59,
@@ -9676,11 +9681,11 @@
       "statements_note": "3 champs repris des etats financiers (exercice clos 2026-09-30), `.info` ne les publiant pas pour cette place"
     },
     "valuation": {
-      "ev_ebitda_ttm": 16.56,
+      "ev_ebitda_ttm": 16.68,
       "ev_definition": "enterpriseValue du fournisseur : capitalisation + dette totale Y COMPRIS obligations locatives - tresorerie et placements court terme",
       "earnings_metric": "EBITDA TTM du fournisseur (apres loyers)",
       "leases_treatment": "loyers dans l'EV mais PAS reintegres a l'EBITDA : le multiple est sureleve pour un gros locataire ; apparier EV ajuste <-> EBITDAR, ou EV hors loyers <-> EBITDA",
-      "ev_revenue_ttm": 2.42,
+      "ev_revenue_ttm": 2.44,
       "ps_ttm": 2.62,
       "pe_trailing": 31.53,
       "pe_fwd": 15.26,
@@ -9728,9 +9733,9 @@
     "portfolio_fit": {
       "beta": 1.14,
       "beta_ref": "EWG",
-      "beta_days": 490,
+      "beta_days": 489,
       "correlation": 0.4,
-      "correlation_note": "correlation 0.40 avec EWG sur 490 seances"
+      "correlation_note": "correlation 0.40 avec EWG sur 489 seances"
     },
     "valuation_history": {
       "available": true,
@@ -10076,7 +10081,7 @@
       },
       {
         "field": "valuation.ev_ebitda_ttm",
-        "value": 16.56,
+        "value": 16.68,
         "from": "fundamentals.valuation.ev_ebitda_ttm"
       },
       {
@@ -10196,7 +10201,7 @@
       },
       {
         "field": "portfolio_fit.correlation_note",
-        "value": "correlation 0.40 avec EWG sur 490 seances",
+        "value": "correlation 0.40 avec EWG sur 489 seances",
         "from": "fundamentals.portfolio_fit.correlation_note"
       }
     ],
@@ -10210,7 +10215,7 @@
       "scope": "univers suivi par le pipeline",
       "not_market_median": "mediane des titres SUIVIS par ce pipeline dans le meme secteur Yahoo — PAS une mediane de marche, de secteur GICS complet ni d'indice",
       "sector": "Industrials",
-      "aggregate_generated_at": "2026-12-28T21:39:07.090534+00:00",
+      "aggregate_generated_at": "2026-12-29T01:03:24.095783+00:00",
       "aggregate_file": "sector_multiples.json",
       "aggregate_age_days": 0.0,
       "n_titles": 58,
@@ -10220,7 +10225,7 @@
           "n": 33,
           "q1": 22.18,
           "median": 27.63,
-          "q3": 35.57,
+          "q3": 35.53,
           "min": 8.82,
           "max": 674.57,
           "self": 31.53,
@@ -10231,7 +10236,7 @@
           "n": 47,
           "q1": 14.16,
           "median": 18.71,
-          "q3": 26.29,
+          "q3": 26.27,
           "min": 6.7,
           "max": 788.49,
           "self": 15.26,
@@ -10242,11 +10247,11 @@
           "n": 45,
           "q1": 12.8,
           "median": 17.91,
-          "q3": 21.55,
+          "q3": 21.31,
           "min": 1.07,
           "max": 175.23,
-          "self": 16.56,
-          "self_vs_median_pct": -7.5,
+          "self": 16.68,
+          "self_vs_median_pct": -6.9,
           "thin": false
         },
         "ev_revenue_ttm": {
@@ -10256,15 +10261,15 @@
           "q3": 4.65,
           "min": 0.48,
           "max": 99.18,
-          "self": 2.42,
-          "self_vs_median_pct": -29.9,
+          "self": 2.44,
+          "self_vs_median_pct": -29.3,
           "thin": false
         },
         "ps_ttm": {
           "n": 58,
           "q1": 1.65,
           "median": 3.12,
-          "q3": 4.71,
+          "q3": 4.7,
           "min": 0.52,
           "max": 455.85,
           "self": 2.62,
@@ -10486,7 +10491,7 @@
   },
   "gap_risk": {
     "available": true,
-    "generated_at": "2026-12-28T21:45:30.708287+00:00",
+    "generated_at": "2026-12-29T01:07:13.020018+00:00",
     "source_csv": "/home/ibkr/ohlcv-snapshots/ENR_daily_long.csv",
     "input_window": "daily_long (5 ans)",
     "n_sessions": 1273,
@@ -10894,7 +10899,7 @@
   },
   "first_passage_daily": {
     "available": true,
-    "generated_at": "2026-12-28T21:45:33.229582+00:00",
+    "generated_at": "2026-12-29T01:07:14.577079+00:00",
     "ticker": "ENR",
     "source_csv": "ENR_daily_long.csv",
     "n_sessions": 1274,
@@ -14945,10 +14950,10 @@
   },
   "beta_dynamic": {
     "available": true,
-    "beta_60d": 1.8401,
-    "beta_252d": 1.8554,
-    "correlation_60d": 0.5485,
-    "correlation_252d": 0.6024,
+    "beta_60d": 1.8109,
+    "beta_252d": 1.8538,
+    "correlation_60d": 0.5437,
+    "correlation_252d": 0.6019,
     "ratio_price_benchmark_trend_60d": "flat"
   },
   "streaks": {
@@ -23125,18 +23130,18 @@
     "benchmark_synchronous": true,
     "asset_market": "DE",
     "benchmark_market": "DE",
-    "beta_up_days": 1.0988,
+    "beta_up_days": 1.0984,
     "beta_down_days": 1.3694,
-    "beta_asymmetry": 1.2463,
-    "n_up_days": 674,
+    "beta_asymmetry": 1.2467,
+    "n_up_days": 673,
     "n_down_days": 599,
     "interpretation": "intermediate",
-    "window_days": 1273,
+    "window_days": 1272,
     "window_mode": "historique complet",
     "recent_252d": {
-      "beta_up_days": 1.8373,
+      "beta_up_days": 1.8407,
       "beta_down_days": 1.522,
-      "beta_asymmetry": 0.8284,
+      "beta_asymmetry": 0.8268,
       "n_up_days": 130,
       "n_down_days": 122,
       "window_days": 252
@@ -23405,13 +23410,13 @@
       },
       "freshness": {
         "last_bar_date": "2026-12-28T00:00:00",
-        "days_since_last_bar": 0,
+        "days_since_last_bar": 1,
         "freshness_status": "fresh",
         "sessions_since_last_bar": 0,
         "last_bar_synthetic": false,
         "last_bar_in_progress": false,
         "freshness_reserve": null,
-        "asof_utc": "2026-12-28T21:46:37.571811+00:00",
+        "asof_utc": "2026-12-29T01:07:53.878618+00:00",
         "venue": "XETRA",
         "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
       },
@@ -23469,13 +23474,13 @@
       },
       "freshness": {
         "last_bar_date": "2026-12-28T16:00:00+00:00",
-        "days_since_last_bar": 0,
+        "days_since_last_bar": 1,
         "freshness_status": "fresh",
         "sessions_since_last_bar": 0,
         "last_bar_synthetic": false,
         "last_bar_in_progress": false,
         "freshness_reserve": null,
-        "asof_utc": "2026-12-28T21:46:37.571811+00:00",
+        "asof_utc": "2026-12-29T01:07:53.878618+00:00",
         "venue": "XETRA",
         "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
       },
@@ -23524,13 +23529,13 @@
       },
       "freshness": {
         "last_bar_date": "2026-12-28T16:00:00+00:00",
-        "days_since_last_bar": 0,
+        "days_since_last_bar": 1,
         "freshness_status": "fresh",
         "sessions_since_last_bar": 0,
         "last_bar_synthetic": false,
         "last_bar_in_progress": false,
         "freshness_reserve": null,
-        "asof_utc": "2026-12-28T21:46:37.571811+00:00",
+        "asof_utc": "2026-12-29T01:07:53.878618+00:00",
         "venue": "XETRA",
         "method": "statut en SÉANCES de la place closes depuis la dernière barre (venue_calendar, clôture réelle) : 0 = fresh, 1-5 = stale, > 5 = outdated ; 0 séance mais dernière barre synthétique = fresh_synthetic, séance non close = fresh_partial. days_since_last_bar = jours CALENDAIRES (information)"
       },
@@ -23756,7 +23761,7 @@
         }
       }
     ],
-    "generated_at": "2026-12-28T21:46:42.907211+00:00",
+    "generated_at": "2026-12-29T01:07:57.204976+00:00",
     "history_file": "data/v3/episodes/ENR_episodes.json"
   },
   "setup": {
@@ -23810,18 +23815,6 @@
       }
     ],
     "counts_by_class": {
-      "20": {
-        "NOISE": 15,
-        "PULLBACK": 14,
-        "CORRECTION": 1,
-        "CAPITULATION": 4
-      },
-      "252": {
-        "NOISE": 0,
-        "PULLBACK": 1,
-        "CORRECTION": 0,
-        "CAPITULATION": 1
-      },
       "126": {
         "NOISE": 0,
         "PULLBACK": 3,
@@ -23833,15 +23826,27 @@
         "PULLBACK": 2,
         "CORRECTION": 1,
         "CAPITULATION": 2
+      },
+      "20": {
+        "NOISE": 15,
+        "PULLBACK": 14,
+        "CORRECTION": 1,
+        "CAPITULATION": 4
+      },
+      "252": {
+        "NOISE": 0,
+        "PULLBACK": 1,
+        "CORRECTION": 0,
+        "CAPITULATION": 1
       }
     },
-    "generated_at": "2026-12-28T21:46:43.037253+00:00"
+    "generated_at": "2026-12-29T01:07:57.274021+00:00"
   },
   "profiles": {
     "version": "profiles/1.0",
     "provenance": "v3",
     "status": "UNVALIDATED",
-    "generated_at": "2026-12-28T21:38:19.763986+00:00",
+    "generated_at": "2026-12-29T01:02:54.601060+00:00",
     "n_occasions": 429,
     "zones_open_episodes": [],
     "cells_retained": {

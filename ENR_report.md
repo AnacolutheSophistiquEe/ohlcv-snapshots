@@ -1,6 +1,6 @@
 # ENR
 
-**Generated** : 2026-12-28T21:46:41.821878+00:00  
+**Generated** : 2026-12-29T01:07:56.637026+00:00  
 **Couverture** : bulletin complet  
 **Santé technique** : 6/10 — **Rating** : Unknown  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
@@ -55,7 +55,7 @@ _Cloture 2026-12-28 : 137.8 · ATR Wilder 5.11 (3.71 %)_
    - _fenêtre arrêtée : rupture de regime a 840 seances en arriere (volatilite 5.94 % contre 3.24 % aujourd'hui, rapport 1.84)_
    - _C'est CETTE fenêtre qu'il faut utiliser pour dimensionner : ni l'année civile (arbitraire) ni l'historique complet (qui mélange des régimes sans rapport)._
 - 5 jours **mesuré** : VaR -9.17 % vs -10.3 % si l'on extrapolait par √5 _(rapport 0.89 ; < 1 = le √5 surestime)_
-- **β de baisse : 1.3694** (β de hausse 1.0988, asymétrie 1.2463) vs GDAXI — 599 séances de repli, historique complet
+- **β de baisse : 1.3694** (β de hausse 1.0984, asymétrie 1.2467) vs GDAXI — 599 séances de repli, historique complet
 
 
 ## Echelle Warden — OU poser le stop
@@ -340,5 +340,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (542385 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (542014 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._
