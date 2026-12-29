@@ -1,7 +1,7 @@
 {
   "available": true,
-  "generated_at": "2026-12-29T01:36:44.106086+00:00",
-  "window_sessions": 55,
+  "generated_at": "2026-12-29T21:45:21.462927+00:00",
+  "window_sessions": 56,
   "tickers_used": [
     "267260",
     "326030",
@@ -39,7 +39,7 @@
     "CEG": 515.17,
     "COIN": 372.98,
     "ENR": 275.6,
-    "EVT": 510.69,
+    "EVT": 509.54,
     "FIG": 596.2,
     "HOOD": 276.58,
     "IONQ": 276.79,
@@ -55,74 +55,69 @@
     "SMCI": 275.44,
     "SOFI": 147.83,
     "SOI": 331.95,
-    "SRT3": 607.8
+    "SRT3": 607.6
   },
   "weights_source": {
-    "source": "tws_live_state",
-    "status": "stale",
-    "age_days": 4.8,
-    "max_age_days": 3.0,
-    "note": "instantane de positions perime — refuse (un faux reel est pire qu'un theorique assume)",
-    "fallback": "manual"
+    "source": "manual"
   },
-  "total_notional_eur": 9100.36,
+  "total_notional_eur": 9099.01,
   "capital_total_eur": 2000.0,
   "var_95_historical": {
     "method": "historical_empirical",
     "basket": "portefeuille complet",
     "n_lines": 25,
-    "notional_eur": 9100.36,
+    "notional_eur": 9099.01,
     "n_sessions": 365,
     "window_start": "2025-08-01",
     "window_end": "2026-12-29",
-    "var_eur": 304.82,
-    "cvar_eur": 397.85,
+    "var_eur": 304.8,
+    "cvar_eur": 397.83,
     "var_pct_notional": 3.35,
     "cvar_pct_notional": 4.37,
-    "worst_session_eur": 622.59,
+    "worst_session_eur": 622.49,
     "window_binding_ticker": "FIG",
     "window_binding_first_date": "2025-07-31",
     "caveat": "fenetre TRONQUEE au debut commun a toutes les lignes : c'est l'historique le plus court (FIG) qui la fixe. Panier complet, fenetre courte.",
     "per_line_observed_pct": {
       "267260": 94.0,
       "326030": 94.0,
-      "AL2SI": 98.6,
-      "ALCPB": 98.6,
-      "BESI": 98.6,
-      "CEG": 97.0,
-      "COIN": 97.0,
-      "ENR": 97.8,
-      "EVT": 97.8,
-      "FIG": 97.0,
-      "HOOD": 97.0,
-      "IONQ": 97.0,
-      "IS0E": 97.3,
-      "LRCX": 97.0,
-      "NNE": 97.0,
-      "NOK": 97.0,
-      "NVTS": 97.0,
-      "PLTR": 97.0,
-      "R3NK": 97.8,
-      "RGTI": 97.0,
-      "SAF": 98.6,
-      "SMCI": 97.0,
-      "SOFI": 97.0,
-      "SOI": 98.6,
-      "SRT3": 97.8
+      "AL2SI": 98.9,
+      "ALCPB": 98.9,
+      "BESI": 98.9,
+      "CEG": 97.3,
+      "COIN": 97.3,
+      "ENR": 98.1,
+      "EVT": 98.1,
+      "FIG": 97.3,
+      "HOOD": 97.3,
+      "IONQ": 97.3,
+      "IS0E": 97.5,
+      "LRCX": 97.3,
+      "NNE": 97.3,
+      "NOK": 97.3,
+      "NVTS": 97.3,
+      "PLTR": 97.3,
+      "R3NK": 98.1,
+      "RGTI": 97.3,
+      "SAF": 98.9,
+      "SMCI": 97.3,
+      "SOFI": 97.3,
+      "SOI": 98.9,
+      "SRT3": 98.1
     },
     "long_window_restricted_basket": {
       "method": "historical_empirical",
       "basket": "lignes a historique profond",
       "n_lines": 22,
-      "notional_eur": 8209.92,
+      "notional_eur": 8208.57,
       "n_sessions": 1282,
       "window_start": "2022-01-20",
       "window_end": "2026-12-29",
-      "var_eur": 256.5,
-      "cvar_eur": 341.15,
+      "var_eur": 256.44,
+      "cvar_eur": 341.12,
       "var_pct_notional": 3.12,
       "cvar_pct_notional": 4.16,
-      "worst_session_eur": 613.5,
+      "worst_session_eur": 613.45,
       "min_sessions_required": 750,
       "notional_share_pct": 90.2,
       "lines_excluded": [
@@ -138,24 +133,50 @@
     "method": "gaussian_1d",
     "method_caveat": "VaR 95 % seule : ne dit rien de la QUEUE. Le CVaR de `var_95_historical` est 28-36 % au-dessus, et la pire seance 1,7-2,4x au-dessus. Sensible a la fenetre.",
     "z_95": 1.6448536269514722,
-    "sigma_portfolio_daily_eur": 257.33,
-    "value_eur": 423.27,
-    "pct_total_notional": 4.65,
-    "pct_capital": 21.16
+    "sigma_portfolio_daily_eur": 255.12,
+    "value_eur": 419.63,
+    "pct_total_notional": 4.61,
+    "pct_capital": 20.98
   },
   "panel_beta_weighted": {},
   "panel_beta_partial": {
-    "GDAXI": 0.9017,
-    "SPY": 2.0297,
+    "IWM": 2.3628,
+    "GDAXI": 0.9063,
     "KS11": 0.8501,
     "FCHI": 1.9527,
-    "IWM": 2.3628
+    "SPY": 2.0297
   },
   "panel_beta_status": "aucun beta ne couvre >= 50 % du portefeuille — le livre s'etale sur 5 places et aucun indice unique ne le decrit ; les valeurs sont dans `panel_beta_partial` AVEC leur couverture. Un beta net SYNCHRONE par place, pondere par le poids de chaque place, est le livrable du chantier B1.",
   "panel_beta_coverage": {
+    "IWM": {
+      "notional_covered_eur": 1711.29,
+      "notional_total_eur": 9099.01,
+      "coverage_pct": 18.8,
+      "lines_missing_beta": [
+        "267260",
+        "326030",
+        "AL2SI",
+        "ALCPB",
+        "BESI",
+        "CEG",
+        "COIN",
+        "ENR",
+        "EVT",
+        "FIG",
+        "IS0E",
+        "LRCX",
+        "NNE",
+        "NOK",
+        "NVTS",
+        "R3NK",
+        "SAF",
+        "SOI",
+        "SRT3"
+      ]
+    },
     "GDAXI": {
-      "notional_covered_eur": 1394.09,
-      "notional_total_eur": 9100.36,
+      "notional_covered_eur": 1392.74,
+      "notional_total_eur": 9099.01,
       "coverage_pct": 15.3,
       "lines_missing_beta": [
         "267260",
@@ -182,30 +203,9 @@
         "SOI"
       ]
     },
-    "SPY": {
-      "notional_covered_eur": 4541.52,
-      "notional_total_eur": 9100.36,
-      "coverage_pct": 49.9,
-      "lines_missing_beta": [
-        "267260",
-        "326030",
-        "AL2SI",
-        "ENR",
-        "EVT",
-        "HOOD",
-        "IONQ",
-        "PLTR",
-        "RGTI",
-        "SAF",
-        "SMCI",
-        "SOFI",
-        "SOI",
-        "SRT3"
-      ]
-    },
     "KS11": {
       "notional_covered_eur": 641.01,
-      "notional_total_eur": 9100.36,
+      "notional_total_eur": 9099.01,
       "coverage_pct": 7.0,
       "lines_missing_beta": [
         "AL2SI",
@@ -235,7 +235,7 @@
     },
     "FCHI": {
       "notional_covered_eur": 812.45,
-      "notional_total_eur": 9100.36,
+      "notional_total_eur": 9099.01,
       "coverage_pct": 8.9,
       "lines_missing_beta": [
         "267260",
@@ -262,28 +262,23 @@
         "SRT3"
       ]
     },
-    "IWM": {
-      "notional_covered_eur": 1711.29,
-      "notional_total_eur": 9100.36,
-      "coverage_pct": 18.8,
+    "SPY": {
+      "notional_covered_eur": 4541.52,
+      "notional_total_eur": 9099.01,
+      "coverage_pct": 49.9,
       "lines_missing_beta": [
         "267260",
         "326030",
         "AL2SI",
-        "ALCPB",
-        "BESI",
-        "CEG",
-        "COIN",
         "ENR",
         "EVT",
-        "FIG",
-        "IS0E",
-        "LRCX",
-        "NNE",
-        "NOK",
-        "NVTS",
-        "R3NK",
+        "HOOD",
+        "IONQ",
+        "PLTR",
+        "RGTI",
         "SAF",
+        "SMCI",
+        "SOFI",
         "SOI",
         "SRT3"
       ]
@@ -293,25 +288,25 @@
   "high_corr_pairs_in_panel": [
     {
       "pair": "IONQ_RGTI",
-      "rho": 0.9504,
+      "rho": 0.9473,
       "share_pct": 4.7,
       "flag": "red"
     },
     {
       "pair": "ENR_SOI",
-      "rho": 0.8352,
+      "rho": 0.8345,
       "share_pct": 6.7,
       "flag": "red"
     },
     {
       "pair": "COIN_HOOD",
-      "rho": 0.8339,
+      "rho": 0.8334,
       "share_pct": 7.1,
       "flag": "red"
     },
     {
       "pair": "LRCX_NOK",
-      "rho": 0.8268,
+      "rho": 0.8257,
       "share_pct": 9.1,
       "flag": "red"
     },
@@ -322,14 +317,8 @@
       "flag": "red"
     },
     {
-      "pair": "HOOD_PLTR",
-      "rho": 0.7814,
-      "share_pct": 9.4,
-      "flag": "red"
-    },
-    {
       "pair": "HOOD_NVTS",
-      "rho": 0.7811,
+      "rho": 0.7809,
       "share_pct": 8.6,
       "flag": "red"
     },
@@ -340,93 +329,93 @@
       "flag": "red"
     },
     {
+      "pair": "HOOD_PLTR",
+      "rho": 0.7786,
+      "share_pct": 9.4,
+      "flag": "red"
+    },
+    {
       "pair": "NVTS_RGTI",
-      "rho": 0.7745,
+      "rho": 0.7703,
       "share_pct": 7.2,
       "flag": "red"
     },
     {
       "pair": "IONQ_NVTS",
-      "rho": 0.7729,
+      "rho": 0.7591,
       "share_pct": 8.6,
       "flag": "red"
     },
     {
       "pair": "HOOD_SMCI",
-      "rho": 0.7515,
+      "rho": 0.7513,
       "share_pct": 6.1,
       "flag": "red"
     },
     {
       "pair": "NOK_NVTS",
-      "rho": 0.743,
+      "rho": 0.7425,
       "share_pct": 11.2,
       "flag": "red"
     },
     {
       "pair": "LRCX_SOI",
-      "rho": 0.7425,
+      "rho": 0.7402,
       "share_pct": 7.1,
       "flag": "red"
     },
     {
       "pair": "LRCX_PLTR",
-      "rho": 0.742,
+      "rho": 0.74,
       "share_pct": 9.8,
       "flag": "red"
     },
     {
-      "pair": "NVTS_PLTR",
-      "rho": 0.7394,
-      "share_pct": 11.9,
-      "flag": "red"
-    },
-    {
       "pair": "HOOD_SOFI",
-      "rho": 0.7386,
+      "rho": 0.7391,
       "share_pct": 4.7,
       "flag": "red"
     },
     {
+      "pair": "NVTS_PLTR",
+      "rho": 0.7384,
+      "share_pct": 11.9,
+      "flag": "red"
+    },
+    {
       "pair": "NNE_NVTS",
-      "rho": 0.7345,
+      "rho": 0.7344,
       "share_pct": 7.2,
       "flag": "red"
     },
     {
       "pair": "NVTS_SOFI",
-      "rho": 0.7245,
+      "rho": 0.723,
       "share_pct": 7.2,
       "flag": "red"
     },
     {
       "pair": "PLTR_SMCI",
-      "rho": 0.7194,
+      "rho": 0.7186,
       "share_pct": 9.4,
       "flag": "red"
     },
     {
       "pair": "ENR_NOK",
-      "rho": 0.7172,
+      "rho": 0.7166,
       "share_pct": 8.6,
       "flag": "red"
     },
     {
-      "pair": "ENR_LRCX",
-      "rho": 0.7146,
-      "share_pct": 6.5,
-      "flag": "red"
-    },
-    {
-      "pair": "IONQ_NNE",
-      "rho": 0.7128,
-      "share_pct": 4.7,
-      "flag": "red"
-    },
-    {
       "pair": "BESI_SOI",
-      "rho": 0.7104,
+      "rho": 0.7102,
       "share_pct": 6.0,
+      "flag": "red"
+    },
+    {
+      "pair": "ENR_LRCX",
+      "rho": 0.7098,
+      "share_pct": 6.5,
       "flag": "red"
     },
     {
@@ -436,196 +425,196 @@
       "flag": "red"
     },
     {
-      "pair": "NNE_RGTI",
-      "rho": 0.7025,
-      "share_pct": 3.3,
+      "pair": "IONQ_NNE",
+      "rho": 0.7029,
+      "share_pct": 4.7,
       "flag": "red"
     },
     {
       "pair": "NOK_PLTR",
-      "rho": 0.702,
+      "rho": 0.7021,
       "share_pct": 12.0,
       "flag": "red"
     },
     {
       "pair": "LRCX_NNE",
-      "rho": 0.7011,
+      "rho": 0.7006,
       "share_pct": 5.1,
       "flag": "red"
     },
     {
-      "pair": "HOOD_NOK",
-      "rho": 0.6925,
-      "share_pct": 8.6,
+      "pair": "NNE_RGTI",
+      "rho": 0.7001,
+      "share_pct": 3.3,
       "flag": "red"
     },
     {
       "pair": "NOK_SOI",
-      "rho": 0.6924,
+      "rho": 0.6927,
       "share_pct": 9.3,
       "flag": "red"
     },
     {
-      "pair": "LRCX_SMCI",
-      "rho": 0.6886,
-      "share_pct": 6.5,
-      "flag": "red"
-    },
-    {
-      "pair": "CEG_NOK",
-      "rho": 0.6867,
-      "share_pct": 11.3,
-      "flag": "red"
-    },
-    {
-      "pair": "CEG_ENR",
-      "rho": 0.6863,
+      "pair": "HOOD_NOK",
+      "rho": 0.6906,
       "share_pct": 8.7,
       "flag": "red"
     },
     {
+      "pair": "LRCX_SMCI",
+      "rho": 0.6885,
+      "share_pct": 6.5,
+      "flag": "red"
+    },
+    {
+      "pair": "CEG_ENR",
+      "rho": 0.6872,
+      "share_pct": 8.7,
+      "flag": "red"
+    },
+    {
+      "pair": "CEG_NOK",
+      "rho": 0.6866,
+      "share_pct": 11.3,
+      "flag": "red"
+    },
+    {
       "pair": "NOK_SMCI",
-      "rho": 0.6753,
+      "rho": 0.6747,
       "share_pct": 8.6,
       "flag": "red"
     },
     {
       "pair": "COIN_SOFI",
-      "rho": 0.6714,
+      "rho": 0.6698,
       "share_pct": 5.7,
       "flag": "red"
     },
     {
       "pair": "NNE_SMCI",
-      "rho": 0.666,
+      "rho": 0.6661,
       "share_pct": 4.7,
       "flag": "red"
     },
     {
       "pair": "CEG_NNE",
-      "rho": 0.6565,
+      "rho": 0.6558,
       "share_pct": 7.3,
       "flag": "red"
     },
     {
-      "pair": "IONQ_SMCI",
-      "rho": 0.6557,
-      "share_pct": 6.1,
-      "flag": "red"
-    },
-    {
       "pair": "BESI_ENR",
-      "rho": 0.6534,
+      "rho": 0.6532,
       "share_pct": 5.4,
       "flag": "red"
     },
     {
-      "pair": "NNE_SOFI",
-      "rho": 0.6534,
-      "share_pct": 3.3,
-      "flag": "red"
-    },
-    {
       "pair": "BESI_LRCX",
-      "rho": 0.6524,
+      "rho": 0.651,
       "share_pct": 5.8,
       "flag": "red"
     },
     {
+      "pair": "NNE_SOFI",
+      "rho": 0.6508,
+      "share_pct": 3.3,
+      "flag": "red"
+    },
+    {
       "pair": "HOOD_LRCX",
-      "rho": 0.6494,
+      "rho": 0.6499,
       "share_pct": 6.5,
       "flag": "red"
     },
     {
       "pair": "BESI_NVTS",
-      "rho": 0.6491,
+      "rho": 0.6484,
       "share_pct": 7.9,
       "flag": "red"
     },
     {
       "pair": "HOOD_NNE",
-      "rho": 0.648,
+      "rho": 0.6474,
       "share_pct": 4.7,
+      "flag": "red"
+    },
+    {
+      "pair": "IONQ_SMCI",
+      "rho": 0.6441,
+      "share_pct": 6.1,
       "flag": "red"
     },
     {
       "pair": "IONQ_NOK",
-      "rho": 0.6441,
+      "rho": 0.6377,
       "share_pct": 8.7,
       "flag": "red"
     },
     {
-      "pair": "HOOD_RGTI",
-      "rho": 0.644,
-      "share_pct": 4.7,
-      "flag": "red"
-    },
-    {
-      "pair": "HOOD_IONQ",
-      "rho": 0.6428,
-      "share_pct": 6.1,
-      "flag": "red"
-    },
-    {
-      "pair": "IONQ_LRCX",
-      "rho": 0.6386,
-      "share_pct": 6.5,
-      "flag": "red"
-    },
-    {
       "pair": "NOK_RGTI",
-      "rho": 0.6386,
+      "rho": 0.6376,
       "share_pct": 7.3,
       "flag": "red"
     },
     {
-      "pair": "LRCX_RGTI",
-      "rho": 0.6356,
-      "share_pct": 5.1,
-      "flag": "red"
-    },
-    {
-      "pair": "PLTR_RGTI",
-      "rho": 0.6306,
-      "share_pct": 8.1,
-      "flag": "red"
-    },
-    {
-      "pair": "ENR_SMCI",
-      "rho": 0.627,
-      "share_pct": 6.1,
-      "flag": "red"
-    },
-    {
-      "pair": "RGTI_SOFI",
-      "rho": 0.6268,
-      "share_pct": 3.3,
-      "flag": "red"
-    },
-    {
-      "pair": "COIN_PLTR",
-      "rho": 0.6246,
-      "share_pct": 10.5,
-      "flag": "red"
-    },
-    {
-      "pair": "SMCI_SOFI",
-      "rho": 0.6245,
+      "pair": "HOOD_RGTI",
+      "rho": 0.6375,
       "share_pct": 4.7,
       "flag": "red"
     },
     {
-      "pair": "ENR_HOOD",
-      "rho": 0.6041,
+      "pair": "PLTR_RGTI",
+      "rho": 0.6307,
+      "share_pct": 8.1,
+      "flag": "red"
+    },
+    {
+      "pair": "LRCX_RGTI",
+      "rho": 0.6298,
+      "share_pct": 5.1,
+      "flag": "red"
+    },
+    {
+      "pair": "HOOD_IONQ",
+      "rho": 0.625,
       "share_pct": 6.1,
+      "flag": "red"
+    },
+    {
+      "pair": "ENR_SMCI",
+      "rho": 0.6244,
+      "share_pct": 6.1,
+      "flag": "red"
+    },
+    {
+      "pair": "COIN_PLTR",
+      "rho": 0.624,
+      "share_pct": 10.5,
+      "flag": "red"
+    },
+    {
+      "pair": "IONQ_LRCX",
+      "rho": 0.6234,
+      "share_pct": 6.5,
+      "flag": "red"
+    },
+    {
+      "pair": "SMCI_SOFI",
+      "rho": 0.6233,
+      "share_pct": 4.7,
+      "flag": "red"
+    },
+    {
+      "pair": "RGTI_SOFI",
+      "rho": 0.6152,
+      "share_pct": 3.3,
       "flag": "red"
     }
   ],
   "scaling": {
     "var_threshold_pct": 8.0,
     "var_ref_metric": "var_95_pct_capital",
-    "scale_factor": 0.378,
+    "scale_factor": 0.3813,
     "scaling_applied": true,
     "note": "Scale factor < 1 → réduire tous les sizings × scale_factor pour ramener la VaR sous le seuil."
   },

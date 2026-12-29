@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "meta": {
     "ticker": "ENR",
-    "generated_at": "2026-12-29T01:36:39Z",
+    "generated_at": "2026-12-29T22:05:28Z",
     "generated_by": "vps_precompute@1.2",
     "trust_phase": 1,
     "valid_from": "2026-12-30T08:00:00Z",
@@ -10,7 +10,7 @@
     "source_precomputed": "ENR_precomputed.json"
   },
   "context": {
-    "last_price": 137.8,
+    "last_price": 140.34,
     "ta_score": {
       "value": 6,
       "max": 10,
@@ -20,31 +20,31 @@
     "hmm_regime": {
       "state": "sideways",
       "probability": 0.9,
-      "expected_duration_days": 19.52
+      "expected_duration_days": 19.18
     },
     "volatility_regime": "low",
     "signals_counter": {
       "buy": 4,
-      "sell": 3,
-      "neutral": 8,
+      "sell": 4,
+      "neutral": 7,
       "total": 15,
       "verdict": "neutral"
     },
     "mean_reversion_score": {
-      "setup": "rsi_60-70_dist_ma20_+5_+10",
-      "win_rate": 0.87,
-      "sample_size": 15,
-      "median_bounce_pct": 2.51,
+      "setup": "rsi_>=70_dist_ma20_+5_+10",
+      "win_rate": 0.82,
+      "sample_size": 11,
+      "median_bounce_pct": 11.12,
       "confidence": "medium"
     },
-    "narrative_short": "TA score 6/10 (bullish), alignment mixed, HMM sideways (0.90), vol low, signals neutral (4b/3s/8n)."
+    "narrative_short": "TA score 6/10 (bullish), alignment mixed, HMM sideways (0.90), vol low, signals neutral (4b/4s/7n)."
   },
   "notes": {
-    "atr_daily": 4.5143,
+    "atr_daily": 4.4271,
     "atr_pct_daily": null,
-    "beta_60d": 1.8109,
+    "beta_60d": 1.8406,
     "beta_benchmark": "GDAXI",
-    "beta_corr_60d": 0.5437,
+    "beta_corr_60d": 0.5446,
     "btc_corr_high": null,
     "candlestick": {
       "name": "bearish_engulfing",
@@ -53,11 +53,11 @@
     },
     "divergences": [],
     "drawdown": {
-      "current_dd_pct": -26.55,
+      "current_dd_pct": -25.2,
       "ath_price": 187.62,
       "ath_date": "2026-04-24",
       "max_dd_1y_pct": -40.06,
-      "days_in_dd": 248,
+      "days_in_dd": 249,
       "median_recovery_days": null
     }
   },
@@ -68,32 +68,32 @@
       "priority": 1,
       "side": "long",
       "entry_zone": {
-        "min": 126.7328,
-        "max": 130.1978
+        "min": 126.84,
+        "max": 130.832
       },
       "stop": {
-        "price": 125.4655,
+        "price": 125.5716,
         "basis": "below_zone_1pct_below_confluence_support",
-        "distance_pct": -2.34
+        "distance_pct": -2.53
       },
       "targets": [
         {
           "level": 1,
-          "price": 141.9864,
+          "price": 143.0319,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 37% (sans stop)",
-          "rr": 4.51
+          "rr": 4.35
         },
         {
           "level": 2,
-          "price": 147.0335,
+          "price": 147.9816,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 6.19
+          "rr": 5.86
         },
         {
           "level": 3,
-          "price": 152.0806,
+          "price": 152.9313,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 7.87
+          "rr": 7.38
         }
       ],
       "preferred_target": 1,
@@ -101,7 +101,7 @@
         "session_eu_xetra_open"
       ],
       "max_budget_pct": 50,
-      "rationale": "Confluence support MA50 + MA20 + VPVR_POC + FIB_236 (strength 20.0). Bounce mecanique."
+      "rationale": "Confluence support MA50 + VPVR_POC + MA20 + FIB_236 (strength 20.0). Bounce mecanique."
     },
     {
       "id": "B",
@@ -109,26 +109,26 @@
       "priority": 2,
       "side": "long",
       "entry_zone": {
-        "min": 150.19,
-        "max": 150.7902
+        "min": 149.9898,
+        "max": 150.5892
       },
       "stop": {
-        "price": 148.1542,
+        "price": 148.1069,
         "basis": "below_broken_resistance",
-        "distance_pct": -1.55
+        "distance_pct": -1.45
       },
       "targets": [
         {
           "level": 1,
-          "price": 158.9089,
+          "price": 158.336,
           "basis": "fib_618",
-          "rr": 3.6
+          "rr": 3.69
         },
         {
           "level": 2,
-          "price": 171.5358,
+          "price": 170.432,
           "basis": "fib_786",
-          "rr": 9.01
+          "rr": 9.23
         }
       ],
       "preferred_target": 1,
@@ -145,31 +145,31 @@
       "side": "long",
       "entry_zone": {
         "min": 114.235,
-        "max": 118.0687
+        "max": 115.7946
       },
       "stop": {
         "price": 109.6656,
         "basis": "deep_below_confluence_support_4pct",
-        "distance_pct": -5.58
+        "distance_pct": -4.65
       },
       "targets": [
         {
           "level": 1,
-          "price": 141.9864,
+          "price": 143.0319,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 37% (sans stop)",
-          "rr": 3.98
+          "rr": 5.24
         },
         {
           "level": 2,
-          "price": 147.0335,
+          "price": 147.9816,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 4.76
+          "rr": 6.16
         },
         {
           "level": 3,
-          "price": 152.0806,
+          "price": 152.9313,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 5.54
+          "rr": 7.09
         }
       ],
       "preferred_target": 1,
@@ -177,7 +177,7 @@
         "session_eu_xetra_open"
       ],
       "max_budget_pct": 35,
-      "rationale": "Deep value mecanique : entree sur confluence support basse S/R_support + VPVR_VAL + BB_LOWER (strength 16.5). Dip-buy contrarian, taille reduite, activation sur correction supplementaire uniquement."
+      "rationale": "Deep value mecanique : entree sur confluence support basse S/R_support + VPVR_VAL (strength 9.0). Dip-buy contrarian, taille reduite, activation sur correction supplementaire uniquement."
     }
   ],
   "bot_actionable": true,
