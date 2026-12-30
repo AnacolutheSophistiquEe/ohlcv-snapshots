@@ -1,6 +1,6 @@
 # NEX
 
-**Generated** : 2026-12-29T21:51:04.002611+00:00  
+**Generated** : 2026-12-30T01:10:07.411877+00:00  
 **Couverture** : bulletin complet  
 > ⚠️ **Données suspectes** : volatilité réalisée 5.6 %/j très élevée — vérifier la qualité des barres avant de se fier au bulletin.  
 
@@ -22,7 +22,7 @@ _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entr�
 
 ## ⚠ Contradictions techniques
 
-- 🟠 **Divergence volume (OBV / CMF)** — OBV rising (accumulation) mais CMF -0.180 < 0 (distribution) — flux acheteur/vendeur en désaccord ; prudence avec une lecture purement haussière.
+- 🟠 **Divergence volume (OBV / CMF)** — OBV rising (accumulation) mais CMF -0.170 < 0 (distribution) — flux acheteur/vendeur en désaccord ; prudence avec une lecture purement haussière.
   - _Le plus parlant — DISTRIBUTION dans la hausse : clôtures en hausse jour après jour (OBV) mais dans le BAS du range intraday (CMF<0) → on achète la force mais il y a vente en séance ; signal baissier de fond._
   - _Gaps d'ouverture : le titre ouvre en gap puis dérive — l'OBV (close-to-close) monte tandis que le CMF (position dans le range) capte la pression vendeuse intra-séance._
   - _Effet de fenêtre : l'OBV est cumulatif (mémoire longue), le CMF sur 20 séances ; un OBV « rising » hérité d'une vieille accumulation peut coexister avec un CMF récemment négatif (divergence temporelle, pas forcément distribution active)._
@@ -64,7 +64,7 @@ _Cloture 2026-12-29 : 103.2 · ATR Wilder 4.17 (4.05 %)_
    - _fenêtre arrêtée : rupture de regime a 720 seances en arriere (volatilite 1.62 % contre 3.08 % aujourd'hui, rapport 0.53)_
    - _C'est CETTE fenêtre qu'il faut utiliser pour dimensionner : ni l'année civile (arbitraire) ni l'historique complet (qui mélange des régimes sans rapport)._
 - 5 jours **mesuré** : VaR -7.87 % vs -8.21 % si l'on extrapolait par √5 _(rapport 0.958 ; < 1 = le √5 surestime)_
-- **β de baisse : 0.9969** (β de hausse 1.0885, asymétrie 0.9159) vs FCHI — 621 séances de repli, historique complet
+- **β de baisse : 0.9965** (β de hausse 1.0885, asymétrie 0.9154) vs FCHI — 620 séances de repli, historique complet
 
 
 ## Echelle Warden — OU poser le stop
@@ -194,16 +194,16 @@ _Cloture 2026-12-29 : 103.2 · ATR Wilder 4.17 (4.05 %)_
 | 0.2 ATR | 0.989 % | 102.1793 | 67.62 % | 77.6 % | 82.6 % | 87.98 % | 92.67 % | 94.9 % |
 | 0.25 ATR | 1.236 % | 101.9241 | 61.33 % | 73.18 % | 78.56 % | 85.02 % | 90.69 % | 93.7 % |
 | 0.35 ATR | 1.731 % | 101.4137 | 49.36 % | 63.75 % | 71.19 % | 78.72 % | 87.03 % | 91.7 % |
-| 0.5 ATR | 2.473 % | 100.6482 | 33.95 % | 51.77 % | 60.47 % | 70.64 % | 80.4 % | 87.6 % |
+| 0.5 ATR | 2.473 % | 100.6482 | 34.05 % | 51.77 % | 60.47 % | 70.64 % | 80.4 % | 87.6 % |
 | 0.75 ATR | 3.709 % | 99.3723 | 20.41 % | 35.85 % | 47.1 % | 58.82 % | 70.59 % | 81.3 % |
 | 1.0 ATR | 4.945 % | 98.0964 | 10.89 % | 24.46 % | 34.71 % | 48.28 % | 61.98 % | 74.4 % |
 | 1.25 ATR | 6.182 % | 96.8205 | 4.81 % | 16.6 % | 25.57 % | 39.8 % | 55.25 % | 67.9 % |
 | 1.5 ATR | 7.418 % | 95.5446 | 2.45 % | 11.59 % | 19.37 % | 31.33 % | 48.22 % | 60.7 % |
-| 2.0 ATR | 9.891 % | 92.9929 | 0.88 % | 5.7 % | 10.42 % | 19.9 % | 36.34 % | 51.2 % |
+| 2.0 ATR | 9.891 % | 92.9929 | 0.88 % | 5.7 % | 10.52 % | 20.0 % | 36.44 % | 51.2 % |
 | 2.5 ATR | 12.363 % | 90.4411 | 0.59 % | 2.55 % | 5.51 % | 11.53 % | 25.54 % | 39.9 % |
 | 3.0 ATR | 14.836 % | 87.8893 | 0.2 % | 1.67 % | 3.24 % | 7.59 % | 18.51 % | 31.9 % |
 | 4.0 ATR | 19.781 % | 82.7857 | 0.1 % | 0.59 % | 1.08 % | 2.36 % | 8.42 % | 20.1 % |
-| 6.0 ATR | 29.672 % | 72.5786 | 0.0 % | 0.1 % | 0.2 % | 0.59 % | 1.88 % | 5.3 % |
+| 6.0 ATR | 29.672 % | 72.5786 | 0.0 % | 0.1 % | 0.2 % | 0.59 % | 1.98 % | 5.4 % |
 
 **A quelle distance poser pour n'etre sorti que p % du temps** (lecture INVERSE — c'est elle qui sert a arbitrer) :
 
@@ -211,18 +211,18 @@ _Cloture 2026-12-29 : 103.2 · ATR Wilder 4.17 (4.05 %)_
 |---|---|---|---|---|---|---|---|---|
 | **1 s.** | 0.15 ATR | 0.34 ATR | 0.39 ATR | 0.52 ATR | 0.67 ATR | 0.76 ATR | 1.04 ATR | 1.24 ATR |
 | **2 s.** | 0.23 ATR | 0.53 ATR | 0.61 ATR | 0.81 ATR | 0.99 ATR | 1.14 ATR | 1.64 ATR | 2.11 ATR |
-| **3 s.** | 0.30 ATR | 0.70 ATR | 0.79 ATR | 1.05 ATR | 1.27 ATR | 1.48 ATR | 2.04 ATR | 2.61 ATR |
+| **3 s.** | 0.30 ATR | 0.70 ATR | 0.79 ATR | 1.05 ATR | 1.27 ATR | 1.48 ATR | 2.05 ATR | 2.61 ATR |
 | **5 s.** | 0.42 ATR | 0.96 ATR | 1.10 ATR | 1.45 ATR | 1.78 ATR | 2.00 ATR | 2.69 ATR | 3.50 ATR |
-| **10 s.** | 0.64 ATR | 1.44 ATR | 1.64 ATR | 2.15 ATR | 2.54 ATR | 2.89 ATR | 3.84 ATR | 5.05 ATR |
+| **10 s.** | 0.64 ATR | 1.44 ATR | 1.64 ATR | 2.16 ATR | 2.54 ATR | 2.89 ATR | 3.84 ATR | 5.06 ATR |
 | **20 s.** | 0.98 ATR | 2.05 ATR | 2.27 ATR | 2.93 ATR | 3.58 ATR | 4.01 ATR | 5.37 ATR | hors grille |
 
 **Distance optimale par horizon** (plage utile mesuree, puis meilleur point unique de cette plage) :
-- **1 seance(s)** : plage utile VIDE (borne basse 0.392 ATR au-dessus du haut de la grille, 0.35 ATR) _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum — ATR (— %, prix —), p(touche) — % (en stress — %)  ✅ optimum identifie (81.9 % des re-echantillons)
+- **1 seance(s)** : plage utile VIDE (borne basse 0.393 ATR au-dessus du haut de la grille, 0.35 ATR) _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum — ATR (— %, prix —), p(touche) — % (en stress — %)  ✅ optimum identifie (82.0 % des re-echantillons)
 - **2 seance(s)** : plage utile 0.606–0.75 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 0.75 ATR (3.709 %, prix 99.3723), p(touche) 35.85 % (en stress 88.24 %)  ⚠ **SOLUTION DE COIN** — l'optimum est sur une borne, l'objectif est monotone : ce n'est PAS un arbitrage. Trancher avec la lecture inverse ci-dessus.  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 54.9 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
 - **3 seance(s)** : plage utile 0.792–1.0 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 1.0 ATR (4.945 %, prix 98.0968), p(touche) 34.71 % (en stress 85.29 %)  ⚠ **SOLUTION DE COIN** — l'optimum est sur une borne, l'objectif est monotone : ce n'est PAS un arbitrage. Trancher avec la lecture inverse ci-dessus.  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 50.4 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
 - **5 seance(s)** : plage utile 1.097–1.5 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 1.25 ATR (6.182 %, prix 96.8202), p(touche) 39.8 % (en stress 94.12 %)  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 46.5 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
-- **10 seance(s)** : plage utile 1.636–2.5 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 2.0 ATR (9.891 %, prix 92.9925), p(touche) 36.34 % (en stress 97.03 %)  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 57.5 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
-- **20 seance(s)** : plage utile 2.274–3.0 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 2.5 ATR (12.363 %, prix 90.4414), p(touche) 39.9 % (en stress 99.0 %)  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 54.9 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
+- **10 seance(s)** : plage utile 1.637–2.5 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 2.0 ATR (9.891 %, prix 92.9925), p(touche) 36.44 % (en stress 98.02 %)  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 57.0 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
+- **20 seance(s)** : plage utile 2.274–3.0 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 2.5 ATR (12.363 %, prix 90.4414), p(touche) 39.9 % (en stress 99.0 %)  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 54.4 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
 
 - p(touche) = part des fenetres de N seances ou le prix est venu chercher un stop pose a cette distance SOUS le prix d'entree de la fenetre. Mesure sur les barres reelles du titre, pas modelisee.
 
@@ -344,8 +344,8 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 - **MACD** : hist 0.175  _(bullish_recent)_
 - **BB** : %B 0.36 · largeur 37.0%
 - **ATR** : 5.1 (78.0e pct 1a)  _(volatilite elevee)_
-- **OBV/CMF** : OBV rising · CMF -0.18  _(distribution)_
-- **Vol ratio** : 0.44  _(volume atone)_
+- **OBV/CMF** : OBV rising · CMF -0.173  _(distribution)_
+- **Vol ratio** : 0.1  _(volume atone)_
 - **Choppiness** : 51.6  _(transition)_
 - **MA** : MA20 108.76 · MA50 116.97 · MA200 133.73  _(prix < MA20)_
 - **Dist MA** : MA20 -5.1% · MA50 -11.8% · MA200 -22.8%
@@ -353,5 +353,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (535046 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (535068 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._
