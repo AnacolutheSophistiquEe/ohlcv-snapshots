@@ -1,108 +1,109 @@
 {
   "available": true,
-  "generated_at": "2026-12-22T01:26:46.917766+00:00",
-  "prediction_id": "IONQ_A_20261222",
+  "generated_at": "2026-12-31T01:24:44.832503+00:00",
+  "prediction_id": "SMCI_B_20261231",
   "account": "${IBKR_ACCOUNT_ID}",
-  "symbol": "IONQ",
+  "symbol": "SMCI",
   "exchange": "SMART",
   "currency": "USD",
-  "selected_execution_plan_id": "A",
+  "selected_execution_plan_id": "B",
   "execution_plan": {
-    "plan_id": "A",
-    "horizon": "intraday",
-    "source": "stops_targets_by_horizon.intraday",
-    "entry_source": "stops_targets_by_horizon.intraday.entry_mid (zone entry_low..entry_high)",
-    "stop_source": "stops_targets_by_horizon.intraday.stop_price",
-    "targets_source": "stops_targets_by_horizon.intraday.targets.t1..t3",
-    "stop_basis": "plancher anti-bruit (R/R<2)",
+    "plan_id": "B",
+    "horizon": "swing",
+    "source": "stops_targets_by_horizon.swing",
+    "entry_source": "stops_targets_by_horizon.swing.entry_mid (zone entry_low..entry_high)",
+    "stop_source": "stops_targets_by_horizon.swing.stop_price",
+    "targets_source": "stops_targets_by_horizon.swing.targets.t1..t3",
+    "stop_basis": "R/R 2 (resserré, parité Claude)",
     "entry_zone_raw": [
-      35.2262,
-      35.7662
+      24.3033,
+      24.8687
     ],
-    "entry_mid_raw": 35.4962,
-    "spot": 36.20009994506836,
-    "entry_vs_spot_pct": -1.96
+    "entry_mid_raw": 24.586,
+    "spot": 26.059999465942383,
+    "entry_vs_spot_pct": -5.68
   },
   "parent": {
     "action": "BUY",
     "order_type": "LMT",
-    "limit_price": 35.49,
+    "limit_price": 24.58,
     "limit_price_range": [
-      35.22,
-      35.76
+      24.3,
+      24.86
     ],
     "quantity": 11,
-    "tif": "DAY"
+    "tif": "GTD",
+    "gtd": "2027-01-07T21:00:00+00:00"
   },
   "children": [
     {
       "action": "SELL",
       "order_type": "LMT",
-      "limit_price": 37.09,
+      "limit_price": 27.67,
       "quantity": 6,
       "tif": "GTC",
       "tag": "T1",
       "tranche": "T1",
-      "oca_group": "IONQ_A_intraday_20261222_T1",
+      "oca_group": "SMCI_B_swing_20261231_T1",
       "oca_type": 1
     },
     {
       "action": "SELL",
       "order_type": "STP",
-      "stop_price": 34.54,
+      "stop_price": 23.04,
       "quantity": 6,
       "tif": "GTC",
       "tag": "SL",
       "tranche": "T1",
-      "oca_group": "IONQ_A_intraday_20261222_T1",
+      "oca_group": "SMCI_B_swing_20261231_T1",
       "oca_type": 1
     },
     {
       "action": "SELL",
       "order_type": "LMT",
-      "limit_price": 38.67,
+      "limit_price": 29.17,
       "quantity": 3,
       "tif": "GTC",
       "tag": "T2",
       "tranche": "T2",
-      "oca_group": "IONQ_A_intraday_20261222_T2",
+      "oca_group": "SMCI_B_swing_20261231_T2",
       "oca_type": 1
     },
     {
       "action": "SELL",
       "order_type": "STP",
-      "stop_price": 34.54,
+      "stop_price": 23.04,
       "quantity": 3,
       "tif": "GTC",
       "tag": "SL",
       "tranche": "T2",
-      "oca_group": "IONQ_A_intraday_20261222_T2",
+      "oca_group": "SMCI_B_swing_20261231_T2",
       "oca_type": 1
     },
     {
       "action": "SELL",
       "order_type": "LMT",
-      "limit_price": 40.25,
+      "limit_price": 30.68,
       "quantity": 2,
       "tif": "GTC",
       "tag": "T3",
       "tranche": "T3",
-      "oca_group": "IONQ_A_intraday_20261222_T3",
+      "oca_group": "SMCI_B_swing_20261231_T3",
       "oca_type": 1
     },
     {
       "action": "SELL",
       "order_type": "STP",
-      "stop_price": 34.54,
+      "stop_price": 23.04,
       "quantity": 2,
       "tif": "GTC",
       "tag": "SL",
       "tranche": "T3",
-      "oca_group": "IONQ_A_intraday_20261222_T3",
+      "oca_group": "SMCI_B_swing_20261231_T3",
       "oca_type": 1
     }
   ],
-  "oca_group": "IONQ_A_intraday_20261222",
+  "oca_group": "SMCI_B_swing_20261231",
   "oca_type": 1,
   "oca_structure": {
     "mode": "per_tranche",
@@ -110,25 +111,25 @@
     "oca_type_per_group": 1,
     "groups": [
       {
-        "oca_group": "IONQ_A_intraday_20261222_T1",
+        "oca_group": "SMCI_B_swing_20261231_T1",
         "tranche": "T1",
         "quantity": 6,
-        "target_price": 37.09,
-        "stop_price": 34.54
+        "target_price": 27.67,
+        "stop_price": 23.04
       },
       {
-        "oca_group": "IONQ_A_intraday_20261222_T2",
+        "oca_group": "SMCI_B_swing_20261231_T2",
         "tranche": "T2",
         "quantity": 3,
-        "target_price": 38.67,
-        "stop_price": 34.54
+        "target_price": 29.17,
+        "stop_price": 23.04
       },
       {
-        "oca_group": "IONQ_A_intraday_20261222_T3",
+        "oca_group": "SMCI_B_swing_20261231_T3",
         "tranche": "T3",
         "quantity": 2,
-        "target_price": 40.25,
-        "stop_price": 34.54
+        "target_price": 30.68,
+        "stop_price": 23.04
       }
     ],
     "legacy_oca_group_role": "préfixe des groupes de tranche : NE PAS l'appliquer à tous les enfants (un groupe unique SL(q) + LMT partiels annulerait le stop au premier fill — audit B04)",
@@ -142,30 +143,34 @@
     "commission_note": "un stop touché = jusqu'à 3 ordre(s) STP exécuté(s) (un par tranche encore ouverte), donc autant de commissions"
   },
   "execution_rules": {
-    "stop_mode": "fixed",
-    "stop_mode_description": "SL hard statique, pas de trailing",
+    "stop_mode": "breakeven_after_T1",
+    "stop_mode_description": "SL → prix d'entrée après hit T1",
     "trail_distance_atr": null,
     "time_stop": {
       "enabled": true,
-      "max_holding_sessions": 1,
-      "exit_mode": "market_close_unconditional"
+      "max_holding_sessions": 5,
+      "exit_mode": "market_close_at_breakeven"
     },
     "order_validity": {
-      "type": "DAY",
-      "offset_sessions": 0,
-      "sessions_counted": 1,
+      "type": "GTD",
+      "offset_sessions": 5,
+      "sessions_counted": 5,
       "convention": "N séances DE LA PLACE, séance de référence incluse ; séance de référence = première séance dont la clôture réelle est postérieure à l'ancre (la séance en cours si elle n'est pas close, sinon la suivante) ; expiration à la clôture RÉELLE de la N-ième séance (demi-séances et heure d'été incluses) ; DAY = 1 séance",
-      "anchor_utc": "2026-12-22T01:26:46.195528+00:00",
+      "anchor_utc": "2026-12-31T01:24:43.777850+00:00",
       "anchor_source": "meta.generated_at",
       "calendar": "NYSE",
-      "good_till_date": "2026-12-22T21:00:00+00:00",
-      "good_till_date_ibkr_utc": "20261222-21:00:00",
-      "reference_session": "2026-12-22",
-      "expiry_session": "2026-12-22",
+      "good_till_date": "2027-01-07T21:00:00+00:00",
+      "good_till_date_ibkr_utc": "20270107-21:00:00",
+      "reference_session": "2026-12-31",
+      "expiry_session": "2027-01-07",
       "expiry_is_early_close": false,
       "status": "ok",
       "sessions": [
-        "2026-12-22"
+        "2026-12-31",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07"
       ]
     },
     "venue_calendar": {
@@ -177,7 +182,7 @@
       "holidays_complete": true,
       "version": "venue_calendar/1.0",
       "note": null,
-      "source": "meta.exchange (NYSE)"
+      "source": "meta.exchange (NASDAQ)"
     },
     "scale_out_weights": [
       0.5,
@@ -219,33 +224,35 @@
     }
   },
   "bracket_metadata": {
-    "plan_id": "A",
-    "horizon": "intraday",
-    "horizon_label_long": "intraday",
-    "composite_score": 6.0,
-    "composite_score_source": "horizon_ta_score.plan_a.score",
-    "ev_pct_risk": 0.0377,
-    "ev_pct_risk_source": "edge_metrics.by_horizon.intraday.blended_scale_out.ev_pct_risk",
-    "ev_pct_risk_basis_price": 35.4962,
+    "plan_id": "B",
+    "horizon": "swing",
+    "horizon_label_long": "swing_court_~1_semaine",
+    "composite_score": 5.0,
+    "composite_score_source": "horizon_ta_score.plan_b.score",
+    "ev_pct_risk": 0.0727,
+    "ev_pct_risk_source": "edge_metrics.by_horizon.swing.blended_scale_out.ev_pct_risk",
+    "ev_pct_risk_basis_price": 24.586,
     "ev_pct_risk_threshold": 0.3,
     "ev_status": "below_threshold",
     "ev_status_basis": "ev_pct_risk d'edge_metrics (ci-dessus) — PAS l'EV du rating (rating_ev_pct_risk)",
     "p_hit_upper": {
-      "T1": 0.3147
+      "T1": 0.2391,
+      "T2": 0.1404,
+      "T3": 0.0946
     },
-    "p_hit_source": "edge_metrics.by_horizon.intraday.targets.{t1,t2,t3}.p_hit_upper",
-    "p_fill": null,
-    "p_fill_source": "absent",
-    "p_fill_note": "conviction_rating.by_horizon.intraday absent : p_fill non disponible (moteur de trajectoires, SPEC_07 Lot 3)",
-    "rating": "Unknown",
-    "rating_source": "conviction_rating.by_horizon.intraday",
-    "rating_note": "NON_ESTIMABLE : source empirical_5s inéligible — source périmée (40 séance(s) de retard, drapeau lu sur first_passage_by_horizon) (aucun repli sur un autre moteur, R09)",
+    "p_hit_source": "edge_metrics.by_horizon.swing.targets.{t1,t2,t3}.p_hit_upper",
+    "p_fill": 0.3367,
+    "p_fill_source": "conviction_rating.by_horizon.swing.inputs.p_fill (empirical_5s)",
+    "p_fill_note": "p_fill telle qu'utilisée par le rating, reprise sans recalcul",
+    "rating": "Pass",
+    "rating_source": "conviction_rating.by_horizon.swing",
+    "rating_note": "ENTRÉE RAREMENT ATTEINTE : l'entrée du plan est touchée dans 41/121 fenêtres (p_fill pondéré 34 %) — plan quasi jamais exécutable tel que construit ; EV conditionnelle non estimable",
     "rating_ev_pct_risk": null,
     "rating_ev_source": "empirical_5s",
-    "notional_eur": 372.23,
-    "hold_tolerance_breach_price": 27.1501,
+    "notional_eur": 270.47,
+    "hold_tolerance_breach_price": 19.545,
     "hold_fallback_active": true,
-    "prediction_id": "IONQ_A_20261222"
+    "prediction_id": "SMCI_B_20261231"
   },
   "sanity_checks": {
     "all_targets_above_entry": true,
@@ -258,11 +265,11 @@
     "geometry_ok": true,
     "rr_basis": "parent.limit_price (entrée posée, après arrondi)",
     "rr_on_posted_entry": {
-      "T1": 1.68,
-      "T2": 3.35,
-      "T3": 5.01
+      "T1": 2.01,
+      "T2": 2.98,
+      "T3": 3.96
     },
-    "rr_blended_on_posted_entry": 2.74,
+    "rr_blended_on_posted_entry": 2.63,
     "oca_per_tranche": true,
     "stop_qty_equals_total": true,
     "max_joint_sales_le_held": true,
