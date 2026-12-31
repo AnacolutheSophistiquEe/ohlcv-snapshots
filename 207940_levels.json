@@ -2,15 +2,15 @@
   "schema_version": "2.0",
   "meta": {
     "ticker": "207940",
-    "generated_at": "2026-12-30T22:05:31Z",
+    "generated_at": "2026-12-31T01:36:49Z",
     "generated_by": "vps_precompute@1.2",
     "trust_phase": 1,
-    "valid_from": "2026-12-31T08:00:00Z",
-    "valid_until": "2026-12-31T21:00:00Z",
+    "valid_from": "2027-01-01T08:00:00Z",
+    "valid_until": "2027-01-01T21:00:00Z",
     "source_precomputed": "207940_precomputed.json"
   },
   "context": {
-    "last_price": 1598000.0,
+    "last_price": 1591000.0,
     "ta_score": {
       "value": 8,
       "max": 10,
@@ -53,7 +53,7 @@
     },
     "divergences": [],
     "drawdown": {
-      "current_dd_pct": -18.68,
+      "current_dd_pct": -19.03,
       "ath_price": 1965000.0,
       "ath_date": "2026-01-15",
       "max_dd_1y_pct": -39.85,
@@ -69,37 +69,37 @@
       "side": "long",
       "entry_zone": {
         "min": 1523124.0,
-        "max": 1524379.3103
+        "max": 1556007.274
       },
       "stop": {
-        "price": 1452296.1361,
+        "price": 1449146.1361,
         "basis": "swing_plan_below_confluence_support",
-        "distance_pct": -4.69
+        "distance_pct": -5.87
       },
       "targets": [
         {
           "level": 1,
-          "price": 1589514.481,
+          "price": 1586364.481,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 37% (sans stop)",
-          "rr": 0.92
+          "rr": 0.52
         },
         {
           "level": 2,
-          "price": 1661947.1115,
+          "price": 1658797.1115,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 1.93
+          "rr": 1.32
         },
         {
           "level": 3,
-          "price": 1734379.7421,
+          "price": 1731229.7421,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 2.95
+          "rr": 2.12
         }
       ],
       "preferred_target": 1,
       "conditions": [],
       "max_budget_pct": 50,
-      "rationale": "Confluence support FIB_786 + VPVR_VAH (strength 6.0). Bounce mecanique."
+      "rationale": "Confluence support FIB_786 + VPVR_VAH + BB_UPPER (strength 12.0). Bounce mecanique."
     },
     {
       "id": "B",
@@ -107,26 +107,26 @@
       "priority": 2,
       "side": "long",
       "entry_zone": {
-        "min": 1611710.1,
-        "max": 1618150.5
+        "min": 1604703.1,
+        "max": 1611115.5
       },
       "stop": {
-        "price": 1577707.1429,
+        "price": 1570707.1429,
         "basis": "fallback_pivot_camarilla_r1",
-        "distance_pct": -2.3
+        "distance_pct": -2.31
       },
       "targets": [
         {
           "level": 2,
-          "price": 1661947.1115,
+          "price": 1658797.1115,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 1.26
+          "rr": 1.37
         },
         {
           "level": 3,
-          "price": 1734379.7421,
+          "price": 1731229.7421,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 3.21
+          "rr": 3.31
         }
       ],
       "preferred_target": 1,
@@ -151,21 +151,21 @@
       "targets": [
         {
           "level": 1,
-          "price": 1589514.481,
+          "price": 1586364.481,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 37% (sans stop)",
-          "rr": 1.92
+          "rr": 1.89
         },
         {
           "level": 2,
-          "price": 1661947.1115,
+          "price": 1658797.1115,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 2.73
+          "rr": 2.69
         },
         {
           "level": 3,
-          "price": 1734379.7421,
+          "price": 1731229.7421,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 3.53
+          "rr": 3.5
         }
       ],
       "preferred_target": 1,

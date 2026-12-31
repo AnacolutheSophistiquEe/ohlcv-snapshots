@@ -2,11 +2,11 @@
   "schema_version": "2.0",
   "meta": {
     "ticker": "326030",
-    "generated_at": "2026-12-30T22:05:31Z",
+    "generated_at": "2026-12-31T01:36:49Z",
     "generated_by": "vps_precompute@1.2",
     "trust_phase": 1,
-    "valid_from": "2026-12-31T08:00:00Z",
-    "valid_until": "2026-12-31T21:00:00Z",
+    "valid_from": "2027-01-01T08:00:00Z",
+    "valid_until": "2027-01-01T21:00:00Z",
     "source_precomputed": "326030_precomputed.json"
   },
   "context": {
@@ -20,13 +20,13 @@
     "hmm_regime": {
       "state": "sideways",
       "probability": 0.9,
-      "expected_duration_days": 20.11
+      "expected_duration_days": 21.42
     },
     "volatility_regime": "low",
     "signals_counter": {
       "buy": 6,
-      "sell": 1,
-      "neutral": 8,
+      "sell": 0,
+      "neutral": 9,
       "total": 15,
       "verdict": "neutral"
     },
@@ -37,14 +37,14 @@
       "median_bounce_pct": 1.14,
       "confidence": "medium"
     },
-    "narrative_short": "TA score 7/10 (bullish), alignment mixed, HMM sideways (0.90), vol low, signals neutral (6b/1s/8n)."
+    "narrative_short": "TA score 7/10 (bullish), alignment mixed, HMM sideways (0.90), vol low, signals neutral (6b/0s/9n)."
   },
   "notes": {
-    "atr_daily": 2900.0,
+    "atr_daily": 3035.7143,
     "atr_pct_daily": null,
-    "beta_60d": 0.0775,
+    "beta_60d": 0.0763,
     "beta_benchmark": "KS11",
-    "beta_corr_60d": 0.0842,
+    "beta_corr_60d": 0.084,
     "btc_corr_high": null,
     "candlestick": {
       "name": "hammer",
@@ -69,25 +69,25 @@
       "side": "long",
       "entry_zone": {
         "min": 87671.5,
-        "max": 89481.5217
+        "max": 88980.6818
       },
       "stop": {
-        "price": 81440.0,
+        "price": 81304.2857,
         "basis": "swing_plan_below_confluence_support",
-        "distance_pct": -8.06
+        "distance_pct": -7.95
       },
       "targets": [
         {
           "level": 2,
-          "price": 90824.5971,
+          "price": 91128.0635,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 0.32
+          "rr": 0.4
         },
         {
           "level": 3,
-          "price": 94066.8957,
+          "price": 94522.0952,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 0.77
+          "rr": 0.88
         }
       ],
       "preferred_target": 1,
@@ -112,9 +112,9 @@
       "targets": [
         {
           "level": 1,
-          "price": 98082.3529,
+          "price": 97898.8636,
           "basis": "next_confluence_resistance",
-          "rr": 2.65
+          "rr": 2.54
         },
         {
           "level": 2,
@@ -145,21 +145,21 @@
       "targets": [
         {
           "level": 1,
-          "price": 87582.2986,
+          "price": 87734.0317,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 37% (sans stop)",
-          "rr": 2.78
+          "rr": 2.82
         },
         {
           "level": 2,
-          "price": 90824.5971,
+          "price": 91128.0635,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 3.8
+          "rr": 3.9
         },
         {
           "level": 3,
-          "price": 94066.8957,
+          "price": 94522.0952,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 4.83
+          "rr": 4.97
         }
       ],
       "preferred_target": 1,
