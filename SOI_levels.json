@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "meta": {
     "ticker": "SOI",
-    "generated_at": "2026-12-31T01:36:49Z",
+    "generated_at": "2026-12-31T22:05:07Z",
     "generated_by": "vps_precompute@1.2",
     "trust_phase": 1,
     "valid_from": "2027-01-01T08:00:00Z",
@@ -10,7 +10,7 @@
     "source_precomputed": "SOI_precomputed.json"
   },
   "context": {
-    "last_price": 111.35,
+    "last_price": 110.15,
     "ta_score": {
       "value": 6,
       "max": 10,
@@ -18,11 +18,11 @@
     },
     "alignment_flag": "mixed",
     "hmm_regime": {
-      "state": "bull",
+      "state": "sideways",
       "probability": 0.9,
-      "expected_duration_days": 12.9
+      "expected_duration_days": 23.65
     },
-    "volatility_regime": "normal",
+    "volatility_regime": "low",
     "signals_counter": {
       "buy": 5,
       "sell": 2,
@@ -31,20 +31,20 @@
       "verdict": "neutral"
     },
     "mean_reversion_score": {
-      "setup": "rsi_50-60_dist_ma20_+2_+5",
-      "win_rate": 0.88,
-      "sample_size": 8,
-      "median_bounce_pct": 12.89,
+      "setup": "rsi_50-60_dist_ma20_-2_+2",
+      "win_rate": 0.78,
+      "sample_size": 9,
+      "median_bounce_pct": 24.64,
       "confidence": "low"
     },
-    "narrative_short": "TA score 6/10 (neutral), alignment mixed, HMM bull (0.90), vol normal, signals neutral (5b/2s/8n)."
+    "narrative_short": "TA score 6/10 (neutral), alignment mixed, HMM sideways (0.90), vol low, signals neutral (5b/2s/8n)."
   },
   "notes": {
-    "atr_daily": 6.0229,
+    "atr_daily": 5.7943,
     "atr_pct_daily": null,
-    "beta_60d": 1.9372,
+    "beta_60d": 1.8859,
     "beta_benchmark": "FCHI",
-    "beta_corr_60d": 0.2839,
+    "beta_corr_60d": 0.2722,
     "btc_corr_high": null,
     "candlestick": {
       "name": "",
@@ -55,24 +55,24 @@
       {
         "indicator": "rsi",
         "type": "hidden_bullish",
-        "confidence": 0.34,
-        "bars_ago": 5,
+        "confidence": 0.35,
+        "bars_ago": 6,
         "at_price": null
       },
       {
         "indicator": "macd_hist",
         "type": "bearish",
         "confidence": 0.46,
-        "bars_ago": 7,
+        "bars_ago": 8,
         "at_price": null
       }
     ],
     "drawdown": {
-      "current_dd_pct": -48.26,
+      "current_dd_pct": -48.82,
       "ath_price": 215.2,
       "ath_date": "2021-12-31",
       "max_dd_1y_pct": -55.74,
-      "days_in_dd": 1825,
+      "days_in_dd": 1826,
       "median_recovery_days": null
     }
   },
@@ -83,32 +83,32 @@
       "priority": 1,
       "side": "long",
       "entry_zone": {
-        "min": 106.8876,
+        "min": 106.8092,
         "max": 108.3488
       },
       "stop": {
-        "price": 103.6765,
+        "price": 103.3084,
         "basis": "swing_plan_below_confluence_support",
-        "distance_pct": -3.66
+        "distance_pct": -3.97
       },
       "targets": [
         {
           "level": 1,
-          "price": 117.8677,
+          "price": 117.8906,
           "basis": "sous résistance (strong) à 118.5 (−0,1 ATR) · atteinte hist. 37% (sans stop)",
-          "rr": 2.6
+          "rr": 2.41
         },
         {
           "level": 2,
-          "price": 124.6015,
+          "price": 124.3688,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 4.31
+          "rr": 3.93
         },
         {
           "level": 3,
-          "price": 131.3352,
+          "price": 130.847,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 6.02
+          "rr": 5.45
         }
       ],
       "preferred_target": 1,
@@ -116,7 +116,7 @@
         "session_eu_paris_open"
       ],
       "max_budget_pct": 50,
-      "rationale": "Confluence support FIB_236 + MA50 + MA20 + S/R_support (strength 26.0). Bounce mecanique."
+      "rationale": "Confluence support MA50 + FIB_236 + MA20 + S/R_support (strength 26.0). Bounce mecanique."
     },
     {
       "id": "B",
@@ -124,32 +124,32 @@
       "priority": 2,
       "side": "long",
       "entry_zone": {
-        "min": 120.5116,
-        "max": 120.9932
+        "min": 121.264,
+        "max": 121.7486
       },
       "stop": {
-        "price": 115.9923,
+        "price": 116.1672,
         "basis": "below_broken_resistance",
-        "distance_pct": -3.94
+        "distance_pct": -4.39
       },
       "targets": [
         {
           "level": 1,
           "price": 128.0,
           "basis": "next_confluence_resistance",
-          "rr": 1.52
+          "rr": 1.22
         },
         {
           "level": 2,
-          "price": 131.305,
+          "price": 131.875,
           "basis": "fib_50",
-          "rr": 2.22
+          "rr": 1.94
         },
         {
           "level": 3,
-          "price": 142.2188,
+          "price": 142.6071,
           "basis": "fib_618",
-          "rr": 4.51
+          "rr": 3.95
         }
       ],
       "preferred_target": 1,
@@ -166,31 +166,31 @@
       "side": "long",
       "entry_zone": {
         "min": 98.08,
-        "max": 100.3309
+        "max": 99.7789
       },
       "stop": {
         "price": 94.1568,
         "basis": "deep_below_confluence_support_4pct",
-        "distance_pct": -5.09
+        "distance_pct": -4.82
       },
       "targets": [
         {
           "level": 1,
-          "price": 117.8677,
+          "price": 117.8906,
           "basis": "sous résistance (strong) à 118.5 (−0,1 ATR) · atteinte hist. 37% (sans stop)",
-          "rr": 3.7
+          "rr": 3.97
         },
         {
           "level": 2,
-          "price": 124.6015,
+          "price": 124.3688,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 5.03
+          "rr": 5.33
         },
         {
           "level": 3,
-          "price": 131.3352,
+          "price": 130.847,
           "basis": "écart minimal 0.5·ATR·√5 (aucun niveau réel à portée) · atteinte hist. 12% (sans stop)",
-          "rr": 6.36
+          "rr": 6.69
         }
       ],
       "preferred_target": 1,

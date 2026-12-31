@@ -1,6 +1,6 @@
 # 267260
 
-**Generated** : 2026-12-31T01:17:47.850758+00:00  
+**Generated** : 2026-12-31T21:59:41.921659+00:00  
 **Couverture** : bulletin complet  
 > ⚠️ **Données suspectes** : volatilité réalisée 6.0 %/j très élevée — vérifier la qualité des barres avant de se fier au bulletin.  
 
@@ -33,7 +33,7 @@ Plan privilegie A (intraday), composite 8/10, conviction 'Unknown'.
 
 _Cloture 2026-12-30 : 575000.0 · ATR Wilder 33865.6 (5.89 %)_
 - **Swing** : plage **536520.77 → 514636.34** (-6.69 % a -10.5 % sous la cloture, 0.65 ATR) — touchee 50 % → 30 % du temps en 10 seances ; supports reels dans la plage : 535123.28-535123.28 (C). stop INDICATIF 482437.35 (-6.26 % sous le bas ; sous le support 499370.15-514202.88 (- 0,5 ATR)).
-- **Deep** : plage **514636.34 → 452061.94** (-10.5 % a -21.38 % sous la cloture, 1.85 ATR) — touchee 42 % → 15 % du temps en 20 seances ; supports reels dans la plage : 499370.15-514202.88 (B) ; 478604.2-490500.0 (B) ; 457822.07-471770.92 (B). stop INDICATIF 420567.2 (-6.97 % sous le bas ; sous le support 437500.0-445972.08 (- 0,5 ATR)).
+- **Deep** : plage **514636.34 → 452061.98** (-10.5 % a -21.38 % sous la cloture, 1.85 ATR) — touchee 42 % → 15 % du temps en 20 seances ; supports reels dans la plage : 499370.15-514202.88 (B) ; 478604.2-490500.0 (B) ; 457822.07-471770.92 (B). stop INDICATIF 420567.2 (-6.97 % sous le bas ; sous le support 437500.0-445972.08 (- 0,5 ATR)).
 - ACHAT PAS CHER : inactif (1.3 ATR sous le plus haut 20 s., RSI(2) 74.6 ; seuils 4,7 ATR, ou RSI(2) < 10 et 3 ATR).
 - Supports reels sous le cours (pour le Warden) : 535123.28-535123.28 (C, -6.94 %) ; 499370.15-514202.88 (B, -10.57 %) ; 478604.2-490500.0 (B, -14.7 %) ; 457822.07-471770.92 (B, -17.95 %) ; 437500.0-445972.08 (B, -22.44 %) ; 413340.04-429656.06 (B, -25.28 %)
 - Resistances reelles au-dessus : 617043.42-619000.0 (B, 7.31 %) ; 670542.42-670542.42 (C, 16.62 %) ; 688476.71-698440.18 (A, 19.74 %) ; 713166.17-728330.65 (A, 24.03 %)
@@ -58,7 +58,7 @@ _Cloture 2026-12-30 : 575000.0 · ATR Wilder 33865.6 (5.89 %)_
    - _fenêtre arrêtée : rupture de regime a 360 seances en arriere (volatilite 2.78 % contre 5.45 % aujourd'hui, rapport 0.51)_
    - _C'est CETTE fenêtre qu'il faut utiliser pour dimensionner : ni l'année civile (arbitraire) ni l'historique complet (qui mélange des régimes sans rapport)._
 - 5 jours **mesuré** : VaR -11.58 % vs -12.5 % si l'on extrapolait par √5 _(rapport 0.926 ; < 1 = le √5 surestime)_
-- **β de baisse : 1.087** (β de hausse 0.8881, asymétrie 1.224) vs KS11 — 553 séances de repli, historique complet
+- **β de baisse : 1.087** (β de hausse 0.8881, asymétrie 1.224) vs KS11 — 554 séances de repli, historique complet
 
 
 ## Edge, scénarios & sizing
@@ -155,7 +155,7 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ## Positioning & factor
 
-**Factor** : R² 0.13 · part idiosyncratique 0.87
+**Factor** : R² 0.14 · part idiosyncratique 0.86
 **Short/Insider** : SI —% | insider — | verdict neutral
 **Options** : indisponible
 
@@ -184,5 +184,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (573708 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (573720 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._

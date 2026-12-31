@@ -1,6 +1,6 @@
 # 207940
 
-**Generated** : 2026-12-31T01:21:08.226520+00:00  
+**Generated** : 2026-12-31T22:04:44.844982+00:00  
 **Couverture** : bulletin complet  
 **Santé technique** : 9/10 — **Rating** : Unknown  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
@@ -65,7 +65,7 @@ _Cloture 2026-12-30 : 1591000.0 · ATR Wilder 62122.8 (3.9 %)_
    - _fenêtre arrêtée : rupture de regime a 360 seances en arriere (volatilite 1.53 % contre 3.11 % aujourd'hui, rapport 0.49)_
    - _C'est CETTE fenêtre qu'il faut utiliser pour dimensionner : ni l'année civile (arbitraire) ni l'historique complet (qui mélange des régimes sans rapport)._
 - 5 jours **mesuré** : VaR -5.76 % vs -6.42 % si l'on extrapolait par √5 _(rapport 0.897 ; < 1 = le √5 surestime)_
-- **β de baisse : 0.2057** (β de hausse 0.1749, asymétrie 1.1761) vs KS11 — 553 séances de repli, historique complet
+- **β de baisse : 0.2066** (β de hausse 0.1749, asymétrie 1.1814) vs KS11 — 554 séances de repli, historique complet
 
 
 ## Edge, scénarios & sizing
@@ -162,7 +162,7 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ## Positioning & factor
 
-**Factor** : R² 0.07 · part idiosyncratique 0.93
+**Factor** : R² 0.06 · part idiosyncratique 0.94
 **Short/Insider** : SI —% | insider — | verdict neutral
 **Options** : indisponible
 
@@ -191,5 +191,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (567763 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (567769 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._

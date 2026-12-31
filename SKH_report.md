@@ -1,6 +1,6 @@
 # 000660
 
-**Generated** : 2026-12-31T01:15:36.132879+00:00  
+**Generated** : 2026-12-31T21:56:28.055879+00:00  
 **Couverture** : bulletin complet  
 > ⚠️ **Données suspectes** : barres source hors échelle (prix/vol) — bulletin NON FIABLE, re-télécharger les données KR.  
 
@@ -9,7 +9,7 @@ _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entr�
 **Subtitle** : indeterminate · volatilite low · ₩1124000.00  
 
 > ⛔ **STAND-DOWN** — NON ESTIMABLE — la source du rating est inéligible (source périmée (47 séance(s) de retard, drapeau lu sur first_passage_by_horizon)) ; aucun repli sur un autre moteur (R09)  
-> ↳ spot ₩1124000.00 (+1.1% vs entrée) · entrée ₩1111628.65 · stop ₩1091785.80 · T1 ₩1144700.08 · R/R 1.67  
+> ↳ spot ₩1124000.00 (+1.1% vs entrée) · entrée ₩1111628.66 · stop ₩1091785.80 · T1 ₩1144700.09 · R/R 1.67  
 > ↳ ¼-Kelly 0.0 · _first-passage 5 s RÉEL intra-séance (vrai ordre intrabar, n=125 séances) · non recalibrée track-record (n=0)_  
 > ↳ stop −1.79% cohérent avec le bruit 5 s (EV-optimal ≈ −1.5%)  
 
@@ -37,11 +37,11 @@ Plan privilegie A (intraday), composite 2/10, conviction 'Unknown'.
 ## Plans d'achat — Swing / Deep (methode v4)
 
 _Cloture 2026-12-30 : 1124000.0 · ATR Wilder 73683.23 (6.56 %)_
-- **Swing** : plage **1037008.39 → 976312.09** (-7.74 % a -13.14 % sous la cloture, 0.82 ATR) — touchee 50 % → 30 % du temps en 10 seances ; supports reels dans la plage : 1007493.79-1039467.77 (A). stop INDICATIF 872202.36 (-10.66 % sous le bas ; sous le support 909043.97-970823.71 (- 0,5 ATR)).
-- **Deep** : plage **976312.09 → 834243.63** (-13.14 % a -25.78 % sous la cloture, 1.93 ATR) — touchee 41 % → 15 % du temps en 20 seances ; supports reels dans la plage : 909043.97-970823.71 (B) ; 866876.87-885835.58 (B). stop INDICATIF 720768.0 (-13.6 % sous le bas ; sous le support 757609.61-792349.05 (- 0,5 ATR)).
+- **Swing** : plage **1037008.39 → 976312.09** (-7.74 % a -13.14 % sous la cloture, 0.82 ATR) — touchee 50 % → 30 % du temps en 10 seances ; supports reels dans la plage : 1007493.79-1039467.77 (A). stop INDICATIF 872202.42 (-10.66 % sous le bas ; sous le support 909044.03-970823.71 (- 0,5 ATR)).
+- **Deep** : plage **976312.09 → 834243.63** (-13.14 % a -25.78 % sous la cloture, 1.93 ATR) — touchee 41 % → 15 % du temps en 20 seances ; supports reels dans la plage : 909044.03-970823.71 (B) ; 866876.87-885835.51 (B). stop INDICATIF 720768.06 (-13.6 % sous le bas ; sous le support 757609.68-792349.05 (- 0,5 ATR)).
 - ACHAT PAS CHER : inactif (4.17 ATR sous le plus haut 20 s., RSI(2) 20.8 ; seuils 4,7 ATR, ou RSI(2) < 10 et 3 ATR).
-- Supports reels sous le cours (pour le Warden) : 1068316.22-1101000.0 (A, -2.05 %) ; 1007493.79-1039467.77 (A, -7.52 %) ; 909043.97-970823.71 (B, -13.63 %) ; 866876.87-885835.58 (B, -21.19 %) ; 757609.61-792349.05 (A, -29.51 %) ; 708668.4-717477.87 (B, -36.17 %)
-- Resistances reelles au-dessus : 1188979.98-1222069.2 (A, 5.78 %) ; 1267000.0-1303757.86 (A, 12.72 %) ; 1312000.0-1346630.09 (A, 16.73 %) ; 1431000.0-1457459.88 (A, 27.31 %)
+- Supports reels sous le cours (pour le Warden) : 1068316.22-1101000.0 (A, -2.05 %) ; 1007493.79-1039467.77 (A, -7.52 %) ; 909044.03-970823.71 (B, -13.63 %) ; 866876.87-885835.51 (B, -21.19 %) ; 757609.68-792349.05 (A, -29.51 %) ; 708668.47-717477.81 (B, -36.17 %)
+- Resistances reelles au-dessus : 1188979.98-1222069.2 (A, 5.78 %) ; 1267000.0-1303757.86 (A, 12.72 %) ; 1312000.0-1346630.09 (A, 16.73 %) ; 1431000.0-1457459.76 (A, 27.31 %)
 - _Swing et Deep sont des PLAGES d'achat contigues (decote croissante) : il n'y a pas de point optimal, la profondeur fait l'avantage (rejeu 2001-2026), pas l'emplacement exact d'un niveau ; le stop est INDICATIF, le Warden decide ; le signal ACHAT PAS CHER est le seul avantage prouve contre un achat au hasard._
 
 
@@ -63,7 +63,7 @@ _Cloture 2026-12-30 : 1124000.0 · ATR Wilder 73683.23 (6.56 %)_
    - _fenêtre arrêtée : rupture de regime a 360 seances en arriere (volatilite 3.46 % contre 6.11 % aujourd'hui, rapport 0.57)_
    - _C'est CETTE fenêtre qu'il faut utiliser pour dimensionner : ni l'année civile (arbitraire) ni l'historique complet (qui mélange des régimes sans rapport)._
 - 5 jours **mesuré** : VaR -10.02 % vs -11.98 % si l'on extrapolait par √5 _(rapport 0.837 ; < 1 = le √5 surestime)_
-- **β de baisse : 1.4349** (β de hausse 1.6116, asymétrie 0.8903) vs KS11 — 553 séances de repli, historique complet
+- **β de baisse : 1.4347** (β de hausse 1.6116, asymétrie 0.8902) vs KS11 — 554 séances de repli, historique complet
 
 
 ## Edge, scénarios & sizing
@@ -154,7 +154,7 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ## Positioning & factor
 
-**Factor** : R² 0.3 · part idiosyncratique 0.7
+**Factor** : R² 0.29 · part idiosyncratique 0.71
 **Short/Insider** : SI —% | insider — | verdict neutral
 **Options** : indisponible
 
@@ -183,5 +183,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (564513 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (564538 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._

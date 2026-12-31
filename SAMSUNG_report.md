@@ -1,6 +1,6 @@
 # 005930
 
-**Generated** : 2026-12-31T01:16:41.232011+00:00  
+**Generated** : 2026-12-31T21:58:04.224875+00:00  
 **Couverture** : bulletin complet  
 **Santé technique** : 3/10 — **Rating** : Unknown  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
@@ -35,10 +35,10 @@ Plan privilegie B (swing), composite 3/10, conviction 'Unknown'.
 
 _Cloture 2026-12-30 : 176100.0 · ATR Wilder 8292.55 (4.71 %)_
 - **Swing** : plage **165702.8 → 159439.22** (-5.9 % a -9.46 % sous la cloture, 0.76 ATR) — touchee 50 % → 30 % du temps en 10 seances ; supports reels dans la plage : 163928.63-166700.0 (A). stop INDICATIF 152923.41 (-4.09 % sous le bas ; sous le support 157069.68-158735.43 (- 0,5 ATR)).
-- **Deep** : plage **159439.22 → 139881.61** (-9.46 % a -20.57 % sous la cloture, 2.36 ATR) — touchee 43 % → 15 % du temps en 20 seances ; supports reels dans la plage : 157069.68-158735.43 (B) ; 146193.36-148545.0 (B) ; 138942.5-141588.09 (A). stop INDICATIF 131589.06 (-5.93 % sous le bas ; 1 ATR sous le bas de la plage (aucun support proche)).
+- **Deep** : plage **159439.22 → 139881.61** (-9.46 % a -20.57 % sous la cloture, 2.36 ATR) — touchee 43 % → 15 % du temps en 20 seances ; supports reels dans la plage : 157069.68-158735.43 (B) ; 146193.37-148545.0 (B) ; 138942.5-141588.07 (A). stop INDICATIF 131589.06 (-5.93 % sous le bas ; 1 ATR sous le bas de la plage (aucun support proche)).
 - ACHAT PAS CHER : inactif (4.15 ATR sous le plus haut 20 s., RSI(2) 22.0 ; seuils 4,7 ATR, ou RSI(2) < 10 et 3 ATR).
-- Supports reels sous le cours (pour le Warden) : 169000.0-169000.0 (C, -4.03 %) ; 163928.63-166700.0 (A, -5.34 %) ; 157069.68-158735.43 (B, -9.86 %) ; 146193.36-148545.0 (B, -15.65 %) ; 138942.5-141588.09 (A, -19.6 %) ; 125910.51-130025.88 (B, -26.16 %)
-- Resistances reelles au-dessus : 185975.9-187200.0 (A, 5.61 %) ; 190874.46-194607.9 (A, 8.39 %) ; 203500.0-204788.3 (A, 15.56 %) ; 210500.0-210612.49 (B, 19.53 %)
+- Supports reels sous le cours (pour le Warden) : 169000.0-169000.0 (C, -4.03 %) ; 163928.63-166700.0 (A, -5.34 %) ; 157069.68-158735.43 (B, -9.86 %) ; 146193.37-148545.0 (B, -15.65 %) ; 138942.5-141588.07 (A, -19.6 %) ; 125910.51-130025.88 (B, -26.16 %)
+- Resistances reelles au-dessus : 185975.9-187200.0 (A, 5.61 %) ; 190874.46-194607.9 (A, 8.39 %) ; 203500.0-204788.28 (A, 15.56 %) ; 210500.0-210612.49 (B, 19.53 %)
 - _Swing et Deep sont des PLAGES d'achat contigues (decote croissante) : il n'y a pas de point optimal, la profondeur fait l'avantage (rejeu 2001-2026), pas l'emplacement exact d'un niveau ; le stop est INDICATIF, le Warden decide ; le signal ACHAT PAS CHER est le seul avantage prouve contre un achat au hasard._
 
 
@@ -61,7 +61,7 @@ _Cloture 2026-12-30 : 176100.0 · ATR Wilder 8292.55 (4.71 %)_
    - ⚠ le regime n'est homogene que sur 240 seances, sous le plancher de 250 necessaire a un 5e percentile. La fenetre a ete ETENDUE au plancher : elle inclut donc un regime anterieur different. A lire comme une borne, pas comme une mesure du regime courant.
    - _C'est CETTE fenêtre qu'il faut utiliser pour dimensionner : ni l'année civile (arbitraire) ni l'historique complet (qui mélange des régimes sans rapport)._
 - 5 jours **mesuré** : VaR -7.6 % vs -8.29 % si l'on extrapolait par √5 _(rapport 0.917 ; < 1 = le √5 surestime)_
-- **β de baisse : 1.1878** (β de hausse 1.3234, asymétrie 0.8976) vs KS11 — 553 séances de repli, historique complet
+- **β de baisse : 1.1877** (β de hausse 1.3234, asymétrie 0.8975) vs KS11 — 554 séances de repli, historique complet
 
 
 ## Edge, scénarios & sizing
@@ -187,5 +187,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (565771 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (565773 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._
