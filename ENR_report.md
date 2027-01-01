@@ -1,6 +1,6 @@
 # ENR
 
-**Generated** : 2026-12-31T21:45:43.157219+00:00  
+**Generated** : 2027-01-01T01:09:24.723220+00:00  
 **Couverture** : bulletin complet  
 **Santé technique** : 6/10 — **Rating** : Unknown  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
@@ -72,22 +72,22 @@ _Cloture 2026-12-30 : 139.96 · ATR Wilder 4.69 (3.35 %)_
    - viole : CVaR 95 % 12.25 % > budget 12.00 %
 - Budget de queue : **12.0 %** du notionnel — ⚠ VALEUR FIGEE (valeur de repli (ligne absente de l'allocation)), PAS une mesure. L'allocation derivee de la contrainte du compte n'etait pas disponible.
 - Candidats (la structure propose, la statistique elimine) :
-   - ⚪ sr_based a 0.88 ATR (stop 4.659 %) — p(stop avant cible) 0.6612 [0.61 ; 0.71], R/R 7.009, perte reelle 4.899 % (gap inclus), EV -0.9773 % — **REFUSE**
-      - refuse : cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 7.01 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+   - ⚪ sr_based a 0.88 ATR (stop 4.674 %) — p(stop avant cible) 0.6612 [0.61 ; 0.71], R/R 6.991, perte reelle 4.912 % (gap inclus), EV -0.9855 % — **REFUSE**
+      - refuse : cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 6.99 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
       - refuse : p_stop_first 0.661, borne haute 0.710 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)
-      - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-0.98 %) : P(cible) 0.1 % x 34.34 % + P(rien) 33.8 % x 6.58 % ne couvrent pas P(stop) 66.1 % x 4.90 %.
+      - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-0.99 %) : P(cible) 0.1 % x 34.34 % + P(rien) 33.8 % x 6.58 % ne couvrent pas P(stop) 66.1 % x 4.91 %.
         -> ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon.
-   - 🔴 support a 2.07 ATR (stop 8.228 %) — p(stop avant cible) 0.4341 [0.38 ; 0.49], R/R 3.887, perte reelle 8.834 % (gap inclus), EV -1.3152 % — **REFUSE**
-      - refuse : cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 3.89 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
+   - 🔴 support a 2.07 ATR (stop 8.243 %) — p(stop avant cible) 0.434 [0.38 ; 0.49], R/R 3.882, perte reelle 8.846 % (gap inclus), EV -1.3199 % — **REFUSE**
+      - refuse : cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 3.88 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
       - refuse : CVaR 95 % 12.89 % > budget 12.00 %
-      - ⚠ support DETECTE a 0.78 ATR du spot — compartiment <1, mesure a 47.9 % de casse (IC clusterise [0.447 ; 0.513] sur 1189 touches, registre point-in-time). C'est un pile ou face : l'ancrage n'apporte rien de plus qu'une distance arbitraire et rapproche le stop du bruit. Si c'est le seul disponible, la ligne n'est pas ancrable et le levier redevient la TAILLE.
-      - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-1.32 %) : P(cible) 0.1 % x 34.34 % + P(rien) 56.5 % x 4.38 % ne couvrent pas P(stop) 43.4 % x 8.83 %.
+      - ⚠ support DETECTE a 0.78 ATR du spot — compartiment <1, mesure a 45.2 % de casse (IC clusterise [0.416 ; 0.486] sur 1171 touches, registre point-in-time). C'est un pile ou face : l'ancrage n'apporte rien de plus qu'une distance arbitraire et rapproche le stop du bruit. Si c'est le seul disponible, la ligne n'est pas ancrable et le levier redevient la TAILLE.
+      - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-1.32 %) : P(cible) 0.1 % x 34.34 % + P(rien) 56.5 % x 4.38 % ne couvrent pas P(stop) 43.4 % x 8.85 %.
         -> ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon.
-   - ⚪ swing_based a 5.47 ATR (stop 18.46 %) — p(stop avant cible) 0.0314 [0.02 ; 0.05], R/R 1.797, perte reelle 19.112 % (gap inclus), EV 0.3857 % — **REFUSE**
+   - ⚪ swing_based a 5.47 ATR (stop 18.475 %) — p(stop avant cible) 0.0314 [0.02 ; 0.05], R/R 1.796, perte reelle 19.123 % (gap inclus), EV 0.3854 % — **REFUSE**
       - refuse : cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 1.80 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
       - refuse : R/R 1.80 < plancher 3.00 (mesure vs SPOT, gap inclus)
-      - refuse : CVaR 95 % 16.90 % > budget 12.00 %
-   - 🟢 support a 6.91 ATR (stop 22.775 %) — p(stop avant cible) 0.0041 [0.00 ; 0.02], R/R 1.329, perte reelle 25.846 % (gap inclus), EV 0.5161 % — **REFUSE**
+      - refuse : CVaR 95 % 16.91 % > budget 12.00 %
+   - 🟢 support a 6.91 ATR (stop 22.79 %) — p(stop avant cible) 0.0041 [0.00 ; 0.02], R/R 1.328, perte reelle 25.852 % (gap inclus), EV 0.5161 % — **REFUSE**
       - refuse : cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 1.33 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
       - refuse : R/R 1.33 < plancher 3.00 (mesure vs SPOT, gap inclus)
       - refuse : CVaR 95 % 15.32 % > budget 12.00 %
@@ -325,8 +325,8 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 **Gate event par horizon** _(gel = ne pas ouvrir un plan qui couvrirait l'event)_ :
 - **intraday** : 🟢 LIVE
-- **swing** : 🟢 LIVE
-- **deep** : 🟢 LIVE
+- **swing** : ❄️ GELÉ jusqu'au 2027-01-08 — US Employment Situation (NFP / unemployment / earnings) (J-5 sess · macro taux)
+- **deep** : ❄️ GELÉ jusqu'au 2027-01-08 — US Employment Situation (NFP / unemployment / earnings) (J-5 sess · macro taux)
 
 
 ## Indicateurs (résumé)
@@ -345,5 +345,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (909470 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (869110 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._

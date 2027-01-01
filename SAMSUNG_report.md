@@ -1,12 +1,12 @@
 # 005930
 
-**Generated** : 2026-12-31T21:58:04.224875+00:00  
+**Generated** : 2027-01-01T01:18:15.313376+00:00  
 **Couverture** : bulletin complet  
 **Santé technique** : 3/10 — **Rating** : Unknown  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
 **Subtitle** : indeterminate · volatilite low · ₩176100.00  
 
-> ⛔ **STAND-DOWN** — NON ESTIMABLE — la source du rating est inéligible (source périmée (47 séance(s) de retard, drapeau lu sur first_passage_by_horizon)) ; aucun repli sur un autre moteur (R09)  
+> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2027-01-08 — US Employment Situation (NFP / unemployment / earnings) (J-5 sess · macro taux)  
 > ↳ spot ₩176100.00 (+3.2% vs entrée) · entrée ₩170677.80 · stop ₩163548.12 · T1 ₩184937.16 · R/R 2.0  
 > ↳ ¼-Kelly 0.015 · _first-passage empirique daily (historique réel, n≈210) · non recalibrée track-record (n=0)_  
 
@@ -34,11 +34,11 @@ Plan privilegie B (swing), composite 3/10, conviction 'Unknown'.
 ## Plans d'achat — Swing / Deep (methode v4)
 
 _Cloture 2026-12-30 : 176100.0 · ATR Wilder 8292.55 (4.71 %)_
-- **Swing** : plage **165702.8 → 159439.22** (-5.9 % a -9.46 % sous la cloture, 0.76 ATR) — touchee 50 % → 30 % du temps en 10 seances ; supports reels dans la plage : 163928.63-166700.0 (A). stop INDICATIF 152923.41 (-4.09 % sous le bas ; sous le support 157069.68-158735.43 (- 0,5 ATR)).
-- **Deep** : plage **159439.22 → 139881.61** (-9.46 % a -20.57 % sous la cloture, 2.36 ATR) — touchee 43 % → 15 % du temps en 20 seances ; supports reels dans la plage : 157069.68-158735.43 (B) ; 146193.37-148545.0 (B) ; 138942.5-141588.07 (A). stop INDICATIF 131589.06 (-5.93 % sous le bas ; 1 ATR sous le bas de la plage (aucun support proche)).
+- **Swing** : plage **165702.76 → 159439.28** (-5.9 % a -9.46 % sous la cloture, 0.76 ATR) — touchee 50 % → 30 % du temps en 10 seances ; supports reels dans la plage : 163928.63-166700.0 (A). stop INDICATIF 152923.41 (-4.09 % sous le bas ; sous le support 157069.68-158735.43 (- 0,5 ATR)).
+- **Deep** : plage **159439.28 → 139881.58** (-9.46 % a -20.57 % sous la cloture, 2.36 ATR) — touchee 43 % → 15 % du temps en 20 seances ; supports reels dans la plage : 157069.68-158735.43 (B) ; 146193.37-148545.0 (B) ; 138942.5-141588.07 (A). stop INDICATIF 131589.04 (-5.93 % sous le bas ; 1 ATR sous le bas de la plage (aucun support proche)).
 - ACHAT PAS CHER : inactif (4.15 ATR sous le plus haut 20 s., RSI(2) 22.0 ; seuils 4,7 ATR, ou RSI(2) < 10 et 3 ATR).
-- Supports reels sous le cours (pour le Warden) : 169000.0-169000.0 (C, -4.03 %) ; 163928.63-166700.0 (A, -5.34 %) ; 157069.68-158735.43 (B, -9.86 %) ; 146193.37-148545.0 (B, -15.65 %) ; 138942.5-141588.07 (A, -19.6 %) ; 125910.51-130025.88 (B, -26.16 %)
-- Resistances reelles au-dessus : 185975.9-187200.0 (A, 5.61 %) ; 190874.46-194607.9 (A, 8.39 %) ; 203500.0-204788.28 (A, 15.56 %) ; 210500.0-210612.49 (B, 19.53 %)
+- Supports reels sous le cours (pour le Warden) : 169000.0-169000.0 (C, -4.03 %) ; 163928.63-166700.0 (A, -5.34 %) ; 157069.68-158735.43 (B, -9.86 %) ; 146193.37-148545.0 (B, -15.65 %) ; 138942.5-141588.07 (A, -19.6 %) ; 125910.51-130025.86 (B, -26.16 %)
+- Resistances reelles au-dessus : 185975.9-187200.0 (A, 5.61 %) ; 190874.46-194607.92 (A, 8.39 %) ; 203500.0-204788.28 (A, 15.56 %) ; 210500.0-210612.49 (B, 19.53 %)
 - _Swing et Deep sont des PLAGES d'achat contigues (decote croissante) : il n'y a pas de point optimal, la profondeur fait l'avantage (rejeu 2001-2026), pas l'emplacement exact d'un niveau ; le stop est INDICATIF, le Warden decide ; le signal ACHAT PAS CHER est le seul avantage prouve contre un achat au hasard._
 
 
@@ -167,8 +167,8 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 **Gate event par horizon** _(gel = ne pas ouvrir un plan qui couvrirait l'event)_ :
 - **intraday** : 🟢 LIVE
-- **swing** : 🟢 LIVE
-- **deep** : 🟢 LIVE
+- **swing** : ❄️ GELÉ jusqu'au 2027-01-08 — US Employment Situation (NFP / unemployment / earnings) (J-5 sess · macro taux)
+- **deep** : ❄️ GELÉ jusqu'au 2027-01-08 — US Employment Situation (NFP / unemployment / earnings) (J-5 sess · macro taux)
 
 
 ## Indicateurs (résumé)
@@ -187,5 +187,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (565773 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (566078 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._

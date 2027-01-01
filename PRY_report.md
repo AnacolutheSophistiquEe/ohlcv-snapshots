@@ -1,12 +1,12 @@
 # PRY
 
-**Generated** : 2026-12-31T21:54:42.355580+00:00  
+**Generated** : 2027-01-01T01:15:48.731196+00:00  
 **Couverture** : bulletin complet  
 **Santé technique** : 3/10 — **Rating** : Pass  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
 **Subtitle** : indeterminate · volatilite low · €105.50  
 
-> ⛔ **STAND-DOWN** — ENTRÉE RAREMENT ATTEINTE : l'entrée du plan est touchée dans 24/121 fenêtres (p_fill pondéré 20 %) — plan quasi jamais exécutable tel que construit ; EV conditionnelle non estimable  
+> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2027-01-08 — US Employment Situation (NFP / unemployment / earnings) (J-5 sess · macro taux)  
 > ↳ spot €105.50 (+6.2% vs entrée) · entrée €99.31 · stop €96.26 · T1 €102.72 · R/R 1.12  
 > ↳ ¼-Kelly 0.0 · _first-passage empirique daily (historique réel, n≈216) · non recalibrée track-record (n=0)_  
 
@@ -177,7 +177,7 @@ _Cloture 2026-12-30 : 105.5 · ATR Wilder 3.5 (3.32 %)_
 | 0.35 ATR | 1.012 % | 104.4325 | 49.26 % | 64.09 % | 71.1 % | 77.11 % | 84.4 % | 88.28 % |
 | 0.5 ATR | 1.445 % | 103.975 | 35.08 % | 52.38 % | 60.38 % | 68.56 % | 77.6 % | 83.13 % |
 | 0.75 ATR | 2.168 % | 103.2125 | 19.52 % | 34.92 % | 43.99 % | 55.32 % | 66.2 % | 75.05 % |
-| 1.0 ATR | 2.891 % | 102.45 | 9.71 % | 23.41 % | 32.67 % | 45.37 % | 57.3 % | 67.17 % |
+| 1.0 ATR | 2.891 % | 102.45 | 9.71 % | 23.41 % | 32.57 % | 45.27 % | 57.3 % | 67.17 % |
 | 1.25 ATR | 3.614 % | 101.6875 | 5.45 % | 16.27 % | 24.43 % | 35.42 % | 48.8 % | 59.49 % |
 | 1.5 ATR | 4.336 % | 100.925 | 2.38 % | 9.62 % | 16.48 % | 24.98 % | 38.1 % | 50.91 % |
 | 2.0 ATR | 5.782 % | 99.4 | 0.4 % | 4.17 % | 7.85 % | 15.02 % | 26.1 % | 39.8 % |
@@ -201,7 +201,7 @@ _Cloture 2026-12-30 : 105.5 · ATR Wilder 3.5 (3.32 %)_
 - **1 seance(s)** : plage utile VIDE (borne basse 0.395 ATR au-dessus du haut de la grille, 0.35 ATR) _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum — ATR (— %, prix —), p(touche) — % (en stress — %)  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 42.8 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
 - **2 seance(s)** : plage utile 0.606–0.75 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 0.75 ATR (2.168 %, prix 103.2128), p(touche) 34.92 % (en stress 88.12 %)  ⚠ **SOLUTION DE COIN** — l'optimum est sur une borne, l'objectif est monotone : ce n'est PAS un arbitrage. Trancher avec la lecture inverse ci-dessus.  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 42.6 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
 - **3 seance(s)** : plage utile 0.735–1.25 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 0.75 ATR (2.168 %, prix 103.2128), p(touche) 43.99 % (en stress 96.04 %)  ✅ optimum identifie (65.9 % des re-echantillons)
-- **5 seance(s)** : plage utile 1.009–1.5 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 1.25 ATR (3.614 %, prix 101.6872), p(touche) 35.42 % (en stress 92.08 %)  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 37.5 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
+- **5 seance(s)** : plage utile 1.007–1.5 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 1.25 ATR (3.614 %, prix 101.6872), p(touche) 35.42 % (en stress 92.08 %)  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 37.5 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
 - **10 seance(s)** : plage utile 1.339–2.0 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 1.5 ATR (4.336 %, prix 100.9255), p(touche) 38.1 % (en stress 98.0 %)  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 54.4 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
 - **20 seance(s)** : plage utile 1.766–3.0 ATR _(borne basse : tolerance de sortie par defaut (45 %))_ — optimum 2.0 ATR (5.782 %, prix 99.4), p(touche) 39.8 % (en stress 100.0 %)  ⚠ **OPTIMUM NON IDENTIFIE** — au bootstrap par blocs, le vainqueur ne gagne que 46.9 % des re-echantillons : le rendement ne distingue pas les distances de cette zone. Trancher par la tolerance de sortie ou par un niveau structurel ne coute donc rien.
 
@@ -314,8 +314,8 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 **Gate event par horizon** _(gel = ne pas ouvrir un plan qui couvrirait l'event)_ :
 - **intraday** : 🟢 LIVE
-- **swing** : 🟢 LIVE
-- **deep** : 🟢 LIVE
+- **swing** : ❄️ GELÉ jusqu'au 2027-01-08 — US Employment Situation (NFP / unemployment / earnings) (J-5 sess · macro taux)
+- **deep** : ❄️ GELÉ jusqu'au 2027-01-08 — US Employment Situation (NFP / unemployment / earnings) (J-5 sess · macro taux)
 
 
 ## Indicateurs (résumé)
@@ -334,5 +334,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (861624 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (861832 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._

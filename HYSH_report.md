@@ -1,12 +1,12 @@
 # 298040
 
-**Generated** : 2026-12-31T22:01:24.979157+00:00  
+**Generated** : 2027-01-01T01:20:37.980545+00:00  
 **Couverture** : bulletin complet  
 **Santé technique** : 7/10 — **Rating** : Unknown  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
 **Subtitle** : trending · volatilite low · ₩2231000.00  
 
-> ⛔ **STAND-DOWN** — NON ESTIMABLE — la source du rating est inéligible (source périmée (47 séance(s) de retard, drapeau lu sur first_passage_by_horizon); usable=false (intervalle le plus large 25.2 pt > 25)) ; aucun repli sur un autre moteur (R09)  
+> ❄️ **EVENT-FROZEN** — horizon gelé jusqu'au 2027-01-08 — US Employment Situation (NFP / unemployment / earnings) (J-5 sess · macro taux)  
 > ↳ spot ₩2231000.00 (+5.5% vs entrée) · entrée ₩2114848.98 · stop ₩2007206.12 · T1 ₩2235197.35 · R/R 1.12  
 > ↳ ¼-Kelly 0.006 · _first-passage empirique daily (historique réel, n≈210) · non recalibrée track-record (n=0)_  
 
@@ -30,7 +30,7 @@ Plan privilegie B (swing), composite 7/10, conviction 'Unknown'.
 
 _Cloture 2026-12-30 : 2231000.0 · ATR Wilder 127716.55 (5.72 %)_
 - **Swing** : plage **2087972.79 → 1984551.89** (-6.41 % a -11.05 % sous la cloture, 0.81 ATR) — touchee 50 % → 30 % du temps en 10 seances ; supports reels dans la plage : 2071121.22-2101000.0 (B) ; 1991000.0-2042245.05 (A). stop INDICATIF 1798159.34 (-9.39 % sous le bas ; sous le support 1862017.62-1913000.0 (- 0,5 ATR)).
-- **Deep** : plage **1984551.89 → 1789237.55** (-11.05 % a -19.8 % sous la cloture, 1.53 ATR) — touchee 43 % → 15 % du temps en 20 seances ; supports reels dans la plage : 1862017.62-1913000.0 (B) ; 1793312.2-1834000.0 (B). stop INDICATIF 1659752.71 (-7.24 % sous le bas ; sous le support 1723610.98-1781000.0 (- 0,5 ATR)).
+- **Deep** : plage **1984551.89 → 1789237.76** (-11.05 % a -19.8 % sous la cloture, 1.53 ATR) — touchee 43 % → 15 % du temps en 20 seances ; supports reels dans la plage : 1862017.62-1913000.0 (B) ; 1793312.2-1834000.0 (B). stop INDICATIF 1659752.71 (-7.24 % sous le bas ; sous le support 1723610.98-1781000.0 (- 0,5 ATR)).
 - ACHAT PAS CHER : inactif (2.07 ATR sous le plus haut 20 s., RSI(2) 45.9 ; seuils 4,7 ATR, ou RSI(2) < 10 et 3 ATR).
 - Supports reels sous le cours (pour le Warden) : 2071121.22-2101000.0 (B, -5.83 %) ; 1991000.0-2042245.05 (A, -8.46 %) ; 1862017.62-1913000.0 (B, -14.25 %) ; 1793312.2-1834000.0 (B, -17.79 %) ; 1723610.98-1781000.0 (B, -20.17 %) ; 1442814.68-1491605.62 (A, -33.14 %)
 - Resistances reelles au-dessus : 2400000.0-2440000.0 (A, 7.58 %) ; 2464000.0-2506000.0 (A, 10.44 %) ; 2550000.0-2599000.0 (B, 14.3 %) ; 2666000.0-2688000.0 (A, 19.5 %)
@@ -163,8 +163,8 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 **Gate event par horizon** _(gel = ne pas ouvrir un plan qui couvrirait l'event)_ :
 - **intraday** : 🟢 LIVE
-- **swing** : 🟢 LIVE
-- **deep** : 🟢 LIVE
+- **swing** : ❄️ GELÉ jusqu'au 2027-01-08 — US Employment Situation (NFP / unemployment / earnings) (J-5 sess · macro taux)
+- **deep** : ❄️ GELÉ jusqu'au 2027-01-08 — US Employment Situation (NFP / unemployment / earnings) (J-5 sess · macro taux)
 
 
 ## Indicateurs (résumé)
@@ -183,5 +183,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (565171 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (565293 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._
