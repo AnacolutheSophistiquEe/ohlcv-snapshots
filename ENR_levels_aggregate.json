@@ -4,17 +4,16 @@
     "spot": 139.96,
     "atr_14": 4.2014,
     "atr_pct": 3.002,
-    "n_levels": 43,
-    "n_supports": 25,
+    "n_levels": 41,
+    "n_supports": 23,
     "n_resistances": 18,
     "n_neutral": 0,
-    "n_with_plan_role": 7,
+    "n_with_plan_role": 4,
     "plans_detected": [
-      "A",
-      "B"
+      "A"
     ],
-    "generated_at": "2027-01-01T01:09:39.948537+00:00",
-    "source_precomputed_at": "2027-01-01T01:09:24.723220+00:00",
+    "generated_at": "2027-01-01T21:45:35.851985+00:00",
+    "source_precomputed_at": "2027-01-01T21:45:15.977659+00:00",
     "calibration_lookup": "v2.0_directional_2closes_0.5atr_band0.25atr",
     "calibration_method": "rolling_daily_long_directional_break",
     "calibration_label_version": "2.0",
@@ -90,15 +89,13 @@
       "raw_meta": {},
       "distance_pct_to_spot": -16.71,
       "distance_in_atr": -5.567,
-      "confluence_count": 1,
-      "confluence_concepts": [
-        "PLAN_B_SL"
-      ],
-      "robustness_score": 80.0,
+      "confluence_count": 0,
+      "confluence_concepts": [],
+      "robustness_score": 75.0,
       "robustness_components": {
         "base_from_source": 75.0,
         "touches_boost": 0,
-        "confluence_boost": 5,
+        "confluence_boost": 0,
         "age_decay": 0
       },
       "probabilities": {
@@ -158,43 +155,6 @@
       }
     },
     {
-      "price": 117.41,
-      "type": "bracket_plan",
-      "subtype": "PLAN_B_SL",
-      "side": "support",
-      "source": "bracket_orders.ENR_B_20261223_ibkr_bracket.json",
-      "source_weight": 0.95,
-      "touches": null,
-      "age_days": 0,
-      "raw_meta": {
-        "plan_letter": "B",
-        "role": "sl",
-        "prediction_id": "ENR_B_20261223",
-        "horizon_sessions": 5
-      },
-      "plan_roles": [
-        "B_sl"
-      ],
-      "distance_pct_to_spot": -16.112,
-      "distance_in_atr": -5.367,
-      "confluence_count": 2,
-      "confluence_concepts": [
-        "VAL",
-        "BB_LOWER"
-      ],
-      "robustness_score": 100,
-      "robustness_components": {
-        "base_from_source": 95.0,
-        "touches_boost": 0,
-        "confluence_boost": 10,
-        "age_decay": 0
-      },
-      "probabilities": {
-        "available": false,
-        "reason": "bracket_plan_not_calibrated"
-      }
-    },
-    {
       "price": 119.2815,
       "type": "bollinger",
       "subtype": "BB_LOWER",
@@ -206,15 +166,13 @@
       "raw_meta": {},
       "distance_pct_to_spot": -14.775,
       "distance_in_atr": -4.922,
-      "confluence_count": 1,
-      "confluence_concepts": [
-        "PLAN_B_SL"
-      ],
-      "robustness_score": 70.0,
+      "confluence_count": 0,
+      "confluence_concepts": [],
+      "robustness_score": 65.0,
       "robustness_components": {
         "base_from_source": 65.0,
         "touches_boost": 0,
-        "confluence_boost": 5,
+        "confluence_boost": 0,
         "age_decay": 0
       },
       "probabilities": {
@@ -285,15 +243,13 @@
       "raw_meta": {},
       "distance_pct_to_spot": -13.039,
       "distance_in_atr": -4.344,
-      "confluence_count": 1,
-      "confluence_concepts": [
-        "PLAN_B_ENTRY"
-      ],
-      "robustness_score": 95.0,
+      "confluence_count": 0,
+      "confluence_concepts": [],
+      "robustness_score": 90.0,
       "robustness_components": {
         "base_from_source": 90.0,
         "touches_boost": 0,
-        "confluence_boost": 5,
+        "confluence_boost": 0,
         "age_decay": 0
       },
       "probabilities": {
@@ -350,42 +306,6 @@
         "p_break_unconditional_h10": 0.0,
         "ci95_lo_p_break_unconditional_h10": 0.0,
         "ci95_hi_p_break_unconditional_h10": 0.0092
-      }
-    },
-    {
-      "price": 122.75,
-      "type": "bracket_plan",
-      "subtype": "PLAN_B_ENTRY",
-      "side": "support",
-      "source": "bracket_orders.ENR_B_20261223_ibkr_bracket.json",
-      "source_weight": 0.95,
-      "touches": null,
-      "age_days": 0,
-      "raw_meta": {
-        "plan_letter": "B",
-        "role": "entry",
-        "prediction_id": "ENR_B_20261223",
-        "horizon_sessions": 5
-      },
-      "plan_roles": [
-        "B_entry"
-      ],
-      "distance_pct_to_spot": -12.296,
-      "distance_in_atr": -4.096,
-      "confluence_count": 1,
-      "confluence_concepts": [
-        "POC"
-      ],
-      "robustness_score": 100,
-      "robustness_components": {
-        "base_from_source": 95.0,
-        "touches_boost": 0,
-        "confluence_boost": 5,
-        "age_decay": 0
-      },
-      "probabilities": {
-        "available": false,
-        "reason": "bracket_plan_not_calibrated"
       }
     },
     {
@@ -1258,10 +1178,6 @@
       "raw_meta": {
         "fib_ratio": "236"
       },
-      "plan_roles": [
-        "B_t1"
-      ],
-      "source_weight_boosted_by_plan": true,
       "distance_pct_to_spot": -4.829,
       "distance_in_atr": -1.609,
       "confluence_count": 3,
@@ -1535,8 +1451,7 @@
       "age_days": null,
       "raw_meta": {},
       "plan_roles": [
-        "A_entry",
-        "B_t2"
+        "A_entry"
       ],
       "source_weight_boosted_by_plan": true,
       "distance_pct_to_spot": -0.707,

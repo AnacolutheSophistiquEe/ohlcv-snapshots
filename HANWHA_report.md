@@ -1,6 +1,6 @@
 # 012450
 
-**Generated** : 2027-01-01T01:21:50.360504+00:00  
+**Generated** : 2027-01-01T22:01:33.533041+00:00  
 **Couverture** : bulletin complet  
 **Santé technique** : 6/10 — **Rating** : Pass  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
@@ -188,5 +188,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (565940 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (563842 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._

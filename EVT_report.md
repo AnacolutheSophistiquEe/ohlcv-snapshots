@@ -1,6 +1,6 @@
 # EVT
 
-**Generated** : 2027-01-01T01:08:06.616059+00:00  
+**Generated** : 2027-01-01T21:43:35.002478+00:00  
 **Couverture** : bulletin complet  
 **Santé technique** : 7/10 — **Rating** : Pass  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
@@ -77,17 +77,17 @@ _Cloture 2026-12-30 : 3.14 · ATR Wilder 0.1207 (3.85 %)_
       - refuse : p_stop_first 0.582, borne haute 0.633 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)
       - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-0.20 %) : P(cible) 0.1 % x 41.54 % + P(rien) 41.7 % x 7.48 % ne couvrent pas P(stop) 58.2 % x 5.77 %.
         -> ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon. P(cible) nulle : la cible (+41.5 %) est hors d'atteinte a l'horizon ; verifier la cible avant de conclure.
-   - 🟢 support a 4.02 ATR (stop 16.246 %) — p(stop avant cible) 0.1509 [0.12 ; 0.19], R/R 2.349, perte reelle 17.679 % (gap inclus), EV -1.1794 % — **REFUSE**
+   - 🟢 support a 4.02 ATR (stop 16.233 %) — p(stop avant cible) 0.1509 [0.12 ; 0.19], R/R 2.351, perte reelle 17.668 % (gap inclus), EV -1.1773 % — **REFUSE**
       - refuse : cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 2.35 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
       - refuse : R/R 2.35 < plancher 3.00 (mesure vs SPOT, gap inclus)
       - refuse : CVaR 95 % 20.57 % > budget 12.00 %
-      - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-1.18 %) : P(cible) 0.1 % x 41.54 % + P(rien) 84.8 % x 1.69 % ne couvrent pas P(stop) 15.1 % x 17.68 %.
+      - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-1.18 %) : P(cible) 0.1 % x 41.54 % + P(rien) 84.8 % x 1.69 % ne couvrent pas P(stop) 15.1 % x 17.67 %.
         -> ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon.
-   - 🟢 support a 6.74 ATR (stop 25.679 %) — p(stop avant cible) 0.0483 [0.03 ; 0.07], R/R 1.597, perte reelle 26.011 % (gap inclus), EV -1.2878 % — **REFUSE**
+   - 🟢 support a 6.74 ATR (stop 25.666 %) — p(stop avant cible) 0.0483 [0.03 ; 0.07], R/R 1.598, perte reelle 25.999 % (gap inclus), EV -1.2872 % — **REFUSE**
       - refuse : cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 1.60 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
       - refuse : R/R 1.60 < plancher 3.00 (mesure vs SPOT, gap inclus)
-      - refuse : CVaR 95 % 25.97 % > budget 12.00 %
-      - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-1.29 %) : P(cible) 0.1 % x 41.54 % + P(rien) 95.0 % x -0.09 % ne couvrent pas P(stop) 4.8 % x 26.01 %.
+      - refuse : CVaR 95 % 25.96 % > budget 12.00 %
+      - 🚩 **LIGNE_EV_NEGATIVE** — le meilleur bracket disponible perd de l'argent en esperance (-1.29 %) : P(cible) 0.1 % x 41.54 % + P(rien) 95.0 % x -0.09 % ne couvrent pas P(stop) 4.8 % x 26.00 %.
         -> ligne DETENUE : l'alternative dominante n'est pas un autre stop mais la REDUCTION ou la CLOTURE de la ligne, a remonter a l'etage portefeuille, pas a traiter en assouplissant les contraintes. Ligne NON detenue : ne pas l'ouvrir sur ce couple stop / cible a cet horizon.
    - ⚪ atr_grid a 0.25 ATR (stop 0.865 %) — p(stop avant cible) 0.9202 [0.89 ; 0.95], R/R 42.897, perte reelle 0.968 % (gap inclus), EV -0.076 % — **REFUSE**
       - refuse : cible atteinte seulement 0.1 % du temps (< 15 %) meme a 10 seances : le R/R de 42.90 est un rapport de distances, pas une esperance — viser si loin revient a n'avoir pas de cible
@@ -369,5 +369,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (878400 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (918863 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._

@@ -1,6 +1,6 @@
 # 298040
 
-**Generated** : 2027-01-01T01:20:37.980545+00:00  
+**Generated** : 2027-01-01T21:59:58.270363+00:00  
 **Couverture** : bulletin complet  
 **Santé technique** : 7/10 — **Rating** : Unknown  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
@@ -183,5 +183,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (565293 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (563196 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._

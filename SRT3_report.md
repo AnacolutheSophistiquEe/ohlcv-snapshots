@@ -1,6 +1,6 @@
 # SRT3
 
-**Generated** : 2027-01-01T01:06:48.204686+00:00  
+**Generated** : 2027-01-01T21:41:55.201792+00:00  
 **Couverture** : bulletin complet  
 **Santé technique** : 8/10 — **Rating** : Pass  
 _(score = santé technique durable ; le rating = tradabilité/EV. Timing d'entrée distinct ci-dessous — audit §A3.)_  
@@ -64,16 +64,16 @@ _Cloture 2026-12-30 : 304.3 · ATR Wilder 6.38 (2.1 %)_
 - Candidats (la structure propose, la statistique elimine) :
    - ⚪ atr_based a 1.5 ATR (stop 3.12 %) — p(stop avant cible) 0.3546 [0.31 ; 0.41], R/R 0.587, perte reelle 3.193 % (gap inclus), EV 0.0766 % — **REFUSE**
       - refuse : R/R 0.59 < plancher 3.00 (mesure vs SPOT, gap inclus)
-   - ⚪ swing_based a 3.46 ATR (stop 8.6 %) — p(stop avant cible) 0.1015 [0.07 ; 0.14], R/R 0.215, perte reelle 8.716 % (gap inclus), EV 0.4504 % — **REFUSE**
+   - ⚪ swing_based a 3.46 ATR (stop 8.591 %) — p(stop avant cible) 0.1015 [0.07 ; 0.14], R/R 0.215, perte reelle 8.708 % (gap inclus), EV 0.4512 % — **REFUSE**
       - refuse : R/R 0.22 < plancher 3.00 (mesure vs SPOT, gap inclus)
-   - ⚪ sr_based a 4.56 ATR (stop 10.896 %) — p(stop avant cible) 0.0593 [0.04 ; 0.09], R/R 0.171, perte reelle 10.964 % (gap inclus), EV 0.515 % — **REFUSE**
+   - ⚪ sr_based a 4.56 ATR (stop 10.888 %) — p(stop avant cible) 0.0593 [0.04 ; 0.09], R/R 0.171, perte reelle 10.956 % (gap inclus), EV 0.5155 % — **REFUSE**
       - refuse : R/R 0.17 < plancher 3.00 (mesure vs SPOT, gap inclus)
-   - 🟢 support a 5.93 ATR (stop 13.744 %) — p(stop avant cible) 0.0294 [0.02 ; 0.05], R/R 0.135, perte reelle 13.85 % (gap inclus), EV 0.5346 % — **REFUSE**
+   - 🟢 support a 5.93 ATR (stop 13.736 %) — p(stop avant cible) 0.0294 [0.02 ; 0.05], R/R 0.135, perte reelle 13.842 % (gap inclus), EV 0.5349 % — **REFUSE**
       - refuse : R/R 0.14 < plancher 3.00 (mesure vs SPOT, gap inclus)
       - refuse : CVaR 95 % 12.30 % > budget 12.00 %
-   - 🟢 support a 13.68 ATR (stop 29.873 %) — p(stop avant cible) 0.0001 [0.00 ; 0.01], R/R 0.063, perte reelle 29.873 % (gap inclus), EV 0.5848 % — **REFUSE**
+   - 🟢 support a 13.68 ATR (stop 29.865 %) — p(stop avant cible) 0.0001 [0.00 ; 0.01], R/R 0.063, perte reelle 29.865 % (gap inclus), EV 0.5848 % — **REFUSE**
       - refuse : R/R 0.06 < plancher 3.00 (mesure vs SPOT, gap inclus)
-   - 🟢 support a 16.83 ATR (stop 36.407 %) — p(stop avant cible) 0.0 [0.00 ; 0.01], R/R 0.052, perte reelle 36.407 % (gap inclus), EV 0.5859 % — **REFUSE**
+   - 🟢 support a 16.83 ATR (stop 36.398 %) — p(stop avant cible) 0.0 [0.00 ; 0.01], R/R 0.052, perte reelle 36.398 % (gap inclus), EV 0.5859 % — **REFUSE**
       - refuse : R/R 0.05 < plancher 3.00 (mesure vs SPOT, gap inclus)
    - ⚪ atr_grid a 0.25 ATR (stop 0.52 %) — p(stop avant cible) 0.6799 [0.63 ; 0.73], R/R 3.605, perte reelle 0.52 % (gap inclus), EV 0.2466 % — **REFUSE**
       - refuse : p_stop_first 0.680, borne haute 0.727 > plafond 0.55 (le veto porte sur la BORNE, pas sur le point : un seuil applique a l'estimation serait aleatoire pres de la frontiere)
@@ -297,5 +297,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (863370 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (903853 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._

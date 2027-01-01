@@ -1,6 +1,6 @@
 # 267260
 
-**Generated** : 2027-01-01T01:19:27.328546+00:00  
+**Generated** : 2027-01-01T21:58:26.724002+00:00  
 **Couverture** : bulletin complet  
 > ⚠️ **Données suspectes** : volatilité réalisée 6.0 %/j très élevée — vérifier la qualité des barres avant de se fier au bulletin.  
 
@@ -33,7 +33,7 @@ Plan privilegie A (intraday), composite 8/10, conviction 'Unknown'.
 
 _Cloture 2026-12-30 : 575000.0 · ATR Wilder 33865.6 (5.89 %)_
 - **Swing** : plage **536520.83 → 514636.32** (-6.69 % a -10.5 % sous la cloture, 0.65 ATR) — touchee 50 % → 30 % du temps en 10 seances ; supports reels dans la plage : 535123.28-535123.28 (C). stop INDICATIF 482437.35 (-6.26 % sous le bas ; sous le support 499370.15-514202.91 (- 0,5 ATR)).
-- **Deep** : plage **514636.32 → 452061.94** (-10.5 % a -21.38 % sous la cloture, 1.85 ATR) — touchee 42 % → 15 % du temps en 20 seances ; supports reels dans la plage : 499370.15-514202.91 (B) ; 478604.23-490500.0 (B) ; 457822.07-471770.92 (B). stop INDICATIF 420567.2 (-6.97 % sous le bas ; sous le support 437500.0-445972.11 (- 0,5 ATR)).
+- **Deep** : plage **514636.32 → 452061.98** (-10.5 % a -21.38 % sous la cloture, 1.85 ATR) — touchee 42 % → 15 % du temps en 20 seances ; supports reels dans la plage : 499370.15-514202.91 (B) ; 478604.23-490500.0 (B) ; 457822.07-471770.92 (B). stop INDICATIF 420567.2 (-6.97 % sous le bas ; sous le support 437500.0-445972.11 (- 0,5 ATR)).
 - ACHAT PAS CHER : inactif (1.3 ATR sous le plus haut 20 s., RSI(2) 74.6 ; seuils 4,7 ATR, ou RSI(2) < 10 et 3 ATR).
 - Supports reels sous le cours (pour le Warden) : 535123.28-535123.28 (C, -6.94 %) ; 499370.15-514202.91 (B, -10.57 %) ; 478604.23-490500.0 (B, -14.7 %) ; 457822.07-471770.92 (B, -17.95 %) ; 437500.0-445972.11 (B, -22.44 %) ; 413340.01-429656.06 (B, -25.28 %)
 - Resistances reelles au-dessus : 617043.49-619000.0 (B, 7.31 %) ; 670542.42-670542.42 (C, 16.62 %) ; 688476.71-698440.18 (A, 19.74 %) ; 713166.17-728330.65 (A, 24.03 %)
@@ -184,5 +184,5 @@ _Le timing n'entre PAS dans le score de santé : un actif sain peut afficher un 
 
 ---
 
-_Bulletin compact généré depuis `<TICKER>_report_data.json` (574031 bytes source)._  
+_Bulletin compact généré depuis `<TICKER>_report_data.json` (571926 bytes source)._  
 _Sans overlay Claude — fallback narratif pipeline baseline (à reviser pour enrichissement)._
